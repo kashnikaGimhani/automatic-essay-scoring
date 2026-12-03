@@ -1,0 +1,28 @@
+{
+  "input_file": "/Users/kashnika/Documents/AES Baseline Model/prompt_shift/target_splits_v3/heldout_1/test.tsv",
+  "prompt_id": 1,
+  "trait": "organization",
+  "seed": 42,
+  "n_requested": 60,
+  "n_test_total": 357,
+  "n_selected": 60,
+  "selection_method": "max-min-balanced quotas with shortage redistribution; uniform random sampling within Organization score",
+  "counts_available": {
+    "1": 7,
+    "2": 21,
+    "3": 118,
+    "4": 143,
+    "5": 63,
+    "6": 5
+  },
+  "counts_selected": {
+    "1": 7,
+    "2": 12,
+    "3": 12,
+    "4": 12,
+    "5": 12,
+    "6": 5
+  },
+  "source_essay_id_unique": true,
+  "all_text_and_source_columns_preserved": true
+}

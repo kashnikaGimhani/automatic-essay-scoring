@@ -1,0 +1,22 @@
+{
+  "source_asap": "../data/asap_train_with_all_traits.tsv",
+  "source_priority": "target_splits_v3/unique_annotation_sets/heldout_1/annotation_priority.csv",
+  "prompt_id": 1,
+  "max_k": 32,
+  "unique_training_essays": 131,
+  "new_essays_by_first_k": {
+    "8": 35,
+    "16": 35,
+    "32": 61
+  },
+  "organization_scores": {
+    "1": 18,
+    "2": 16,
+    "3": 32,
+    "4": 33,
+    "5": 29,
+    "6": 3
+  },
+  "organization_score_mismatch_ids": [],
+  "selection_rule": "first_k_fewshot is nonblank and <= max_k; dev-only excluded"
+}

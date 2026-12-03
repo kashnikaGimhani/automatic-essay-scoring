@@ -16,6 +16,7 @@ from transformers import AutoModel
 MODEL_NAME = "roberta-base"
 
 TRAIT_COLUMNS = [
+    "overall",
     "content",
     "organization",
     "word_choice",
@@ -23,9 +24,7 @@ TRAIT_COLUMNS = [
     "conventions",
     "prompt_adherence",
     "language",
-    "narrativity",
-    "style",
-    "voice",
+    "narrativity"
 ]
 
 PROMPT_DESCRIPTIONS = {
@@ -46,37 +45,44 @@ SCORE_RANGES = {
     ("1", "word_choice"): (1.0, 6.0),
     ("1", "sentence_fluency"): (1.0, 6.0),
     ("1", "conventions"): (1.0, 6.0),
+    ("1", "overall"): (2.0, 12.0),
 
     ("2", "content"): (1.0, 6.0),
     ("2", "organization"): (1.0, 6.0),
     ("2", "word_choice"): (1.0, 6.0),
     ("2", "sentence_fluency"): (1.0, 6.0),
     ("2", "conventions"): (1.0, 6.0),
+    ("2", "overall"): (1.0, 6.0),
 
     ("3", "content"): (0.0, 3.0),
     ("3", "prompt_adherence"): (0.0, 3.0),
     ("3", "language"): (0.0, 3.0),
     ("3", "narrativity"): (0.0, 3.0),
+    ("3", "overall"): (0.0, 3.0),
 
     ("4", "content"): (0.0, 3.0),
     ("4", "prompt_adherence"): (0.0, 3.0),
     ("4", "language"): (0.0, 3.0),
     ("4", "narrativity"): (0.0, 3.0),
+    ("4", "overall"): (0.0, 3.0),
 
     ("5", "content"): (0.0, 4.0),
     ("5", "prompt_adherence"): (0.0, 4.0),
     ("5", "language"): (0.0, 4.0),
     ("5", "narrativity"): (0.0, 4.0),
+    ("5", "overall"): (0.0, 4.0),
 
     ("6", "content"): (0.0, 4.0),
     ("6", "prompt_adherence"): (0.0, 4.0),
     ("6", "language"): (0.0, 4.0),
     ("6", "narrativity"): (0.0, 4.0),
+    ("6", "overall"): (0.0, 4.0),
 
     ("7", "content"): (0.0, 6.0),
     ("7", "organization"): (0.0, 6.0),
     ("7", "style"): (0.0, 6.0),
     ("7", "conventions"): (0.0, 6.0),
+    ("7", "overall"): (0.0, 30.0),
 
     ("8", "content"): (2.0, 12.0),
     ("8", "organization"): (2.0, 12.0),
@@ -84,6 +90,7 @@ SCORE_RANGES = {
     ("8", "word_choice"): (2.0, 12.0),
     ("8", "sentence_fluency"): (2.0, 12.0),
     ("8", "conventions"): (2.0, 12.0),
+    ("8", "overall"): (0.0, 60.0),
 }
 
 
@@ -445,6 +452,32 @@ def evaluate(
             all_indices.append(idxs)
 
     if not all_preds:
+        # print("\n===== DEBUG EVALUATE: AFTER BATCH COLLECTION =====", flush=True)
+
+        overall_idx = trait_cols.index("overall")
+
+        # print("Number of batches collected:", len(all_preds), flush=True)
+
+        if len(all_masks) > 0:
+            first_mask = all_masks[0]
+            first_labels = all_labels[0]
+
+            # print("First batch labels shape:", first_labels.shape, flush=True)
+            # print("First batch mask shape:", first_mask.shape, flush=True)
+
+            # print("First batch overall labels:",
+            #     first_labels[:20, overall_idx].tolist(),
+            #     flush=True)
+
+            # print("First batch overall mask:",
+            #     first_mask[:20, overall_idx].tolist(),
+            #     flush=True)
+
+            # print("First batch overall valid count:",
+            #     int(first_mask[:, overall_idx].sum()),
+            #     flush=True)
+
+        # print("===== END DEBUG =====\n", flush=True)
         return {
             "loss": float("nan"),
             "mean_qwk": float("nan"),
@@ -462,6 +495,37 @@ def evaluate(
     labels_norm = labels_norm[order]
     masks = masks[order]
     indices = indices[order]
+
+    # print("\n===== DEBUG EVALUATE: AFTER CONCAT + ORDER =====", flush=True)
+
+    overall_idx = trait_cols.index("overall")
+
+    # print("preds_norm shape:", preds_norm.shape, flush=True)
+    # print("labels_norm shape:", labels_norm.shape, flush=True)
+    # print("masks shape:", masks.shape, flush=True)
+    # print("indices shape:", indices.shape, flush=True)
+
+    # print("Overall mask sum after concat/order:",
+    #     int(masks[:, overall_idx].sum()),
+    #     flush=True)
+
+    # print("Overall labels first 20 after concat/order:",
+    #     labels_norm[:20, overall_idx].tolist(),
+    #     flush=True)
+
+    # print("Overall masks first 20 after concat/order:",
+    #     masks[:20, overall_idx].tolist(),
+    #     flush=True)
+
+    # print("First 20 indices:",
+    #     indices[:20].tolist(),
+    #     flush=True)
+
+    # print("First 20 prompt ids by index:",
+    #     [dataset.prompt_ids[int(i)] for i in indices[:20]],
+    #     flush=True)
+
+    # print("===== END DEBUG =====\n", flush=True)
 
     trait_gold: Dict[str, List[float]] = {t: [] for t in trait_cols}
     trait_pred: Dict[str, List[float]] = {t: [] for t in trait_cols}
@@ -487,6 +551,22 @@ def evaluate(
 
             trait_gold[trait].append(gold_rounded)
             trait_pred[trait].append(pred_rounded)
+
+    # print("\n===== DEBUG EVALUATE: AFTER TRAIT_GOLD BUILDING =====", flush=True)
+
+    # print("trait_gold counts:",
+    #     {t: len(trait_gold[t]) for t in trait_cols},
+    #     flush=True)
+
+    # print("overall gold first 20:",
+    #     trait_gold["overall"][:20],
+    #     flush=True)
+
+    # print("overall pred first 20:",
+    #     trait_pred["overall"][:20],
+    #     flush=True)
+
+    # print("===== END DEBUG =====\n", flush=True)
 
     trait_metrics = {}
     qwk_values = []
@@ -521,6 +601,18 @@ def evaluate(
     mean_qwk = float(np.mean(qwk_values)) if qwk_values else float("nan")
     mean_rmse = float(np.mean(rmse_values)) if rmse_values else float("nan")
 
+    # print("\n===== DEBUG EVALUATE: FINAL METRICS =====", flush=True)
+
+    # print("overall final metric:",
+    #     trait_metrics.get("overall"),
+    #     flush=True)
+
+    # print("all final n values:",
+    #     {t: trait_metrics[t]["n"] for t in trait_cols},
+    #     flush=True)
+
+    # print("===== END DEBUG =====\n", flush=True)
+    
     return {
         "loss": total_loss / max(total_steps, 1),
         "mean_qwk": mean_qwk,

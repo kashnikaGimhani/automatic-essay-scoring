@@ -1,0 +1,25 @@
+{
+  "source_manifest": "target_splits_v3/unique_annotation_sets/heldout_8/organization_test_annotation/organization_test_annotation_manifest.csv",
+  "source_asap": "../data/asap_train_with_all_traits.tsv",
+  "prompt_id": 8,
+  "trait": "organization",
+  "n_unique_selected": 60,
+  "n_missing_essay_ids": 0,
+  "n_score_mismatches": 0,
+  "organization_distribution": {
+    "4": 3,
+    "5": 2,
+    "6": 11,
+    "7": 11,
+    "8": 12,
+    "9": 12,
+    "10": 8,
+    "12": 1
+  },
+  "output_files": [
+    "asap_test_annotation_selected.csv",
+    "asap_test_annotation_selected.tsv",
+    "asap_test_annotation_manifest.csv",
+    "extraction_summary.json"
+  ]
+}

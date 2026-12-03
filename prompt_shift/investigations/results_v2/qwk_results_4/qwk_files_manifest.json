@@ -1,0 +1,250 @@
+{
+  "qwk_result_files": [
+    {
+      "file": "zero_shot_test_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/zero_shot_test_qwk_by_repeat.csv",
+      "rows": 30,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "test_mean_qwk",
+        "test_overall_n",
+        "test_overall_qwk",
+        "test_content_n",
+        "test_content_qwk",
+        "test_organization_n",
+        "test_organization_qwk",
+        "test_word_choice_n",
+        "test_word_choice_qwk",
+        "test_sentence_fluency_n",
+        "test_sentence_fluency_qwk",
+        "test_conventions_n",
+        "test_conventions_qwk",
+        "test_prompt_adherence_n",
+        "test_prompt_adherence_qwk",
+        "test_language_n",
+        "test_language_qwk",
+        "test_narrativity_n",
+        "test_narrativity_qwk"
+      ]
+    },
+    {
+      "file": "zero_shot_test_trait_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/zero_shot_test_trait_qwk_by_repeat.csv",
+      "rows": 270,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "trait",
+        "n",
+        "qwk"
+      ]
+    },
+    {
+      "file": "zero_shot_test_mean_trait_qwk_across_repeats.csv",
+      "path": "investigations/v2/qwk_results_4/zero_shot_test_mean_trait_qwk_across_repeats.csv",
+      "rows": 9,
+      "columns": [
+        "stage",
+        "heldout_prompt",
+        "trait",
+        "mean_qwk",
+        "std_qwk",
+        "num_repeats"
+      ]
+    },
+    {
+      "file": "zero_shot_test_mean_qwk_across_repeats.csv",
+      "path": "investigations/v2/qwk_results_4/zero_shot_test_mean_qwk_across_repeats.csv",
+      "rows": 1,
+      "columns": [
+        "stage",
+        "heldout_prompt",
+        "mean_test_mean_qwk",
+        "std_test_mean_qwk",
+        "num_repeats"
+      ]
+    },
+    {
+      "file": "lora_test_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/lora_test_qwk_by_repeat.csv",
+      "rows": 120,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "test_mean_qwk",
+        "test_overall_n",
+        "test_overall_qwk",
+        "test_content_n",
+        "test_content_qwk",
+        "test_organization_n",
+        "test_organization_qwk",
+        "test_word_choice_n",
+        "test_word_choice_qwk",
+        "test_sentence_fluency_n",
+        "test_sentence_fluency_qwk",
+        "test_conventions_n",
+        "test_conventions_qwk",
+        "test_prompt_adherence_n",
+        "test_prompt_adherence_qwk",
+        "test_language_n",
+        "test_language_qwk",
+        "test_narrativity_n",
+        "test_narrativity_qwk"
+      ]
+    },
+    {
+      "file": "lora_test_trait_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/lora_test_trait_qwk_by_repeat.csv",
+      "rows": 1080,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "trait",
+        "n",
+        "qwk"
+      ]
+    },
+    {
+      "file": "lora_test_mean_trait_qwk_across_repeats.csv",
+      "path": "investigations/v2/qwk_results_4/lora_test_mean_trait_qwk_across_repeats.csv",
+      "rows": 36,
+      "columns": [
+        "stage",
+        "heldout_prompt",
+        "fewshot_k",
+        "trait",
+        "mean_qwk",
+        "std_qwk",
+        "num_repeats"
+      ]
+    },
+    {
+      "file": "lora_test_mean_qwk_across_repeats.csv",
+      "path": "investigations/v2/qwk_results_4/lora_test_mean_qwk_across_repeats.csv",
+      "rows": 4,
+      "columns": [
+        "stage",
+        "heldout_prompt",
+        "fewshot_k",
+        "mean_test_mean_qwk",
+        "std_test_mean_qwk",
+        "num_repeats"
+      ]
+    },
+    {
+      "file": "all_test_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/all_test_qwk_by_repeat.csv",
+      "rows": 150,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "test_mean_qwk",
+        "test_overall_n",
+        "test_overall_qwk",
+        "test_content_n",
+        "test_content_qwk",
+        "test_organization_n",
+        "test_organization_qwk",
+        "test_word_choice_n",
+        "test_word_choice_qwk",
+        "test_sentence_fluency_n",
+        "test_sentence_fluency_qwk",
+        "test_conventions_n",
+        "test_conventions_qwk",
+        "test_prompt_adherence_n",
+        "test_prompt_adherence_qwk",
+        "test_language_n",
+        "test_language_qwk",
+        "test_narrativity_n",
+        "test_narrativity_qwk"
+      ]
+    },
+    {
+      "file": "all_test_trait_qwk_by_repeat.csv",
+      "path": "investigations/v2/qwk_results_4/all_test_trait_qwk_by_repeat.csv",
+      "rows": 1350,
+      "columns": [
+        "stage",
+        "model_label",
+        "heldout_prompt",
+        "seed",
+        "base_seed",
+        "split_seed",
+        "adaptation_seed",
+        "run_id",
+        "is_repeat",
+        "schedule_phase",
+        "repeat_name",
+        "fewshot_k",
+        "trait",
+        "n",
+        "qwk"
+      ]
+    },
+    {
+      "file": "all_test_mean_trait_qwk_across_repeats.csv",
+      "path": "investigations/v2/qwk_results_4/all_test_mean_trait_qwk_across_repeats.csv",
+      "rows": 45,
+      "columns": [
+        "stage",
+        "heldout_prompt",
+        "fewshot_k",
+        "trait",
+        "mean_qwk",
+        "std_qwk",
+        "num_repeats"
+      ]
+    }
+  ]
+}

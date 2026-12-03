@@ -1,0 +1,645 @@
+#!/usr/bin/env python3
+"""OA-ESR V2 SumStat: Organization score via unweighted sentence sum and evidence masses.
+
+Base cross-prompt training with original essay scores + optional sentence
+annotations. Source-prompt train_annotated AND test_annotated files can
+supervise essays assigned to source training by the ORIGINAL data split.
+Held-out prompt test annotations are always evaluation-only.
+
+Architecture: joint [PROMPT]/[TRAIT]/[ESSAY] DeBERTa, [SPAN] sentence
+representations, global sentence Transformer, relevance sigmoid and polarity
+softmax. Final representation: LayerNorm(SUM contextual sentences) concatenated
+with log1p(total relevance, positive mass, negative mass, mixed mass). No
+polarity projection matrices or relevance weighting of content sentence vectors.
+
+Long essays: complete sentence-aligned windows, each with prompt+trait prefix;
+global sentence self-attention operates over all window-extracted sentence tokens.
+Sentence longer than window capacity is truncated and logged (one marker retained).
+
+The companion script assumes the same ../utils.py as the reference training code.
+"""
+import argparse, copy, json, logging, math, os, random, re, sys
+from collections import Counter, defaultdict
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import torch
+from torch import nn
+from torch.nn import functional as F
+from torch.utils.data import Dataset, DataLoader
+from transformers import AutoTokenizer, AutoModel, get_linear_schedule_with_warmup
+from sklearn.metrics import cohen_kappa_score, mean_squared_error, precision_recall_fscore_support
+from tqdm.auto import tqdm
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from utils import (TRAIT_COLUMNS, set_seed, normalize_prompt_id, build_prompt_text_map,
+                       build_score_ranges_from_hardcoded, build_global_trait_fallback,
+                       split_source_by_prompt, get_range_for_trait, normalize_score,
+                       denormalize_score, round_to_step)
+except ImportError as e:
+    raise ImportError('Put base_aes.py in a subfolder adjacent to ../utils.py, as with the reference script.') from e
+
+ARCH='oa_esr_v2_unweighted_sentence_sum_log_evidence_masses'
+SPECIALS=['[PROMPT]','[TRAIT]','[ESSAY]','[SPAN]']
+DEFAULT_TRAIT_DESCRIPTION=('Organization: coherent and logical arrangement of ideas or events; effective sequencing, paragraphing, transitions, and progression; clear introduction, development, and conclusion; weaknesses include repetition, fragmented ideas, abrupt shifts, and disjointed structure.')
+POLARITIES={'POSITIVE':0,'NEGATIVE':1,'MIXED':2}
+RELEVANT={'SUPPORT','COUNTER'}
+NON_RELEVANT={'NEUTRAL'}
+
+
+def norm_id(value):
+    try: return str(int(float(value)))
+    except (ValueError,TypeError): return str(value).strip()
+
+
+def jdump(obj,path):
+    Path(path).parent.mkdir(parents=True,exist_ok=True)
+    def sanitize(x):
+        if isinstance(x,dict):return {str(k):sanitize(v) for k,v in x.items()}
+        if isinstance(x,(list,tuple)):return [sanitize(v) for v in x]
+        if isinstance(x,np.generic):return sanitize(x.item())
+        if isinstance(x,float) and not math.isfinite(x):return None
+        return x
+    with open(path,'w',encoding='utf-8') as f:json.dump(sanitize(obj),f,indent=2,ensure_ascii=False)
+
+
+def score_float(v):
+    try:
+        x=float(v)
+        return x if math.isfinite(x) else None
+    except (TypeError,ValueError):return None
+
+
+def eq_field(a,b):
+    if (a is None or (isinstance(a,float) and math.isnan(a))) and (b is None or (isinstance(b,float) and math.isnan(b))):return True
+    af,bf=score_float(a),score_float(b)
+    if af is not None and bf is not None:return abs(af-bf)<1e-5
+    return str(a)==str(b)
+
+
+def read_json_objects(path):
+    try:
+        with open(path,encoding='utf-8') as f:obj=json.load(f)
+    except Exception as e:raise ValueError(f'Cannot parse annotation file {path}: {e}') from e
+    if isinstance(obj,list):return obj
+    if isinstance(obj,dict):
+        for k in ('annotations','essays','data','records','items'):
+            if isinstance(obj.get(k),list):return obj[k]
+        if 'essay_id' in obj:return [obj]
+        # essay-id keyed mappings
+        if obj and all(isinstance(v,dict) for v in obj.values()):return list(obj.values())
+    raise ValueError(f'Unsupported annotation JSON structure: {path}')
+
+
+def discover_annotation_files(root):
+    """Discover prompt_N/train_annotated*.json and test_annotated*.json.
+
+    The train/test portion of a filename describes annotation provenance, NOT
+    membership in the model's train/dev/test experimental split.
+    """
+    root=Path(root); out=[]
+    if not root.exists():raise FileNotFoundError(f'Evidence root does not exist: {root}')
+    for folder in sorted(root.iterdir()):
+        if not folder.is_dir():continue
+        match=re.fullmatch(r'(?:prompt[_ -]?|p)?([1-8])',folder.name,re.I)
+        if not match:continue
+        pid=match.group(1)
+        for path in sorted(folder.glob('*.json')):
+            stem=path.stem.lower()
+            if re.match(r'^train_annotated(?:[_-].*)?$',stem):role='train'
+            elif re.match(r'^test_annotated(?:[_-].*)?$',stem):role='test'
+            else:continue
+            out.append((pid,role,path))
+    return out
+
+
+class AnnotationRegistry:
+    def __init__(self,df,args,output_dir):
+        self.by_id={};self.events=[];self.file_rows=[];self.args=args
+        self.original={norm_id(row[args.id_col]):row for _,row in df.iterrows()}
+        if len(self.original)!=len(df):raise ValueError('Duplicate essay IDs in original data file')
+        entries=discover_annotation_files(args.evidence_dir)
+        if not entries:logging.warning('No train/test annotation JSON found under %s',args.evidence_dir)
+        for folder_pid,role,path in entries:
+            objects=read_json_objects(path)
+            self.file_rows.append({'file':str(path),'prompt':folder_pid,'role':role,'objects':len(objects)})
+            for idx,obj in enumerate(objects):
+                self.add(obj,folder_pid,role,path,idx)
+        # An essay may occur in both annotation-file roles. This is not by itself
+        # experimental train/test leakage: ONLY the original-data split controls use.
+        # Prefer the train annotation for SOURCE training if both are present.
+        train_ids={eid for eid,role in self.by_id if role=='train'}
+        test_ids={eid for eid,role in self.by_id if role=='test'}
+        for eid in sorted(train_ids & test_ids):
+            self.issue('annotation_role_overlap',eid,args.evidence_dir,
+                       'both annotation roles available; source train prefers train_annotated; heldout test uses test_annotated',level='warning')
+        self.write(output_dir)
+
+    def issue(self,kind,essay_id,path,detail,level='error'):
+        self.events.append({'type':kind,'essay_id':essay_id,'file':str(path),'severity':level,'detail':str(detail)})
+
+    def add(self,obj,folder_pid,role,path,idx):
+        if not isinstance(obj,dict):self.issue('non_object',None,path,f'index {idx}');return
+        eid=norm_id(obj.get('essay_id'))
+        if eid not in self.original:
+            self.issue('annotation_not_in_original_data',eid,path,'annotation not in original experiment data; ignored',level='warning');return
+        src=self.original[eid];errors=[]
+        checks={self.args.id_col:obj.get('essay_id'),self.args.prompt_col:obj.get('essay_set',obj.get('prompt_id')),
+                self.args.text_col:obj.get('essay',obj.get('essay_text')),
+                self.args.trait:obj.get('gold_score',obj.get(self.args.trait))}
+        # Verify ALL main original fields contained in annotation; never trust derived target repr.
+        for key in list(src.index):
+            if key in obj and key not in ('target',):checks[key]=obj[key]
+        for key,value in checks.items():
+            if value is None and key not in obj and key not in ('gold_score',):
+                errors.append(f'missing required original field {key}');continue
+            if key in src and not eq_field(src[key],value):
+                errors.append(f'{key} mismatch: annotation={str(value)[:100]!r}, original={str(src[key])[:100]!r}')
+        if norm_id(obj.get('prompt_id',obj.get('essay_set'))) != norm_id(src[self.args.prompt_col]):
+            errors.append('prompt_id does not agree with original prompt column')
+        if folder_pid!=norm_id(src[self.args.prompt_col]):errors.append('folder prompt differs from original prompt')
+        if str(obj.get('trait','')).lower()!=self.args.trait.lower():errors.append('annotation trait does not match training trait')
+        if 'essay_text' in obj and not eq_field(obj['essay_text'],src[self.args.text_col]):errors.append('essay_text mismatch')
+        if 'gold_score' not in obj:errors.append('gold_score missing')
+        sentences=obj.get('sentences')
+        if not isinstance(sentences,list) or not sentences:errors.append('sentences missing or empty')
+        else:
+            text=str(src[self.args.text_col]); last=-1
+            for j,s in enumerate(sentences):
+                if not isinstance(s,dict):errors.append(f'sentence {j} not an object');continue
+                try:a,b=int(s['start_char']),int(s['end_char'])
+                except (ValueError,TypeError,KeyError):errors.append(f'sentence {j} invalid offsets');continue
+                if a<0 or b>len(text) or b<=a or a<last:
+                    errors.append(f'sentence {j} offsets invalid/nonmonotonic [{a},{b})');continue
+                if text[a:b]!=str(s.get('text','')):
+                    errors.append(f'sentence {j} char-span text differs at [{a},{b})')
+                last=b
+        if errors:
+            for e in errors:self.issue('annotation_original_mismatch',eid,path,e)
+            return
+        key=(eid,role)
+        if key in self.by_id:
+            prior=self.by_id[key]
+            if json.dumps(prior['obj'].get('sentences',[]),sort_keys=True)!=json.dumps(obj.get('sentences',[]),sort_keys=True):
+                self.issue('duplicate_conflicting_annotation',eid,path,'conflicting duplicate; discarded all annotation records for essay-role')
+                prior['conflict']=True
+            else:self.issue('duplicate_identical_annotation',eid,path,'identical duplicate; ignored',level='warning')
+            return
+        self.by_id[key]={'obj':obj,'path':str(path),'conflict':False}
+
+    def write(self,output_dir):
+        directory=Path(output_dir)/'data_validation';directory.mkdir(parents=True,exist_ok=True)
+        pd.DataFrame(self.events,columns=['type','essay_id','file','severity','detail']).to_csv(directory/'annotation_mismatches.csv',index=False)
+        pd.DataFrame(self.file_rows,columns=['file','prompt','role','objects']).to_csv(directory/'annotation_files.csv',index=False)
+        summary={'discovered_files':len(self.file_rows),'valid_records':sum(not v['conflict'] for v in self.by_id.values()),
+                 'mismatch_count':sum(e['severity']=='error' for e in self.events),'issues_by_type':dict(Counter(e['type'] for e in self.events))}
+        jdump(summary,directory/'validation_summary.json')
+        if self.args.strict_validation and summary['mismatch_count']:
+            raise ValueError(f"{summary['mismatch_count']} annotation validation issues; see {directory}/annotation_mismatches.csv")
+        logging.info('Annotation validation: %s',summary)
+
+    def get(self,eid,role):
+        """Look up annotation provenance role, not the experimental split."""
+        v=self.by_id.get((norm_id(eid),role))
+        return v['obj'] if v and not v['conflict'] else None
+
+    def get_for_split(self,eid,split):
+        """Attach labels only AFTER an essay is assigned its original-data split.
+
+        source_train: either source annotation file; train file wins on overlap.
+        source_dev: allow annotation for evaluation only (never optimizer updates).
+        target_train: only target prompt train_annotated (optional few-shot mode).
+        target_test: only target prompt test_annotated (evaluation only).
+        """
+        roles={'source_train':('train','test'),
+               'source_dev':('train','test'),
+               'target_train':('train',),
+               'target_test':('test',),
+               'none':()}
+        if split not in roles:raise ValueError(f'Unknown experimental split: {split}')
+        for role in roles[split]:
+            result=self.get(eid,role)
+            if result is not None:return result,role
+        return None,None
+
+
+def annotation_sentences(obj,essay):
+    if obj:
+        return [dict(text=str(s['text']),start=int(s['start_char']),end=int(s['end_char']),annotation=s)
+                for s in obj['sentences']]
+    # No labels: consistent sentence heuristic, preserves original characters.
+    matches=list(re.finditer(r'\S.*?(?:[.!?]+(?=\s|$)|(?=\n\s*\n)|$)',essay,flags=re.S))
+    rows=[dict(text=essay[m.start():m.end()],start=m.start(),end=m.end(),annotation=None)
+          for m in matches if essay[m.start():m.end()].strip()]
+    return rows or [dict(text=essay,start=0,end=len(essay),annotation=None)]
+
+
+def annotations_to_targets(obj,ss,policy,context_relevance,context_polarity):
+    yrel=[];ypol=[]
+    # evidence_supervision_mask=0 explicitly forbids training on draft annotations by default.
+    essay_usable=bool(obj) and (policy=='draft' or int(obj.get('evidence_supervision_mask',0) or 0)==1)
+    for s in ss:
+        a=s['annotation'];rel=-100;pol=-100
+        if essay_usable and a is not None:
+            if policy=='draft':
+                label=str(a.get('verified_label') or a.get('proposed_label') or '').upper()
+                polarity=str(a.get('verified_polarity') or a.get('organization_polarity') or '').upper()
+            else:
+                label=str(a.get('verified_label') or '').upper()
+                polarity=str(a.get('verified_polarity') or '').upper()
+                if a.get('review_status','').lower() not in ('verified','approved','human_verified','reviewed','completed'):
+                    label='';polarity=''
+            if label in RELEVANT:rel=1
+            elif label in NON_RELEVANT:rel=0
+            elif label=='CONTEXT' and context_relevance!='mask':rel=1 if context_relevance=='positive' else 0
+            if polarity in POLARITIES and (label in RELEVANT or (context_polarity=='include' and label=='CONTEXT')):
+                pol=POLARITIES[polarity]
+        yrel.append(rel);ypol.append(pol)
+    return yrel,ypol
+
+
+class AESDataset(Dataset):
+    def __init__(self,df,tokenizer,args,meta,prompt_texts,ranges,fallback,registry,role,diagnostics):
+        self.df=df.reset_index(drop=True);self.tok=tokenizer;self.args=args
+        self.role=role;self.diagnostics=diagnostics;self.items=[]
+        ids={k:tokenizer.convert_tokens_to_ids(k) for k in SPECIALS}
+        self.token_ids=ids
+        for idx,row in self.df.iterrows():
+            eid=norm_id(row[args.id_col]);pid=norm_id(row[args.prompt_col]);essay=str(row[args.text_col]);ann,annotation_role=registry.get_for_split(eid,role)
+            ss=annotation_sentences(ann,essay)
+            rel,pol=annotations_to_targets(ann,ss,args.annotation_policy,args.context_relevance,args.context_polarity)
+            desc=meta.get(pid,{}).get('description') or prompt_texts.get(pid,'')
+            trait_desc=args.trait_description or DEFAULT_TRAIT_DESCRIPTION
+            # Source metadata may contain score-level rubric text: do not use it.
+            prefix=([tokenizer.cls_token_id,ids['[PROMPT]']]
+                    +tokenizer.encode(str(desc),add_special_tokens=False)
+                    +[tokenizer.sep_token_id,ids['[TRAIT]']]
+                    +tokenizer.encode(trait_desc,add_special_tokens=False)
+                    +[tokenizer.sep_token_id,ids['[ESSAY]']])
+            usable=args.max_length-len(prefix)-1
+            if usable<16:raise ValueError(f'Prompt {pid} and trait input too long: {len(prefix)} prefix tokens')
+            windows=[];positions=[];global_index=[];cur=list(prefix);loc=[];w_idx=[]
+            truncated=[]
+            for j,s in enumerate(ss):
+                tokens=tokenizer.encode(s['text'],add_special_tokens=False)
+                if len(tokens)+1>usable:
+                    truncated.append(j);tokens=tokens[:usable-1]
+                chunk=[ids['[SPAN]']]+tokens
+                if len(cur)+len(chunk)+1>args.max_length and loc:
+                    windows.append(cur+[tokenizer.sep_token_id]);positions.append(loc);global_index.append(w_idx)
+                    cur=list(prefix);loc=[];w_idx=[]
+                loc.append(len(cur));w_idx.append(j);cur.extend(chunk)
+            if loc:windows.append(cur+[tokenizer.sep_token_id]);positions.append(loc);global_index.append(w_idx)
+            if args.max_windows>0 and len(windows)>args.max_windows:
+                diagnostics.append({'essay_id':eid,'type':'window_cap','detail':f'{len(windows)} windows -> {args.max_windows}; omitted tail sentence evidence'})
+                windows=windows[:args.max_windows];positions=positions[:args.max_windows];global_index=global_index[:args.max_windows]
+            if truncated:
+                diagnostics.append({'essay_id':eid,'type':'long_sentence_truncation','detail':str(truncated)})
+            if not windows:raise ValueError(f'No encoded sentences in {eid}')
+            indexed=set(j for indices in global_index for j in indices)
+            if len(indexed)!=len(ss):
+                diagnostics.append({'essay_id':eid,'type':'sentence_coverage','detail':f'{len(indexed)}/{len(ss)} sentences retained'})
+            rng=get_range_for_trait(ranges,pid,args.trait,fallback)
+            lo,hi=float(rng['min']),float(rng['max'])
+            raw=score_float(row.get(args.trait))
+            if raw is None:raise ValueError(f'Missing trait score for essay {eid}')
+            if raw<lo-1e-4 or raw>hi+1e-4:raise ValueError(f'Gold trait score {raw} out of range [{lo},{hi}] for prompt {pid}, essay {eid}')
+            self.items.append({'essay_id':eid,'pid':pid,'windows':windows,'positions':positions,'global':global_index,
+                               'num_sentences':len(ss),'rel':rel,'pol':pol,'label':float(normalize_score(raw,lo,hi)),
+                               'gold':raw,'range':[lo,hi],'annotation':ann is not None,'annotation_role':annotation_role,
+                               'sentences':ss})
+    def __len__(self):return len(self.items)
+    def __getitem__(self,idx):return {**self.items[idx],'idx':idx}
+
+
+def collate(batch,pad_id):
+    b=len(batch);nw=max(len(x['windows']) for x in batch);seq=max(len(w) for x in batch for w in x['windows']);ns=max(x['num_sentences'] for x in batch)
+    ids=torch.full((b,nw,seq),pad_id,dtype=torch.long);att=torch.zeros((b,nw,seq),dtype=torch.long)
+    pos=torch.full((b,nw,ns),-1,dtype=torch.long);valid=torch.zeros((b,ns),dtype=torch.bool)
+    rel=torch.full((b,ns),-100.,dtype=torch.float32);pol=torch.full((b,ns),-100,dtype=torch.long)
+    labels=torch.zeros((b,1),dtype=torch.float32)
+    for i,x in enumerate(batch):
+        labels[i,0]=x['label']
+        for j,w in enumerate(x['windows']):
+            ids[i,j,:len(w)]=torch.tensor(w);att[i,j,:len(w)]=1
+            for t,g in zip(x['positions'][j],x['global'][j]):pos[i,j,g]=t;valid[i,g]=True
+        rel[i,:len(x['rel'])]=torch.tensor(x['rel'])
+        pol[i,:len(x['pol'])]=torch.tensor(x['pol'])
+    return {'input_ids':ids,'attention_mask':att,'sentence_positions':pos,'sentence_mask':valid,
+            'relevance_targets':rel,'polarity_targets':pol,'labels':labels,
+            'idx':[x['idx'] for x in batch]}
+
+
+class OAESR(nn.Module):
+    def __init__(self,args,vocab_size):
+        super().__init__()
+        self.encoder=AutoModel.from_pretrained(args.essay_model_name)
+        self.encoder.resize_token_embeddings(vocab_size)
+        if args.gradient_checkpointing:self.encoder.gradient_checkpointing_enable()
+        h=self.encoder.config.hidden_size
+        if h%args.sentence_heads:raise ValueError('hidden size must divide sentence_heads')
+        self.sentence_position=nn.Embedding(args.max_sentence_positions,h)
+        layer=nn.TransformerEncoderLayer(d_model=h,nhead=args.sentence_heads,dim_feedforward=args.sentence_ffn,
+                                         dropout=args.dropout,batch_first=True,activation='gelu',norm_first=False)
+        self.sentence_attention=nn.TransformerEncoder(layer,num_layers=args.sentence_layers,
+                                                      enable_nested_tensor=False)
+        self.relevance_head=nn.Sequential(nn.Linear(h,128),nn.GELU(),nn.Dropout(args.dropout),nn.Linear(128,1))
+        self.polarity_head=nn.Sequential(nn.Linear(h,128),nn.GELU(),nn.Dropout(args.dropout),nn.Linear(128,3))
+        # Content is an UNWEIGHTED sum of valid contextual sentence vectors.
+        # Relevance and polarity contribute ONLY the four separate log-mass features.
+        self.evidence_norm=nn.LayerNorm(h)
+        self.regression_head=nn.Sequential(nn.Linear(h+4,256),nn.GELU(),nn.Dropout(args.dropout),
+                                           nn.Linear(256,64),nn.GELU(),nn.Dropout(args.dropout),nn.Linear(64,1))
+
+    def forward(self,input_ids,attention_mask,sentence_positions,sentence_mask):
+        b,nw,L=input_ids.shape;h=self.encoder.config.hidden_size;device=input_ids.device
+        sentence=torch.zeros((b,sentence_mask.shape[1],h),device=device,dtype=torch.float32)
+        # Encode only active windows; avoid GPU memory wasted by padded windows.
+        for w in range(nw):
+            active=attention_mask[:,w,:].any(dim=-1)
+            if not bool(active.any()):continue
+            activ_idx=active.nonzero(as_tuple=True)[0]
+            states=self.encoder(input_ids=input_ids[activ_idx,w,:],attention_mask=attention_mask[activ_idx,w,:]).last_hidden_state
+            positions=sentence_positions[activ_idx,w,:]
+            exists=positions>=0
+            if not bool(exists.any()):continue
+            row,col=exists.nonzero(as_tuple=True)
+            values=states[row,positions[row,col]].float()
+            sentence=sentence.index_put((activ_idx[row],col),values,accumulate=False)
+        n=sentence.shape[1]
+        if n>self.sentence_position.num_embeddings:raise ValueError(f'{n} sentences exceeds --max_sentence_positions')
+        positions=torch.arange(n,device=device)
+        contextual=sentence+self.sentence_position(positions).unsqueeze(0)
+        contextual=self.sentence_attention(contextual,src_key_padding_mask=~sentence_mask)
+        rel_logits=self.relevance_head(contextual).squeeze(-1)
+        rel=torch.sigmoid(rel_logits).float()*sentence_mask.float()
+        pol_logits=self.polarity_head(contextual).float()
+        pol_probs=F.softmax(pol_logits,dim=-1)
+        # v = [LayerNorm(sum_j h_tilde_j);
+        #      log(1+sum_j r_j); log(1+sum_j r_j p_j^+);
+        #      log(1+sum_j r_j p_j^-); log(1+sum_j r_j p_j^mix)].
+        # Mask padding *before* summing content, since Transformer padding outputs
+        # may be non-zero even with a key-padding mask.
+        z=(contextual.float()*sentence_mask.unsqueeze(-1).float()).sum(dim=1)
+        masses=(rel.unsqueeze(-1)*pol_probs).sum(dim=1)
+        total=rel.sum(dim=1,keepdim=True)
+        raw_stats=torch.cat([total,masses],dim=-1)
+        stats=torch.log1p(raw_stats)
+        v=torch.cat([self.evidence_norm(z),stats],dim=-1)
+        pred=torch.sigmoid(self.regression_head(v).float())
+        return {'preds':pred,'rel_logits':rel_logits,'rel_probs':rel,
+                'pol_logits':pol_logits,'pol_probs':pol_probs,'evidence_stats':stats,
+                'raw_evidence_masses':raw_stats,'pooled_evidence':z,
+                'regression_input':v}
+
+
+def losses(out,batch,args):
+    labels=batch['labels'];reg=F.mse_loss(out['preds'],labels)
+    rmask=(batch['relevance_targets']>=0)&batch['sentence_mask']
+    pmask=(batch['polarity_targets']>=0)&batch['sentence_mask']
+    relevance=(F.binary_cross_entropy_with_logits(out['rel_logits'][rmask],batch['relevance_targets'][rmask])
+               if bool(rmask.any()) else out['rel_logits'].sum()*0)
+    polarity=(F.cross_entropy(out['pol_logits'][pmask],batch['polarity_targets'][pmask])
+              if bool(pmask.any()) else out['pol_logits'].sum()*0)
+    total=args.regression_weight*reg+args.relevance_weight*relevance+args.polarity_weight*polarity
+    return total,{'total':total.detach().item(),'score':reg.detach().item(),
+                  'relevance':relevance.detach().item(),'polarity':polarity.detach().item(),
+                  'relevance_supervised':int(rmask.sum().item()),'polarity_supervised':int(pmask.sum().item())}
+
+
+def on_device(batch,device):
+    return {k:(v.to(device,non_blocking=True) if torch.is_tensor(v) else v) for k,v in batch.items()}
+
+
+def evaluate(model,loader,dataset,args,device,save_predictions=None,save_sentences=None):
+    model.eval(); records=[];sentence_rows=[];losses_out=[];rel_true=[];rel_pred=[];pol_true=[];pol_pred=[]
+    with torch.no_grad():
+        for cpu in loader:
+            batch=on_device(cpu,device);out=model(batch['input_ids'],batch['attention_mask'],batch['sentence_positions'],batch['sentence_mask'])
+            total,parts=losses(out,batch,args);losses_out.append(parts)
+            for i,k in enumerate(cpu['idx']):
+                item=dataset.items[k];lo,hi=item['range'];raw=float(denormalize_score(float(out['preds'][i,0]),lo,hi))
+                rounded=float(np.clip(round_to_step(raw,args.round_step),lo,hi))
+                rec={'essay_id':item['essay_id'],'essay_set':item['pid'],'gold_score':item['gold'],
+                     'raw_prediction':raw,'prediction':rounded,'normalized_prediction':float(out['preds'][i,0]),
+                     'annotation_found':item['annotation'],'annotation_file_role':item['annotation_role'],'sentence_count':item['num_sentences']}
+                stats=out['evidence_stats'][i].detach().cpu().tolist()
+                for name,value in zip(('log_relevance_mass','log_positive_mass','log_negative_mass','log_mixed_mass'),stats):rec[name]=value
+                records.append(rec)
+                for j,s in enumerate(item['sentences']):
+                    if not cpu['sentence_mask'][i,j]:continue
+                    r=float(out['rel_probs'][i,j]);p=out['pol_probs'][i,j].detach().cpu().tolist()
+                    yrel=int(cpu['relevance_targets'][i,j]);ypol=int(cpu['polarity_targets'][i,j])
+                    if yrel>=0:rel_true.append(yrel);rel_pred.append(int(r>=args.relevance_threshold))
+                    if ypol>=0:pol_true.append(ypol);pol_pred.append(int(np.argmax(p)))
+                    if save_sentences:
+                        sentence_rows.append({'essay_id':item['essay_id'],'sentence_id':j,'sentence_text':s['text'],
+                                              'gold_relevance':yrel if yrel>=0 else None,
+                                              'gold_polarity':ypol if ypol>=0 else None,
+                                              'relevance_prob':r,'positive_prob':p[0],'negative_prob':p[1],'mixed_prob':p[2]})
+    gold=[r['gold_score'] for r in records]; pred=[r['prediction'] for r in records]
+    qwk=float('nan')
+    if len(set(gold))>1:qwk=float(cohen_kappa_score(gold,pred,weights='quadratic'))
+    metrics={'n':len(records),'qwk':qwk,'rmse':float(math.sqrt(mean_squared_error(gold,pred))) if gold else float('nan'),
+             'losses':{k:float(np.mean([x[k] for x in losses_out])) for k in ('total','score','relevance','polarity')},
+             'supervised_relevance_sentence_count':len(rel_true),'supervised_polarity_sentence_count':len(pol_true)}
+    if rel_true:
+        p,r,f,_=precision_recall_fscore_support(rel_true,rel_pred,labels=[0,1],average='binary',zero_division=0)
+        metrics['relevance']={'precision':float(p),'recall':float(r),'f1':float(f)}
+    if pol_true:
+        p,r,f,_=precision_recall_fscore_support(pol_true,pol_pred,labels=[0,1,2],average='macro',zero_division=0)
+        metrics['polarity']={'macro_precision':float(p),'macro_recall':float(r),'macro_f1':float(f)}
+    if save_predictions:pd.DataFrame(records).to_csv(save_predictions,index=False)
+    if save_sentences:pd.DataFrame(sentence_rows).to_csv(save_sentences,index=False)
+    return metrics
+
+
+def load_prompt_meta(path):
+    with open(path,encoding='utf-8') as f:raw=json.load(f)
+    raw=raw.get('prompts',raw)
+    return {norm_id(k):v for k,v in raw.items()}
+
+
+def parse_args():
+    p=argparse.ArgumentParser(description='OA-ESR V2 SumStat base training: unweighted sentence SUM + four log evidence masses')
+    for field in ('data_path','output_dir','prompt_meta_json','heldout_prompt','evidence_dir'):p.add_argument('--'+field,required=True)
+    p.add_argument('--trait',default='organization',choices=list(TRAIT_COLUMNS));p.add_argument('--sep',default='\t')
+    p.add_argument('--prompt_col',default='essay_set');p.add_argument('--id_col',default='essay_id');p.add_argument('--text_col',default='essay')
+    p.add_argument('--seeds',default='12,22,32,42,52');p.add_argument('--seed_subdir_template',default='seed_{seed}')
+    p.add_argument('--essay_model_name',default='microsoft/deberta-v3-base');p.add_argument('--trait_description',default='')
+    p.add_argument('--max_length',type=int,default=512);p.add_argument('--max_windows',type=int,default=0,
+                   help='0=all windows; positive caps number of windows per essay (logged)')
+    p.add_argument('--max_sentence_positions',type=int,default=512);p.add_argument('--sentence_heads',type=int,default=8)
+    p.add_argument('--sentence_layers',type=int,default=1);p.add_argument('--sentence_ffn',type=int,default=1536)
+    p.add_argument('--batch_size',type=int,default=1);p.add_argument('--eval_batch_size',type=int,default=1)
+    p.add_argument('--grad_accum_steps',type=int,default=4);p.add_argument('--num_workers',type=int,default=0)
+    p.add_argument('--num_epochs',type=int,default=10);p.add_argument('--patience',type=int,default=3)
+    p.add_argument('--dev_ratio',type=float,default=0.1);p.add_argument('--dropout',type=float,default=.1)
+    p.add_argument('--lr',type=float,default=2e-5);p.add_argument('--alignment_lr',type=float,default=1e-4)
+    p.add_argument('--weight_decay',type=float,default=.01);p.add_argument('--warmup_ratio',type=float,default=.1)
+    p.add_argument('--max_grad_norm',type=float,default=1.);p.add_argument('--round_step',type=float,default=1.)
+    p.add_argument('--regression_weight',type=float,default=1.);p.add_argument('--relevance_weight',type=float,default=.5)
+    p.add_argument('--polarity_weight',type=float,default=.5);p.add_argument('--relevance_threshold',type=float,default=.5)
+    p.add_argument('--annotation_policy',choices=['verified','draft'],default='verified',
+                   help='verified (default) uses essay mask=1 and verified sentence fields; draft enables proposed labels')
+    p.add_argument('--context_relevance',choices=['mask','positive','negative'],default='mask',
+                   help='CONTEXT: default no relevance target; positive/negative are explicit alternative policies')
+    p.add_argument('--context_polarity',choices=['include','direct_only'],default='include',
+                   help='Use valid POSITIVE/NEGATIVE/MIXED labels on CONTEXT sentences for polarity CE (default include); relevance remains masked by default')
+    p.add_argument('--include_target_train_annotations',action='store_true',
+                   help='CAUTION: include heldout prompt train annotations in base training; NO target test labels used for train')
+    p.add_argument('--strict_validation',action='store_true');p.add_argument('--run_zero_shot_eval',action='store_true')
+    p.add_argument('--save_split_files',action='store_true');p.add_argument('--skip_existing',action='store_true')
+    p.add_argument('--gradient_checkpointing',action='store_true')
+    return p.parse_args()
+
+
+def run_seed(args,df,meta,prompt_texts,ranges,fallback,registry):
+    seed=args.seed;set_seed(seed)
+    held=norm_id(args.heldout_prompt)
+    target=df[df[args.prompt_col]==held].copy().reset_index(drop=True)
+    source=df[df[args.prompt_col]!=held].copy().reset_index(drop=True)
+    if source.empty or target.empty:raise ValueError('Source or heldout data empty')
+    train,dev=split_source_by_prompt(source,args.prompt_col,args.dev_ratio,seed)
+    # Experimental membership comes ONLY from original-data source train/dev split.
+    # For source TRAIN essays, either train_annotated or test_annotated provides
+    # evidence supervision, regardless of the file's name. Source DEV annotations
+    # may be used only for held-out evaluation of evidence heads (no optimizer step).
+    # Held-out prompt test_annotated remains strictly evaluation-only.
+    if args.include_target_train_annotations:
+        target_train_ids={eid for eid,role in registry.by_id if role=='train' and norm_id(registry.original[eid][args.prompt_col])==held}
+        extra=target[target[args.id_col].map(norm_id).isin(target_train_ids)]
+        train=pd.concat([train,extra],ignore_index=True)
+        target=target[~target[args.id_col].map(norm_id).isin(target_train_ids)].reset_index(drop=True)
+        if target.empty:raise ValueError('No held-out test essays left after target training selection')
+    diagnostics=[]
+    tok=AutoTokenizer.from_pretrained(args.essay_model_name,use_fast=True)
+    tok.add_special_tokens({'additional_special_tokens':SPECIALS})
+    # For target evaluation, use the original held-out test set. Only target test
+    # annotation files can provide evidence evaluation labels; NEVER train from them.
+    # Mixed source + optional target few-shot cases need split-aware annotation lookup.
+    # Build source and target train datasets separately before combining their items.
+    source_train_df=train[train[args.prompt_col].map(norm_id)!=held].reset_index(drop=True)
+    target_train_df=train[train[args.prompt_col].map(norm_id)==held].reset_index(drop=True)
+    ds_train=AESDataset(source_train_df,tok,args,meta,prompt_texts,ranges,fallback,registry,'source_train',diagnostics)
+    if not target_train_df.empty:
+        ds_target_train=AESDataset(target_train_df,tok,args,meta,prompt_texts,ranges,fallback,registry,'target_train',diagnostics)
+        ds_train.items.extend(ds_target_train.items)
+        ds_train.df=pd.concat([ds_train.df,ds_target_train.df],ignore_index=True)
+    ds_dev=AESDataset(dev,tok,args,meta,prompt_texts,ranges,fallback,registry,'source_dev',diagnostics)
+    ds_test=AESDataset(target,tok,args,meta,prompt_texts,ranges,fallback,registry,'target_test',diagnostics)
+    outdir=Path(args.output_dir);outdir.mkdir(parents=True,exist_ok=True)
+    split_coverage={
+        'heldout_prompt':held,'seed':seed,
+        'source_train_essays':len(source_train_df),'target_train_essays':len(target_train_df),
+        'source_dev_essays':len(dev),'target_test_essays':len(target),
+        'source_train_annotations_from_train_annotated':sum(it['annotation_role']=='train' for it in ds_train.items if it['pid']!=held),
+        'source_train_annotations_from_test_annotated':sum(it['annotation_role']=='test' for it in ds_train.items if it['pid']!=held),
+        'source_train_essays_without_annotations':sum(not it['annotation'] for it in ds_train.items if it['pid']!=held),
+        'source_dev_annotation_essays':sum(it['annotation'] for it in ds_dev.items),
+        'target_train_annotation_essays':sum(it['annotation'] for it in ds_train.items if it['pid']==held),
+        'target_test_annotation_essays':sum(it['annotation'] for it in ds_test.items),
+        'policy':args.annotation_policy,
+        'note':'Only essays present in the original experiment split are used. Annotation provenance never selects additional essays.'
+    }
+    jdump(split_coverage,outdir/'annotation_split_coverage.json')
+    logging.info('Annotation split coverage: %s',split_coverage)
+    pd.DataFrame(diagnostics,columns=['essay_id','type','detail']).to_csv(outdir/'encoding_warnings.csv',index=False)
+    if args.save_split_files:
+        sp=outdir/'splits';sp.mkdir(exist_ok=True)
+        train.to_csv(sp/'source_train_with_optional_target.tsv',sep='\t',index=False)
+        dev.to_csv(sp/'source_dev.tsv',sep='\t',index=False)
+        target.to_csv(sp/f'heldout_prompt_{held}.tsv',sep='\t',index=False)
+    generator=torch.Generator().manual_seed(seed)
+    def loader(ds,train_shuffle=False):return DataLoader(ds,batch_size=args.batch_size if train_shuffle else args.eval_batch_size,
+        shuffle=train_shuffle,generator=generator if train_shuffle else None,num_workers=args.num_workers,
+        collate_fn=lambda xs:collate(xs,tok.pad_token_id),pin_memory=torch.cuda.is_available())
+    ld_train,ld_dev,ld_test=loader(ds_train,True),loader(ds_dev),loader(ds_test)
+    device=torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+    model=OAESR(args,len(tok)).to(device)
+    headparams=list(model.sentence_position.parameters())+list(model.sentence_attention.parameters())+list(model.relevance_head.parameters())+list(model.polarity_head.parameters())+list(model.evidence_norm.parameters())+list(model.regression_head.parameters())
+    optim=torch.optim.AdamW([{'params':model.encoder.parameters(),'lr':args.lr},
+                            {'params':headparams,'lr':args.alignment_lr}],weight_decay=args.weight_decay)
+    updates=max(1,math.ceil(len(ld_train)/args.grad_accum_steps)*args.num_epochs)
+    sched=get_linear_schedule_with_warmup(optim,round(updates*args.warmup_ratio),updates)
+    scaler=torch.amp.GradScaler('cuda',enabled=device.type=='cuda')
+    best=-float('inf');best_epoch=0;stale=0;history=[]
+    for epoch in range(1,args.num_epochs+1):
+        model.train();optim.zero_grad(set_to_none=True);tr=[]
+        for step,cpu in enumerate(tqdm(ld_train,desc=f'base {held} seed {seed} epoch {epoch}'),1):
+            batch=on_device(cpu,device)
+            with torch.autocast(device_type='cuda',dtype=torch.float16,enabled=device.type=='cuda'):
+                output=model(batch['input_ids'],batch['attention_mask'],batch['sentence_positions'],batch['sentence_mask'])
+                total,components=losses(output,batch,args)
+            divisor=(args.grad_accum_steps if step<=len(ld_train)-(len(ld_train)%args.grad_accum_steps) or len(ld_train)%args.grad_accum_steps==0
+                     else len(ld_train)%args.grad_accum_steps)
+            scaler.scale(total/divisor).backward();tr.append(components)
+            if step%args.grad_accum_steps==0 or step==len(ld_train):
+                scaler.unscale_(optim);torch.nn.utils.clip_grad_norm_(model.parameters(),args.max_grad_norm)
+                scaler.step(optim);scaler.update();optim.zero_grad(set_to_none=True);sched.step()
+        devmetrics=evaluate(model,ld_dev,ds_dev,args,device)
+        row={'epoch':epoch,'train_losses':{k:float(np.mean([x[k] for x in tr])) for k in ('total','score','relevance','polarity')},
+             'train_supervised_relevance_sentences':sum(x['relevance_supervised'] for x in tr),
+             'train_supervised_polarity_sentences':sum(x['polarity_supervised'] for x in tr),
+             'dev':devmetrics}
+        history.append(row);jdump(history,outdir/'training_history.json')
+        logging.info('seed %d epoch %d | dev QWK %.4f RMSE %.4f | annotated training rel=%d pol=%d',
+                     seed,epoch,devmetrics['qwk'],devmetrics['rmse'],row['train_supervised_relevance_sentences'],row['train_supervised_polarity_sentences'])
+        # Prefer heldout-source-dev QWK; fall back to lowest dev regression loss when QWK undefined.
+        quality=devmetrics['qwk'] if math.isfinite(devmetrics['qwk']) else -devmetrics['losses']['score']
+        if quality>best or best_epoch==0:
+            best=quality;best_epoch=epoch;stale=0
+            ck=outdir/'best_checkpoint';ck.mkdir(exist_ok=True)
+            torch.save({'model_state_dict':model.state_dict(),'arch':ARCH,'args':vars(args),'seed':seed,'epoch':epoch,'representation':'layernorm_sum_h_plus_log1p_four_masses'},ck/'best_model.pt')
+            tok.save_pretrained(str(ck));jdump(devmetrics,ck/'best_dev_metrics.json')
+            jdump(vars(args),ck/'training_config.json')
+        else:stale+=1
+        if stale>=args.patience:break
+    if args.run_zero_shot_eval:
+        ck=torch.load(outdir/'best_checkpoint'/'best_model.pt',map_location='cpu')
+        model.load_state_dict(ck['model_state_dict'])
+        metrics=evaluate(model,ld_test,ds_test,args,device,
+                         save_predictions=outdir/f'zero_shot_heldout_{held}_predictions.csv',
+                         save_sentences=outdir/f'zero_shot_heldout_{held}_sentence_predictions.csv')
+        jdump(metrics,outdir/f'zero_shot_heldout_{held}_metrics.json')
+    summary={'status':'complete','seed':seed,'heldout_prompt':held,'best_epoch':best_epoch,
+             'best_source_dev_selection_metric':best,'source_train':len(source),
+             'train_essays':len(train),'dev_essays':len(dev),'test_essays':len(target),
+             'annotation_policy':args.annotation_policy,'include_target_train_annotations':args.include_target_train_annotations,
+             'train_annotation_essays':sum(x['annotation'] for x in ds_train.items),
+             'test_annotation_essays':sum(x['annotation'] for x in ds_test.items)}
+    jdump(summary,outdir/'run_summary.json')
+    if device.type=='cuda':torch.cuda.empty_cache()
+    return summary
+
+
+def main():
+    args=parse_args()
+    if args.trait!='organization':logging.warning('Architecture is currently intended for Organization; requested trait %s',args.trait)
+    if args.max_length<32 or args.grad_accum_steps<1:raise ValueError('Invalid max_length or grad_accum_steps')
+    logging.basicConfig(level=logging.INFO,format='%(asctime)s %(levelname)s %(message)s')
+    df=pd.read_csv(args.data_path,sep=args.sep,low_memory=False)
+    for col in (args.id_col,args.prompt_col,args.text_col,args.trait):
+        if col not in df:raise ValueError(f'Missing original data field {col}')
+    df[args.prompt_col]=df[args.prompt_col].map(norm_id)
+    df[args.trait]=pd.to_numeric(df[args.trait],errors='coerce')
+    df=df[df[args.trait].notna() & df[args.text_col].notna()].reset_index(drop=True)
+    if df.empty:raise ValueError('No labelled essays in original dataset')
+    meta=load_prompt_meta(args.prompt_meta_json)
+    prompts={norm_id(k):v for k,v in build_prompt_text_map().items()}
+    ranges=build_score_ranges_from_hardcoded();fallback=build_global_trait_fallback(df,[args.trait])
+    base=Path(args.output_dir);base.mkdir(parents=True,exist_ok=True)
+    registry=AnnotationRegistry(df,args,str(base))
+    seeds=[int(k) for k in args.seeds.split(',') if k.strip()]
+    summaries=[]
+    for seed in seeds:
+        curr=copy.copy(args);curr.seed=seed
+        curr.output_dir=str(base/args.seed_subdir_template.format(seed=seed,heldout_prompt=args.heldout_prompt))
+        if args.skip_existing and (Path(curr.output_dir)/'run_summary.json').exists():
+            logging.info('Skip completed seed %d',seed);continue
+        summaries.append(run_seed(curr,df,meta,prompts,ranges,fallback,registry))
+    if summaries:pd.DataFrame(summaries).to_csv(base/'base_multi_seed_summary.csv',index=False)
+    logging.info('OA-ESR V2 SumStat base training finished')
+
+if __name__=='__main__':main()

@@ -1,0 +1,43 @@
+% Required packages: \usepackage{booktabs}, \usepackage{multirow}, \usepackage{xcolor}, \usepackage{graphicx}
+\definecolor{RCComp}{RGB}{0,102,204}
+\definecolor{BaseComp}{RGB}{230,120,20}
+\begin{table}[!tbp]
+\centering
+\caption{Prompt-wise QWK comparison of the ablation studies.}
+\label{tab:ablation_prompt_qwk_wilcoxon}
+\small
+\begingroup
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{0.92}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+\textbf{Setting} & \textbf{Method} & \textbf{P1} & \textbf{P2} & \textbf{P3} & \textbf{P4} & \textbf{P5} & \textbf{P6} & \textbf{P7} & \textbf{P8} \\
+\midrule
+\multirow{5}{*}{8-shot} & \multirow{2}{*}{Ours} & 0.639 $\pm$ 0.039 & \textbf{0.642 $\pm$ 0.052} & 0.608 $\pm$ 0.052 & \textbf{0.684 $\pm$ 0.026} & \textbf{0.643 $\pm$ 0.022} & \textbf{0.665 $\pm$ 0.030} & 0.634 $\pm$ 0.063 & 0.568 $\pm$ 0.031 \\
+ &  & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{-}} & \textcolor{RCComp}{\ensuremath{+}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{+}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{\approx}} \\
+\cmidrule(lr){2-10}
+ & \multirow{2}{*}{w/o RC (TE + FL)} & \textbf{0.650 $\pm$ 0.036} & 0.638 $\pm$ 0.059 & 0.609 $\pm$ 0.049 & 0.672 $\pm$ 0.028 & 0.640 $\pm$ 0.032 & 0.652 $\pm$ 0.029 & \textbf{0.636 $\pm$ 0.052} & \textbf{0.569 $\pm$ 0.048} \\
+ &  & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{-}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{\approx}} \\
+\cmidrule(lr){2-10}
+ & \shortstack[l]{w/o RC, TE, FL\\[1pt](Baseline)} & \raisebox{1ex}{0.641 $\pm$ 0.019} & \raisebox{1ex}{0.624 $\pm$ 0.049} & \raisebox{1ex}{\textbf{0.647 $\pm$ 0.030}} & \raisebox{1ex}{0.670 $\pm$ 0.037} & \raisebox{1ex}{0.621 $\pm$ 0.034} & \raisebox{1ex}{0.648 $\pm$ 0.025} & \raisebox{1ex}{0.607 $\pm$ 0.076} & \raisebox{1ex}{0.546 $\pm$ 0.055} \\[1pt]
+\midrule
+\multirow{5}{*}{64-shot} & \multirow{2}{*}{Ours} & 0.678 $\pm$ 0.024 & 0.693 $\pm$ 0.020 & \textbf{0.689 $\pm$ 0.016} & \textbf{0.728 $\pm$ 0.014} & 0.691 $\pm$ 0.011 & 0.732 $\pm$ 0.016 & 0.727 $\pm$ 0.023 & \textbf{0.646 $\pm$ 0.017} \\
+ &  & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{+}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{RCComp}{\ensuremath{-}}\;\textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{RCComp}{\ensuremath{\approx}}\;\textcolor{BaseComp}{\ensuremath{+}} \\
+\cmidrule(lr){2-10}
+ & \multirow{2}{*}{w/o RC (TE + FL)} & \textbf{0.681 $\pm$ 0.022} & \textbf{0.694 $\pm$ 0.016} & 0.687 $\pm$ 0.015 & 0.719 $\pm$ 0.015 & \textbf{0.695 $\pm$ 0.007} & 0.731 $\pm$ 0.015 & \textbf{0.738 $\pm$ 0.023} & 0.641 $\pm$ 0.019 \\
+ &  & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{+}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{\approx}} & \textcolor{BaseComp}{\ensuremath{+}} \\
+\cmidrule(lr){2-10}
+ & \shortstack[l]{w/o RC, TE, FL\\[1pt](Baseline)} & \raisebox{1ex}{0.673 $\pm$ 0.019} & \raisebox{1ex}{0.681 $\pm$ 0.010} & \raisebox{1ex}{0.675 $\pm$ 0.019} & \raisebox{1ex}{0.715 $\pm$ 0.016} & \raisebox{1ex}{0.680 $\pm$ 0.015} & \raisebox{1ex}{\textbf{0.734 $\pm$ 0.014}} & \raisebox{1ex}{0.734 $\pm$ 0.014} & \raisebox{1ex}{0.622 $\pm$ 0.024} \\[1pt]
+\bottomrule
+\end{tabular}%
+}
+\endgroup
+\end{table}
+
+% FINAL WILCOXON LEGEND:
+% Blue signs (RCComp) = comparison with w/o RC.
+% Orange signs (BaseComp) = comparison with Baseline.
+% + = significantly higher, - = significantly lower, ≈ = not statistically significant.
+% Significance threshold: raw two-sided paired Wilcoxon p < 0.05.
+% Baseline is the reference model.
