@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear editor, Have you ever used a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and opens with a question that engages readers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Odds are you have, which means you know how convienient and positive computers are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Did you know @PERCENT1 of all @CAPS1 use computers regularly?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting fact within the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "These technological marvels provide many ways to communicate and learn, showing computers have an extremely positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the overall position and previews communication and learning as reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Who hasn't ever played a game on a computer?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An engaging question, but it does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers provide many forms of entertianment, such as games, music, and videos.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces entertainment as a distinct body reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I once has to drive @NUM1 hours to see my grandma in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example but does not itself establish its organizational role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The only thing that kept me away from the grasp of boredom during the trip was my portable computer, that I played games and watched movies on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the entertainment example within the existing reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Critics of computers argue that people who use computers do not ever participate in physical activities.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an opposing claim but does not clearly organize the surrounding discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Of course, try exercising when you are crammed in a car traveling @NUM2 @CAPS2, which is computers positively affect me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The response to the criticism shifts to a car-travel anecdote and ends with a claim that does not clearly connect to that example or the entertainment group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It was @NUM3 on a @DATE1 @TIME1, and my mother was just about to have a baby.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the family example that develops the later social-connection reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Unfortunately, none of my relatives were there to witness this baby coming into the world because the all live on the other side of the @LOCATION2 @CAPS3, this minor set back did not prevent them from seeing the @LOCATION1 baby, and thanks to computers, they didn't even have to leave their homes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family example and its connection to computers within the social-connection discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This is because computers offer many ways to be social, such as social networking sites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_connection",
+      "reason": "Connects the family example to the broader reason that computers enable social interaction."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Within @NUM4 hours after the baby was born.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The standalone fragment interrupts the social-networking explanation before its main clause."
+    },
+    {
+      "sentence_id": 14,
+      "text": "there were many pictures and videos up on these social networking sites that let everyone enjoy my @LOCATION1 baby sister.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example of social networking within the same reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers make life convienient for all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_closure",
+      "reason": "Provides a brief summary after the entertainment and social examples before the essay moves to education."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Last but not least, computers are not only a fine tool for school, but are necessary to succeed with your education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals the final major reason and introduces the education group that follows."
+    },
+    {
+      "sentence_id": 17,
+      "text": "One snows day in @DATE2, I was assigned a research paper on @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the example supporting the education reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Too bad I didn't know one thing about @PERSON1, so I asked my mom to drive me to the library to take out some books for my report but due to the snow, the library's power went out and therefore they were closed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the circumstances of the research-paper example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This was not an issue, though, beacuse I only had to spend @NUM5 minutes on a computer searching for information, instead of spending hours browsing through countless pages in a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Shows how the computer addressed the problem in the example."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Thanks to computers, I received an A on my report.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the education example with its result."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Overall, computers serve many helpful purposes for people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_conclusion",
+      "reason": "Signals the conclusion and restates the overall position."
+    },
+    {
+      "sentence_id": 22,
+      "text": "These marvelous machines can provide entertainment, socialize with people around the world, and even provide information on any topic you would like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Recaps the main body reasons in the concluding section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@ORGANIZATION1 readers, now you understand why computers are positive for your lives and everyone elses.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closure",
+      "reason": "Addresses the newspaper readers and reinforces the letter's position near its ending."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I encourage all of you to spread this message to everyone, so they know all the benefits to using computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_call_to_action",
+      "reason": "Ends with a call to action that provides a clear final closure."
+    }
+  ]
+}

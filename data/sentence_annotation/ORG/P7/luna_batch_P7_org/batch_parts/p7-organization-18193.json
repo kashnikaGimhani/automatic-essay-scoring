@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I don�t have much patience, but I�ll tell you a story about a time that I did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience story that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was a sunny day outside and it was @DATE1 after school and I had no homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the after-school circumstances leading into the invitation and planned outing."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I invited my friends over and we were going to landslide skate park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial circumstances to the plan to meet friends and go skating."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We were all at my home but @CAPS1 wasn�t.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Introduces the absent friend, setting up the deadline and waiting that follow."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom said �@CAPS2 hes not here in two minutes we have to go with out him�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Makes the absent friend's late arrival consequential by establishing the two-minute deadline."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I was mad I was writing a note to put on the door that reads �@CAPS1, we had to go with out you because you were late! Sorry be on time next time.-@CAPS4�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the deadline to the narrator's anger and the action of writing a note to the absent friend."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But when I was signing the note he pulled up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the absent friend's delayed arrival just as the narrator is completing the note."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That was the story when I had patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by returning to the patience framing introduced at the start."
+    }
+  ]
+}

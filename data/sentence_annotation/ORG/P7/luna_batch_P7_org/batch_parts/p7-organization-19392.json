@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My at saying your patient is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The opening is too unclear to establish a distinct organizational role."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Your patient when you wait in line for something is being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces waiting in line as an example of patience, developed by the later account of waiting to play."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Waiting your turn is being patience",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the general idea of waiting patiently to the specific experience introduced next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "one time I was patient by waiting on the bench to play but I didn`t get to play until the fourth queiter with @NUM1 to go but you know what I did had patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting example into a personal episode, including the delay and the narrator’s claim of patience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A lot of people have patient but some people just don`t have manner when they just don`t care and start the yell and screaming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Shifts from the personal example to a broader contrast between patient and impatient behavior, which the following sentences elaborate."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Like popstars a lot of singers popstar and other famous people think they can cut in front of any one cause their rich but it they wern`t rich they would cut pop stars and movie stars just need to have patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces a lengthy claim about celebrities cutting in line that shifts away from the personal waiting episode without connecting it back to that experience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Am not saying all popstars and movie stars don`t have patient when they were little they never act like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Qualifies the preceding generalization about celebrities, keeping the final point connected to that discussion."
+    }
+  ]
+}

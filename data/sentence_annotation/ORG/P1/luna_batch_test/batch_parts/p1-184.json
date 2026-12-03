@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear people that read the news paper and that have @CAPS1 that like to play the computer all day more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct address to establish the letter format and its audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Than a hour.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "This detached fragment leaves the opening thought about computer use unfinished."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think you should take your time and read my article in this wonderful newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Encourages readers to read on but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I am writing this article about @CAPS1 using the computer more than an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Introduces the essay's subject before the reasons are presented."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My first reason about this computers issue is it makes than not pay attention in the school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals the first reason and establishes the initial body idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "To support that reason so you dont think i am making this up is that they play the computer alot and it makes the @CAPS1 just think about the computer and not think about school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Explicitly links the explanation to the first reason, giving that idea group a recognizable continuation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They play it so much and it can mess up the @CAPS1 and they can not focus in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail within the established school-focus reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My second main reason is it makes them allways want to talk about the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a shift to a second reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So if they play it mare than a hour like i said it can cause them to be addicted like drug's it is just like that if you dont want your @CAPS1 to be addicted to drugs i hope you woudnt want your own @CAPS1 to be addicted to the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction claim within the second reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "To continue about your @CAPS1 can allways @CAPS2 about the computer it can make your @CAPS1 sound like they have no life because they play it all day everday and I would hope you woudnt want your @CAPS1 to be like this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of computer use and its effects within the second reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Most importantly my final reason why you shoudnt let your child play the computer for more than a hour a day.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_reason_transition",
+      "reason": "Announces a final reason but ends before stating it, leaving this transition incomplete."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Because they can get over weight.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_reason",
+      "reason": "The fragment does not clearly complete the preceding final-reason announcement."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Your @CAPS1 well only get up and go to the bathroom, and eat, they will only do stuff that is in the house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the weight and activity reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Your @CAPS1 will not go out side and play and they wont get no exerse at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same activity-related idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I hope you will understand where I am coming from I have a brother that is offering in the hospital right computer too much and it messed and the doctor said he make it not so I am praying that he well make it out alive so I hope you woudnt let you @CAPS1 do this it will mess up their life forever.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_closing_material",
+      "reason": "The extended personal account and appeal are not clearly organized as a conclusion to the preceding reason groups."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Thank you so much for takeng you own @CAPS4 Time to read this article",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a recognizable courtesy closing for the letter."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I hope you would remember this article for your whole ontire life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends with a final appeal, providing an identifiable sense of closure."
+    }
+  ]
+}

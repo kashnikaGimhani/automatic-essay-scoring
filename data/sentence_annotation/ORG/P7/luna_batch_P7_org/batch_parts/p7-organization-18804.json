@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being patience is a good thing because if you are and then you are in some rough time in life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The opening starts a claim about patience but does not establish a clear relationship between being patient and the rough time it mentions."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patience people can do by bringing something to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces bringing something to do as a way to manage waiting, which the final sentence returns to as advice."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They could what there for three hours and not be herd.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of waiting, but its role in the developing comparisons is not clear enough to establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are some people that can�t what there for three hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Contrasts with the preceding three-hour example by introducing people who cannot manage that length of waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There are some people that can�t what there for ten minets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the comparison by describing people who cannot manage an even shorter wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "These people get made at that and they will just give up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows a consequence of the preceding inability to wait: these people become upset and give up."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But after all of those people that can and can�t people cant quit.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "After describing people who give up, this sentence shifts to people who cannot quit without clarifying how they relate to that outcome."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People what there for one hour and will blow up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces another waiting example after the claim about not quitting, but does not connect the one-hour wait or its outcome to that claim."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And then there are people that can�t do it but they do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces people who both cannot do it and do it, leaving their relationship to the preceding examples unclear."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So all you have to do is find anything to do if you can�t do it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes with advice to find something to do, returning to the earlier suggestion of bringing something to do while waiting."
+    }
+  ]
+}

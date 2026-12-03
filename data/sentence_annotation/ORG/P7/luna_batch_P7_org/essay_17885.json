@@ -1,0 +1,82 @@
+{
+  "annotation_order": 381,
+  "essay_id": 17885,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 9,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 9}",
+  "essay_text": "I was patient on the trip to @LOCATION1 it took two days to get down there I got hungery and had to go to the bathroom when ever I was hungery I had to what until next stop when we got gas so when it was on full I had to be patient with out complaining. So, I had to be patient until the gas tank was empty that�s when we got gas and I could eat something or I had to be patient until there was a @CAPS1 on the right hand or a test area because the have a vending machine there and bathrooms there too. On the right hand side because we can get off on get back on the high way. That�s when I had to be patient.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient on the trip to @LOCATION1 it took two days to get down there I got hungery and had to go to the bathroom when ever I was hungery I had to what until next stop when we got gas so when it was on full I had to be patient with out complaining.",
+      "start_char": 0,
+      "end_char": 253,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long trip and the need to wait for stops, which the next sentence develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "So, I had to be patient until the gas tank was empty that�s when we got gas and I could eat something or I had to be patient until there was a @CAPS1 on the right hand or a test area because the have a vending machine there and bathrooms there too.",
+      "start_char": 254,
+      "end_char": 502,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reasons for waiting and connects the need for gas or a suitable stop to opportunities to eat or use the bathroom.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "On the right hand side because we can get off on get back on the high way.",
+      "start_char": 503,
+      "end_char": 577,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds why a stop on the right-hand side works, linking the stop area to getting back onto the highway.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "That�s when I had to be patient.",
+      "start_char": 578,
+      "end_char": 610,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the patience theme without clearly resolving or advancing the sequence of waiting for a stop.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

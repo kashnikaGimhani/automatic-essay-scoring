@@ -1,0 +1,152 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "During the @DATE1 my family and I went to @LOCATION3 for a couple weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family trip that frames the later fishing experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In the beginning of the second week I did something i have never done before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a new experience and locates it within the trip before the fishing episode is described."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My two older sisters (@LOCATION1 and @PERSON1), dad,cousin (@PERSON2), @PERSON2�s uncle (@CAPS1) and I were on our way to the boat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial trip context to the group beginning the boat outing."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was excited, this was my first time fishing in a ocean.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the narrator’s anticipation and why this fishing outing is a notable experience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A few hours past and we didn�t catch anything,but we still waited while drinking coffe, telling  jokes, doing little  pranks like pulling  each others line to make them think we caught something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the fishing experience from an unsuccessful start into a sustained wait with activities during it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We left at @NUM1 am and now it was @NUM2 pm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Makes the elapsed time in the unsuccessful fishing episode explicit before the decision to keep waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We still didnt catch anything but dad and @CAPS1 go fishing all the time and said we just had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the lack of a catch to the experienced fishers’ advice to continue waiting patiently."
+    },
+    {
+      "sentence_id": 7,
+      "text": "About @NUM3 minutes later @CAPS3 line started pulling",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the first sign that a catch may have occurred."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 helps her reach it in",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the developing catch by showing assistance after the line starts pulling."
+    },
+    {
+      "sentence_id": 9,
+      "text": ", it was a clam the size of my thumb.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Identifies what the pulling line produced, fulfilling the preceding build-up to a catch.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "it was a clam the size of my thumb."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Everyone was so patient but no one caught anything else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the single clam catch to the broader outcome that the group continued waiting without further catches."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Now it was @NUM4 pm and we decided to go home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Uses the later time and the end of the wait to bring the boat episode to a close."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@PERSON2 was happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction, but does not by itself establish a distinct connection to the outcome or subsequent explanation."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Everyone was just being patient and waiting to catch something but @PERSON2 was also very patient because she had to use the bathroom for most of the time we were on the boat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the patience theme and integrates @PERSON2’s bathroom difficulty into the same prolonged boat wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I think most of us on the boat had to secretly use the bathroom after being there for so many hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Broadens the bathroom detail to the group and ties it to the long duration of the boat outing."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When we got home  we told evryone what we caught,which was nothing for everyone besides for @PERSON3 and her tiny clam.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Revisits the outing’s catch at home, confirming the earlier account of one small clam and no other catches."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I know lots of people who wouldnt last on that boat for an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the difficulty of the prolonged outing after recounting its outcome."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So i was proud of how patient everyone was and i hope to do it again next time i go to @LOCATION2 with my family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws together the group’s patience and the narrator’s experience, then closes by looking forward to another family trip."
+    }
+  ]
+}

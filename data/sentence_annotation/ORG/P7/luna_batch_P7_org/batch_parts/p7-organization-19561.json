@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when someone else I know was patient was when my mom was looking for a job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the job search as the central experience that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom is very very busy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a general description without establishing a distinct stage or connection in the job-search sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She was the president of a club named @CAPS1-@CAPS2 for about one or two years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about her former role but does not itself advance the job-search progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But now that she is not the president anymore, she is less busy but still has an important position that requires a lot of work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Contrasts her former and current responsibilities, developing the background about her situation before she seeks a job."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But with either position, she wasn�t earning only money.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links her positions to the financial circumstance that precedes her decision to get a job."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So she decided that she would get a job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Presents the job decision as a response to the preceding circumstance."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She started looking for jobs online and in the newspapers and things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the narrative from her decision to the first concrete step in the search."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She couldn�t find a job that was right for her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the obstacle that makes the subsequent persistence meaningful."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She never complained about it even though she was having a hard time finding a job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficulty finding work to her patient response of not complaining."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She kept on looking and looking.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates continued searching, but the following sentence supplies the meaningful duration and outcome."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She kept looking for about another year until, finally she found a job at @CAPS3.C.C.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Extends the established search over another year and resolves it with the anticipated job."
+    },
+    {
+      "sentence_id": 11,
+      "text": "she now teaches a computer class for collage or older people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the work she found, adding a concrete outcome to the completed job search."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If she liked, she would have ended up with a job that didn�t enjoy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The unclear conditional does not establish how liking relates to the job she found, weakening the connection to the preceding outcome."
+    }
+  ]
+}

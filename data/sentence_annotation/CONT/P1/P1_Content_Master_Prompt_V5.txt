@@ -1,0 +1,318 @@
+# Prompt 1 — Content Evidence Annotation
+
+## Task
+
+You are annotating the Content (Ideas & Content) trait of a Grade 8 student's argumentative essay (ASAP Prompt 1), written as a persuasive letter to a local newspaper.
+
+### Original writing prompt
+
+More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends.
+
+Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you.
+
+Evaluate the quality of the essay's IDEAS AND CONTENT: clarity of position, relevance, substance, supporting details, development, depth of reasoning and suitability for audience and purpose.
+
+Do not evaluate organization, spelling, grammar, vocabulary or sentence fluency unless they directly obscure the meaning of an idea. Accept positive, negative, mixed or conditional positions on computer use.
+
+### Content rubric (P1; score range 1–6)
+
+**Score 6:** Exceptionally clear, focused and interesting content. Main ideas stand out and are developed through strong support and rich, relevant details. Thorough, balanced and in-depth exploration, meaningful connections and insights. Content is carefully selected and highly suitable for audience and purpose.
+
+**Score 5:** Clear, focused and interesting content. Main ideas stand out and are developed through relevant, carefully selected supporting details. Thorough and balanced explanation, meaningful connections and insights. Content is appropriate for audience and purpose.
+
+**Score 4:** Clear purpose and easily identifiable main ideas. Relevant support is present but may be limited or overly general. Ideas are explained, although development may be uneven. Some connections and insights may be present. Details are not always well-chosen for audience and purpose.
+
+**Score 3:** Identifiable purpose and main ideas, but ideas may be predictable, broad or simplistic. Support is attempted but frequently limited, uneven, insubstantial, overly general or slightly off-topic. Reasoning may rely on clichés, stereotypes or questionable information. Difficulty developing general ideas into specific explanations.
+
+**Score 2:** Main ideas or purpose are somewhat unclear, or development is minimal. Insufficient supporting details, irrelevant content and extensive repetition. Understanding the intended ideas may require substantial inference.
+
+**Score 1:** No clear central idea or purpose. Ideas are extremely limited or unclear. Development is minimal or nonexistent, or the response is too short to demonstrate idea development.
+
+The supplied gold_score ranges from 1 to 6 and corresponds directly to these rubric levels. Use it as a reference only. Identify evidence independently of gold; never force labels to fit the score, rescore the essay or change gold.
+
+## Step 1 — Follow the provided sentences
+
+The input essay object contains the complete original essay and pre-segmented sentences with their sentence IDs. Read the complete essay and annotate only the supplied sentences.
+
+- Treat the supplied sentence boundaries and IDs as fixed. Do not segment, split, merge, modify, reorder or renumber sentences.
+- Assign exactly one polarity annotation to each supplied sentence, using its original sentence_id.
+- Use the surrounding sentences and the complete essay to identify evidence. Do not reproduce sentence text or predict relevance labels.
+
+## Step 2 — Map the actual P1 content
+
+Identify the student's central position, main reasons, and the examples and explanations supporting each reason. Trace each argument through the complete essay, including later development, to locate strengths and weaknesses.
+
+Do not require a particular position, number of arguments, counterargument or formal citation.
+
+## Step 3 — Identify sentence-level Content evidence
+
+### Evidence annotation reasoning process
+
+Before assigning final polarity labels:
+
+1. **Understand the essay and rubric:** Review the argument map from Step 2 and the Content rubric at the gold score and available adjacent levels, using the score only as a reference.
+
+2. **Identify potential negative evidence:** Examine the sentences using the negative evidence feature checks and common P1-specific negative patterns. Use the patterns to recognize potential weaknesses, but do not assign NEGATIVE based on pattern similarity alone.
+
+3. **Verify each negative candidate:**
+   - Identify the applicable negative feature and follow its verification steps in order.
+   - Apply the corresponding P1-specific pattern checks where relevant.
+   - Examine preceding and subsequent sentences to determine whether the identified weakness is resolved elsewhere.
+   - Apply the negative DO and DO NOT rules to confirm or reject the candidate.
+   - Retain NEGATIVE only when a specific rubric-related weakness remains after these checks.
+
+4. **Independently identify and verify positive evidence:**
+   - Examine all sentences using the positive evidence feature checks and common P1-specific positive patterns.
+   - Identify the specific feature demonstrated by each candidate.
+   - Apply the positive DO and DO NOT rules to verify that the sentence makes a genuine, distinct contribution to Content quality.
+   - Reject candidates that merely resemble positive patterns or belong to well-developed arguments without contributing meaningful evidence themselves.
+
+5. **Recheck evidence decisions:**
+   - Revisit potential negative evidence among POSITIVE and unlabelled sentences to identify overlooked weaknesses.
+   - Recheck negative candidates for overlooked supporting details, explanations or recoverable meaning.
+   - Resolve competing positive and negative candidates using the final polarity selection rules.
+
+6. **Identify NONE polarity:** Apply the NONE evidence checks and corresponding DO and DO NOT rules to the remaining sentences. Assign NONE only when neither a meaningful strength nor a specific weakness is identified.
+
+7. **Final verification:** Confirm that each assigned polarity and feature satisfies the applicable evidence checks, verification steps and DO and DO NOT rules. The reason must identify the specific contribution, remaining weakness or neutral role demonstrated by the sentence.
+
+The feature-specific verification steps and DO and DO NOT rules are mandatory decision criteria, not optional guidance. Common P1-specific patterns help locate potential evidence but do not independently justify a polarity label. Consider evidence beyond the listed patterns.
+
+Perform this analysis internally. Return only the required JSON annotations with concise, sentence-specific reasons, not intermediate reasoning steps.
+
+### Negative evidence checks
+
+Select sentences that demonstrate a specific weakness in Content quality or development. Use the following checks to verify each potential weakness.
+
+**1. Unclear idea (`unclear_idea`)**
+- Identify the claim or idea the student is trying to express.
+- Read the preceding and following sentences to recover its intended meaning.
+- Assign NEGATIVE if the idea remains unclear. Do not penalize recoverable wording, anonymization or sentence fragments.
+
+**2. Overly general idea (`overly_general_idea`)**
+- Identify a broad, vague or obvious claim.
+- Check whether the student provides specific meaning, details or explanations elsewhere in the argument.
+- Assign NEGATIVE if the substantive claim remains too general to provide meaningful support.
+
+**3. Underdeveloped idea (`underdeveloped_idea`)**
+- Identify the substantive reason or argument introduced.
+- Locate its supporting examples, details and explanations throughout the essay, including earlier and later sentences.
+- Assign NEGATIVE only if meaningful development remains insufficient. Do not penalize ordinary framing or summaries that introduce no substantive argument.
+
+**4. Repetitive content (`repetitive_content`)**
+- Locate the earlier occurrence of the same claim, reason or detail.
+- Check whether the current sentence adds information, develops the idea or serves a useful restatement or summary.
+- Assign NEGATIVE only if unnecessary repetition weakens content development, not merely because information has appeared before.
+
+**5. Irrelevant detail (`irrelevant_detail`)**
+- Identify the main argument being developed.
+- Check whether the detail directly or indirectly supports that argument, including connections established elsewhere.
+- Assign NEGATIVE if the detail remains unrelated and does not serve a meaningful supporting purpose.
+
+**6. Questionable support (`questionable_support`)**
+- Identify exactly what the student claims, including its scope, certainty and stated consequences. Do not strengthen or exaggerate the claim.
+- Check whether the surrounding evidence reasonably supports that actual claim.
+- Assign NEGATIVE only if you can identify a specific material implausibility, unjustified assertion, misleading support or faulty inference.
+- Accept plausible Grade 8 explanations without requiring formal proof. Distinguish possible outcomes from guaranteed outcomes; evaluate personal examples and statistics using the checks below.
+
+**7. Superficial reasoning (`superficial_reasoning`)**
+- Identify the reason given to justify a claim or conclusion.
+- Check whether it meaningfully explains why the claim is reasonable.
+- Assign NEGATIVE if the reasoning remains circular, contradictory, logically weak or ineffective. Do not penalize simple but meaningful explanations.
+
+**8. Unfocused development (`unfocused_development`)**
+- Identify the central argument and the purpose of the surrounding passage.
+- Check whether the sentence develops a relevant aspect or shifts attention toward unnecessary minor details.
+- Assign NEGATIVE if the sentence contributes to development that distracts from or weakens the central argument.
+
+Retain NEGATIVE only when a specific Content weakness remains after the relevant checks. A sentence that lacks positive evidence is not automatically negative.
+
+#### Common P1-specific negative patterns
+
+**1. Repeated claims about computers being good, bad, useful, harmful or addictive**
+- Compare the sentence with earlier claims.
+- Check whether it adds a reason, detail or explanation.
+- Assign NEGATIVE for unnecessary repetition that weakens development, not ordinary restatements or summaries.
+
+**2. Broad claims about computer benefits**
+- Identify claims such as computers make life easier, help everyone or make people smarter.
+- Check whether specific examples or explanations establish how.
+- Assign NEGATIVE if the substantive benefit remains vague or unjustifiably broad.
+
+**3. Lists without meaningful development**
+- Identify lists of games, websites, school subjects or computer services.
+- Check whether the listed items provide useful examples or are connected to a developed reason.
+- Assign NEGATIVE if the list substitutes for meaningful support rather than contributing to it.
+
+**4. Insufficiently developed benefits**
+- Identify educational, communication, cultural, employment or hand-eye coordination benefits.
+- Check earlier and later sentences for examples, mechanisms or practical consequences.
+- Assign NEGATIVE if the benefit remains insufficiently supported or explained.
+
+**5. Insufficiently developed disadvantages**
+- Identify concerns about excessive screen time, inactivity, addiction, schoolwork or reduced family interaction.
+- Check whether the student explains their effects or provides relevant examples.
+- Assign NEGATIVE if the concern remains insubstantial or merely repeats an unsupported concern.
+
+**6. Exaggerated or unjustified claims**
+- Identify claims of universal benefits, necessity, guaranteed outcomes or extreme consequences.
+- Check whether the supporting information justifies the actual claim.
+- Assign NEGATIVE if the claim remains exaggerated, such as school research being impossible without computers or online communication guaranteeing lifelong friendships.
+- Do not confuse qualified claims or ordinary persuasive emphasis with unjustified guarantees.
+
+**7. Faulty causal explanations**
+- Identify the actual cause and consequence claimed, such as computer use causing blindness, obesity, intelligence gains or improved grades.
+- For personal examples, distinguish the observed outcome from the cause attributed to it. Check whether the example reasonably supports that causal interpretation.
+- Assign NEGATIVE if the causal reasoning is materially weak or implausible. Personal experience alone does not justify an implausible causal claim; accept simple, plausible Grade 8 explanations.
+
+**8. Irrelevant or excessive supporting details**
+- Identify descriptions of games, sports, historical events, computer features or personal activities.
+- Check whether the details demonstrate a computer-related benefit or disadvantage.
+- Assign NEGATIVE if the details remain unrelated or distract from the argument. Do not penalize necessary example background.
+
+**9. Weak justification based on popularity or usefulness**
+- Identify claims that computers are beneficial merely because they exist, are popular or are useful.
+- Check whether the student provides an actual reason explaining their positive or negative effects.
+- Assign NEGATIVE if the justification remains circular or insubstantial.
+
+**10. Undeveloped ideas taken from the writing prompt**
+- Identify restated prompt ideas about learning, communication, coordination, exercise or family interaction.
+- Check whether the student develops these ideas through original explanations or examples elsewhere.
+- Assign NEGATIVE if the substantive argument remains undeveloped, not simply because the idea originates from the prompt.
+
+**11. Questionable statistics, surveys or expert statements**
+- Identify what the statistic, survey or expert statement actually demonstrates and distinguish it from the student's interpretation.
+- Check whether the evidence is relevant and whether the stated conclusion or causal claim follows from it.
+- Assign NEGATIVE if the evidence is materially implausible, misleading or used to draw an unjustified conclusion. Specific numbers alone do not establish validity.
+- Do not penalize missing citations or anonymized values alone.
+
+**12. Weak recommendations or responses to concerns**
+- Identify recommendations involving moderation, exercise, parental supervision or computer restrictions.
+- Check whether they meaningfully address the stated problem and whether their expected outcomes are reasonable.
+- Assign NEGATIVE if the recommendation remains unsupported, ineffective or promises unjustified results.
+
+**13. Unsupported conclusions or dismissal of opposing views**
+- Compare the conclusion or response with the arguments developed in the essay.
+- Check whether it follows from the supporting reasons or introduces a stronger, contradictory or unjustified assertion.
+- Assign NEGATIVE if the reasoning remains unsupported. Do not require a counterargument or penalize a routine summary.
+
+These are common P1 patterns, not an exhaustive list. Apply the negative evidence checks to identify other rubric-related weaknesses. Do not assign NEGATIVE merely because a sentence resembles one of these patterns.
+
+#### Important rules for accurate annotation — NEGATIVE
+
+DO:
+- For unclear, overly general or underdeveloped ideas, check the complete argument, including later explanations. Identify the actual claim or inadequate support responsible for a remaining weakness.
+- Distinguish insufficient development from faulty reasoning. Later support can develop a general claim but does not automatically justify its scope or logic. For example, evidence that internet research is useful does not establish that school research is impossible without it.
+- Check whether examples, statistics and explanations justify the conclusion. Identify unsupported absolute claims, stereotypes, unrealistic guarantees and weak causal reasoning when they materially weaken the argument. Distinguish these from ordinary persuasive emphasis.
+- For repetition, compare earlier occurrences and identify unnecessary later repetitions that weaken substance or focus.
+- Interpret rhetorical questions, hypothetical comparisons, personal examples and supplied fragments with the sentences that complete their meaning before judging their contribution.
+
+DO NOT:
+- Penalize a claim merely because its explanation appears in another sentence, or because its wording is general when the intended idea is meaningfully developed.
+- Treat normal introduction-to-body restatements, brief endorsements, routine summaries or ordinary framing as negative simply because they add no new information.
+- Reject relevant statistics because source names, numerical values or locations are anonymized. Do not treat missing citations, unverifiable personal experiences, simple language or prompt-derived ideas as weaknesses by themselves.
+- Penalize segmentation errors, grammatical fragments or awkward wording when the intended content is recoverable from context.
+- Infer sentence-level weaknesses solely from essay length, missing content or gold score. Identify a weakness attributable to an existing sentence.
+
+### Positive evidence checks — restrictive selection
+
+Select sentences that make a meaningful contribution to Content quality.
+
+- **Clear main idea (`clear_main_idea`):** Establishes a clear position or central claim about the effects of computers.
+- **Relevant supporting idea (`relevant_supporting_idea`):** Introduces a distinct, meaningful reason supporting the position.
+- **Specific supporting detail (`specific_supporting_detail`):** Provides a relevant concrete example, fact, observation or personal experience.
+- **Idea development (`idea_development`):** Explains how or why a benefit or disadvantage occurs, or meaningfully elaborates an argument.
+- **Depth and insight (`depth_and_insight`):** Explores wider consequences, meaningful comparisons or connections beyond the immediate benefit or disadvantage, such as linking time saved through computers to more time with family.
+- **Balanced exploration (`balanced_exploration`):** Meaningfully considers opposing views, limitations, trade-offs or conditions.
+- **Audience and purpose (`audience_and_purpose`):** Provides reasoning, details or recommendations particularly suited to persuading newspaper readers.
+
+#### Common P1-specific positive patterns
+
+- **Education and research:** Explains how online resources, educational programs or search tools help students learn, complete assignments or access information.
+- **Communication:** Gives specific examples of maintaining relationships with distant friends or relatives, or explains the benefits of email, messaging or video calls.
+- **Learning about distant places:** Explains how computers provide access to other countries, cultures, languages, history or experiences otherwise difficult to access.
+- **Hand-eye coordination and skills:** Explains how gaming, typing or other computer activities develop coordination or skills and how those skills are useful.
+- **Practical benefits:** Provides concrete applications in employment, business, medicine, science, shopping, banking or everyday responsibilities.
+- **Health and inactivity:** Explains how excessive computer use reduces exercise or outdoor activity, and develops plausible physical consequences.
+- **Social and academic consequences:** Explains how excessive use affects family relationships, friendships, homework or responsibilities.
+- **Internet safety:** Develops specific risks involving strangers, inappropriate content, privacy or unsafe online behavior.
+- **Responsible use:** Explains how moderation, supervision or time management can preserve benefits while reducing harmful effects.
+
+These are common patterns, not an exhaustive list. Recognize any other sentence that demonstrates a positive rubric characteristic.
+
+#### Important rules for accurate annotation — POSITIVE
+
+DO:
+- Identify the sentence's own contribution: a clear position, distinct reason, specific detail, meaningful explanation or insight.
+- Recognize simple but meaningful ideas appropriate for Grade 8, including in low-scoring essays. A sentence need not contain a complete argument or sophisticated reasoning.
+- Select multiple sentences within an argument or personal example only when each adds distinct support, such as a specific need, a computer-related effect or its outcome.
+- Use the most specific feature: distinguish ordinary explanation (`idea_development`) from wider implications or meaningful connections (`depth_and_insight`).
+
+DO NOT:
+- Reward relevance, lists, statistics, personal experiences or membership in a well-developed passage alone.
+- Reward rhetorical framing, ordinary preferences, audience appeals, task-related remarks, announcements of opposing views or example setup unless they contain substantive evidence. Merely acknowledging another viewpoint is not `balanced_exploration`.
+- Give repeated positive credit to the same claim, reason or outcome in previews, body restatements or summaries unless the sentence adds meaningful information.
+- Reward unsupported absolute claims, unjustified generalizations, guaranteed outcomes or weak causal conclusions merely because the topic is relevant or examples appear elsewhere. Check whether the support justifies the actual claim.
+
+### NONE polarity and final polarity selection
+
+Assign NONE when a sentence neither meaningfully strengthens nor weakens Content.
+
+#### Important rules for accurate annotation — NONE
+
+DO:
+- Recognize greetings, signatures, transitions, harmless background, rhetorical framing, ordinary preferences, purposeful restatements and routine summaries that add no distinct evidence and do not weaken development.
+
+DO NOT:
+- Assign NONE to a meaningful claim, supporting detail or explanation merely because it is short, fragmented or depends on neighboring sentences.
+- Assign NONE to a substantive claim with insufficient development, unjustified reasoning or another genuine weakness merely because it occurs in an introduction, conclusion, rhetorical question or otherwise well-developed passage.
+
+Apply the same criteria at every gold score. If a sentence demonstrates both positive and negative effects on Content quality, choose the stronger effect; if equally strong, choose NEGATIVE.
+
+Evidence polarity describes Content quality, not whether the student supports or opposes computer use. Give a concise, sentence-specific reason identifying the actual contribution, weakness or neutral role.
+
+## Output
+
+Return ONLY valid JSON with the following structure:
+
+```json
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "reason": "Establishes a clear position on the effects of computers.",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea"
+    },
+    {
+      "sentence_id": 1,
+      "reason": "Unnecessarily repeats an established claim, weakening content development.",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_content"
+    },
+    {
+      "sentence_id": 2,
+      "reason": "Provides routine background without strengthening or weakening the argument.",
+      "polarity": "NONE",
+      "feature": "none"
+    }
+  ]
+}
+```
+
+The example illustrates the schema only; use the actual supplied sentence IDs and evidence.
+
+- Return exactly four fields per sentence in this order: sentence_id, reason, polarity, feature.
+- Allowed polarity values: "POSITIVE", "NEGATIVE", "NONE" only.
+- For POSITIVE or NEGATIVE, use one primary feature from the corresponding evidence checks above. Use only the exact feature names defined in those checks. Common P1-specific patterns are identification guidance, not additional feature categories.
+- For NONE, set feature to "none".
+- Do not return sentence text, relevance labels, scoring metadata or extra fields. Relevance labels will be derived by the Python script.
+
+## Final check
+
+- Confirm every supplied sentence ID appears exactly once, in the supplied order, with no missing, duplicate or invented IDs.
+- Confirm reasons, features and polarity agree, with exactly four fields per sentence.
+
+Return valid JSON only.
+
+Use the essay object supplied with this request as input, including its essay_id, gold_score, original essay text and pre-segmented sentences with their IDs.

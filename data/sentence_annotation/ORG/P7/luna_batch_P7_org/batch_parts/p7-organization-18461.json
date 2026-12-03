@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One opeadatire ??? .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear opening does not establish a structural relationship that can be reliably identified."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Is when I was a little kid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This gives an unclear time reference without a distinct connection to later events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "was patience is when my mom and my cousin cindy was talking .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the conversation that the next sentence develops into a request to wait for a turn."
+    },
+    {
+      "sentence_id": 3,
+      "text": "my cusin told me when your mom and I was done talking she told me wait yourturn so I did wait for my turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the ongoing conversation to the instruction to wait and the narrator's resulting action."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When they were   ??? talking I ask my mom is I can go for my bike.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from waiting during the conversation to asking for permission once the conversation is over."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I told my mom I can ride my bike without training reals.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Follows the bike request with the narrator's explanation of why they want to ride."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My mom came up because I was going for sargey.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces surgery after the bike discussion without connecting it to that established episode."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was waiting for the sargey.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the waiting situation that the following sentence develops."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The sargey was some kind of ???So I was waiting entell it was done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the surgery and continues the waiting episode through its completion, despite the unclear description."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was fun",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Provides a brief closing reaction to the preceding episode."
+    }
+  ]
+}

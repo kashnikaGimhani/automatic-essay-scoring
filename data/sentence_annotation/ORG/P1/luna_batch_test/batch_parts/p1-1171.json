@@ -1,0 +1,532 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@ORGANIZATION1, @CAPS1? Are you there?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attention-getting opening without a distinct role in organizing the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\"@CAPS2 you hear me?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A second hook question, rather than a structural anchor."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You never have that issue with computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim but does not organize the essay's major ideas."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It has come to my understanding that there is a dispute about the benefits of computers - should we have them and advance them, or not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the broader question that the letter will address."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Well, I believe that computers are a necesity to an average person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position after introducing the issue."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers help everyone, and make life easier!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General supporting claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sure, there are cellphones and other helpful electronics, but @CAPS2 they always prove trustworthy?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A comparative claim, not a clear structural signal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers are alwasy reliable - whether it's for homework or another reason!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the reliability claim without structuring a major idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Computers provide easy interaction without breakups, they make it easier to learn, and if you are smart then they are safe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three major reasons developed in the body."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Without computers, who knows where our society would be?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A broad rhetorical claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "To begin, computers allow people to have conversations with others...that are halfway across the world!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_transition",
+      "reason": "Signals and begins the first body reason previewed earlier: communication."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are a variety of applications that you @CAPS2 choose from, and they are all easy to use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail within the communication section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My personaly preffered option is @ORGANIZATION2 email.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the existing communication idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I myself have family in @LOCATION1, which is a whole continent away!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Personal example supporting the communication reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Sure, I could call them, but my phone bill would be through the roof!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the comparison within the same reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "How else am I supposed to keep intact with my loved ones?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question reinforcing the communication claim."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Do you know how many others face the same problem?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces supporting material but does not itself establish a major structural connection."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Through a recent study, @NUM1 out of @NUM2 families in @LOCATION2 say they have relatives that are far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evidence within the communication section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "That is @PERCENT1 of @LOCATION2's population!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the preceding evidence within the same idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Imagine there was no computer for them to use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication argument with a hypothetical."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Phone companies would be in money and regular families would be living on the streets.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A consequence offered within the ongoing example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Or worse - they would lose any relationship with their famly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the same consequence rather than changing the organization."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Do you want that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical appeal within the communication section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Computers are easy to access, and you @CAPS2 interact with loved ones, friends, or new people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a claim within the developed communication reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "It doesn't get any better than that!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphatic comment without a distinct structural role."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So, which would you choose - losing your family relations or keeping in touch via email and computer applications?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Summarizes the communication argument and closes its idea group before the next reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "If that isn't enough, computers make it easy to learn new things and accomplish tasks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly shifts from communication to the next previewed reason, learning and tasks."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I know that as a student of @PERSON1, other students and I need to type our homework at least three times a week!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example developing the learning-and-tasks reason."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Just yesterday I had to type up a response, a free writing choice, and an entry for a history project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specific example within the existing homework point."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Imagine if we had to go back to using typewriters.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a hypothetical supporting the same point."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Either homework wouldn't be done or everyone would have a major lack of sleep.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the hypothetical's consequences."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Both options are unacceptable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Local comment on the preceding examples, not a larger organizational anchor."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Plus, computers are great for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_subtopic_transition",
+      "reason": "Adds a related learning use within the second major reason."
+    },
+    {
+      "sentence_id": 33,
+      "text": "If you have to look up a new country, look at far away colleges or find out about the world, why not visit your handy computer?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Examples developing the research subtopic."
+    },
+    {
+      "sentence_id": 34,
+      "text": "You could learn which college is right for you without leaving your house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A specific example within the research point."
+    },
+    {
+      "sentence_id": 35,
+      "text": "You could visit a new country without leaving town!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A second example within the same point."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Sure, you could read a newspaper, but answer me this where does the paper come from?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a comparison supporting the research argument."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Yup, trees are killed for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the newspaper comparison."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Computers are the easy, environment friendly alternative for you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Local claim concluding the research example, without closing the larger reason group."
+    },
+    {
+      "sentence_id": 39,
+      "text": "If those two reasons didn't convince you, maybe this one will.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Marks the move to a third major reason, following the communication and learning reasons."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Most people think computers are unsafe, and that @MONTH1 be partly true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the safety concern to be answered."
+    },
+    {
+      "sentence_id": 41,
+      "text": "But if you are smart or listen in school like me, you will know that isn't always the case.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response to the safety concern."
+    },
+    {
+      "sentence_id": 42,
+      "text": "In our school, we are taught about the risks of computers, and how to prevent any possible @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting example within the safety reason."
+    },
+    {
+      "sentence_id": 43,
+      "text": "I'm sure most schools do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 44,
+      "text": "In fact, nine out of ten students say that when it comes to safety, computers are rated an A+.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evidence within the safety section."
+    },
+    {
+      "sentence_id": 45,
+      "text": "Everyone knows about hackers, and so we avoid them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail in the safety argument."
+    },
+    {
+      "sentence_id": 46,
+      "text": "My parents even say that for over thirty years they have never had a single issue or risk of safety when using a computer, and neither have I.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A personal example supporting the safety reason."
+    },
+    {
+      "sentence_id": 47,
+      "text": "\"@CAPS3 are only powerful if you let them be, and let them take control,\" says @CAPS4, an expert on the subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting material within the safety argument."
+    },
+    {
+      "sentence_id": 48,
+      "text": "So, if it's safety you are worried about, then don't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Draws the safety discussion to a local conclusion before the essay's recap."
+    },
+    {
+      "sentence_id": 49,
+      "text": "The kids of today, and tomorrow, know what is out there, and how to stop the minor @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further supports the safety conclusion without a separate structural function."
+    },
+    {
+      "sentence_id": 50,
+      "text": "So, why don't we recap what we learned today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Explicitly signals the final recap and moves the letter toward closure."
+    },
+    {
+      "sentence_id": 51,
+      "text": "Are computers helpful and the best way to go for communication?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap",
+      "reason": "Returns to the first previewed reason as part of the announced recap."
+    },
+    {
+      "sentence_id": 52,
+      "text": "Yes, they are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the recap question without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 53,
+      "text": "What is the best way to learn now things easily?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap",
+      "reason": "Returns to the second previewed reason within the announced recap."
+    },
+    {
+      "sentence_id": 54,
+      "text": "I believe the correct answer is computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the recap question."
+    },
+    {
+      "sentence_id": 55,
+      "text": "What are safe even if some don't agree.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "broken_recap_sequence",
+      "reason": "The recap's third question is incomplete and does not clearly integrate the safety reason into the sequence."
+    },
+    {
+      "sentence_id": 56,
+      "text": "It wasn't phones... no, not television... oh yes computers!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An emphatic answer within the recap."
+    },
+    {
+      "sentence_id": 57,
+      "text": "I see why you might think no, they should be outside, well let me tell you, cellphones and t.v. will keep them from that anyway.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_conclusion_material",
+      "reason": "Introduces an unrelated outdoor-activity point after the recap, disrupting the conclusion's progression."
+    },
+    {
+      "sentence_id": 58,
+      "text": "At least computers don't rot your brain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A further claim in the same late aside, without a distinct organizing function."
+    },
+    {
+      "sentence_id": 59,
+      "text": "Well, I have done my part.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_transition",
+      "reason": "Signals a shift from the body and recap to the letter's final appeal."
+    },
+    {
+      "sentence_id": 60,
+      "text": "I support computers, and their advancement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Restates the central position as part of the closing."
+    },
+    {
+      "sentence_id": 61,
+      "text": "But it isn't up to me, is it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the closing appeal."
+    },
+    {
+      "sentence_id": 62,
+      "text": "No, it's not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question."
+    },
+    {
+      "sentence_id": 63,
+      "text": "So please do your part by spreading the word.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "call_to_action",
+      "reason": "Provides a clear final appeal consistent with the letter's purpose."
+    },
+    {
+      "sentence_id": 64,
+      "text": "It's the right thing to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly supports the call to action without adding a structural role."
+    },
+    {
+      "sentence_id": 65,
+      "text": "You know that you want to!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Final persuasive flourish rather than a distinct organizational feature."
+    }
+  ]
+}

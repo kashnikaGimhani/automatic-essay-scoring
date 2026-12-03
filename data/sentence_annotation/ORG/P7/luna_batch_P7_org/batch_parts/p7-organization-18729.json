@@ -1,0 +1,96 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are lots of times that I have been patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as a recurring experience, framing the specific test episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One time I was taking the @CAPS1 test",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the test episode that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "we had a very long time to the different parts on the test.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the test's slow pacing, which explains the waiting described in later sentences."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was always done early, so I couldn�t go on to the next part.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects finishing early to being unable to advance, developing the reason for the wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also we couldn�t talk or get out of sets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds restrictions that intensify the established waiting situation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I really wanted to go on t the next part because I had so much time left and nothing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the student's desire to move on by connecting it to the restrictions and unused time."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Every one in the class got done early to sense we couldn�t talk we just sat and weighed for testing time to be over",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Broadens the experience to the class and connects the shared restrictions to everyone sitting through the wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Every one in the class got done early to sense we couldn�t talk or get out of sets we just sat and weighed for testing time to be over"
+    },
+    {
+      "sentence_id": 7,
+      "text": "I think every one wanted to go to the next part but we didn�t no body complained or said anything",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the class's wish to continue with its patient response of not complaining."
+    },
+    {
+      "sentence_id": 8,
+      "text": "we had to do this for a few day every year.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Places the test experience within a recurring yearly pattern, linking this episode to the opening claim of repeated patience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Every year I�m alway patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the recurring patience claim and summarizes the pattern established by the test episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That a story on when I�m patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates that the account is about patience but adds no distinct connection or closure beyond the preceding summary."
+    }
+  ]
+}

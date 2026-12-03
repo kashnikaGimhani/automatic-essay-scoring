@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was sick, and I told my mom \"I need to get some ice tea\" so I get up and go to the freezer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the illness and need for ice that set up the later incident."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Suddenly my throat gets irritated and I feel the need to cough, so I do and instead of coughing on the side I do it right into the ice bucket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Builds the incident from the cough to the mishap that drives the story."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And it just so happens that my mom was standing next to me, and she says \"@CAPS1 god! son what was that?\" so we started laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate reaction and laughter without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was ironic because the germs would be preserved in the ice box it was funny I was keeping my germs alive and my mom used that ice.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preserved-germs explanation and the mother's use of the ice after already introducing that irony."
+    }
+  ]
+}

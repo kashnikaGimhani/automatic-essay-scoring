@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1... scroll... @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter form."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\"@CAPS2 you know that only the male coqui is the only coqui that sings?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An opening fact-like question without a distinct organizing role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some facts are easily found on the interneat?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A claim related to the topic, but it does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The computers make researching easier just imagine not having to drag home those gigantic books home or having to constantly find information in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research claim with an example rather than a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First, the computer teach as hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first reason in a sequence that the following body discussion develops."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Second, we can learn about faraway places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Advances the announced sequence to a second reason, later taken up in the body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally, we can make friends from all over the world.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_preview",
+      "reason": "Announces a final reason, but the body does not develop the promised idea of making friends."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When, the ball goes right out of the parts!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "An unclear, disconnected sentence interrupts the transition into the hand-eye-coordination discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "the plastic object with a screen(computers) teach us hand-eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the hand-eye-coordination point within the first reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It teachs us this by making our eyes stay on the screen, twhile our hand are on the hard, smooth keyboard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding coordination claim."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Children need hand-eye coordination for ball-playing sports like baseball, basketball, soccer and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the same reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When your in high school and play sports well, you @MONTH1 get scholar-ships to go to college.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sports example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "College is important because it has a big role in our life so we @MONTH1 earn great jobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the preceding point about college and sports."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Learning about faraway place like @LOCATION1, @LOCATION2 and so on is very intersting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_development",
+      "reason": "Returns to and begins developing the second reason announced in the preview."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Unless, your learning about it throught looks, which are dull and borring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison within the faraway-places discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The interneat has taken over our and it is resentlessly and without hesitation.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from learning about faraway places to a separate claim about the internet without establishing the relationship."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The internet takes less time than going to the libary and getting back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the essay's earlier research-ease idea with a supporting comparison."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also, skimming throught paragraph after paragraph on the computer is much simple.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_connection",
+      "reason": "Connects another detail to the preceding point about saving time through computer research."
+    }
+  ]
+}

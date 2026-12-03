@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 Newspaper, Have you ever wanted to see your @CAPS3 that lives across the country?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses the newspaper salutation and an opening question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well computers can do that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_opening",
+      "reason": "Answers the opening question and connects it to the essay's subject."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Ther re positive in effecting people in more ways, such as letteing people communicate with family or friends from across the world or letting everything be easy to find what they @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_introduction",
+      "reason": "Introduces a positive-effects argument and begins to preview examples, though the thought remains unclear."
+    },
+    {
+      "sentence_id": 3,
+      "text": " many people are people isolate and keeping them from talking to family / friends I is helping them by being to chat or type to them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The shift from isolated people to the writer helping them by chatting is difficult to follow and disrupts development of the preceding point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People can now talk to reltives in the comfort of thre home without having to about how they look.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related example within the communication idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computer also phone bills because of call your mom in @LOCATION1 just go on I chat and chat with her, it's just @CAPS5 you can see the computers",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example about communicating with family, without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": " Some people also think computers give people to much access to but ther it give people the of know what they",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_topic_shift",
+      "reason": "Introduces an access-related point without clarifying its relationship to the communication discussion or developing a clear new idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": " This is good for school to for look for",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an unclear detail rather than a distinct organizational move."
+    },
+    {
+      "sentence_id": 8,
+      "text": " In my fall @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Does not clearly establish a structural relationship or complete an idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": " or people @CAPS6 you can see computers let you find the information you the time has that @CAPS7 computers without or keeping people away from family",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_ending",
+      "reason": "The final span shifts between finding information and keeping people from family without a clear connection or closure."
+    }
+  ]
+}

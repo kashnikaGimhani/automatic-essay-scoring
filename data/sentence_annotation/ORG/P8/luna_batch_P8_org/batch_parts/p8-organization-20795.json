@@ -1,0 +1,300 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " Its always hard to know what to do when a friend or family member comes to you when they are sad or mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Introduces the challenge of responding to someone in distress, which frames the later phone call."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Most of the time you don't know what to do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Repeats the uncertainty established in the opening without advancing the framing."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I have learned that making people laugh with something as simple as a joke can always make them feel better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the story's central idea about laughter, which the events later demonstrate."
+    },
+    {
+      "sentence_id": 3,
+      "text": "As I was sitting at home one sunny afternoon, I got a call from my friends @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Moves from the general framing into the specific incident and establishes its starting situation."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I put the phone to my ear all I could hear was a loud crying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary detail of the call without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERSON1 wasn't saying anything to me, not one word.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the immediate scene but does not independently organize a major development."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even though, I repeatedly asked her what was wrong with her, @PERSON1 wouldn't even say a word.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the ongoing difficulty in the conversation as scene-level detail."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Not knowing what to do or say to her anymore, I asked her to calm down and take deep breaths.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the friend's silence and the narrator's uncertainty to a response that advances the call."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Desperately, I wanted her to be able to talk to me and tell me what was going on because I had started to get really worry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator's reaction during the existing pause without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Couple minutes later, @PERSON1 started explaining to me what had happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the change from silence to disclosure and advances the conversation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@PERSON1 started off by telling me she was irresponsible that she didn't pay attention to what was happening around her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the initial content of her explanation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I asked her why she was saying that about herself because I knew she was a responsible person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's response within the explanation without a separate organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finally, @PERSON1 screamed that while she was home watching the @CAPS1 basketball team play basketball, her dog @CAPS2 got run over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Reveals the specific event behind the friend's distress, resolving the earlier uncertainty about what happened."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The dog had actually died.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Clarifies the consequence of the accident and explains the seriousness of the friend's distress."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I found it very ridiculous and pathetic that @PERSON1 would be crying over her dog.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the narrator's reaction to the disclosure, without a distinct organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I didn't want to be rude about it and tell her what was going threw my mind at that time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the narrator's immediate hesitation within the conversation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Even thought that was the way I felt about the whole situation.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_event_grouping",
+      "reason": "This standalone fragment restates the preceding reaction but is awkwardly separated from the explanation of the narrator's hesitation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I thought of what the words I needed to say to @PERSON1 but I was confuse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's difficulty deciding how to respond."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Actually, it wasn't so much that I was confuse, I was afraid of hurting her feelings with my words.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Refines the stated uncertainty by identifying fear of hurting her feelings as the reason for hesitation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Finally, I decided to tell her not to worry about her dog, that my friend had a couple of dogs for sale.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Shows the decision that shifts the call from hesitation toward an attempted response."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Also, I told @PERSON1 that if it made her feel any better I would buy her a new puppy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another part of the narrator's offer without a distinct structural effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "After saying that to her there was an awkward silence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Creates a pause after the offer that sets up the friend's unexpected reaction."
+    },
+    {
+      "sentence_id": 22,
+      "text": "My hands started to get shaky because I thought @PERSON1 was mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Builds anticipation during the silence by showing the narrator's fear before the response."
+    },
+    {
+      "sentence_id": 23,
+      "text": "All of the sudden I just heard her start laughing really loud and once again she couldn't talk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Delivers the unexpected reaction that reverses the narrator's fear and changes the direction of the scene."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I felt so relief that I had made her laugh and not cry or get mad at me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's reaction to the laughter."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@PERSON1 wouldn't shut her mouth she just laughed and laughed and laugh hysterically.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reiterates the laughter already established in the preceding sentence without a meaningful new development."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Finally, she shut her mouth up and started talking to me again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the scene from the extended laughter back into conversation."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@PERSON1 thanked me for making her laugh and making a joke out the situation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Confirms the joke's effect and resolves the uncertainty about how the friend received it."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Rather than saying depressing words that would make her feel bad and make her cry even more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_event_grouping",
+      "reason": "The detached fragment leaves its contrast with the joke awkwardly placed after the friend's thanks."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I was happy I made her laugh because she felt better about herself and not worst.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "States the positive consequence of the episode, reinforcing its resolution."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As I was laughing I told her that anytime she needed to laugh I was the person she needed to be call.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports what the narrator said during the conversation."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Anytime, any day and anywhere I would be happy to bring a smile to her face and a loud laugh to her mouth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the narrator's offer but does not add a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 32,
+      "text": "@PERSON1 laughed with me and thank me one more time for making her laugh.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the already established laughter and thanks after the episode's outcome has been stated."
+    },
+    {
+      "sentence_id": 33,
+      "text": "From that day on I always like to make people laugh because I know I'm going to make them feel better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the specific episode to a lasting change in the narrator's approach to others."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I sure love it when others make me laugh too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal preference but does not further integrate or resolve the narrated experience."
+    },
+    {
+      "sentence_id": 35,
+      "text": "It's just an amazing feeling, a great feeling that everyone loves and cant really describe.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the positive evaluation of laughter without developing the specific reflection on the story."
+    },
+    {
+      "sentence_id": 36,
+      "text": "After making my friend @PERSON1 laugh I found out laughter was a key element of life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the central incident and closes with the lesson the narrator draws from it."
+    }
+  ]
+}

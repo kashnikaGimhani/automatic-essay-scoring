@@ -1,0 +1,69 @@
+{
+  "annotation_order": 659,
+  "essay_id": 18539,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 3,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 3.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "My mom was pation because when I came home late from the park she was be pation, but she wasn�t pation when she took the phone away from me she wasn�t pation. When my brother get he has pations for him and my sister but none for me. Just because I came home @NUM1 minutes late, she said she had pations before I did that and now she has a little bit of pations for me just a little.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My mom was pation because when I came home late from the park she was be pation, but she wasn�t pation when she took the phone away from me she wasn�t pation.",
+      "start_char": 0,
+      "end_char": 158,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the late return and the phone-taking incident that the later statements about patience revisit.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "When my brother get he has pations for him and my sister but none for me.",
+      "start_char": 159,
+      "end_char": 232,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Broadens the patience comparison to the other siblings and establishes the contrast with the narrator that the final sentence returns to.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Just because I came home @NUM1 minutes late, she said she had pations before I did that and now she has a little bit of pations for me just a little.",
+      "start_char": 233,
+      "end_char": 382,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the late arrival and the narrator’s place in the family comparison, closing with the mother’s changed degree of patience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

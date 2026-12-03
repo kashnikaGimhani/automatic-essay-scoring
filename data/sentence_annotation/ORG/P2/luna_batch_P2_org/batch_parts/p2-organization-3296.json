@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1 ,           I dissagre with removing materials from the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address_and_position",
+      "reason": "Addresses the newspaper audience and immediately states the essay’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I personally do not think it is the libraries fault if someone is offened by books, movies , music or magazines etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Introduces the responsibility argument that the library should not be blamed for someone’s offense."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If they did not like the book or movie it is their fault for picking it in the first place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the previously introduced responsibility argument without a separate structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Children who are under the age of thirteen should not be able to watch movies that are not for them , they should not be seeing those bad movies or scary movies at such a young age.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from who is responsible for offense to restricting young children’s access, without connecting that concern to the stated opposition to removing materials."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I  want the libraries to think this over ; because it is not fair to adults or older children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reasserts_position",
+      "reason": "Returns to the central position and introduces fairness to older users as a reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Movies that are funny entertain children daily ; some children even quote movies and make other children laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_media_reason",
+      "reason": "Begins a focused movie example group showing beneficial uses of library materials."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I know for a fact us teens watch funny movies to make our rough day turn into a better day , well that is what I do at least.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the movie-benefits group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are some movies out there that are just so funny , I could quote ever line of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the existing movie example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Music on the other hand is very important to teens these days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Signals a clear shift from movies to a separate reason focused on music."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It is always enjoyable to me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief personal detail within the music group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I love music without it I'm not quite sure where I would be in this world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal support to the established music idea."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I love many  different kinds of music , most of it is very fun to listen to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the music discussion with a personal preference."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I'm not a big fan of rock , you would not see me picking that up from the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a preference example within the music group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Us teens love music , we use music for pretty much everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Broadens the music example to teens generally but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We dance to it , sing to it , workout to it , and most of all we just enjoy it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists further examples supporting the ongoing music discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Books are always important , even though I do not like to read that often I still like to read books that interest me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces books as a third media group and states their importance."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For example you would not see me reading a scary book , because it would just remind me of the movie , and I would have nightmares.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the book discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The books that interest me the most are fiction books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a preference detail to the established book group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "My two favorite books are A @CAPS1 To @CAPS2, and The @CAPS3 @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names examples of books within the existing discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Both of those books are by the author @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail about the named books."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I love all of his books but these ones are the best.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal book example without a distinct structural role."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Please re think your decission about getting rid of the bad music , books , and  movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_audience_appeal",
+      "reason": "Returns to the addressed decision and gathers the essay’s three media groups into a concluding appeal."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS2 it is not the libraries fault it is the people who are borrowing them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reasserts_central_reason",
+      "reason": "Returns to the responsibility argument from the opening as part of the conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If they do not like it then they should have never taken it home in the first place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the responsibility point without a distinct additional structural function."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I say we just let it be, and let people be happy",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a concise recommendation that closes the argument."
+    }
+  ]
+}

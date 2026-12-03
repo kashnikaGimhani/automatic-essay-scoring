@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, In my opinon I think computers do have a positive affect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and establishes the writer’s position as the opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They can learn about far away places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews a reason but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They let people talk online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Another previewed reason within the introduction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It can even help you find a job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the list of reasons previewed in the introduction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This is why I think computers are very positive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduction_to_body",
+      "reason": "Concludes the opening and leads into the development of the stated position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Certainly, people can learn about far away places on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_opening",
+      "reason": "Begins the first developed reason from the introductory preview."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Say, someone wanted to take a trip to @LOCATION1 they can look it up, learn the launage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They can by tickets.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the travel example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They could also find interesting things to see in that country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the same idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "These reasons are why I think a computer is a positive technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the first reason group before moving to another reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My next reason I think a computer is positive toward people is that people can comuicate online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals and introduces the next reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This can help keep families in touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online communication reason with a supporting detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It can help you find and talk to old friends (facebook).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the communication idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You can even make new friends to talk to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same idea group with another example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "These are other examples why I think computers are positive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the communication examples and closes that reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My last reason I think computer have a positive affect on people is that it can help you with jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the final reason and advances the essay through its announced sequence."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It can help you find a job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the jobs reason with a supporting detail."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It can also help you with your job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the jobs idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Lastly, it can have you have a higher position at your job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the jobs reason; the sequence is already established by the preceding sentence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "These are my reasons I think computers are important and positive to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_summary",
+      "reason": "Collects the developed reasons into a summary before the final reiteration."
+    },
+    {
+      "sentence_id": 20,
+      "text": "For all the reasons above are reasons I think computers are an awesome =) and positive technology, I mean just look at all the reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the overall argument and begins a concluding recap of the reasons."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They let people talk online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a reason already developed, as part of the concluding review."
+    },
+    {
+      "sentence_id": 22,
+      "text": "They can also teach you about far away places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps another previously developed reason within the conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "And even help you with your job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the concluding recap of the previewed reasons."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This is why I think computers have a positive affect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Restates the overall position to close the letter after the recap."
+    }
+  ]
+}

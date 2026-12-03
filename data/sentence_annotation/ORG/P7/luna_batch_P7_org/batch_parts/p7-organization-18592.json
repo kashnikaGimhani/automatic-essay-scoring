@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On @DATE1 on my berthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a birthday setting that frames the subsequent cake and playground events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We wint to go get a cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the birthday situation into the plan to get a cake, leading into the cake choice."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I wonted a ice cream cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Specifies the desired cake, developing the preceding plan to get one."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was over @NUM1 people their.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the setting without a distinct structural connection or progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I did not have cuy pashints.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the narrator's impatience, which contrasts with the mother's patience in the next sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But my mom did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Completes the contrast with the narrator's impatience and shifts focus to the mother's patience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was a play ground nite ??? it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear sentence does not establish a reliable structural relationship to the surrounding events."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So I wint to go play.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from the playground setting to the narrator's decision to play."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Wih my mom got the she came and got my wert to go soldrat my povetg.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The text is too unclear to establish how this event connects to the preceding play episode."
+    }
+  ]
+}

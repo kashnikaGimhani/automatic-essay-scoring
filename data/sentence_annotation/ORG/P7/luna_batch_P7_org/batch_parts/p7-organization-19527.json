@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This placeholder does not establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": " Last, year I had to go to the doctor on my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday doctor visit that the later waiting episode develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": " So after I came home from school I left right back out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the established doctor visit to the departure that leads to the trip."
+    },
+    {
+      "sentence_id": 3,
+      "text": " When we got there we had to wait in the lobby.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the central waiting situation at the doctor's office."
+    },
+    {
+      "sentence_id": 4,
+      "text": " There were crying babys every where, we still had to go to the movies, and shopping.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds surrounding details and plans without a distinct structural effect on the waiting sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": " @NUM2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This placeholder does not establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": " There were still to many people in front of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the wait continuing and the queue still obstructing the expected turn."
+    },
+    {
+      "sentence_id": 7,
+      "text": " I started to get mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the continuing wait without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": " Finally, they called my            name.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier expectation of waiting for a turn by calling the narrator."
+    },
+    {
+      "sentence_id": 9,
+      "text": " I was so happy I didn’t know what to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the waiting episode with the narrator's reaction to being called."
+    }
+  ]
+}

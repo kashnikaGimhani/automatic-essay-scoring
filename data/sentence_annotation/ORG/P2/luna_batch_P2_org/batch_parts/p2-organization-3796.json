@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libraries are a great resource for information all around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the library as the setting for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They contain many different styles and genres of books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some might not be appropriate for young children to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a concern relevant to the issue but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are people that debate whether or not some books are too offensive to be put up on library shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Frames the debate that the essay will address."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I believe that no book should be denied of this right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's position before the supporting reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Most children that go to a library already know what kind of book they want and are with an adult at all times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces the first reason group, centered on children choosing books with adult supervision."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Most libraries have children sections.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the children-and-access discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Offensive books are most likely found in the teenager or adults sections, not the children section.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same reason group by locating the books in other sections."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So, to my defense, there could really be no way that a child would seek out these 'offensive' books anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws a conclusion from the section distinction to complete this reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Children today are exposed to more explicit topics, but I doubt they would want to read a book about them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related observation without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Next, if a child goes up to the check out desk the librarian should be able to tell their parent or guardian that certain book is not suitable for that age of child.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Signals and introduces a new reason focused on librarians informing parents."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Going back to my point of children usually go to libraries with their guardians, they should be supervised at all times while in a library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier supervision point and repeats it within the new reason group, weakening the distinction between the arguments."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If an adult cares that much about what their child reads they can easily decide what is offensive or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the parental-responsibility discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Finally, authors should not be punished for writing something they believe in or like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason",
+      "reason": "Signals and introduces a distinct final reason about authors' freedom."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They worked hard on writing and publishing their novels, they should be able to show them off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the authors' freedom reason without independently changing the structure."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If librarians do take off books for being offensive to some adults, a lot of books will be gone from the shelves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the censorship argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The quote used for this essay explains this thought more thoroughly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers to support for the preceding idea but does not establish a distinct organizational connection."
+    },
+    {
+      "sentence_id": 17,
+      "text": "People should be able to read whatever they want, offensive or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_synthesis",
+      "reason": "Restates the broader freedom principle as a synthesis of the authorship and book-access arguments."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Children being able to do this?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_setup",
+      "reason": "Introduces a qualification distinguishing children's access from the broader freedom claim."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Depends on the parent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_completion",
+      "reason": "Completes the qualification by assigning the decision about children's reading to parents."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There is no way a child could check out an offensive book, take it home, and read it without their guardian knowing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "reopened_argument",
+      "reason": "Returns to the earlier supervision argument after the authors' freedom discussion, repeating that point rather than advancing the essay's progression."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Yes, all parents do not care about what their child reads, so this could happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_development",
+      "reason": "Qualifies the preceding claim by acknowledging an exception and developing the parent-responsibility discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Just because some adults complained about books being too offensive for their children doesn't mean a revolt has to happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim in the parent-responsibility discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Those parents should just step up and be more strict about what their child can and cannot read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a recommendation within the existing parent-responsibility discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Some of the most 'offensive' books out there are the very best to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_claim",
+      "reason": "Ends with a final claim that returns to the essay's position against removing books."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "annotation_order": 237,
+  "essay_id": 19320,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 8,
+  "content": 0,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 8}",
+  "essay_text": "Patience is the way to being a only ??????? patience is waiting a while for something,as ??? IF you wait a long time without getting mad on reading out, you are what people all patient. If your kept up this habbit, your will have a good life that ????",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is the way to being a only ???????",
+      "start_char": 0,
+      "end_char": 43,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The incomplete, unclear statement introduces the topic but establishes no distinct structural relationship.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "patience is waiting a while for something,as ???",
+      "start_char": 44,
+      "end_char": 92,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Defines patience as waiting, which the following sentence develops through an example of waiting without getting mad.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "IF you wait a long time without getting mad on reading out, you are what people all patient.",
+      "start_char": 93,
+      "end_char": 185,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Extends the definition into a condition for being patient, then the next sentence gives a consequence of keeping up the habit.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "If your kept up this habbit, your will have a good life that ????",
+      "start_char": 186,
+      "end_char": 251,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects continuing the patient behavior described earlier with a stated outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

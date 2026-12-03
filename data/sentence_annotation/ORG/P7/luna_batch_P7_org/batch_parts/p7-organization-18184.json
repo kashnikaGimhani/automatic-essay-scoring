@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hunting have in patience in it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience in hunting, the central idea developed through the need to wait for a deer."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Hunting you can�t go git a deer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes getting a deer as the hunting goal that the following sentences explain requires patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You got to wath.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "States the necessary waiting step between the hunting goal and the explanation that deer do not come to you."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Because deers don�t come rith to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the waiting stated in the preceding sentence is necessary."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Deer don�t like people all so deer came smell you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds an explanation about deer avoiding or sensing people that supports the preceding account of why they do not come to you."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you not patience you all not git nothing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the explanation by connecting lack of patience with failing to get anything while hunting."
+    }
+  ]
+}

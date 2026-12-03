@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day I was being really patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the babysitting events illustrate."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was baby sitting and it was going great until the kid started fighting!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the babysitting situation and the conflict that drives the ensuing events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was my two little brothers of course.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the children involved in the conflict introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They were hiting kicking and the youngest one was biting; so I told them to stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the brothers’ fighting to the narrator’s first response."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They did for a while and then started again over a toy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows that the first instruction briefly worked before the conflict resumed over a toy."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I went back to their room and told them to stop again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The renewed fighting motivates the narrator’s return and second instruction."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So they stoped for good until my little brother @PERSON1 started to copy everything everybody said so I said stop or you�ll go to your room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves from the brothers stopping their fighting to a new challenge, and connects that behavior to the narrator’s warning."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So he stoped and everybody was good for the rest of the night until mom and dad got home",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Shows the warning’s outcome and resolves the babysitting episode through the parents’ return."
+    },
+    {
+      "sentence_id": 8,
+      "text": "now that a whole different story.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_narrative_preview",
+      "reason": "Introduces a different story after the babysitting episode but does not develop or connect that promised material."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So thats the time I was patient with my little brothers and sisters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening patience claim and frames the preceding babysitting events as its example."
+    }
+  ]
+}

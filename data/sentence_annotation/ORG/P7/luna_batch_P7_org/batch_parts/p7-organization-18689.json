@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is a very important virtue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea developed through the later claims about friendship and success."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is valued in at least these @NUM1 aspects of life: success and friendship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Names friendship and success as two areas that the following sentences address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you do not possess patience no one will want to be your friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the friendship aspect by connecting a lack of patience with an adverse social outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You have to have patience with your friends or they will not be your friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preceding claim that lacking patience costs friendship, without adding a distinct stage or development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I know this from experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers generally to experience but does not explain or develop a distinct event connecting to the claims."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In order to succeed in life in general you must have patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Returns to the success aspect named earlier after the friendship discussion, developing the essay's second topic."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Whether is waiting for the bus or waiting for a response from a job interview, it�ll always matter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of waiting, but their relationship to the preceding claim about succeeding in life is not made distinct."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So, in conclusion, I think that patience is a very, very important thing to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals closure by returning to the opening claim about the importance of patience."
+    }
+  ]
+}

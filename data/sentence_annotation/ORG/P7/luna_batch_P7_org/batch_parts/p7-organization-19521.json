@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once there was a lonely puppy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the puppy's loneliness, which the later letter and friendship develop into a change in his circumstances."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One day he sent letter to a random address and waited and waited and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "The puppy's letter creates an expectation of a reply, and the extended wait develops the situation that the later response resolves."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A few weeks later he got a reply to his letter, it was from another puppy!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The reply fulfills the expectation established by the letter and waiting, moving the episode to its outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They soon became best friends and the puppy learned that patients pays off (ussaly).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the reply to the resulting friendship and lesson, bringing the waiting episode to a meaningful close."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The @CAPS1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This unfinished span has no reliably identifiable structural relationship to the preceding episode."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, In a recent poll it was determined that @PERCENT1 of @CAPS2 have used or come in contact with computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the topic with an opening statistic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@PERCENT2 of those said @CAPS2 use computers daily, and not just for work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the opening statistic without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This extensive use of technology creates a lack in their exercising habits, @CAPS4, they enjoy nature much less.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_group",
+      "reason": "Begins the argument by linking computer use to reduced exercise and enjoyment of nature."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Furthermore, people spend less time interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "advances_reason_sequence",
+      "reason": "Introduces a distinct additional effect after the exercise and nature concerns."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These are demaging effects on our society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general judgment about the preceding claims without establishing a new structural relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "\"The biggest reason why people dont exercise, \" says health proffessor @PERSON1, \"is because they just don't have time.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting quotation within the exercise argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This problem can be directly attributed to the statistic that on average, @CAPS2 spend @NUM1 and a half hours a day on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence to the exercise argument without a distinct organizational role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can argue that they @MONTH1 be learning new things or broadening their horizons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_counterargument",
+      "reason": "Signals a shift to an opposing point that the next sentence addresses."
+    },
+    {
+      "sentence_id": 8,
+      "text": "However, none or which help these people get or stay healthy and in shape.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the counterargument within the current reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Being on the computer does no good for the body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the exercise claim without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Click the next link and watch as a beautiful humming bird swarms across the screen of your desktop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opens_subtopic_example",
+      "reason": "Begins a new, sustained nature example that develops the essay's nature concern."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You can clearly see its wonder, but can you feel it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature example without a distinct structural function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Can you smell the fresh air it flies around?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The computer can only show you nature, but you must log off and find it for yourself to truly appreciate it firsthand.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the nature example within its existing idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Society will only cheat itself of the world's splendor while watching it on screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the nature argument without a distinct organizational role."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Fans of computers will argue that they help you interact with people around the world, but what about the people in the next room?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_and_counterpoint",
+      "reason": "Moves to the social-interaction argument and frames its contrast between global and nearby contact."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers @MONTH1 bring you to people globally, but distance you from people at your job, school or home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-interaction argument introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "As humans, they need contact with the outside world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the social-interaction argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Why limit themselves to typing to people, when they can talk to them?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the social-interaction argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In conclusion, extensive computer use does not benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_conclusion",
+      "reason": "Clearly marks the essay's conclusion and restates its overall position."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People will spend less time staying active.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps one of the essay's established reasons."
+    },
+    {
+      "sentence_id": 21,
+      "text": "More over, people will enjoy nature on a desktop instead of in person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the conclusion's recap of an established reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Finally, society will not spend as much time communicating with family and friends in person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "completes_reason_recap",
+      "reason": "Completes the conclusion's recap of the essay's three main concerns."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The time has come to take a stance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Precedes the final position but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 24,
+      "text": "It should be clear that computers are a danger to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends the letter with a clear restatement of its position."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "annotation_order": 354,
+  "essay_id": 18547,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 9,
+  "content": 0,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 9}",
+  "essay_text": "Being patience is like being a good person. If you are patiat, then good ??? will inffent to you. Some patience people got ??? good ??? like moving, ???, and ??? but some patience that you do could ??? you the bad ???",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being patience is like being a good person.",
+      "start_char": 0,
+      "end_char": 43,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the essay's central idea about patience, which the following sentence develops as a claim about its consequences.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "If you are patiat, then good ??? will inffent to you.",
+      "start_char": 44,
+      "end_char": 97,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links being patient to an expected consequence, developing the preceding claim about patience and goodness.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some patience people got ??? good ??? like moving, ???, and ??? but some patience that you do could ??? you the bad ???",
+      "start_char": 98,
+      "end_char": 217,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The contrast is difficult to interpret from the obscured wording, so no distinct structural strength or weakness can be established.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

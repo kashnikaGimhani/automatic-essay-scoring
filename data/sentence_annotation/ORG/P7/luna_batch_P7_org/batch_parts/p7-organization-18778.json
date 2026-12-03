@@ -1,0 +1,200 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being patient can sometimes be very hard, especially, when whatever you are being patient about is really distracting and painful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience during a difficult experience, which the later account develops through injury and waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": " This is the story of how I had to be patient when I fell outside and???  meself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the falling experience and patience that the following events narrate."
+    },
+    {
+      "sentence_id": 2,
+      "text": " One day, my brother and I were playing outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and activity from which the bee encounter and fall develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": " We were having for throwing water   balloons mchother.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds activity detail without a distinct structural connection to the later waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was already soaked from head to toe but we still kept playing .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the play scene but does not establish a distinct stage in the patience episode.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " I was already soaked from head to toe but we still kept playing ."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Suddenly, I heard a buzzing sound by my ear.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the bee encounter that changes the ongoing play into the central challenge."
+    },
+    {
+      "sentence_id": 6,
+      "text": " I turned around and saw a huge be next to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the buzzing sound into a visible bee, motivating the subsequent flight."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was only @NUM1 yers old and very `afraid of bees.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why seeing the bee leads to the frightened response and running."
+    },
+    {
+      "sentence_id": 8,
+      "text": " I turned  and  rah down the driveway and kept going around the house , thinking that the bee was still following  me .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the fear-driven flight and continued belief that the bee is following, leading into exhaustion and the fall."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was starting to get tired so I tripped and fell scraping  off a good amount of skin  in the process.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects tiredness and running to the fall, creating the injury that prompts the later wait for bandages.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " I was starting to get tired so I tripped and fell scraping  off a good amount of skin  in the process."
+    },
+    {
+      "sentence_id": 10,
+      "text": " I immediately began to org when I saw blood passing from the??? Inside to tell my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the injury to seeking the mother's help, setting up her search for bandages."
+    },
+    {
+      "sentence_id": 11,
+      "text": " �@CAPS1! I fell!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Reports the fall to the mother, continuing the move from injury toward getting help."
+    },
+    {
+      "sentence_id": 12,
+      "text": "� I managed to scream between sobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the injury without a distinct structural effect on the sequence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " I managed to scream between sobs."
+    },
+    {
+      "sentence_id": 13,
+      "text": " �@CAPS2 my gosh! Let me go find some band aids my mother replied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's response and search for bandages establish the reason the narrator must wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": " The pain was intolerable for my little body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a description of the injury but does not distinctly organize the waiting episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": " I kept silently crying but I knew I had to be patient while my mom went to look for bandages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Connects the mother's search to the narrator's crying and need to wait patiently."
+    },
+    {
+      "sentence_id": 16,
+      "text": " Just @DATE1 I had wasted bunk of band aids by plastering them a cross my don�ts face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Links the earlier use of bandages to the current need to wait while the mother looks for them."
+    },
+    {
+      "sentence_id": 17,
+      "text": " I had to be patient and???For a long time, till my mother usually found the bandages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Extends the established wait for the bandages and leads toward their eventual arrival."
+    },
+    {
+      "sentence_id": 18,
+      "text": " I found them!� my mom said, while running down the???In there / WAS setting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier search for bandages and ends the waiting stage."
+    },
+    {
+      "sentence_id": 19,
+      "text": "�@CAPS3 you for being so patient?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the arrival of the bandages to the narrator's patience before the care that follows.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " �@CAPS3 you for being so patient?"
+    },
+    {
+      "sentence_id": 20,
+      "text": "� @CAPS4 stock the   band aids a cross the cut on my leg and then gave me a lollipop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the injury being treated after the bandages arrive, advancing the episode toward its conclusion.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " @CAPS4 stock the   band aids a cross the cut on my leg and then gave me a lollipop."
+    },
+    {
+      "sentence_id": 21,
+      "text": " T know I had been a good girl by being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on patience after the waiting and care, closing the narrated experience."
+    }
+  ]
+}

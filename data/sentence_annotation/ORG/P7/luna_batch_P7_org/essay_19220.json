@@ -1,0 +1,60 @@
+{
+  "annotation_order": 384,
+  "essay_id": 19220,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "A time when I was patient is when I was at home watching my baby brother for for my mama so she can go grocery shopping and my brother was crying cuz @CAPS2 was sleepy, hungry so I put him to bed and I had to be patient cuz @CAPS2 was a bady and my mama was gown for a long time and she had to do other stuff like shop for clothes, @CAPS1, shoes, when my brother woke up @CAPS2 was cying and I could�nt stop him from crying and when my mama pulled up @CAPS2 stop crying and @CAPS2 started laugh That�s a time when I was patient!",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient is when I was at home watching my baby brother for for my mama so she can go grocery shopping and my brother was crying cuz @CAPS2 was sleepy, hungry so I put him to bed and I had to be patient cuz @CAPS2 was a bady and my mama was gown for a long time and she had to do other stuff like shop for clothes, @CAPS1, shoes, when my brother woke up @CAPS2 was cying and I could�nt stop him from crying and when my mama pulled up @CAPS2 stop crying and @CAPS2 started laugh",
+      "start_char": 0,
+      "end_char": 494,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the babysitting situation through the baby's sleep, renewed crying, and the mother's return, which resolves the episode.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "That�s a time when I was patient!",
+      "start_char": 495,
+      "end_char": 528,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by connecting the preceding babysitting episode back to the claim of being patient.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "That’s a time when I was patient!"
+    }
+  ]
+}

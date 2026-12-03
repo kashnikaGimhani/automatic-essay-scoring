@@ -1,0 +1,1819 @@
+[
+  {
+    "essay_id": 18993,
+    "prompt_id": 7,
+    "gold_score": 3,
+    "genre": "Narrative",
+    "split": "source_train",
+    "trait": "organization",
+    "essay_text": "Do you have a mother who is bisy all the time. If not i do. For some reason I like travel every where with her. One day we went to a place that I forgot the name of. I was so patient. Being patient is kind of hard because, you really dont have nothing to do. @CAPS1 took her like @NUM1. I was happy when we left but I wasnt say things like, come on, hurry up, @CAPS1s taking to long, @CAPS2 hungry, @CAPS2 ready to leave and things like that.",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "human_verified": false,
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 1.5,
+      "reference_rubric_levels": [
+        1,
+        2
+      ],
+      "reference_level_type": "between_levels",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "Do you have a mother who is bisy all the time.",
+        "start_char": 0,
+        "end_char": 46,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Introduces the mother as the person in the later outing; the question alone does not establish event ordering.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "If not i do.",
+        "start_char": 47,
+        "end_char": 59,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Answers the opening question and keeps attention on the mother, without advancing an event.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 2,
+        "text": "For some reason I like travel every where with her.",
+        "start_char": 60,
+        "end_char": 111,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Connects the narrator to travelling with the mother, preparing the outing; this modest continuity does not distinguish original levels 1 and 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "One day we went to a place that I forgot the name of.",
+        "start_char": 112,
+        "end_char": 165,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Moves from travelling with the mother to one particular trip, but the destination and ensuing episode remain unspecified; the partial setup is not diagnostic across levels 1–2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "I was so patient.",
+        "start_char": 166,
+        "end_char": 183,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "underdeveloped_event",
+        "rubric_component": "Organization and connections between ideas and/or events are weak / logically sequenced.",
+        "confidence": "high",
+        "reason": "Claims patience immediately after the outing is introduced, without establishing what happened or why waiting was necessary; this weak connection fits the original level 1–2 range.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18993_p1"
+        ]
+      },
+      {
+        "sentence_id": 5,
+        "text": "Being patient is kind of hard because, you really dont have nothing to do.",
+        "start_char": 184,
+        "end_char": 258,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "General comment about waiting explains the theme, but does not locate the difficulty in the particular outing.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 6,
+        "text": "@CAPS1 took her like @NUM1.",
+        "start_char": 259,
+        "end_char": 286,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "incomplete_idea_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are weak / logically sequenced.",
+        "confidence": "high",
+        "reason": "An unexplained duration involving the mother appears without a clear activity or link to the outing; the narrative connection remains weak under original levels 1–2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18993_p2"
+        ]
+      },
+      {
+        "sentence_id": 7,
+        "text": "I was happy when we left but I wasnt say things like, come on, hurry up, @CAPS1s taking to long, @CAPS2 hungry, @CAPS2 ready to leave and things like that.",
+        "start_char": 287,
+        "end_char": 443,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "MIXED",
+        "organization_feature": [
+          "basic_conclusion",
+          "uneven_event_development"
+        ],
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Departure and restraint provide an understandable ending, but the middle of the trip is still missing; the combination does not unequivocally distinguish the two bounding levels.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18993_p1",
+        "sentence_id": 4,
+        "text": "I was so patient",
+        "start_char": 166,
+        "end_char": 182,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "underdeveloped_event",
+        "rubric_component": "Organization and connections between ideas and/or events are weak / logically sequenced.",
+        "confidence": "medium",
+        "reason": "This localized passage introduces the disconnected action described in the surrounding sentence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18993_p2",
+        "sentence_id": 6,
+        "text": "@CAPS1 took her like @NUM1",
+        "start_char": 259,
+        "end_char": 285,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "incomplete_idea_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are weak / logically sequenced.",
+        "confidence": "medium",
+        "reason": "This localized passage introduces the disconnected action described in the surrounding sentence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "Original rubric_levels and gold_rubric_text are preserved source metadata using aggregated descriptions; the annotation instead applies the authoritative original 0–3 rubric.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0
+  },
+  {
+    "essay_id": 18026,
+    "prompt_id": 7,
+    "gold_score": 5,
+    "genre": "Narrative",
+    "split": "source_train",
+    "trait": "organization",
+    "essay_text": "A time that someone has been patient with me is when I was younger and my sister taught me now to braid. It took a long time and my small hands didnt always correct things. But my sister always helped me when she had time. I thought I would never do it right. And thats when she told me these words practice makes perfect she let me choose from her best string selection. And she slowly went over how to do it. And before I knew it I was braiding just as well as her. I am so happy that she encouraged me to keep trying and that she was patient with me the whole time. And that is an example of one time someone was patient with me.",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "human_verified": false,
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 2.5,
+      "reference_rubric_levels": [
+        2,
+        3
+      ],
+      "reference_level_type": "between_levels",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "A time that someone has been patient with me is when I was younger and my sister taught me now to braid.",
+        "start_char": 0,
+        "end_char": 104,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Introduces a specific past lesson with the sister, anchoring the subsequent difficulty, help, and outcome in a clearly connected narrative consistent with original levels 2–3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "It took a long time and my small hands didnt always correct things.",
+        "start_char": 105,
+        "end_char": 173,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Explains the difficulty in learning to braid after introducing the lesson, motivating the sister’s later assistance and giving a logical progression consistent with levels 2–3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18026_p1"
+        ]
+      },
+      {
+        "sentence_id": 2,
+        "text": "But my sister always helped me when she had time.",
+        "start_char": 174,
+        "end_char": 223,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The sister’s continued help responds directly to the difficulty just described, maintaining logical connections expected at original levels 2–3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "I thought I would never do it right.",
+        "start_char": 224,
+        "end_char": 260,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Describes discouragement in the same learning episode; the emotion alone does not establish organization.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "And thats when she told me these words practice makes perfect she let me choose from her best string selection.",
+        "start_char": 261,
+        "end_char": 374,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The sister’s encouragement and choice of materials follow the narrator’s discouragement, developing a causal sequence that fits both original levels 2 and 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18026_p2"
+        ]
+      },
+      {
+        "sentence_id": 5,
+        "text": "And she slowly went over how to do it.",
+        "start_char": 375,
+        "end_char": 413,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The sister then demonstrates the process, naturally extending her encouragement into practical teaching and keeping the events logically ordered.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 6,
+        "text": "And before I knew it I was braiding just as well as her.",
+        "start_char": 414,
+        "end_char": 470,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The narrator succeeds after the sister’s explanation, providing a clear result of the preceding instruction and matching the logical connections of levels 2–3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18026_p3"
+        ]
+      },
+      {
+        "sentence_id": 7,
+        "text": "I am so happy that she encouraged me to keep trying and that she was patient with me the whole time.",
+        "start_char": 471,
+        "end_char": 571,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Reflects on the sister’s patience after the successful braid; this reinforces the established outcome but is not independently decisive between levels 2 and 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 8,
+        "text": "And that is an example of one time someone was patient with me.",
+        "start_char": 572,
+        "end_char": 635,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Closes by identifying the narrated episode as an example of patience; this is coherent but not by itself diagnostic of clarity across both bounding levels.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18026_p1",
+        "sentence_id": 1,
+        "text": "It took a long time and my small hands",
+        "start_char": 105,
+        "end_char": 143,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18026_p2",
+        "sentence_id": 4,
+        "text": "thats when she told me these words",
+        "start_char": 265,
+        "end_char": 299,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18026_p3",
+        "sentence_id": 6,
+        "text": "before I knew it I was braiding just as well as her",
+        "start_char": 418,
+        "end_char": 469,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced / clear and logically sequenced.",
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "Original rubric_levels and gold_rubric_text are preserved source metadata using aggregated descriptions; the annotation instead applies the authoritative original 0–3 rubric.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0
+  },
+  {
+    "essay_id": 18161,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 0,
+    "essay_text": "When I was patient I had no fears no argument but I had a good deal .I had a @CAPS1  @CAPS4 was so good my sister @PERSON1 said @CAPS2 I get some  I said  @CAPS3 you @CAPS2 @CAPS4 was a miracle so I was driving her car at the gasstation .I went to @ORGANIZATION1 .I said ,@NUM1 @CAPS5 please  @CAPS4 was a cousin of mine and she said , @NUM2 days ago  I was like  wow  @PERSON1 called my phone because @CAPS4 was my daddys weekend she said , get down there now I was like  wow.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 0.0,
+      "reference_rubric_levels": [
+        0
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "When I was patient I had no fears no argument but I had a good deal .",
+        "start_char": 0,
+        "end_char": 69,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "States patience and a positive experience, but supplies no identifiable starting event to connect with the next material.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "I had a @CAPS1  @CAPS4 was so good my sister @PERSON1 said @CAPS2 I get some  I said  @CAPS3 you @CAPS2 @CAPS4 was a miracle so I was driving her car at the gasstation .",
+        "start_char": 69,
+        "end_char": 242,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "weak_progression",
+        "rubric_component": "No organization evident.",
+        "confidence": "high",
+        "reason": "References a possession, the sister’s request, and driving a car without explaining how these events follow one another; this supports original level 0, no organization evident.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18161_p1"
+        ]
+      },
+      {
+        "sentence_id": 2,
+        "text": "I went to @ORGANIZATION1 .",
+        "start_char": 242,
+        "end_char": 268,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "abrupt_topic_shift",
+        "rubric_component": "No organization evident.",
+        "confidence": "high",
+        "reason": "Moves to an organization or place without establishing its relation to the car, sister, or earlier exchange, leaving the sequence unconnected under original level 0.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "I said ,@NUM1 @CAPS5 please  @CAPS4 was a cousin of mine and she said , @NUM2 days ago  I was like  wow  @PERSON1 called my phone because @CAPS4 was my daddys weekend she said , get down there now I was like  wow.",
+        "start_char": 268,
+        "end_char": 489,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "incomplete_idea_integration",
+        "rubric_component": "No organization evident.",
+        "confidence": "high",
+        "reason": "Introduces a cousin, a time reference, a phone call, and an instruction without connecting them into an intelligible event sequence, consistent with original level 0.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18161_p2"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18161_p1",
+        "sentence_id": 1,
+        "text": "@CAPS4 was a miracle so I was driving her car",
+        "start_char": 177,
+        "end_char": 222,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "weak_progression",
+        "rubric_component": "No organization evident.",
+        "confidence": "medium",
+        "reason": "This localized passage introduces the disconnected action described in the surrounding sentence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18161_p2",
+        "sentence_id": 3,
+        "text": "@PERSON1 called my phone because @CAPS4 was my daddys weekend",
+        "start_char": 379,
+        "end_char": 441,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "incomplete_idea_integration",
+        "rubric_component": "No organization evident.",
+        "confidence": "medium",
+        "reason": "This localized passage introduces the disconnected action described in the surrounding sentence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "Severe discontinuity in the original narrative; some ambiguous anonymized references may affect interpretation.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0
+  },
+  {
+    "essay_id": 18126,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 1,
+    "essay_text": "I saw someone @CAPS1 patient the got to a rest runt before I did and den I orderd my food and it came. They done sill had no food so I left and finally they got the food now thats what I call patiants.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 0.5,
+      "reference_rubric_levels": [
+        0,
+        1
+      ],
+      "reference_level_type": "between_levels",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "I saw someone @CAPS1 patient the got to a rest runt before I did and den I orderd my food and it came.",
+        "start_char": 0,
+        "end_char": 102,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Sets up another customer arriving before the narrator, followed by the narrator ordering and receiving food; this is a real local sequence, but a short coherent sequence does not conclusively contradict both original levels 0 and 1.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18126_p1"
+        ]
+      },
+      {
+        "sentence_id": 1,
+        "text": "They done sill had no food so I left and finally they got the food now thats what I call patiants.",
+        "start_char": 103,
+        "end_char": 202,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Contrasts the other customer’s continued wait with the narrator leaving and the delayed food arriving, providing an intelligible ending; possible mismatch with the very low gold needs review, but not a definite conflict with both levels 0 and 1.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18126_p2"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18126_p1",
+        "sentence_id": 0,
+        "text": "before I did and den I orderd my food and it came",
+        "start_char": 52,
+        "end_char": 101,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18126_p2",
+        "sentence_id": 1,
+        "text": "They done sill had no food so I left and finally they got the food",
+        "start_char": 103,
+        "end_char": 169,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "The narrative contains an intelligible arrival–waiting–departure sequence despite aggregated gold 1; assess potential gold–evidence mismatch without changing the gold.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0
+  },
+  {
+    "essay_id": 17989,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 2,
+    "essay_text": "Every day I have this kid sit by me on the bus. He is annoying every day but I listen to him anyway. We usely et a long but we debated about things sometime. He tells out rages story about @CAPS1 and snipers. Hes not really my friend but he come one to talk to. I think if I listen and talk to this kid is a god sent mission because he doesnt have many friends.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 1.0,
+      "reference_rubric_levels": [
+        1
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "Every day I have this kid sit by me on the bus.",
+        "start_char": 0,
+        "end_char": 47,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Establishes a recurring bus encounter and participant; this is a stable topic rather than evidence of an event sequence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "He is annoying every day but I listen to him anyway.",
+        "start_char": 48,
+        "end_char": 100,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator’s decision to listen develops the same relationship, but this local connection is not enough to contradict original level 1 weak organization.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 2,
+        "text": "We usely et a long but we debated about things sometime.",
+        "start_char": 101,
+        "end_char": 157,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Adds a habitual interaction rather than a new ordered incident; the piece continues to describe a pattern rather than progressing through events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "He tells out rages story about @CAPS1 and snipers.",
+        "start_char": 158,
+        "end_char": 208,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Gives an example of what the child discusses; it fits the same relationship without independently improving event progression.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "Hes not really my friend but he come one to talk to.",
+        "start_char": 209,
+        "end_char": 262,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Clarifies the narrator’s relationship with the child, maintaining the subject but not establishing a developed sequence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 5,
+        "text": "I think if I listen and talk to this kid is a god sent mission because he doesnt have many friends.",
+        "start_char": 263,
+        "end_char": 363,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "MIXED",
+        "organization_feature": [
+          "basic_conclusion",
+          "weak_progression"
+        ],
+        "rubric_component": "Organization and connections between ideas and/or events are weak.",
+        "confidence": "high",
+        "reason": "The closing reason for listening ties back to the bus companion, yet the intervening text remains a collection of habits rather than a developed sequence; this limited organization is consistent with original level 1.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17989_p1"
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "17989_p1",
+        "sentence_id": 5,
+        "text": "because he doesnt have many friends",
+        "start_char": 326,
+        "end_char": 362,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "MIXED",
+        "organization_feature": [
+          "basic_conclusion",
+          "weak_progression"
+        ],
+        "rubric_component": "Organization and connections between ideas and/or events are weak.",
+        "confidence": "medium",
+        "reason": "This localized passage connects the adjacent actions or reflections described in the sentence; its significance depends on the surrounding events.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "The story has a coherent recurring topic and closing reflection, but limited event development; review whether this warrants a stronger original-rubric interpretation.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0
+  },
+    {
+    "essay_id": 18492,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 4,
+    "essay_text": "I was patient before; I went hunting with my dad before, @DATE1. I was in the blind with him for a long time, waiting for deer to come in. He said they come in at night, or towards late afternoon. We waited forever, when they finally came in, me and did not get one. Some other guys shot one they all run way. We waited maybe, ten more minutes, and then went in we were all there from @TIME1 until @NUM1. I was patient the whole time.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "review_notes": "Input attachment contains only two essays, not the five requested. Source-provided rubric_levels contains synthesized aggregate 0–6 texts and was preserved unchanged; original authoritative 0–3 wording is recorded separately in original_rubric_levels. The level-2 hunting narrative has coherent chronology; no grammar-based weakness inferred.",
+    "original_rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 2.0,
+      "reference_rubric_levels": [
+        2
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    },
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "I was patient before; I went hunting with my dad before, @DATE1.",
+        "start_char": 0,
+        "end_char": 64,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Establishes a single past hunting trip with the father; the later waiting and departure make this setting relevant, but the opening alone does not demonstrate logical connections.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "I was in the blind with him for a long time, waiting for deer to come in.",
+        "start_char": 65,
+        "end_char": 138,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "Moves from introducing the trip to the shared wait in the blind; the following forecast of deer arrival develops the same activity, showing the connected sequence expected at original level 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18492_p1"
+        ]
+      },
+      {
+        "sentence_id": 2,
+        "text": "He said they come in at night, or towards late afternoon.",
+        "start_char": 139,
+        "end_char": 196,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The father’s expected arrival time explains why the pair remain in the blind; this supplies motivation rather than a separate decisive test of level 2 organization.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "We waited forever, when they finally came in, me and did not get one.",
+        "start_char": 197,
+        "end_char": 266,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The long wait described before this sentence leads to the deer arriving and an unsuccessful attempt; the event advances the established hunt in the order required by level 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18492_p2"
+        ]
+      },
+      {
+        "sentence_id": 4,
+        "text": "Some other guys shot one they all run way.",
+        "start_char": 267,
+        "end_char": 309,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "Other hunters shooting and the deer fleeing plausibly explain why the narrator still has no deer; this is integrated into the previous arrival and the subsequent continued wait, consistent with original level 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18492_p3"
+        ]
+      },
+      {
+        "sentence_id": 5,
+        "text": "We waited maybe, ten more minutes, and then went in we were all there from @TIME1 until @NUM1.",
+        "start_char": 310,
+        "end_char": 404,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "After the deer flee, the narrator reports another ten minutes of waiting and then leaving. This gives a recognizable final stage in the level-2 logically ordered event chain.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18492_p4"
+        ]
+      },
+      {
+        "sentence_id": 6,
+        "text": "I was patient the whole time.",
+        "start_char": 405,
+        "end_char": 434,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The closing reflection refers back to the waiting already narrated; it is a brief connected ending, but its brevity alone neither proves exceptional clarity nor undermines the sequence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18492_p1",
+        "sentence_id": 1,
+        "text": "in the blind with him for a long time, waiting for deer to come in",
+        "start_char": 71,
+        "end_char": 137,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "Defines the sustained wait that the prediction of deer arrival and later appearance develop.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18492_p2",
+        "sentence_id": 3,
+        "text": "We waited forever, when they finally came in",
+        "start_char": 197,
+        "end_char": 241,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "Presents the awaited arrival as the next event after the time spent watching.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18492_p3",
+        "sentence_id": 4,
+        "text": "Some other guys shot one they all run way",
+        "start_char": 267,
+        "end_char": 308,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "Places the hunters’ shot and the deer fleeing together as a connected development in the hunt.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18492_p4",
+        "sentence_id": 5,
+        "text": "We waited maybe, ten more minutes, and then went in",
+        "start_char": 310,
+        "end_char": 361,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "Orders an additional wait followed by departure after the unsuccessful hunt.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ]
+  },
+  {
+    "essay_id": 17991,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 6,
+    "essay_text": "Patience is something that people don't have sometimes. I know I did once. And I 'm gonna tell you about it. It was a bright sunny day. All my family members were outside. My dad making hot dogs and hamburgers in the grill. My mom setting up the table. And me and my sibling playing catch with a football. All of us knew how to throw and catch a football but not my little brother. Considering the fact that all of us were chose to teach my little brother. We tried once, we tried twice, but he just wouldn't get the hang of it. Finally all my sisters got tired of explaining him the object of the game, so they gave up. Me, on the other side said it over and over until he understood it. I myself got tired of telling him over and what to do. But then I thought 'hey give the kid a chance he might just get it 'so I just kept on helping him. \"@CAPS1 is ready! Come inside\", my mom had called out. \"Time for @CAPS1 lets go inside\" I said to my little brother. \"@CAPS2! Just one last time, I promise I will get it!\" he exclaimed. \"@CAPS3, but just one time\" I responded. Even tho he had been saying that the past few hundred times he'd tried, I thought it wouldn't hurt to do it once more. As I released the ball from hands my brother ran up to it and caught it! After he caught it he shouted \"I did it\" and I looked at him proudly and said \"good job\" he ran inside to tell my parents that he finally caught it. I was really alod that I had token the time to help him. I knew he could do it @CAPS2 matter how many times I tried or he tried. I knew he would get it soon. And he did! And that was the time I was patient.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced.",
+    "rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "review_notes": "Input attachment contains only two essays, not the five requested. Source-provided rubric_levels contains synthesized aggregate 0–6 texts and was preserved unchanged; original authoritative 0–3 wording is recorded separately in original_rubric_levels. Quoted exclamations were retained as separately segmented source spans for exact offsets; read adjacent dialogue together. The phrase suggesting the brother already understood instructions is potentially ambiguous rather than decisive counterevidence.",
+    "original_rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 3.0,
+      "reference_rubric_levels": [
+        3
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    },
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "Patience is something that people don't have sometimes.",
+        "start_char": 0,
+        "end_char": 55,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Introduces patience as the subject before any particular episode is presented; it is framing rather than evidence of narrative connections.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "I know I did once.",
+        "start_char": 56,
+        "end_char": 74,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "coherent_transition",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator shifts from a general observation to a remembered occasion, preparing the reader for the later family scene.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 2,
+        "text": "And I 'm gonna tell you about it.",
+        "start_char": 75,
+        "end_char": 108,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Announces the forthcoming story; the next sentences provide the actual setting.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "It was a bright sunny day.",
+        "start_char": 109,
+        "end_char": 135,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Locates the remembered event in a daytime setting, which the following outdoor family activities elaborate.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "All my family members were outside.",
+        "start_char": 136,
+        "end_char": 171,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Introduces the family group in the same outdoor scene; the next three details distribute their activities within that scene.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 5,
+        "text": "My dad making hot dogs and hamburgers in the grill.",
+        "start_char": 172,
+        "end_char": 223,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The father’s cooking is a simultaneous background activity and is later relevant when the family is called inside; it does not itself establish a causal step.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 6,
+        "text": "My mom setting up the table.",
+        "start_char": 224,
+        "end_char": 252,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The mother’s preparation continues the shared family setting; her later call belongs to this same scene.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 7,
+        "text": "And me and my sibling playing catch with a football.",
+        "start_char": 253,
+        "end_char": 305,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Moves from the family outdoor setting to the football game, which leads directly to the younger brother’s difficulty and the central teaching episode. This clear pivot is diagnostic of original level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p1"
+        ]
+      },
+      {
+        "sentence_id": 8,
+        "text": "All of us knew how to throw and catch a football but not my little brother.",
+        "start_char": 306,
+        "end_char": 381,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Contrasts the family’s existing football skills with the younger brother’s lack of skill; this supplies the reason for the subsequent decision to teach him, making the event connection clear at level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p2"
+        ]
+      },
+      {
+        "sentence_id": 9,
+        "text": "Considering the fact that all of us were chose to teach my little brother.",
+        "start_char": 382,
+        "end_char": 456,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The family takes up teaching after the brother’s difficulty is stated; the subsequent failed attempts develop the same activity. The relationship is intelligible despite awkward wording.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 10,
+        "text": "We tried once, we tried twice, but he just wouldn't get the hang of it.",
+        "start_char": 457,
+        "end_char": 528,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Successive failed attempts follow the decision to teach and explain why the sisters become frustrated in the next sentence; this is a clear level-3 progression, not merely a repeated claim.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p3"
+        ]
+      },
+      {
+        "sentence_id": 11,
+        "text": "Finally all my sisters got tired of explaining him the object of the game, so they gave up.",
+        "start_char": 529,
+        "end_char": 620,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The sisters abandon the teaching because repeated attempts have failed, creating a clear causal contrast with the narrator’s decision to persist next, as expected of original level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p4"
+        ]
+      },
+      {
+        "sentence_id": 12,
+        "text": "Me, on the other side said it over and over until he understood it.",
+        "start_char": 621,
+        "end_char": 688,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "MIXED",
+        "organization_feature": [
+          "logical_event_sequence",
+          "uneven_event_development"
+        ],
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator contrasts continued instruction with the sisters’ departure, maintaining continuity. Saying the brother already understood sits slightly awkwardly before his later successful catch, but it can mean understanding the instructions rather than mastering the catch; do not treat it as a certain contradiction.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 13,
+        "text": "I myself got tired of telling him over and what to do.",
+        "start_char": 689,
+        "end_char": 743,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator also grows tired, which motivates the decision in the following sentence to continue helping instead of quitting.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 14,
+        "text": "But then I thought 'hey give the kid a chance he might just get it 'so I just kept on helping him.",
+        "start_char": 744,
+        "end_char": 842,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The narrator’s thought about giving another chance directly reverses the exhaustion just described and leads into the continued effort, creating a clear causal step at level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p5"
+        ]
+      },
+      {
+        "sentence_id": 15,
+        "text": "\"@CAPS1 is ready!",
+        "start_char": 843,
+        "end_char": 860,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "First fragment of the mother’s announcement; read with the next sentence as one utterance, not as an unexplained story interruption.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 16,
+        "text": "Come inside\", my mom had called out.",
+        "start_char": 861,
+        "end_char": 897,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "coherent_transition",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Completes the mother’s call to come inside; this naturally interrupts the ongoing outdoor practice and sets up the brother’s request for another attempt.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 17,
+        "text": "\"Time for @CAPS1 lets go inside\" I said to my little brother.",
+        "start_char": 898,
+        "end_char": 959,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator relays the call to the brother, which motivates his immediately following protest; the dialogue stays within the same scene.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 18,
+        "text": "\"@CAPS2!",
+        "start_char": 960,
+        "end_char": 968,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Exclamation starting the brother’s response; it is not independently a change of event or a structural flaw.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 19,
+        "text": "Just one last time, I promise I will get it!\" he exclaimed.",
+        "start_char": 969,
+        "end_char": 1028,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The brother’s plea for one more attempt answers the call to go inside and explains why another try occurs before the story’s outcome, a clear level-3 connection.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p6"
+        ]
+      },
+      {
+        "sentence_id": 20,
+        "text": "\"@CAPS3, but just one time\" I responded.",
+        "start_char": 1029,
+        "end_char": 1069,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The narrator agrees to the requested final attempt, immediately preparing the action that follows.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 21,
+        "text": "Even tho he had been saying that the past few hundred times he'd tried, I thought it wouldn't hurt to do it once more.",
+        "start_char": 1070,
+        "end_char": 1188,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Recalls the many previous failures while motivating the new attempt after the brother’s plea; this connects earlier struggle to the imminent resolution in a clear level-3 sequence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p7"
+        ]
+      },
+      {
+        "sentence_id": 22,
+        "text": "As I released the ball from hands my brother ran up to it and caught it!",
+        "start_char": 1189,
+        "end_char": 1261,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The final throw produces the brother’s first successful catch after the repeated practice and decision to allow one more try, completing the central causal and temporal progression at level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p8"
+        ]
+      },
+      {
+        "sentence_id": 23,
+        "text": "After he caught it he shouted \"I did it\" and I looked at him proudly and said \"good job\" he ran inside to tell my parents that he finally caught it.",
+        "start_char": 1262,
+        "end_char": 1410,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The brother celebrates after catching the ball, receives praise, and tells his parents; these immediate consequences follow the climax coherently, showing level-3 clarity of connections.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17991_p9"
+        ]
+      },
+      {
+        "sentence_id": 24,
+        "text": "I was really alod that I had token the time to help him.",
+        "start_char": 1411,
+        "end_char": 1467,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Reflects on the completed teaching episode after the successful catch, preparing the final statement about patience without adding a new event.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 25,
+        "text": "I knew he could do it @CAPS2 matter how many times I tried or he tried.",
+        "start_char": 1468,
+        "end_char": 1539,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Restates the narrator’s confidence in the brother after his success; the repetition remains connected and does not interrupt the event order.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 26,
+        "text": "I knew he would get it soon.",
+        "start_char": 1540,
+        "end_char": 1568,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Reiterates the expectation of eventual success after the outcome, supplying a short reflective detail rather than new progression.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 27,
+        "text": "And he did!",
+        "start_char": 1569,
+        "end_char": 1580,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Briefly confirms the success already narrated; this is a cohesive recap, not an independent diagnostic event connection.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 28,
+        "text": "And that was the time I was patient.",
+        "start_char": 1581,
+        "end_char": 1617,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Identifies the narrated experience as an instance of patience and closes the same episode; the strong level-3 organization is principally demonstrated by the preceding connected event chain, not this last sentence alone.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "17991_p1",
+        "sentence_id": 7,
+        "text": "playing catch with a football",
+        "start_char": 275,
+        "end_char": 304,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Introduces the football activity that develops into the teaching problem.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p2",
+        "sentence_id": 8,
+        "text": "but not my little brother",
+        "start_char": 355,
+        "end_char": 380,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Identifies the exception that prompts the family to teach the younger brother.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p3",
+        "sentence_id": 10,
+        "text": "We tried once, we tried twice, but he just wouldn't get the hang of it",
+        "start_char": 457,
+        "end_char": 527,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Connects repeated attempts to a continued lack of success, which drives the sisters’ withdrawal.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p4",
+        "sentence_id": 11,
+        "text": "got tired of explaining him the object of the game, so they gave up",
+        "start_char": 552,
+        "end_char": 619,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Connects the repeated unsuccessful teaching to the sisters’ decision to stop.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p5",
+        "sentence_id": 14,
+        "text": "I just kept on helping him",
+        "start_char": 815,
+        "end_char": 841,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Shows the decision to continue after the narrator described feeling tired.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p6",
+        "sentence_id": 19,
+        "text": "Just one last time, I promise I will get it",
+        "start_char": 969,
+        "end_char": 1012,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The brother’s request motivates the final try despite the call to go inside.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p7",
+        "sentence_id": 21,
+        "text": "I thought it wouldn't hurt to do it once more",
+        "start_char": 1142,
+        "end_char": 1187,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Links earlier failed tries to the narrator’s decision to attempt another throw.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p8",
+        "sentence_id": 22,
+        "text": "my brother ran up to it and caught it",
+        "start_char": 1223,
+        "end_char": 1260,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Shows the successful catch after the choice to give him one more opportunity.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17991_p9",
+        "sentence_id": 23,
+        "text": "After he caught it he shouted \"I did it\"",
+        "start_char": 1262,
+        "end_char": 1302,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Directly links the completed catch with the brother’s immediate celebration.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ]
+  }
+]

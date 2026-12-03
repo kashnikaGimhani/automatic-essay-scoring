@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that we should censor things our children read and look at in the libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position, providing a recognizable opening for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They are young eyes and they are to young to be looking at that stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim about children's age without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They would be taught the wrong thing at a very young age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the rationale but does not distinctly organize or disrupt the progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They would grow up the wrong way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding claim of harm in a broad assertion without developing the rationale, stalling progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We need to take a stand on what are kids look at.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Recasts the censorship position as a call to take a stand, repeating rather than advancing the preceding reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Fr the future we need censorship.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the censorship position after the stand appeal without adding a new step to the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "please everyone take a stand",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Ends with a direct appeal to readers, giving the response a recognizable local closing."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I think Computers have a bad effect on people for three reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_preview",
+      "reason": "Opens in letter form, states the position, and previews three reasons that guide the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One they can really hurt your eyes, two it is not safe if you have little kids in your house.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_reason_grouping",
+      "reason": "Combines the first two reasons in a compressed list, leaving their relationship and development unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Finaully three you will never see your family or friends if your on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason_transition",
+      "reason": "Signals the third previewed reason and completes the opening list of reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The first reason was computers have a bad effect on people is it can really hurt your eyes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Returns to the first previewed reason and starts its body discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If your always stareing at a computer screen all the time you can go blind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the eye-harm reason with a supporting detail."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And with you having bad eyes you can get serious head injures just from hurting your eyes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the same eye-harm idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The second reason why computers have a bad affects on people it is not safe if you have little kids in your home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals the second previewed reason and moves the discussion from eye harm to child safety."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Like you can be watching adult movie that little kids are'nt aged enough to see if can have a bad effect",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example within the child-safety idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And it has a bad effect on people because you will have no and if you have a little kid in your house he will always be in and he will probaly hear something really, really kid like music, @CAPS3 if you have a kid house",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_idea_integration",
+      "reason": "The child-safety discussion becomes a string of unclear, loosely connected claims, disrupting the group’s progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The reason was computers have bad effects on people is that if your always on a computer you will never see your family and @CAPS3 if you are always on the computers you will miss out on the And will never you never see and don't @CAPS3 a rent on on the computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The third reason shifts to family contact, but the repeated and broken clauses make its development difficult to follow."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS3 what you look",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_fragment",
+      "reason": "This fragment is not integrated with the preceding family-contact discussion or the following advice."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And keep the little kid with you in the house.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Returns abruptly to the child-safety topic after the family-contact discussion, without connecting the topics."
+    },
+    {
+      "sentence_id": 12,
+      "text": "And last get off the computer and go see your family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Ends with advice that returns to the previously stated family-and-friends reason, providing a limited sense of closure."
+    }
+  ]
+}

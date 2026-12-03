@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is what's wrong with today's society.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfocused_opening",
+      "reason": "Opens with a broad societal judgment without establishing the library-censorship issue that the essay later addresses."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We are too soft.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the opening claim without a distinct organizational function beyond its general topic."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We're too worried about what other people might think if we say this or do that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening claim but does not establish a distinct structural connection to the later censorship argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I'm the kind of person that doesn't care about other peoples feelings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal perspective without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And I say that to an extent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Signals a qualification to the preceding claim that the following sentences explain."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If we're talking about my friends, family, my girlfriend, that's totally different.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_qualification",
+      "reason": "Specifies the exception signaled in the preceding sentence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I show a lot of respect to those people on a daily basis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the exception without a separate organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But as far as people I don't know, I could care less what their beliefs, opinions, and outlooks on life are.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_idea",
+      "reason": "Returns to the main personal claim by contrasting it with the qualified exception."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Maybe we should stop worrying about other people for once and just try to grow and prosper as a race.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general recommendation, but its relationship to the later censorship argument is not distinctly organized."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Anybody ever think of that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical question without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If I had it my way, the @ORGANIZATION1 would not exist.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "central_position",
+      "reason": "States the essay's censorship position and begins the argument about materials being uncensored."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS1, radio, books, movies, magazines would all be uncensored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_position",
+      "reason": "Extends the preceding position by specifying the materials the writer would leave uncensored."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Is life filtered and censored?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Poses a question that leads into the next assertion but does not itself establish a distinct organizational function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Absolutely not!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "answers_question",
+      "reason": "Directly answers the preceding question and sets up the comparison with censorship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So why should those things be?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_argument",
+      "reason": "Uses the comparison just established to pose the argument against censoring materials."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I'm sick and tired of people constantly sheltering their children from lifes normalcies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Introduces the distinct reason about shielding children that the next sentences develop."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They've gotta learn sometime.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Advances the child-sheltering reason by stating why children should not be shielded."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Life isn't lollipops and rainbows.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Continues the explanation of what children must learn about life."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It's hard, unforgiving, and it kicks you in the teeth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the preceding explanation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You've just got to learn to adapt to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the point about children's need to learn to handle life's difficulties."
+    },
+    {
+      "sentence_id": 20,
+      "text": "And censorship in libraries, on @CAPS1 etc, won't and aren't helping matters in the least bit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_reason_to_position",
+      "reason": "Connects the child-sheltering discussion back to censorship as the essay's central issue."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I guess I don't understand why we have to care so much.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "reopens_earlier_idea",
+      "reason": "Returns to the essay's earlier general concern about caring what others think without advancing the censorship argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If everybody just relaxed a little and focused on themselves, we would be fine.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeats_general_claim",
+      "reason": "Revisits the earlier recommendation to focus on oneself, shifting back from censorship without developing its argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Everytime I hear the word 'offensive' it makes me sick to my stomach, because in my eyes, that word doesn't exist.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_prompt_issue",
+      "reason": "Returns to the issue of offense, a relevant closing argument after the broader discussion of self-focus."
+    },
+    {
+      "sentence_id": 24,
+      "text": "It's a made up word that really means we care about other peoples feelings more then we do our own",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "Ends by returning to the earlier self-focus claim rather than completing the argument about whether offensive library materials should be removed."
+    }
+  ]
+}

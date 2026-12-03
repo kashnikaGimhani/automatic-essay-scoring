@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being patient is a very hard and difficult thing to do sometimes, but we have to go throught it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as a challenge, framing the airport wait developed in the story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Being the one who is patient usually pays off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_preview",
+      "reason": "Previews a payoff for patience that the later reward fulfills."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were on our way to the airport and me and my two younger brothers couldn�t wait to get to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family's trip and eagerness, setting up the later delay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We got to the airport thinking we would get right on the airplane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expectation of boarding that the next sentence overturns."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But when we got there we found out we had to wait @NUM1  hours until the plane left and we�d be on our way to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the expectation of boarding with the unexpected wait, establishing the central challenge."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So we decided to play our games we brought with us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the imposed wait to the family's choice of an activity to pass the time."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We were being very patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the patience theme without adding a distinct stage or connection to the sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Finally it was time for us to get on the plane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the episode from the initial wait to boarding."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We walked through the long tube that leads to the airplane door.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine detail within the established boarding sequence without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We sat in our seats, buckled up and we were ready for takeoff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances boarding to readiness for takeoff, setting up the next delay."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We heard the pilot talk into speakers �I�m very sorry, but there is a severe thunderstorm appearing on the radar, we @MONTH1 not proceed until it clears up.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the storm as a new obstacle that explains why the expected takeoff cannot proceed."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS1!?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The exclamation conveys a reaction to the storm announcement but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 12,
+      "text": "�@CAPS2 long will it take?� asked my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The question responds to the storm-caused delay and leads into its duration and how the family will manage it.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "�@CAPS2 long will it take?” asked my mom."
+    },
+    {
+      "sentence_id": 13,
+      "text": "� About five hours, �she said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Answers the question about the delay and establishes the length of the new wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It�s a good thing we brought our @CAPS3 player so that would hold us off for about two hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Connects the known five-hour delay to an activity that helps the family pass part of the wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "It’s a good thing we brought our @CAPS3 player so that would hold us off for about two hours."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For the rest of the time, played, slept, and just waited patiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops how the family spent the remaining wait after the player occupied part of it."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The flight attendant came up to us and said that since we very patient for the whole five hours, even my three year old brother, she would reward us with five @ORGANIZATION1 world pass tickets for my family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the waiting episode with a reward and fulfills the earlier prediction that patience would pay off."
+    },
+    {
+      "sentence_id": 17,
+      "text": "In conclusion, when you are patient, no matter @CAPS2 hard it is you will maybe get rewarded just like my family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the general lesson about patience to the family's reward, closing the experience."
+    }
+  ]
+}

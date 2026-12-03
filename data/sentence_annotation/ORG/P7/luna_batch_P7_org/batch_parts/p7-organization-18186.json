@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you ever like waiting in the line at the store?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The opening question introduces the topic but does not establish a distinct structure for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": " Well, I don�t also ???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear fragment does not establish a reliable structural relationship with the narrative."
+    },
+    {
+      "sentence_id": 2,
+      "text": " Well I am going to tell you about a time when I was inpatient and patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Announces an experience about patience that the following episodes develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": " Every morning I have to take the bus to school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring bus situation that frames the subsequent account of getting to the stop and missing the bus."
+    },
+    {
+      "sentence_id": 4,
+      "text": " I usually get in the bus stop @NUM1 min early, so I can talk with my mother ???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects arriving early at the stop with the purpose of talking to the narrator's mother."
+    },
+    {
+      "sentence_id": 5,
+      "text": " Try I got up to early.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear, brief statement does not establish a distinct structural contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": " I made it to the bus stop early.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the bus episode from the narrator's morning routine to arriving at the stop."
+    },
+    {
+      "sentence_id": 7,
+      "text": " ??? @NUM2 min later I decided to go back home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the bus-stop episode forward to the decision to leave after waiting."
+    },
+    {
+      "sentence_id": 8,
+      "text": " By the time I got home I was going to be late.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the return home to the emerging consequence of being late."
+    },
+    {
+      "sentence_id": 9,
+      "text": " I hurried at the door, but I was too late, the bus was gone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the lateness into the concrete outcome that the bus has left."
+    },
+    {
+      "sentence_id": 10,
+      "text": " I should have more patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Reflects on the missed bus in terms of patience, connecting the episode's outcome to the essay's central topic."
+    },
+    {
+      "sentence_id": 11,
+      "text": " On day I was going to burger ??? was to get a hamburger with bacon cheese and toaster.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Starts a separate burger-line episode after the missed-bus reflection without clearly connecting the new episode to that experience."
+    },
+    {
+      "sentence_id": 12,
+      "text": " When I got their, their where about @NUM3 peace in their, so I decided to wait my turn in line like I had later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the crowded line to the decision to wait, developing the new episode around patience."
+    },
+    {
+      "sentence_id": 13,
+      "text": " I was there people payed from cash regester.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the line continuing to move as people pay, advancing the waiting episode toward the narrator's turn."
+    },
+    {
+      "sentence_id": 14,
+      "text": " I was finally their I ordered my burger when I was done it was worth the wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Brings the line-waiting episode to the order and its outcome, fulfilling the expectation of getting the burger."
+    },
+    {
+      "sentence_id": 15,
+      "text": " In conclusion you have to be patient in everything you do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a general lesson from the preceding episodes and signals the essay's closing reflection."
+    },
+    {
+      "sentence_id": 16,
+      "text": " Sports, school or home and even in public,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists settings for the general claim but does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 17,
+      "text": " I hope my story made you relise how important it is to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the essay's central lesson about patience."
+    }
+  ]
+}

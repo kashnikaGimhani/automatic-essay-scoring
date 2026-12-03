@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I play hockey.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general background but does not establish a distinct step in the patience episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am a goalle.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the narrator's position without yet advancing the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A good goalle is always paitient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea developed through the narrator's later choices as goalie."
+    },
+    {
+      "sentence_id": 3,
+      "text": "On my old hockey team me and the other goalle faced lots of @NUM1 on @NUM1 shots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring shot challenge that leads into the specific difficult game."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Most of the @NUM1 on @NUM1 shots didn�t matter but a few of them did, and they were the hardest to stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Distinguishes routine shots from the few difficult ones, narrowing the setup toward the challenge the story illustrates."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My team had never lost a game but we had a few very close games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the team's record and close-game stakes before the account focuses on one game."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In one of the games, the score was @NUM1 to @NUM6 and my team had the lead.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the general account of close games to the particular game and its score."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It was towards the end of the game and they had a @NUM1 on @NUM1 against me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the late-game shot situation that creates the immediate challenge after establishing the score."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The shooter was skating in from the side and he cut across the middle of the ice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established shot situation by showing the shooter's approach."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was tempting to go down but I stayed on my feet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the pressure of the approaching shot to the narrator's decision to remain patient."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I waited for the shooter to get to a point where he had no place to go and he shot and I stoped it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the decision to wait into the shot and its outcome, completing the central action."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That was even of the only shots of the game and I stoped it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Reannounces that the narrator stopped the shot just stated, repeating the outcome without developing a distinct event."
+    }
+  ]
+}

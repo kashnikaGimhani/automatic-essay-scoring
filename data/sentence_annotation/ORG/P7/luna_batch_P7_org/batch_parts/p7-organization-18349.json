@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was actually a few days ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following store-return events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was standing in line at @ORGANIZATION1 store with my mother so we could return abox that didn�t work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the return problem and shared goal that explain why the narrator and mother are waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This was the third time we have had to return these boxes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the current return to earlier unsuccessful returns, giving context for the ongoing problem."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to stand in line for an half of an hour and watch nothing but angry coustumers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established wait by showing its duration and the unpleasant circumstances."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Still @CAPS1 wasn�t our turn in line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the waiting stage after the half-hour detail and leads toward the eventual turn."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This one man who was up at the counter was not very patient at all in fact he when he left he slammed the door and mumbled stuff under his breath.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds an impatient customer as a contrast to the narrator’s patience during the same wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally @CAPS1 was our turn and my mom was very patient the worker, (even though she didn�t want to be) the worker didn�t know what was wrong with box so she gave her a new one and we left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the wait established earlier and connects the mother’s patience to the worker’s response and their departure."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Being patient can bring good things just like this quote I have always like @CAPS1 says �good things come to those who wait� @CAPS1 is very true so remember!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the completed return episode to the lesson that patience can bring good results."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Be patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the direct advice already given by “so remember!” in the preceding concluding sentence, adding a second closing without further development."
+    }
+  ]
+}

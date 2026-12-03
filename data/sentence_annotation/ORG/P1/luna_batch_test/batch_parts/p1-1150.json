@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear The @CAPS1 @CAPS2 @CAPS3, Computers are a great piece of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Opens in letter form and introduces the essay’s subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are great for many reasons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Three of these reasons are pleasure, convienience, and education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons that the body develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe that these three reasons are the main reason we use computers today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the claim without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One reason we use computers is for pleasure.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Begins the first body group by identifying its reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "On certain websites, you can talk to friends, see what your friends are doing, you can even video chat with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the pleasure group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, you can watch movies, @CAPS4 episodes, and videos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the established group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In addition, you can listen to music, play games, and check sports scores.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related examples without creating a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I strongly beleive that pleasure is one of the main reasons we use computers today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Closes the pleasure group by returning to its stated reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another reason why we use computers is convienience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly transitions from the first reason to the next previewed body group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Most people in @LOCATION1 have a computer in their home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the convenience group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers are convienient because you pay bills on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the convenience reason with an example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You email co-workers about jobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In addition, computers can help people create websites so their their buisness is more noticeable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example supporting the established reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "As you can see, computers are a very convienient piece of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Summarizes the convenience group before moving to the final reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The final reason why we use computers is education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the last of the three reasons previewed in the opening."
+    },
+    {
+      "sentence_id": 16,
+      "text": "On a computer, you can learn just about anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins developing the education reason with a general claim."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You can learn about @CAPS5 history, sports, you can learn about current events in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the education group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Computers can help you study, take notes, and helps do your homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related educational uses within the group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When I have a project, I always use the computer to find important information about the topic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example supporting the established education reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "As you can see, education is the most important reason why we use computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Closes the education group by restating its central reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Now, I think you understand how computers are important in @LOCATION1's education, pleasure and convienience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_wide_summary",
+      "reason": "Signals the ending and brings the three developed reasons together."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I hope you listened to my opinion on computers and I also hope you continue to tell people how great and important computers are.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final appeal that completes the letter."
+    }
+  ]
+}

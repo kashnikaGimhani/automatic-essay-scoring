@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think computers are very benefical.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with the writer’s position, establishing the letter’s main direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are so many uses!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reasons",
+      "reason": "Broadly introduces the reasons that the following body examples develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "From learning, to games, to videos, and to a tool that is very useful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples to the opening claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Without computers we would be like the @CAPS1 (@CAPS2 offense any @CAPS1 people).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting comparison rather than a clear structural anchor."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We would have to wait for a news paper or the news to come on @CAPS4.V. to see becalling news.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding comparison with a detail."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Let me explain my reasoning in the next few paragraphs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "announced_structure",
+      "reason": "Signals that an explanation and organized body discussion will follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "First and foremost, there are lots of things to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces the first main reason in the announced discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can play online games, off-line games, surf the web, chat, match videos, and so on and so forth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the reason introduced immediately before."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Without the internet I probably would have lost my interest in @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a personal example within the discussion of computer uses."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I now am a member of the online community called www.MOCpages.com",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I post my creations, look at others creations, and comment, and chat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Details activities in the online community example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I use the internet to reasearch for school projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from recreation and community use to a distinct educational use."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Right now, I am reasearching @CAPS5 @CAPS6 during the @CAPS7 @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific example of the school research use."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Normally I would have to slave over books to find something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison within the research example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Now it is much easier, because keywords are matched.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the local comparison but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Finally, it is a good fool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals a final main reason, advancing the sequence of body ideas."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Did you know the millitary needs computers to store info, attack, keep record, and to pilot certain planes?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the final tool-related reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I need to use a computer to type up home work, because as you can see, my hand writing isn'@CAPS4 the neatest.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the tool-related discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Also, I stay in touch with my dad, who works in @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a further example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I hope I persuaded you on my position.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Marks the ending and returns to the letter’s persuasive purpose."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Remember computers, do lots of things, help us learn, and they are a fantastic tool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Recaps the broad benefits and provides a final summary of the argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Thanks for reading, bye!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Supplies a clear sign-off to close the letter."
+    }
+  ]
+}

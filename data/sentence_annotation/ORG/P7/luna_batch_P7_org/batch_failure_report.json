@@ -1,0 +1,200 @@
+{
+  "total": 1000,
+  "successful": 973,
+  "failed": 27,
+  "pending": 0,
+  "collection_complete": true,
+  "retry_attempted_count": 0,
+  "failures": {
+    "17868": {
+      "category": "response_validation",
+      "reason": "sentence 12: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "17932": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1626: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2902b881908f8fb832dedbf011",
+      "retry_attempted": false
+    },
+    "18098": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1172: '�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2902b881908f8fb832dedbf011",
+      "retry_attempted": false
+    },
+    "18153": {
+      "category": "response_validation",
+      "reason": "sentence 1: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "18319": {
+      "category": "response_validation",
+      "reason": "sentence 13: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "18342": {
+      "category": "response_validation",
+      "reason": "sentence 5: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2902b881908f8fb832dedbf011",
+      "retry_attempted": false
+    },
+    "18381": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 426: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "18406": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1224: '�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "18421": {
+      "category": "response_validation",
+      "reason": "sentence 3 text differs too much at offset 212; similarity=0.83; model='The next place is outhodontist,'; original='The next place I am patient is outhodontist,'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18505": {
+      "category": "response_validation",
+      "reason": "sentence 6: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18528": {
+      "category": "response_validation",
+      "reason": "sentence 21: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18567": {
+      "category": "response_validation",
+      "reason": "sentence 17: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "18573": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 950: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "18608": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1819: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18616": {
+      "category": "response_validation",
+      "reason": "sentence 10: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18653": {
+      "category": "response_validation",
+      "reason": "sentence 18: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "18682": {
+      "category": "response_validation",
+      "reason": "sentence 24: no reliable next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "18716": {
+      "category": "response_validation",
+      "reason": "sentence 1 text differs too much at offset 48; similarity=0.85; model='�@CAPS1 just be patient!�'; original='�@CAPS1 @PERSON2 just be patient!�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "18724": {
+      "category": "response_validation",
+      "reason": "sentence 20 text differs too much at offset 1057; similarity=0.84; model='�@DATE2.'; original='� �@DATE2.�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "18853": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1673: '�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2902b881908f8fb832dedbf011",
+      "retry_attempted": false
+    },
+    "18907": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1466: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "19086": {
+      "category": "response_validation",
+      "reason": "sentence 2: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "19278": {
+      "category": "response_validation",
+      "reason": "sentence 15: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb3208788190b409511707fdec75",
+      "retry_attempted": false
+    },
+    "19397": {
+      "category": "response_validation",
+      "reason": "sentence 2: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2f30888190ae3c42b3da5117c2",
+      "retry_attempted": false
+    },
+    "19421": {
+      "category": "response_validation",
+      "reason": "sentence 17: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "19435": {
+      "category": "response_validation",
+      "reason": "sentence 15 text differs too much at offset 727; similarity=0.83; model='�or�.'; original='� �or�.'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    },
+    "19468": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1094: '�'",
+      "attempt": 1,
+      "batch_id": "batch_6b0cfb2b86308190b551f607aef07338",
+      "retry_attempted": false
+    }
+  },
+  "collection_diagnostics": []
+}

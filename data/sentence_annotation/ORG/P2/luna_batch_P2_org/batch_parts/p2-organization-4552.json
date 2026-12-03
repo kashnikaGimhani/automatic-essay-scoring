@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There is material out there that some people consider offensive and or have material in them that we don't want our youth to indulge in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the concern about offensive materials that frames the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Such items can include music, books, and movies, but I am just going to give you some of my thoughts on the issue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "scope_preview",
+      "reason": "Names the kinds of materials and signals the essay’s discussion of the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On materials, like music and movies, there are ratings on the item saying what age is apropriate for the content that the music or movie have in them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_introduction",
+      "reason": "Opens a distinct body idea about age ratings for music and movies."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Like movies there are ratings such as @CAPS1 which means that you should be @NUM1 or older to view it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the age-ratings discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@NUM2 which is parental guidance or @NUM3 and up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Adds rating categories as a fragment, interrupting the otherwise explanatory sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "PG means you should have your parents with for the younger kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains one of the rating categories within the same idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And @CAPS2 which is for all age groups.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Continues the rating list in another fragment rather than completing the explanation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If there is something offensive and or the language is bad in music the cover will have a lable that says explicit content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example about content labels without a distinct organizing function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I agree with this.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_connection",
+      "reason": "The brief transition does not clarify whether the agreement refers to ratings or to removing materials."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I don't think that they should take anything off of the shelf unless completely nescessary.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the essay’s position and begins the argument about removal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If someone doesn't like the content in that item they have the option to not listen, watch, or read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated position with a supporting reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are people out there that might disagree with me and I can see where they are coming from too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Acknowledges opposing views before presenting a qualification to the position."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Say if there is a book discriminating a race than I agree that it should be taken off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Provides a specific exception that qualifies the preceding general position."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There are also people out there who are more leanent and others that are more strict.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Introduces a distinct, related idea about differing levels of strictness."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Just like parents for example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Identifies parents as the example that develops the strictness idea."
+    },
+    {
+      "sentence_id": 15,
+      "text": "A lot of parents want to raise there kids in an envirenment where there is no swearing and violence, while other parents let there kids watch and listen to items out of there age group.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parent example by contrasting different approaches."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Like with me my parents let me watch, read, and listen to what I want and in my opinion I turned out just fine, while others might not thing so.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a personal example within the discussion of parental strictness."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I have seen kids that had parents that weren't strict and let them indulge in these items and they turned out to be well behaved adults.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an observation related to the preceding point about permissive parenting."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Then there are also people you had strict parents and they turned out to be not so good of a person, and vise versa.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_development",
+      "reason": "Returns to the same parenting-outcomes comparison and ends with an unclear reversal rather than developing the idea further."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That is about all I have to say on the topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_signal",
+      "reason": "Signals that the essay is moving toward its conclusion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You have seen my views and what I believe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Refers back to the essay’s position as part of the closing."
+    },
+    {
+      "sentence_id": 21,
+      "text": "In a summary I guess I could say that everyone has there own opinions and views",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Provides a final summary of the essay’s concluding point."
+    }
+  ]
+}

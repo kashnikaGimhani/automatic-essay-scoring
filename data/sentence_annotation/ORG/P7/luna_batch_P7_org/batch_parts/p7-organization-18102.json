@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when I was at school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the school experience that the following sentences develop as a waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was waiting for my sience teacher to call on me to get ready to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the anticipated call and reason for waiting, which the teacher's later actions clarify."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was siting down in my seat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine detail during the waiting episode without changing its progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She was calling people to stand by the door to get ready to go to their next class.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Shows the teacher preparing students to leave, connecting the waiting for her call to the class's departure process."
+    }
+  ]
+}

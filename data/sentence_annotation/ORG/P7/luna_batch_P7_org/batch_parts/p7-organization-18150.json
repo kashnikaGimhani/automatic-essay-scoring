@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One @DATE1 @TIME1 I was very patient when I was waiting for my sister in law to tell my brother to tell us we could come in the hospital room and see their brand new baby @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the hospital visit and the wait to see the new baby, which the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My father and mother were waiting with my sister, bother and I, in the waiting room / lobby.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the family members waiting alongside the narrator, developing the participants in the established hospital-waiting situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "At the time it was probably for an hour and a half waiting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the duration of the established wait but does not create a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I guess that I could say that I was being patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the opening claim that the narrator was patient without developing the waiting episode or adding a new connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also very ten to fifteen minutes I would have to get up and walk around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the recurring action of getting up and walking during the established wait, developing how the narrator experienced it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was so shaky nervous and jumpy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's feelings during the wait without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But it probably didn't help that I drank three cans of pepsi and right before rushed to the time I was being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's shakiness and jumpiness to drinking Pepsi, relating the preceding reaction to a possible cause."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I had to be so patient for a plane to come in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the plane-waiting experience that the later airport events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were up at the crack of dawn and had to whate for @NUM1 to @NUM2 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_preview",
+      "reason": "Previews the long wait that the later account explains through the stages of returning home and boarding."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Over @DATE1 break a few years ago me and my family whent to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family trip that leads into the later journey home and plane wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We did lots of thinks while we were there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly summarizes the trip without establishing a distinct connection or stage in the waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When we had to go home we had to whate for a plain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the trip to the journey home and introduces the wait developed in the following airport events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We got up an our ealy so we could pack up and get to the airport.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the early start to packing and getting to the airport for the journey home."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When we got there we had to be patient wile we reterned the rental car and go through sicuritey.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the airport sequence through returning the car and passing security before the plane wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When we got throw security we had to whate for the plain to arive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects completing security to the next stage, waiting for the plane to arrive."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We sat for over an hour befor the plain came in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established plane wait with its duration and the plane's eventual arrival."
+    },
+    {
+      "sentence_id": 9,
+      "text": "when the plain arived we had to whate for the plain to be cleaned, passes checked, and everyone was on bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the wait after arrival by showing the further steps before boarding."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That was the time I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Identifies the preceding sequence of delays as the patience experience, bringing the episode to a close."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And I was patient for a very long time to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the patience conclusion immediately after sentence 10 without adding a new outcome or connection."
+    }
+  ]
+}

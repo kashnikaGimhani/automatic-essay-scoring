@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some books are offensive but not all of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Opens by framing the qualified issue that motivates the essay's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some libraries have begun to censor their book collection by removing ones they thought could be offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background for the position without a distinct structural function beyond the opening frame."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe there should not be any censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that organizes the following reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One reason I do not believe that there should be censorship in libraries is that tons of good books are lost because of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Clearly introduces the first distinct reason in the essay's ordered argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some libraries do not carry @PERSON1 books because he uses curse words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the first reason without independently changing the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They should not remove the books completely they should just warn people of the language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response within the first reason group; it does not establish a separate structural move."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A second reason why I do not believe in censorship is that some books on different religions get removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Signals a second, distinct reason and advances the essay's ordered body."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I once saw a librarian throw a book away simply because it was about the @CAPS1 religion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example for the second reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This was a horrible action because the @CAPS1 religion is an extremely interesting one and now many people will never know anything about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within its reason group without independently altering the progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "A third reason is that they @MONTH1 end up offending some people by removing a book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Explicitly introduces a third distinct reason, continuing the organized sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I once heard of an @CAPS3 family complaining about a library because they removed a book about the @CAPS3 religion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of the third reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I found this upsetting because everyone deserves to have access to the books that they want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within the third reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I propose that instead of censorship the libraries seperate the books by different subjects and genres then put up signs warning anyone that goes into that section.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposal_transition",
+      "reason": "Moves from the reasons against censorship to a concrete alternative, giving the body a new, connected stage."
+    },
+    {
+      "sentence_id": 13,
+      "text": "This way everyone can get the books that they want to get.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the proposal without adding a distinct organizational move."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The libraries also would not have to worry about people being offended.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit of the same proposal."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I believe there should not be any censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the central position after the reasons and proposal, functioning as a concise conclusion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Some libraries have begun to censor their book selection by removing ones they thought could be offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "After the conclusion, it returns to the essay's background rather than completing or summarizing the argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some books are offensive but not all of them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Reopens the introductory framing after the stated conclusion, leaving the ending circular rather than fully closed."
+    }
+  ]
+}

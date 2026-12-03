@@ -1,0 +1,69 @@
+{
+  "annotation_order": 869,
+  "essay_id": 3066,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "organization",
+  "essay_set": 2,
+  "overall": 1,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 2,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 2.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "I do think that there should be a censorship in not just in libaries, but everywhare.       Personlly, I think that the way that the libraries have the books are appropite and if the parents do not want thier children going any where  that is not privy to them keep a hand lenght away     As for the parents, the parents know the aera that intrest them ,therefor the parents should go there",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do think that there should be a censorship in not just in libaries, but everywhare.",
+      "start_char": 0,
+      "end_char": 85,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "States a clear broad position that gives the essay an initial organizing direction.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Personlly, I think that the way that the libraries have the books are appropite and if the parents do not want thier children going any where  that is not privy to them keep a hand lenght away",
+      "start_char": 92,
+      "end_char": 284,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from advocating censorship everywhere to approving current library arrangements, without clarifying how the positions fit together; the parent-related point is also left structurally unclear.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "As for the parents, the parents know the aera that intrest them ,therefor the parents should go there",
+      "start_char": 289,
+      "end_char": 390,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Continues the parent point but introduces an unclear recommendation that is not integrated with the censorship position or brought to a clear conclusion.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Come on I need some help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opens with a request for help, but its connection to the later suit problem is not yet established."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sir please sit down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief exchange without a distinct organizing connection to the suit problem."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I will be writing about a time my @CAPS4 took a suit to a tailor for a conference.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the tailor visit and conference that the missing-suit problem and later events develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Can you please find my suit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Introduces the missing suit as the problem driving the tailor interaction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Sir we are trying our best, we might have given it to someone else on accident.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the suit cannot be found, developing the problem raised in the request."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I need that suit to go to my conference.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Connects the missing suit to the conference, establishing why resolving the problem matters."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well sir what we can do is have you pick out another suit and we will have the tailor start imediently on you�r suit o.k.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Offers a response to the missing suit and moves the episode toward a replacement and tailoring."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I like this one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Carries out the proposal to pick another suit, advancing the solution to the missing-suit problem."
+    },
+    {
+      "sentence_id": 8,
+      "text": "What needs to be done asked the tailor",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the tailoring discussion that leads into the specific alteration and timing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "pants are to be long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Specifies the requested alteration in response to the tailor's question."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I will have it done in no time, @CAPS1 me about two and a half hours thats when my plane leave for @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the tailoring time to the conference travel deadline, establishing the pressure on the next events."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I will have it done in @NUM1 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Responds to the stated time constraint with a completion promise."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I will be back here in @NUM1 minutes for waiting I will even @CAPS3 in a free tie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the plan to wait for the suit and adds what will happen during that interval."
+    },
+    {
+      "sentence_id": 13,
+      "text": "At the end my @CAPS4 ended up with his suit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by returning to the suit problem and giving its outcome."
+    }
+  ]
+}

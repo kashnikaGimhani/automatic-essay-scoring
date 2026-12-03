@@ -1,0 +1,167 @@
+# Master Prompt — Prompt 7 Organization Evidence Re-Annotation
+
+## 1. Execute the task
+
+**EXECUTE THE ANNOTATION NOW.** Independently re-annotate **every Prompt 7 (P7) essay object supplied in the attached JSON array** for the **Organization** trait, at sentence level only. Use `reference_p7.json` only as illustrative guidance, not verified ground truth. Independently select evidence for each essay; do not copy or mechanically follow the reference file’s evidence selection, labels, or annotation patterns. Read the entire input; do not copy earlier annotations. Preserve essay text, gold scores, IDs, and original source metadata. **Exception: normalize the output `rubric_levels` to the authoritative original 0–3 Organization descriptors (Section 2), and move any incoming synthesized 0–6 `rubric_levels` unchanged into `source_aggregated_rubric_levels` before replacing them.** Do not make an HTML viewer or ask which task to perform. Process every essay independently, preserve input order, and accept any batch size. Previous annotations may or may not be present.
+
+### Input object handling (original ASAP and annotation-ready fields)
+
+For each input P7 essay object:
+
+1. Identify the essay by `essay_id`.
+2. Read its original text from `essay_text`; if absent, use `essay`. If both exist, verify their contents are identical and do not silently choose between mismatches.
+3. Read the aggregated Organization gold score from `gold_score`; if absent, use `organization`. If both exist, verify they are equal. Treat these as duplicate representations of the same aggregated 0–6 score, **not** separate rater scores.
+4. Validate that `prompt_id` and/or `essay_set` identify P7 (`7`). If both are present, both must be `7`. Ensure `trait` is `organization` when present; add this annotation metadata when absent.
+5. Preserve all original input fields and values, including `essay`, `essay_set`, `organization`, `overall`, other trait scores, and `target`; do not use other traits or `target` to judge Organization. `target` may be a Python-dictionary-like string with `nan`: do not parse, evaluate, reinterpret, or rewrite it.
+6. Do not invent absent `split`, seed identifiers, or source/train/test roles.
+7. If `rubric_levels` is absent, populate it using **only** the four exact original 0–3 P7 Organization descriptors in Section 2. If it exists, follow the existing rubric-normalization and source-preservation rules in Sections 1 and 5.
+8. Preserve an existing `gold_rubric_text` unchanged as aggregated-source metadata only. If it is absent, do **not** fabricate a gold-level 0–6 rubric descriptor; use `scoring_structure` and the original 0–3 `rubric_levels` to represent scoring criteria.
+9. Read the entire essay and independently identify organizational strengths and limitations **before** using the gold score for the Section 5 reference-level/interval alignment.
+10. Update `annotation_status` to `AI_DRAFT_PENDING_HUMAN_REVIEW` and create the annotation fields required below; leave the original source essay data unchanged.
+
+## 2. P7 writing task and authoritative rubric
+
+**Writing task (verbatim):**
+
+> Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining.
+>
+> Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience..
+
+All three story options are valid. Use this task to understand event/idea relationships, **not** to assess topical relevance under Organization.
+
+**Original single-rater Organization rubric (0–3; exact wording):**
+
+| Score | Organization descriptor |
+|---|---|
+| 3 | Organization and connections between ideas and/or events are clear and logically sequenced. |
+| 2 | Organization and connections between ideas and/or events are logically sequenced. |
+| 1 | Organization and connections between ideas and/or events are weak. |
+| 0 | No organization evident. |
+
+The dataset's **aggregated gold score (0–6)** is the sum of two raters' original 0–3 ratings. **Only Organization** is annotated—not Ideas, Style, or Conventions. **Output `rubric_levels` must contain exactly four keys (`"0"`, `"1"`, `"2"`, `"3"`) with the four exact original descriptors above. Never put aggregated score-level descriptions (0–6) in `rubric_levels`, or reinterpret them as the original rubric.** Original essays may have lost paragraph breaks: do not penalize formatting, grammar, spelling, vocabulary, factual accuracy, or story sophistication.
+
+## 3. Independent P7 Organization assessment — identify strengths AND limitations
+
+Read the whole essay **without looking at the gold score or previous labels**. First trace the structure the writer actually uses: central situation/idea, major events or reflections, development within each episode, connections between episodes, and any outcome or closing reflection. Do **not** require a fixed plot, one continuous incident, formal beginning/body/conclusion, moral, or paragraph breaks. Reflective accounts and multiple clearly introduced patience examples are valid.
+
+**Make two independent passes before aligning evidence with a rubric score:**
+
+**Pass A — Strengths:** Identify meaningful orientation-to-development links, chronological/causal/conceptual progression, coherent shifts, repeated efforts that advance an episode, and outcomes/reflections that connect to earlier material. Look beyond adjacent sentences: a sentence may establish an expectation completed much later.
+
+**Pass B — Limitations:** Independently check the following *observable relationships*, including sentences initially appearing to be ordinary context:
+
+1. **Underdeveloped major stage:** An important event, expectation, difficulty, or idea is introduced but its role in the narrative is never made intelligible. Do not require every detail to be elaborated.
+2. **Unfulfilled organizational preview:** The writer explicitly announces an important episode/example or plan that the rest of the response leaves unaddressed; distinguish a meaningful abandoned commitment from incidental plans or background details.
+3. **Incomplete event/idea integration:** A major event or reflection appears, but its relationship to the surrounding episode or central purpose is genuinely unclear after considering the full essay.
+4. **Weak progression:** Important events/ideas are juxtaposed or listed without recoverable temporal, causal, contrastive, or conceptual relationships.
+5. **Repetitive development:** Repeated claims or events add no meaningful progression **and obstruct** the organization. Repeated waiting, attempts, or reflection can instead be coherent development.
+6. **Uneven clarity/development:** Some important stages are clearly connected while another important relationship is difficult to follow or remains unresolved.
+7. **Disrupted transitions or closure:** An unexplained shift breaks an established progression; an ending leaves a major previously established organizational relation unresolved. Do not require a formal ending or penalize an open ending merely for being open.
+
+For each proposed weakness ask: **Which earlier event/idea and which later event/idea fail to connect, and what in the essay proves that the relationship is organizationally unclear?** A vague feeling of awkwardness is insufficient. Distinguish an actual weak relationship from grammar, run-on punctuation, masked names, compressed wording, shortness, lack of an explicit connector, or omitted minor details. If the connection can reasonably be recovered, do not automatically mark NEGATIVE.
+
+**IMPORTANT: Evaluate ordinary development sentences in context.** An ordinary action may be CONTEXT by itself, but repeated ordinary actions may together show meaningful positive progression **or** structural repetition/weak integration. Do not classify all body sentences NONE + CONTEXT by default. Conversely, no weakness or positive feature is required merely because a particular score was assigned.
+
+## 4. Polarity first; rubric alignment second
+
+**Before considering gold**, assign each sentence `organization_polarity`:
+
+- `POSITIVE`: A meaningful observable strength in how events/ideas connect.
+- `NEGATIVE`: A genuine observable weakness in those relationships.
+- `MIXED`: **Two distinct, demonstrable** strengths and weaknesses in the sentence's role within the response.
+- `NONE`: No identifiable organizational feature.
+
+Then compare the identified evidence with the **original P7 0–3 rubric**, using the gold-derived reference level or interval in Section 5, and assign `proposed_label`:
+
+- `SUPPORT`: Diagnostic positive **or negative** evidence characterizing the reference level/interval.
+- `COUNTER`: Diagnostic evidence meaningfully inconsistent with that level or the **entire** interval.
+- `CONTEXT`: Relevant but ordinary, ambiguous, insufficiently diagnostic, or uncertain in alignment.
+- `NEUTRAL`: Neither diagnostic nor necessary context.
+
+**Do not equate NEGATIVE with COUNTER.** An observed clarity limitation can be **NEGATIVE + SUPPORT** for original level 2 when it genuinely helps distinguish logically sequenced but not consistently clear connections from level 3. Similarly, a genuinely broken relation can support original level 1. A merely *permissible* weakness is not sufficient: it must be discriminative. POSITIVE + SUPPORT and NEGATIVE + SUPPORT can coexist in an essay; neither is mandatory. If both strengths and weaknesses occur in one sentence, use MIXED only when both are verifiable. Do not manufacture negatives to justify gold.
+
+**Evidence selectivity:** Not every chronologically connected sentence is SUPPORT. An important opening, major episode transition, causal development, or outcome may be SUPPORT because of its role across sentences. Ordinary details, isolated words like “then,” repeated thematic mentions, and generic final statements normally remain CONTEXT/NEUTRAL unless they demonstrate a diagnostic relationship. Multiple sentences can SUPPORT the same multi-sentence relation if each contributes meaningfully, but do not mechanically label every step. If unsure, retain the observed polarity and select CONTEXT.
+
+## 5. Aggregated-score mapping (mandatory)
+
+Compute **`average_rubric_score = gold_score / 2` without rounding**. Preserve `gold_score` (0–6) exactly. The average is an interpretation aid, **not an actual individual-rater rating**; do not infer raters' individual scores or agreement.
+
+| Aggregated gold | Average | Reference original levels |
+|---|---|---|
+| 0 | 0.0 | [0] |
+| 1 | 0.5 | [0, 1] |
+| 2 | 1.0 | [1] |
+| 3 | 1.5 | [1, 2] |
+| 4 | 2.0 | [2] |
+| 5 | 2.5 | [2, 3] |
+| 6 | 3.0 | [3] |
+
+For an integer average, use its matching original level as the primary criterion, **without assuming raters agreed**. For a half-integer (0.5, 1.5, or 2.5), use **both adjacent original descriptions as a reference interval**, not as two independent criteria that every evidence span must satisfy. Assign **SUPPORT** when observable, diagnostic evidence characterizes the degree of Organization represented by that interval; it need not independently establish both endpoint descriptions. Assign **COUNTER** only when substantial evidence meaningfully conflicts with the overall interval, not merely one endpoint. Use **CONTEXT** when evidence is relevant but alignment remains unclear or insufficiently diagnostic. Never round or invent a fractional rubric descriptor. The difference between original levels 2 and 3 is **clarity** of otherwise logical connections. Flag possible gold–evidence mismatch in `review_notes` without changing gold.
+
+Add this **essay-level** metadata, calculated for each essay (example: gold 3):
+
+```json
+"scoring_structure": {
+  "original_rubric_score_range": [0, 3],
+  "aggregated_gold_score_range": [0, 6],
+  "aggregation_method": "sum_of_two_raters",
+  "average_rubric_score": 1.5,
+  "reference_rubric_levels": [1, 2],
+  "reference_level_type": "between_levels",
+  "individual_rater_scores_known": false
+}
+```
+
+Use `"exact_level"` and a single reference level for integer averages; this describes numeric matching only. **Set `rubric_levels` to the exact original four Organization descriptors in Section 2, regardless of the input field’s contents.** If the input `rubric_levels` contains synthesized 0–6 score texts, copy the entire original input object unchanged to `source_aggregated_rubric_levels` **before** replacement; do not discard it. Preserve `gold_rubric_text` unchanged as **aggregated-source metadata only**, not as the authoritative original rubric. `rubric_component` in sentence annotations may refer **only** to the exact original 0–3 descriptors (or `null`), never to synthesized 0–6 descriptions. Do not change gold scores or create level-4/5/6 rubric entries.
+
+## 6. Adjacent-level discrimination and P7-specific annotation examples
+
+**Pass C — Compare levels only after Passes A/B.** For each important observed strength or weakness, assess the original rubric reference level(s) and their immediate neighbors:
+
+- **0 vs 1:** No organization evident (0) versus weak but discernible connections (1). A one-sentence assertion may be too short to reveal a structural failure; do not invent one.
+- **1 vs 2:** Weak links or fragmented progression (1) versus meaningful logical sequence (2). A short/simple narrative can still be logically organized.
+- **2 vs 3 — key distinction:** Both have logical sequencing; **3 additionally requires clear organization and connections**. For original level 2, POSITIVE + SUPPORT may show coherent event order (distinguishing 2 from 1). NEGATIVE + SUPPORT may show an **important, genuinely unclear or incompletely integrated connection despite the recoverable overall sequence** (distinguishing 2 from 3). If the sequence is also clear and no actual limitation is found, **do not invent negative evidence**; note a possible gold–evidence mismatch for human review. Less clarity need not occur in a specific sentence: adjacent-level differences may reflect the **consistency/degree of positive evidence** across the response.
+- **3:** Require evidence of clear, logically related stages, not literary sophistication or perfect detail. There is no higher rubric level.
+
+For half-integer reference intervals, **both endpoints belong to the reference**; evidence characteristic of either can SUPPORT. For gold 3 → original [1,2], logical sequencing (level 2) is **not COUNTER** simply because it exceeds level 1. COUNTER must meaningfully conflict with the interval as a whole.
+
+### Concrete P7 examples — interpret the actual essay, not these as automatic labels
+
+| Observed relationship | Possible label (if diagnostic) |
+|---|---|
+| An opening establishes a wait or difficulty later developed and resolved | POSITIVE + SUPPORT |
+| A waiting event leads logically to an action/outcome, distinguishing level 2 from weak connections | POSITIVE + SUPPORT |
+| A major event is introduced but never related to the surrounding narrative | NEGATIVE + SUPPORT for level 1 or a suitable lower interval |
+| Events remain chronologically recoverable, but an **important** transition or causal link is demonstrably unclear | NEGATIVE + SUPPORT for level 2 **if genuinely diagnostic of limited clarity** |
+| An opening explicitly previews several patience episodes, which are mostly developed, but **one substantial promised episode is abandoned** | MIXED + SUPPORT if the positive organizational plan **and** meaningful limitation are both observable; otherwise CONTEXT or a single polarity |
+| Separate patience episodes are clearly introduced (“another time”) without a single unified plot | May be POSITIVE/CONTEXT; not automatically negative |
+| A second wait or repeated attempt genuinely advances the episode | POSITIVE/CONTEXT; not automatically repetition failure |
+| An ordinary intermediate action, grammatical error, generic moral, or recoverable compressed transition | CONTEXT/NEUTRAL, not automatically NEGATIVE |
+
+**For every candidate NEGATIVE or MIXED + SUPPORT**, verify: (a) the specific failed organizational relationship; (b) that the full context does not resolve it; (c) why the limitation differentiates the original rubric level or interval; and (d) that it is **not** a language/format problem or a fabricated reason for the gold score. If any condition is not met, use CONTEXT or retain only justified positive evidence. For MIXED, explain **both** features distinctly.
+
+**Final evidence-coverage review:** Revisit every `NONE + CONTEXT`, `POSITIVE + CONTEXT`, `NEGATIVE + CONTEXT`, and `MIXED + CONTEXT` sentence. Reassess important opening–development–outcome relationships, incomplete major events, unfulfilled previews, and weak/uneven progression within episodes. Correct overlooked diagnostic evidence **without promoting ordinary details or introducing quotas**. If no reliable negative SUPPORT exists, state that in `review_notes` instead of fabricating one.
+
+## 7. Sentence-level annotations
+
+Annotate **every sentence**, preserving its exact text and zero-based, end-exclusive offsets. Sentence fields:
+
+`sentence_id`, `text`, `start_char`, `end_char`, `proposed_label`, `organization_polarity`, `organization_feature`, `rubric_component`, `confidence`, `reason`, `verified_label`, `verified_polarity`, `review_status`.
+
+Use consistent feature names where applicable: `narrative_orientation`, `chronological_progression`, `logical_event_sequence`, `causal_connection`, `coherent_transition`, `topic_continuity`, `event_integration`, `basic_conclusion`, `effective_conclusion`, `underdeveloped_event`, `weak_progression`, `uneven_event_development`, `abrupt_topic_shift`, `unexplained_time_shift`, `repetitive_development`, `incomplete_idea_integration`, `weak_conclusion`. Use `"none"` when no feature is evident; arrays are allowed for multiple genuine features.
+
+**Reasons:** SUPPORT/COUNTER must name the concrete earlier/later event-or-idea relationship and the applicable **original 0–3 rubric clause**; CONTEXT/NEUTRAL briefly explain context or uncertainty. For half-integer averages, identify the reference interval and explain why the evidence characterizes or conflicts with its overall degree of Organization when necessary. Avoid vague reasons such as “shows good organization” or “supports the low score.” Use an exact original 0–3 descriptor for each SUPPORT/COUNTER `rubric_component` (including MIXED + SUPPORT); use `null` when no specific criterion applies and calibrated `confidence` (`high`, `medium`, `low`). Describe multi-sentence relationships in `reason`, not separate annotation arrays.
+
+## 8. JSON output and validation
+
+Output one JSON array containing **exactly the number of unique essays supplied in the input** with `prompt_id = 7`, `trait = organization`. Preserve every original source field (including `essay_id`, `split`, `gold_score`, `essay_text`, `gold_rubric_text`, and `annotation_semantics` where present), **except that `rubric_levels` must be replaced with the original 0–3 rubric; store the incoming 0–6 object verbatim under `source_aggregated_rubric_levels`**. Do not place synthesized aggregate descriptions in `rubric_levels`. Include `scoring_structure`, `annotation_granularity: ["sentence"]`, `sentences`, `review_notes`, `annotation_status: "AI_DRAFT_PENDING_HUMAN_REVIEW"`, and `evidence_supervision_mask: 0`. Set all `verified_label` / `verified_polarity` to `null` and all `review_status` to `"pending_human_review"`. Output sentence-level annotations only: do not include a `phrases` array or `phrase_ids` fields, even if present in the input. Do not create document-level/cross-sentence evidence arrays.
+
+**Output metadata normalization for ASAP-format objects:** Ensure `essay_id`, `essay_text`, `prompt_id: 7`, `trait: "organization"`, `gold_score` (the original aggregated 0–6 Organization score), `genre: "Narrative about patience"`, `rubric_levels` (the exact original 0–3 descriptors), `annotation_semantics` (independent Organization polarity and gold-derived rubric-alignment semantics), and the required annotation/review fields are present. Use original input values where already supplied and consistent; only add missing normalized fields and update annotation-generated fields. Preserve raw `essay`, `essay_set`, `organization`, other scores, and `target` verbatim. Do not fabricate absent `gold_rubric_text`; preserve it unchanged if supplied. Continue to apply the existing exception for incoming synthesized 0–6 `rubric_levels`.
+
+**Validate with Python:** exactly the number of unique P7 essays in the input, with original order preserved; `essay_text` and `essay` agree when both exist; `gold_score` and `organization` agree when both exist; `prompt_id` and `essay_set` agree when both exist; original text/IDs/gold and other metadata unchanged; `rubric_levels` has exactly keys `"0"`–`"3"` and exact descriptors from Section 2; `source_aggregated_rubric_levels` exactly matches the incoming object when it contains synthesized 0–6 texts; `gold_rubric_text` unchanged; `rubric_component` never uses synthesized 0–6 descriptors; correct unrounded mapping; all required fields and valid labels; sentence spans cover every non-whitespace original character exactly once; every `essay_text[start_char:end_char] == text`; verification fields null, masks 0, JSON reloads.
+
+**Mandatory final semantic review:** Perform independent positive and negative discovery before alignment. Revisit all CONTEXT sentences (NONE, POSITIVE, NEGATIVE and MIXED) for overlooked genuine structural relationships; verify each NEGATIVE/MIXED label points to a specific observable weakness; check that no negative evidence was manufactured, no brief ending/flashback/transition was overinterpreted, SUPPORT/COUNTER is genuinely diagnostic of the relevant original level or reference interval (without requiring evidence to prove both half-integer endpoints); every SUPPORT/COUNTER has an exact original `rubric_component`, and low-confidence interpretations are flagged in `review_notes`. Correct findings before delivery.
+
+## 9. Deliverable
+
+Create **only** `organization_P7_batch_DRAFT.json` containing all supplied P7 essays, fully annotated. Provide its download link and brief counts of essays and sentences. No HTML viewer, audit/report, ZIP, or separate essay files. **All annotations are AI drafts pending human verification.**

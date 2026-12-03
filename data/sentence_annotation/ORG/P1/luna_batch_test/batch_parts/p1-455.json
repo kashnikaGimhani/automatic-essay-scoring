@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "People are probly on the computers chating there e-mail or making a websit or they are on youtube.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_grouping",
+      "reason": "Groups several related computer activities in one local idea."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Maybe the person does not like to go outside and enjoy nature or spending time with there family there are probly checking out new websites and playing games or the problay on the comper to book there vactions of seeing what is on sell a welmart.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Shifts from avoiding outdoor and family time to a loose series of unrelated activities without a clear organizing connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They are probly looking at or buy a new truk or they are looking at the history on all the wars and how they were started.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves abruptly from looking for a truck to studying wars, leaving the ideas as a disconnected list."
+    }
+  ]
+}

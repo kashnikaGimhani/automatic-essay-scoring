@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people say that computer is help them in their every day life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens the letter by introducing the general topic of computers and daily life."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A few examples are you could learn about places you didn't know about by searching on google.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_sequence",
+      "reason": "Signals that examples will follow and begins the supporting list."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You get facts reviews about the place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example about learning about places."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You are exercising your fingers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It helps with communicating with other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a benefit to the list without establishing a new structural relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It can help you find long lost family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of communication-related benefits."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It reunites lots of family & friends you might have been looking for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding family-related example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also with hand & eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces another reason as a disconnected fragment, adding to the list without a clear connection to the preceding family examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And that means you can write/type without having to look at other features that cames through with a computer is going online.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_connection",
+      "reason": "The transition from coordination to typing is followed by an unclear shift to going online, disrupting the development of the announced point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You can look & browse at things available in a store.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of what someone can do online."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Without driving all the way to the store & wasting gas & polluting the air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related explanation to the store-browsing example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I.Ms a way of finding what's happening world wide & breaking news.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from online shopping to worldwide news without connecting this new topic to the preceding example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can still interact with family & friends & can meet new people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States another benefit without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There's e-mail, instant messaging & much more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples related to the preceding interaction claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So you can always interact with & if they dont have a account signing up is.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_progression",
+      "reason": "Begins to extend the interaction idea but leaves its relationship and development unresolved."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If you just go into nature you don't know what's there.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from the unfinished interaction discussion to nature without a clear transition or connection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You could look it up and find out what the park has to offer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature-related example introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And that concludes my opinion on how computers are helpful & lots of diverse ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the end of the letter and summarizes its subject."
+    }
+  ]
+}

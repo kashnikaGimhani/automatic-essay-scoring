@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "According to @PERSON1, economic @CAPS1, every hour you spend on the computer, you raise your electricity bill by @MONEY2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an opening fact but does not establish a distinct organizational structure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The average @CAPS2 spends @NUM1 hours on the computer everyday.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background detail before the writer's position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that spending too much time on the computer could be a bad thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_opening",
+      "reason": "Clearly states the writer's position and establishes the essay's direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You have economic loss from the electric bill, health loss because you won't be able to exercise as much, and community less because you won't spen as much with your community.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three reasons that organize the following body sections."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Financial loss is something that many people are concerned about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the first previewed reason as a distinct section of the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If everybody spent @NUM2 less hour on the computer, they could save @MONEY1 off their electric bill.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the financial-loss section with a supporting claim."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In a survey, @NUM3 out @MONEY1 @NUM4 people said they would do anything to save money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the financial-loss section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So if they spent less time on the computer they would save lots @MONEY1 money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the financial argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In addition to financial loss there is also a health issue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Signals a shift from the first previewed reason to the next."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Many people are talking about how americans are becoming obise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a detail within the health section."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Part @MONEY1 this is due to spending too much time on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the health argument by connecting it to computer use."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Proffesor @CAPS3 @MONEY1 @ORGANIZATION1 says that, \"the obisety in @LOCATION1 is a problem, if people spent less time on the computer and more time exercising, that problem would be solved.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting evidence within the health section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS4, @NUM5 out @MONEY1 @NUM6 people are obese.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a statistic to the existing health argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If everyone spent @NUM2 less hour on the computer, it would become @NUM1 out @MONEY1 @NUM6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health section with a related claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Although health is a problem community is a bigger one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Marks the move to the final previewed reason and signals its relative importance."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People never talk to eachother face to face anymore.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim within the community section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They all talk on @CAPS5 or @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the community argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Commmunities are spending less time together in real life than on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the community section's claim."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERSON1, expert on human behavior, says that when people spend less time on the computer, ther spend more time together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting evidence within the community section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It's a fact that when people spend more time together, they have more fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the community argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So, I would say that spending less time on the computer would be beneficial to our community.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_conclusion",
+      "reason": "Draws the community section to a clear conclusion before the essay-wide wrap-up."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It would provides financial, health, and community benefits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Returns to the three reasons previewed earlier and summarizes the overall case."
+    },
+    {
+      "sentence_id": 22,
+      "text": "These are all important things that we lack if we spend too much time on the commputer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final wrap-up reinforcing the essay's main position."
+    }
+  ]
+}

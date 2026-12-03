@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, I know that computers can place a person in its spell, but in reality it's one of the most necesary things we need in our lifetime.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the writer's position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are used for many things like school work, planning that trip you always wanted to go to, and reading the latest news.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the education, travel, and news topics developed later."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Read the following to know just how important computers really are.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "forward_transition",
+      "reason": "Signals that the opening will lead into supporting discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You know now when you have that project due for science class about protoplasms.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the schoolwork example, developing the first reason from the preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You want to do as you can so you have that at.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Part of the schoolwork example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When you realize that the one book you find on it wont help you with the score you want you realize that the nextplace to look is the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the schoolwork example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The computer gives you an unlimited amount of information that will help you in any report.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a claim within the schoolwork idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When a teacher gives you a book to do a biography on, for example, \"The life and times: @PERSON1\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the schoolwork discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You want to go beyond what they give you and search, for instances, his neighborhood, his inspiration, and the influences he had.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the biography example without a distinct organizing role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You will find all this in the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the schoolwork examples by returning to the computer's usefulness."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When you see a sale on a \"five nights and four days\" trip to @ORGANIZATION1, you want to know what better sale they have.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from schoolwork to travel deals, beginning a new major reason without a clear transition."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When you start to notice that your family needs a vacation what is the only place to look.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the travel-deal idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can'@CAPS3 look for that trip of a lifetime in a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the travel discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Sure you can find out that @CAPS1 is having that big blowout sale, but you cant search up the best deal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison within the travel-deal idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I've done a research with seven of my friends and that six of those seven parents have deal on a trip to @ORGANIZATION1 on their accounts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example for the travel argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If you're a great fan of road trips you'll find a deal or @CAPS2's for the lowest only find out by computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the travel-deal discussion without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If you live in @LOCATION3, @LOCATION4 and you want to have a trip to the @LOCATION1 this deal is really good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another travel example within the same idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If you live in the @LOCATION2 and you know the hottest day in the @DATE1 is coming you will be ready to get those beach balls and that blanket ready, but if you think computers are a waste of time then you wont know that all the beaches open and will be sending free drinks all day.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_idea_groups",
+      "reason": "Shifts from travel deals into weather and beach information within the same sentence, blending distinct reasons rather than grouping them separately."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You will be at home eating a @CAPS3.V. watching old reruns of The @CAPS4 @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the beach-information example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Not only will it tell you news in your erea, but will tell you about that devastating earthquake in @LOCATION5.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces news as another major reason after the travel and beach discussion, without clearly grouping or transitioning to it."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You'll also be informed about what people are doing to help them and what you can do to help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the news example introduced immediately before."
+    },
+    {
+      "sentence_id": 21,
+      "text": "So not only is the computer good for going on @CAPS6 and @CAPS7, you can help get your grade to an A+ on that history report.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "scattered_reasons",
+      "reason": "Returns to schoolwork after the travel and news sections, scattering a previously developed reason instead of maintaining clear grouping."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It also works well for giving your children a memory they will always remember.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_reason",
+      "reason": "Adds a new, unexplained benefit after the recap, interrupting the movement toward a conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They also help you to get ready and not be stock in your house on that nice day in @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_idea_shift",
+      "reason": "Returns to the earlier weather idea after introducing another benefit, disrupting the grouping of reasons."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Maybe if you find that great deal or help your kid get a better grade then you will realize how good the computer is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by referring back to travel deals and schoolwork and restating the overall positive position."
+    }
+  ]
+}

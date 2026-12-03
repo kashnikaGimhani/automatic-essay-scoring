@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When it comes to patience you have to be relax.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the general idea of patience that the following advice develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": " You have to be with your patience when you to do the doctor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the doctor situation, which the next sentence continues."
+    },
+    {
+      "sentence_id": 2,
+      "text": " When your at the doctor you will still be done being patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the doctor reference, but no distinct progression or connection is clear beyond that."
+    },
+    {
+      "sentence_id": 3,
+      "text": " When you get home you will be patience for someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the doctor situation to a later at-home stage of the advice."
+    },
+    {
+      "sentence_id": 4,
+      "text": " So rember make sure you patience at everything",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by generalizing the preceding advice about patience across situations."
+    }
+  ]
+}

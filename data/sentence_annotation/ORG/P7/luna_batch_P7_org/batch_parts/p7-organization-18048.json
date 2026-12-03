@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�left!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the martial-arts action that establishes the scene developed by the following commands and description."
+    },
+    {
+      "sentence_id": 1,
+      "text": " Right!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening call without adding a distinct structural relationship."
+    },
+    {
+      "sentence_id": 2,
+      "text": " High kick left, roundhouse sight!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another martial-arts call within the established opening scene."
+    },
+    {
+      "sentence_id": 3,
+      "text": " The boys arms are moving so fast you can barely see them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Shows the boy performing the martial-arts activity introduced in the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": " His legs striking the bag with tremendous power!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds physical detail to the established action without a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": " �@CAPS1!� the old man yells �my boy.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an utterance during the scene without clearly changing or advancing its progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": " @CAPS2 says �you are lacking patience.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the patience problem that motivates the test in the following sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": " The old man named @ORGANIZATION1 puts a blind fold on the boy named @CAPS3 and let�s jolbs sand bags during at him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the patience challenge by having the old man set up the boy to face the bags."
+    },
+    {
+      "sentence_id": 8,
+      "text": " The first one hits him in the head, but the boy kicks the second one and busts it open.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the first outcomes of the bag challenge, advancing the test begun in the previous sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": " @CAPS2 grabs the third one and uses it to block the fourth one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the numbered sequence of the challenge with the third and fourth bags."
+    },
+    {
+      "sentence_id": 10,
+      "text": " The boy learned to be patient and wait for the enemy to strike first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the challenge by connecting the boy’s experience to the lesson about patience."
+    }
+  ]
+}

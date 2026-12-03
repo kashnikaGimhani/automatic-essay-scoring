@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Today was the first day I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the following line-waiting story illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I couldn�t believe it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction without establishing a distinct connection or stage in the story."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was so proud of myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States pride before the story without developing its sequence or connecting a specific event."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This is how I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the story that follows as an example of the patience introduced at the start."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was in line waiting for ice cream and this teenage girl went up to the counter and said �@CAPS1 you I have to be somewhere in ten minutes if you don�t get this line moving then I�m going to have to talk to the waiterger.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the line-waiting situation and the impatient girl's complaint, which leads to the server's response and the narrator's realization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "All the guy said �I�m so sorry but you will just have to waight until everybody that was in line in front of you gets there remain before you�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The server's explanation clarifies why the line cannot move faster and sets up the girl's reaction and the narrator's wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "�@CAPS2 are you kidding me� she yelled as she stopped way and that�s when I knew how ridiculous I looked when I�m inpatient so I waited in line until I got up to the counter and I said �Do deal with a lot of people like that, because you handled the situation very calmly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the girl's outburst to the narrator's recognition, continued waiting, and eventual conversation with the server."
+    },
+    {
+      "sentence_id": 7,
+      "text": "� And he said yeah there are a lot of people that are like that around here it truly sad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the conversation begun when the narrator reaches the counter and comments on the girl's behavior.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "And he said yeah there are a lot of people that are like that around here it truly sad."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So @CAPS2 would you like to order?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the counter conversation from the server's response to the narrator's order."
+    },
+    {
+      "sentence_id": 9,
+      "text": "� I told him my order and walked home",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the ordering interaction and moves the story from the counter toward its closing reflection.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I told him my order and walked home"
+    },
+    {
+      "sentence_id": 10,
+      "text": "as I walked home I felt so proud that I�m never gonna be inpatient again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening pride and reflects on the patience demonstrated during the line-waiting episode."
+    }
+  ]
+}

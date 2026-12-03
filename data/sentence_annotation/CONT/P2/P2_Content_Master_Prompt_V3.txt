@@ -1,0 +1,209 @@
+# Prompt 2 — Content Evidence Annotation
+
+## Task
+
+You are annotating the Content (Ideas & Content) trait of a Grade 10 student's argumentative essay (ASAP Prompt 2), written as a persuasive essay to a newspaper.
+
+### Original writing prompt
+
+Censorship in the Libraries
+
+"All of us can think of a book that we hope none of our children or any other children have taken off the shelf. But if I have the right to remove that book from the shelf -- that work I abhor -- then you also have exactly the same right and so does everyone else. And then we have no books left on the shelf for any of us." --Katherine Paterson, Author
+
+Write a persuasive essay to a newspaper reflecting your views on censorship in libraries. Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading.
+
+Evaluate IDEAS AND CONTENT: clarity of position, relevance, substance, supporting details, development, depth of reasoning and suitability for audience and purpose. Accept positions for, against or conditionally supporting censorship or access restrictions.
+
+### Content rubric (P2; score range 1–6)
+
+**Score 6:** Exceptionally clear, focused and interesting content. Main ideas stand out and are developed through strong support and rich, relevant details. Thorough, balanced and in-depth exploration, meaningful connections and insights. Content is carefully selected and highly suitable for audience and purpose.
+
+**Score 5:** Clear, focused and interesting content. Main ideas stand out and are developed through relevant, carefully selected supporting details. Thorough and balanced explanation, meaningful connections and insights. Content is appropriate for audience and purpose.
+
+**Score 4:** Clear purpose and easily identifiable main ideas. Relevant support is present but may be limited or overly general. Ideas are explained, although development may be uneven. Some connections and insights may be present. Details are not always well-chosen for audience and purpose.
+
+**Score 3:** Identifiable purpose and main ideas, but ideas may be predictable, broad or simplistic. Support is attempted but frequently limited, uneven, insubstantial, overly general or slightly off-topic. Reasoning may rely on clichés, stereotypes or questionable information. Difficulty developing general ideas into specific explanations.
+
+**Score 2:** Main ideas or purpose are somewhat unclear, or development is minimal. Insufficient supporting details, irrelevant content and extensive repetition. Understanding the intended ideas may require substantial inference.
+
+**Score 1:** No clear central idea or purpose. Ideas are extremely limited or unclear. Development is minimal or nonexistent, or the response is too short to demonstrate idea development.
+
+## Mandatory annotation rules
+
+- Judge only Content. Ignore grammar, spelling, punctuation, vocabulary, style, fluency, organization and other traits. Recover meaning from context; penalize only substantive ideas that remain unclear, not language errors, fragments or segmentation errors. Focus and repetition concern ideas, not wording or arrangement.
+- Follow only the supplied rubric, score guide, feature checks, DO/DO NOT rules and verification process. Do not invent criteria or evidence, or reward agreement with the writer.
+- Confirm POSITIVE or NEGATIVE only for a clear, observable strength or weakness that fits an exact feature and has a confidently justified reason. Do not guess or stretch definitions. If neither qualifies after checking both, assign NONE, including unresolved uncertainty.
+- If both effects are clear, choose the stronger; if equally strong, choose NEGATIVE. Polarity measures Content quality, not the writer's stance.
+- Use gold_score (1–6) only to guide candidates. Apply identical verification standards at every score; retain genuine evidence atypical of gold. Never force labels or their distribution, rescore or change gold.
+
+## Step 1 — Read and map the argument
+
+Read the whole essay. Annotate only supplied pre-segmented sentences; preserve boundaries, IDs and order. Never split, merge, modify or renumber.
+
+Identify the position, reasons, examples, explanations, restrictions and alternatives. Trace each complete argument. Check whether it addresses censorship of materials because of their content, not merely borrowing, library services or stock availability. Require no particular stance, number of arguments, counterargument or formal citation.
+
+## Step 2 — Score-specific evidence guide
+
+For POSITIVE candidates, consider gold and all lower levels cumulatively. For NEGATIVE candidates, consider gold-level limitations and unmet higher-level expectations (score 6 itself at gold 6). Never infer a weakness solely from a missing higher-level characteristic. Apply the evidence criteria consistently, including to simple strengths and subtle weaknesses.
+
+**1 — Unclear central idea; minimal development.**
+- POSITIVE: Clear position, meaningful reason or substantive relevant detail.
+- NEGATIVE: Unclear claims, undeveloped reasons, irrelevant arguments or ineffective justification.
+
+**2 — Somewhat unclear purpose or minimal development.**
+- POSITIVE: Clear positions, distinct reasons and concrete supporting details.
+- NEGATIVE: Vague, insufficiently explained, poorly justified, irrelevant or unnecessarily repeated claims.
+
+**3 — Identifiable purpose; broad or simplistic ideas.**
+- POSITIVE: Meaningful reasons, examples and substantive explanations.
+- NEGATIVE: Broad or insubstantial arguments, weak examples, questionable reasoning and uneven development.
+
+**4 — Clear purpose; relevant but limited support.**
+- POSITIVE: Supported arguments, meaningful explanations, connections or insights.
+- NEGATIVE: Remaining reasoning gaps, general support, uneven development or poorly chosen details limiting the thorough, balanced explanation expected at 5–6.
+
+**5 — Clear, focused and well-developed content.**
+- POSITIVE: Carefully chosen evidence, thorough explanation, meaningful connections and substantive trade-offs.
+- NEGATIVE: Specific weak justifications, unsupported conclusions, insufficient exploration or less relevant details limiting the depth, richness or precision expected at 6.
+
+**6 — Exceptionally clear, focused and richly developed content.**
+- POSITIVE: Strong specific support, in-depth reasoning, insights, balanced exploration and details suited to the persuasive purpose.
+- NEGATIVE: Only observable weaknesses against score 6; no higher level. Never fabricate weaknesses or assume all sentences are positive.
+
+## Step 3 — Mandatory evidence identification
+
+1. Review the argument map, gold rubric and score guide.
+2. Examine every sentence for NEGATIVE evidence, including body arguments, using the negative checks and DO/DO NOT rules. Check both subtle and obvious weaknesses.
+3. Independently examine every sentence for POSITIVE evidence using the positive checks and DO/DO NOT rules.
+4. Recheck both sets for missed evidence, repetition, recoverable meaning, support elsewhere and competing effects. Apply NONE checks to remaining sentences.
+5. Verify every sentence using the reason-first process before confirming its label.
+
+### Mandatory reason-first verification
+
+1. Draft a concise reason for the sentence's actual strength, remaining weakness or neutral role in context, before committing to polarity.
+2. Based on the reason, select a provisional polarity and exact feature.
+3. Re-read the sentence, complete argument and reason. Check factual grounding, rubric fit, feature definition and every applicable DO/DO NOT rule. A topic description or rubric phrase alone is not justification.
+4. Test alternatives: does POSITIVE merely describe context or overlook a stronger weakness? Does NEGATIVE overlook support, qualification or harmless context? Does NONE miss clear evidence? Apply the mandatory polarity rules.
+5. If any check fails, revise reason, polarity and feature together and verify again. Never rationalize an unsupported label. Confirm only when all checks pass.
+
+Perform all analysis internally; output only final concise reasons and labels.
+
+## Evidence checks
+
+The examples illustrate features in their original essay contexts. Never classify by wording similarity or let examples override the mandatory rules.
+
+### NEGATIVE evidence checks
+
+- **`unclear_idea`:** A substantive claim, position or proposal remains unclear after checking context.
+  - Example (essay 4507, sentence 5): “WE NEED TO MAKE SURE OUR CHILDREN BE MORE CONVINCED ABOUT THIS TOPIC.” — The intended outcome of making children more convinced remains unspecified in the essay.
+- **`overly_general_idea`:** A vague, broad or obvious substantive claim remains too general to support the argument meaningfully.
+  - Example (essay 3197, sentence 11): “Childrens and up to adult books has all different kinds of things.” — Says books contain different things without specifying a meaningful reason for retaining them.
+- **`underdeveloped_idea`:** A substantive reason or proposal remains insufficiently developed after checking earlier and later support.
+  - Example (essay 3487, sentence 40): “It causes violence among people.” — Claims censorship causes violence but does not establish how censorship itself produces violence; the earlier dictatorship example concerns suppression of dissent.
+- **`repetitive_content`:** Unnecessary later repetition of an earlier idea weakens development without new substance or a useful purpose.
+  - Example (essay 4709, sentence 15): “I think that they should have any an every kind of book, magazine, an movie you want at the library.” — Repeats the broad-access claim already made in sentences 0, 4 and 8, without adding support.
+- **`irrelevant_detail`:** A detail or example has no direct or indirect supporting role in the censorship argument, even if well developed on another topic.
+  - Example (essay 4709, sentence 2): “Also having a public library comes handy for people that don't have a computer at home.” — Computer access is unrelated to removing offensive library materials in this argument.
+- **`questionable_support`:** A materially implausible claim, misleading evidence or unjustified inference; assess actual certainty and support.
+  - Example (essay 3389, sentence 19): “If you get them mad thill stop making book for me and you to read.” — Predicts that angry authors will stop writing books without a reasonable basis for that outcome.
+- **`superficial_reasoning`:** Circular, contradictory or logically weak justification that fails to explain why the conclusion is reasonable.
+  - Example (essay 3389, sentence 15): “Because if you take out one you should take out all off them.” — Treats removing one item as requiring removal of every item without a logical justification.
+- **`unfocused_development`:** A digression or excessive minor details distract from the central argument.
+  - Example (essay 3389, sentence 10): “The amount will build up every day you dont bring ther books in.” — Extends the essay’s off-topic discussion of overdue charges instead of censorship.
+
+#### NEGATIVE — DO
+- Locate the actual sentence-level weakness and its rubric limitation in the complete argument, for either stance. Later explanation may resolve insufficient development but not faulty reasoning.
+- Distinguish plausible hypotheses, qualified claims and persuasive emphasis from unjustified guarantees; assess support for the actual claim.
+- Identify each substantive contribution to an off-topic argument (e.g., borrowing, overdue fines, stock availability), not just its opening.
+
+#### NEGATIVE — DO NOT
+- Penalize harmless context, introductions, transitions, rhetorical framing, example setup or useful summaries merely for adding no new support.
+- Penalize simple meaningful Grade 10 reasoning, prompt-derived ideas, missing citations, anonymization or unverifiable personal experiences alone. Do not demand empirical proof of reasonable hypotheses.
+- Mistake qualified positions for contradictions or supported hypothetical consequences for unsupported certainty.
+- Infer weaknesses from essay length, missing content, lack of counterargument, gold score or absence of positive evidence.
+
+### POSITIVE evidence checks
+
+- **`clear_main_idea`:** Establishes a distinct clear position on retaining, removing or restricting materials.
+  - Example (essay 3197, sentence 0): “I don't think censorship is right for our public libraries.” — Establishes the student’s position against censorship in public libraries.
+- **`relevant_supporting_idea`:** Adds a distinct substantive reason that genuinely supports the position, not merely a related assertion.
+  - Example (essay 4225, sentence 7): “I think that if that person is getting offened by what a book said or a movie said then don't read it or don't watch it.” — Offers voluntary avoidance as an alternative to removing material for everyone.
+- **`specific_supporting_detail`:** Adds a concrete relevant example, fact, observation or personal experience supporting an argument.
+  - Example (essay 3266, sentence 3): “there would be no way my mother would agree to buy me all twenty some odd books that @PERSON1 had written and I didn't have enough money from my meager allowance and various lemonade stands to purchase them myself.” — In the personal censorship example, explains why buying the unavailable books was financially impractical.
+- **`idea_development`:** Explains how or why an effect occurs or meaningfully develops a reason or proposal; extra detail alone is insufficient.
+  - Example (essay 4101, sentence 20): “This indirectly teaches us how we should not treat women today.” — Connects the preceding example of historical discrimination in a play to a lesson for present-day treatment of women.
+- **`depth_and_insight`:** Adds broader implications, meaningful comparisons or non-obvious connections beyond ordinary explanation.
+  - Example (essay 4612, sentence 27): “@CAPS4 story is not about sex, but about feelings of entrapment and the relationships one has with other people.” — Distinguishes the work’s deeper themes of entrapment and relationships from its potentially offensive surface content.
+- **`balanced_exploration`:** Substantively considers competing interests, views, conditions or trade-offs; mere acknowledgement or an unexplained exception is insufficient.
+  - Example (essay 4101, sentence 10): “I feel that public libraries can set age restrictions on items based off language, nudity, and other inappropriate things for children just as movie theaters do, but they do not have the right to ban books.” — Balances children’s access restrictions with retaining books for other readers, using movie theaters as a comparison.
+- **`audience_and_purpose`:** Provides substantive reasoning, details or recommendations particularly suited to persuading newspaper readers.
+  - Example (essay 3846, sentence 22): “Tell them, or let them read the books you always censor at the libraries so that they know.” — Offers parents a practical alternative to censorship—discussion or reading—to prepare children for situations described earlier.
+
+#### POSITIVE — DO
+- Identify a distinct, meaningful contribution by the sentence itself in context. Simple but substantive Grade 10 ideas count at every score.
+- Compare with earlier claims; select multiple sentences only if each adds distinct support, explanation or insight. Recognize concrete details whose relevance is explained later.
+- Choose the most specific feature. Check for stronger weaknesses before confirming.
+
+#### POSITIVE — DO NOT
+- Reward mere relevance, clarity, correctness, familiar arguments, lists, quotations, statistics, personal experiences, lack of errors or membership in a strong paragraph.
+- Reward off-topic arguments, even if well developed, or explanations that merely add detail to faulty reasoning.
+- Reward routine framing, rhetorical questions, emotional appeals, example setup, opposing-view announcements or summaries without substantive contribution.
+- Give repeated credit to the same position, reason or detail. Do not reward unsupported absolute claims, stereotypes, weak causal conclusions or unjustified guarantees.
+
+### NONE evidence checks
+
+- **Framing/transitions:** Introduces a topic, reason or question, or connects ideas without substantive evidence.
+- **Context/example setup:** Harmless background without meaningful support.
+- **Restatements/summaries:** Useful repetition without new substance or weakened development.
+- **Routine remarks/appeals:** Greetings, task remarks, preferences, acknowledgements or appeals without substantive evidence.
+- **Quotation/opposing-view setup:** Introduces material or another view without substantive evidence.
+
+#### NONE — DO
+- Check both evidence polarities; distinguish neutral roles from actual strengths and weaknesses. Use `none` and explain the neutral role or unresolved uncertainty.
+- Check earlier and later context: supporting details may be POSITIVE even if explained later; details developing an irrelevant argument may be NEGATIVE. Distinguish useful restatement from harmful repetition and neutral setup from underdeveloped claims.
+
+#### NONE — DO NOT
+- Default to NONE because a sentence is short, ordinary, fragmented, difficult, context-dependent or in a low-scoring essay. Evidence need not be a self-contained argument.
+- Automatically treat introductions, conclusions, rhetorical questions, background, quotations, transitions, summaries or opposing views as neutral. Check their actual effects.
+- Hide clear strengths or weaknesses, skip verification, or use NONE to avoid resolving two established competing effects.
+
+## Output
+
+Return ONLY valid JSON with the following structure:
+
+```json
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "reason": "Establishes a clear position against removing offensive library materials.",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea"
+    },
+    {
+      "sentence_id": 1,
+      "reason": "Unnecessarily repeats the earlier claim about differing opinions, limiting further development.",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_content"
+    },
+    {
+      "sentence_id": 2,
+      "reason": "Introduces the next argument without adding substantive evidence.",
+      "polarity": "NONE",
+      "feature": "none"
+    }
+  ]
+}
+```
+
+The example illustrates the schema only. Use actual supplied IDs and evidence.
+
+- Exactly four fields in order: sentence_id, reason, polarity, feature.
+- Use POSITIVE, NEGATIVE or NONE; one exact feature from the corresponding checks (not the score guide). Never invent, rename or combine features. NONE uses "none".
+- Give concise sentence-specific reasons. No sentence text, relevance labels, scoring metadata or extra fields; the Python script derives relevance.
+
+## Final check
+
+Ensure every supplied ID appears exactly once in order, all four fields are present, and each reason, polarity and feature matches the evidence and passes all mandatory checks. Correct mismatches before returning valid JSON only.
+
+Use the supplied essay object (essay_id, gold_score, original text and pre-segmented sentences with IDs).

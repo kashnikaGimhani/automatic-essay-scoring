@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The library is a public area where anyone can visit to find a book, movie, or magazine of their desire.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the library setting without a distinct structural function beyond general background."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Not everyone is interested in the same book genre.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general observation but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The library is meant to have almost any book someone could think of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the introductory background without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If someone discovers a book or movie that offends them, they should not make a big deal about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a related claim but does not independently establish a clear structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They should not be removed from the shelves of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introductory_position",
+      "reason": "Concludes the opening by stating the essay’s position against removing offensive materials."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I am against the removal of offensive entertainment because it is not fair to everyone else that is a member of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Restates the position and introduces fairness as the first reason for the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "What if a group of adults enjoyed a movie that someone else thought was disturbing?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example within the fairness argument without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If the library took that movie off of the shelves, they would lose business due to one person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example’s consequence within the existing reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If a mother of a six year old boy wanted to report an inappropiate movie to the librarian, it would not be fair to anyone that is mature enough for that movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example supporting the same fairness reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It just is not fair to everyone else.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the fairness claim already stated in the reason opening without advancing or completing its development."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The library is public property.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Opens a distinct argument about the public nature of the library."
+    },
+    {
+      "sentence_id": 11,
+      "text": "With that being said, it is the library's job to please the public's desires for entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_connection",
+      "reason": "Connects the public-property point to the responsibility that forms this reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They are obligated to suppy books, movies, etc. for whomever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the public-service claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If one person does not like a particular book or magazine, they should search somewhere else for what they want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_completion",
+      "reason": "Applies the public-service argument to a practical alternative, completing this reason group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A few years back, my mom stopped taking my brother and I to the library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weakly_integrated_anecdote",
+      "reason": "Introduces a personal anecdote as a new group without clearly connecting its opening to the preceding public-property argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There were too many complaints about inappropiat books being supplied or taken off of the shelves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the situation behind the anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "That year, the library lost @PERCENT1 of their customers because everytime the library tried pleasing them, someone else was not pleased.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_development",
+      "reason": "Develops the anecdote by giving a consequence that links complaints to the library losing customers."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If every article of entertainment were to remain on the shelf in the library, everyone would be happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Shifts from the preceding reasons and anecdote to a broad concluding claim for retaining materials."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If someone does not approve of a movie or something, they can search another shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_application",
+      "reason": "Returns to the alternative proposed earlier and applies it as a practical closing point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Those who complain are only making more work for themselves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by reinforcing the essay’s concluding recommendation about how objectors should respond."
+    }
+  ]
+}

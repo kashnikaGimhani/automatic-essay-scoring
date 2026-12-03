@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Offensive things should be taken off for many reason that will be explained later on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States the position and signals that supporting reasons will follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Things in magazines shoud be appropriate for people to see.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The first reason why they should be removed from the shelves is it might be offending to someone important like the president of the @ORGANIZATION1 or the @CAPS1 of your state.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Explicitly introduces the first reason supporting the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If the subjects in the reading material are offensive to someone they should say something to defend themselves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response-to-offense idea without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If they don't speak up no one will think to change anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What I don't understand is why people would let that ridiculous stuff be put in the magazines and music and movies anyway.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from speaking up about offense to questioning what belongs in several media, without resolving their relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even though movies are kind of different.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_qualification",
+      "reason": "Introduces a distinction about movies but leaves the contrast incomplete before moving to an explanation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Movies are mostly just made up ideas that people come up with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an explanation for the movie distinction without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So if people are offended it is just pretend to begin with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the movie explanation but does not perform a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Offending things in books well the author probably has a reason for it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Turns to books as a distinct media category and introduces a new consideration."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It might be something that is offending yet people need to know this in case it has to do with someone you know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the book-related consideration without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example in the Newspaper I read an article about our current president.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_example_integration",
+      "reason": "Introduces a political example whose connection to the claim about offensive books is not established."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@PERSON1 was being question about his birth certificate.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "digressive_example",
+      "reason": "Develops the birth-certificate anecdote without connecting it to the argument about library materials."
+    },
+    {
+      "sentence_id": 13,
+      "text": "People did not believe that he was born in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "digressive_example",
+      "reason": "Continues the detached political anecdote rather than developing the book-related point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I personally think he was in fact born in the @CAPS2.S .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "digressive_argument",
+      "reason": "Introduces the writer's view of the president's birthplace, further diverting from the essay's censorship argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But of course they did see his certificate that proved he was a member so that mess should be dropped and forgotton.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Continues the unrelated certificate discussion without reconnecting it to the library-materials argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It was uncalled for to begin with.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "detached_evaluation",
+      "reason": "Evaluates the political incident rather than completing or summarizing the essay's argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I wonder what was going through his head when someone asked him that question.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "continued_digression",
+      "reason": "Keeps the ending focused on the unrelated political anecdote instead of closing the censorship argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I'm sure someone would have seen it before he even became president.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends on the political anecdote, leaving the essay's position and reasons without a concluding closure."
+    }
+  ]
+}

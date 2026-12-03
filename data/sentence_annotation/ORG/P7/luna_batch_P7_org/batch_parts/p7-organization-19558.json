@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was getting a cool @CAPS1 game it was sooo awsome.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the game as the central experience developed by the later plans and delay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And my mom said we will get it on fri.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expected time for getting the game, which the later delay changes."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was @DATE1 and was soo part for her to get of work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives the work-related difficulty that explains why the earlier plan is postponed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And she got home and said we well go on stater day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the work difficulty to the revised plan for getting the game."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was a little mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the changed plan without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Bat how cares.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief reaction but does not distinctly advance or disrupt the event sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But yea we got the game on the next startday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reports getting the game on the revised day, fulfilling the earlier plan."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I could�t believe  i was patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on patience in connection with the waiting and completed game episode."
+    }
+  ]
+}

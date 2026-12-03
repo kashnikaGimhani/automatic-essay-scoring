@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "How does the computer effect people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens by introducing the essay's topic, though it does not yet establish a clear position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 there are way's that computer's can be really bad and really good\", they're good.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_progression",
+      "reason": "The sentence shifts from introducing both sides to asserting that computers are good without establishing a clear direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Because people who dont like writing usually just have a computer to type on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But people rarely do that, parent's and kid's stay on the computer not caring about nothing else but the screen the kid's stay up all night knowing they have school they dont even do their homework.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_shift",
+      "reason": "Abruptly moves from the benefit of typing to a cluster of negative effects without clearly organizing the new argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I have proof my freind's, research show's, my mother also agree's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names sources of support but does not create a distinct structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I suggest that you will agree on my opinion'.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Asserts the intended conclusion before the following evidence and then returns to developing reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERCENT1 of my freind's agree with me because they have been through this, and they would'nt wake up to go to school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the argument without a distinct organizing function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Dr @PERSON1's of @ORGANIZATION1 researched how parent's hardly spend time with their family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information within the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example father's they basically always on the computer either working or looking up stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example related to the preceding family-time claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My mom say's that when she was younger she loved the internent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another detail without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She never wanted to get off: @CAPS1 i hope youv enjoyed my opinion', thank's for even taking this time to read it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_closure",
+      "reason": "The transition from the mother's example into the closing is abrupt, leaving the example's relationship to the ending unclear."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Thank's again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a brief sign-off that functions as a letter closing."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever been patient?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central subject developed by the following examples and claims."
+    },
+    {
+      "sentence_id": 1,
+      "text": "At some times, people lose their patients at many things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Introduces losing patience, which the next sentence illustrates with a specific situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Examples of losing patients can be waiting in a line to go on a roller-coaster, because sometimes that can take forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_development",
+      "reason": "Supplies a concrete example of the difficulty with patience introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "  Having patients can be a good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Shifts from losing patience to its benefits, establishing the positive idea developed in the next sentences."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Your calm and you don�t have to be upset at somethings like waiting in a line somewhere for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the benefit of patience by connecting calmness to enduring a long wait, echoing the earlier line example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Being a patient person also means that you have the ability to wait for something, unlike people without patients, because those people will struggle while waiting for something.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the ability to wait already presented as a benefit in the previous sentence and repeats the waiting difficulty without substantially advancing the discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": " In conclusion, I think that having patients will sometimes help you to suceed in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals a concluding claim that gathers the preceding discussion of patience's benefits."
+    },
+    {
+      "sentence_id": 7,
+      "text": " If your un-patient than you should try not to be because the thing you want or your waiting for will eventually happen someday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Extends the concluding claim into advice and connects patience to the earlier idea of waiting for something."
+    }
+  ]
+}

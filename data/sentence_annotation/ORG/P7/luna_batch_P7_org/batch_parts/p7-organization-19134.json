@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once upon a time I was at the doctor and it was very crowned it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor's visit as the setting for the waiting experience that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So well my mom went to go give the boy the information about me",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an action during the visit, but no distinct structural connection beyond the surrounding events is established."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was sitting down by this lady and her daughter was crying  when my mom came back and the doctors was calling  names",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the waiting situation from the mother's absence to her return and the doctors calling names."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was trying to be patient so I got up went and the kids play area and started to play.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the effort to be patient with going to play, advancing the waiting episode through a coping action."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A couple minutes later the doctors finally call my name so we got there at @NUM1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from waiting and playing to the anticipated event of the doctor calling the student's name."
+    },
+    {
+      "sentence_id": 5,
+      "text": "the doctors call me at @NUM2 pm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the doctor's call without establishing a distinct event or furthering the sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So they gave me a shot sat and the room for @NUM3 minutes",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the visit into the treatment stage after the doctor calls the student."
+    },
+    {
+      "sentence_id": 7,
+      "text": "they gave me some modsers and told me to go get the parstarch and to get problem want me to go to @CAPS1/ pharmacy",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds further visit details, but their structural relationship to the central waiting experience is unclear."
+    },
+    {
+      "sentence_id": 8,
+      "text": "and that�s the time I was being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by identifying the preceding visit as the experience of being patient."
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "During the @CAPS1 break my family went to @LOCATION4 except for my older brother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip and its timeframe for the experiences that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were head to @LOCATION1, @LOCATION4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides travel context without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The ride there was long but we made it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary transition detail about reaching the destination."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I woke up at my grandparents house there was already snow!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the journey to the snow-filled setting that frames the early vacation events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was very excited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction within the established arrival scene."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They got about six to eight inches of snow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary detail to the setting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We rested before we went out to enjoy the snow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a routine step in the day's chronology."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Later while I was outside I got a visit from old friends of mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the friends episode within the established vacation setting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I hadn't seen them since @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Background detail about the friends."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We talked and hung out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary activity within the friends scene."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They told me that I was lucky to get out of school early for @CAPS1 break.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the school-break conversation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They still had to got to school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies context for the conversation."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I told them that if they're lucky then they would have to go to school for only half of the week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the conversation's ordinary exchange."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And they did get lucky.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly signals the outcome, which the next sentence explains."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@DATE3 they went to school and the rest of the week they got off because the roads were icy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the friends' school schedule changed and resolves the preceding suggestion that they might get lucky."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I was very happy that they got the rest of the week off, now we were able to actually hang out during the break.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the consequence of the schedule change and fulfills the setup for spending time together."
+    },
+    {
+      "sentence_id": 16,
+      "text": "That night my grandma made us some barbeque chiken, scalloped potatoes, green beans and corn, and rolls.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A routine later event in the vacation chronology."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It was really good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief reaction to the meal."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I love my grandmas cooking and she's the head chef at the school that she works at.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds family and cooking information without advancing an organizing relationship."
+    },
+    {
+      "sentence_id": 19,
+      "text": "She is an amazing cook!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A repeated evaluative detail about the cooking, but it does not materially disrupt the sequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@DATE2 was a very cold day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks a new day and clearly advances the vacation chronology."
+    },
+    {
+      "sentence_id": 21,
+      "text": "My friends invited me to go shoot air soft guns.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the central air-soft episode that develops into the shooting incident."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It would me my first time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Establishes inexperience that prepares for the later difficulty with aiming and handling the gun."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Being with my friends again was fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general reaction to the outing."
+    },
+    {
+      "sentence_id": 24,
+      "text": "While I was trying to shoot an air soft gun, my friend @PERSON6 told me that I was shooting it wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action and exchange in the scene."
+    },
+    {
+      "sentence_id": 25,
+      "text": "\"@CAPS3 am I shooting it wrong?\" I asked him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue within the established shooting scene."
+    },
+    {
+      "sentence_id": 26,
+      "text": "He told me that he didn't really know and that I suck at shooting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exchange without a separate organizing effect."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I reminded him that it was my first time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the earlier first-time context in dialogue."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Then he put his arms around me to try to help me aim better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate action in the scene."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It was very awkward but I was a little frustrated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the narrator's reaction to the interaction."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Sometimes I hate it when people try to help me when I don't want it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general reflection on the scene, not a distinct structural link."
+    },
+    {
+      "sentence_id": 31,
+      "text": "And that was one of the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the general reflection to the specific event."
+    },
+    {
+      "sentence_id": 32,
+      "text": "But he was one of my good friends so it wasn't too bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the reaction but does not significantly organize later events."
+    },
+    {
+      "sentence_id": 33,
+      "text": "When we were done, @PERSON6 asked my to hold onto his air soft gun while he was getting something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets up the circumstances that lead directly to the accidental shot."
+    },
+    {
+      "sentence_id": 34,
+      "text": "He had also told me that the safety was on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Supplies the specific mistaken assurance that helps explain the ensuing accident."
+    },
+    {
+      "sentence_id": 35,
+      "text": "So while I was waiting, I was spinning the gun on one of my fingers and somehow I shot him in the back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Turns the setup into the central mishap and shifts the outing's direction."
+    },
+    {
+      "sentence_id": 36,
+      "text": "He freaked out a little bit and asked why I shot him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate reaction to the accident."
+    },
+    {
+      "sentence_id": 37,
+      "text": "\"I didn't mean too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the narrator's explanation; the following sentence completes the quoted response."
+    },
+    {
+      "sentence_id": 38,
+      "text": "I was spinning the gun on my finger and somehow I shot you!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the same response."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Pluse you said that the safety was on!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quoted explanation by referring back to the safety setup."
+    },
+    {
+      "sentence_id": 40,
+      "text": "@PERSON6 forgave me and told me that it wasn't my fault because it wasn't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the immediate blame and tension following the accidental shot."
+    },
+    {
+      "sentence_id": 41,
+      "text": "He saw that our friends @NUM1, @PERSON3, @LOCATION3, @PERSON1 were laughing and so was my cousin @PERSON4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group's reaction within the incident."
+    },
+    {
+      "sentence_id": 42,
+      "text": "@CAPS4 confesed that he was the one that shot @PERSON6 in the back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Reveals another participant's role, connecting the laughter to the group's shared shooting incident."
+    },
+    {
+      "sentence_id": 43,
+      "text": "So @PERSON6 decide that he was going to shoot @CAPS4 back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary next action in the group's response."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Then somehow it beacame an all out shooting between all of us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Expands the isolated mishap into a group event and completes the escalation of the scene."
+    },
+    {
+      "sentence_id": 45,
+      "text": "I had lots of fun that day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the narrator's reaction to the outing."
+    },
+    {
+      "sentence_id": 46,
+      "text": "It's one of my favorite memories when I was there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Identifies the shooting episode as a lasting memory, giving it retrospective significance."
+    },
+    {
+      "sentence_id": 47,
+      "text": "While I was still in @LOCATION4, my @CAPS5 @DATE4 asked if I can babysit for her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a later episode while explicitly keeping it within the same vacation setting."
+    },
+    {
+      "sentence_id": 48,
+      "text": "So the next day after lunch I let my little cousin @PERSON2 play in the backyard after he was done eating.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes routine circumstances for the babysitting episode."
+    },
+    {
+      "sentence_id": 49,
+      "text": "My baby cousin @PERSON5 was taking a nap so I told @PERSON2 that we can't be to loud.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the constraint that explains why they need to stay quiet during the episode."
+    },
+    {
+      "sentence_id": 50,
+      "text": "I decide to go play outside in the snow with him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next activity in the babysitting sequence."
+    },
+    {
+      "sentence_id": 51,
+      "text": "After we were done we decided to go back into the house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a straightforward transition between activities."
+    },
+    {
+      "sentence_id": 52,
+      "text": "We got locked out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the problem that drives the remainder of the babysitting episode."
+    },
+    {
+      "sentence_id": 53,
+      "text": "Then I remembered that @TIME1 when my @CAPS5 was still home, @PERSON2 was messing with the lock.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the lock problem to an earlier incident that may explain how it happened."
+    },
+    {
+      "sentence_id": 54,
+      "text": "So I decided to go around the house and try the front door.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary response to being locked out."
+    },
+    {
+      "sentence_id": 55,
+      "text": "It was locked too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the result of trying the front door."
+    },
+    {
+      "sentence_id": 56,
+      "text": "@PERSON2 told me that the garage door can open, but he didn't know the code.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail in the attempt to get inside."
+    },
+    {
+      "sentence_id": 57,
+      "text": "I felt really stupid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction to the predicament."
+    },
+    {
+      "sentence_id": 58,
+      "text": "After a couple minutes more we went over to one of their neighbors house so that I can call my @CAPS5 because I didn't have her cell phone number.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Advances the efforts to resolve the lockout and explains the need to seek a neighbor's phone."
+    },
+    {
+      "sentence_id": 59,
+      "text": "But the neighbor only had their house number.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an obstacle in the ongoing attempt to reach the aunt."
+    },
+    {
+      "sentence_id": 60,
+      "text": "Then I called my dad so that I can get her number.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Shows the next step taken to overcome the obstacle of not having her number."
+    },
+    {
+      "sentence_id": 61,
+      "text": "I told him what happend and he started to laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the phone conversation and laughter within the incident."
+    },
+    {
+      "sentence_id": 62,
+      "text": "@PERSON5 was still taking her nap so things were still kind of ok.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the immediate stakes while they remain outside."
+    },
+    {
+      "sentence_id": 63,
+      "text": "I called my @CAPS5 and we waited until she got home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Shows the successful contact and waiting that resolve the practical problem."
+    },
+    {
+      "sentence_id": 64,
+      "text": "She told me that it was ok and it happend to her twice while @PERSON5 was taking a nap.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Reassures the narrator and connects the lockout to an established household occurrence."
+    },
+    {
+      "sentence_id": 65,
+      "text": "She also said that sometimes before she goes outside she takes a key with her of makes sure that the door was unlock.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds practical information after the lockout has been resolved."
+    },
+    {
+      "sentence_id": 66,
+      "text": "I learned a little lesson that day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general reflection without specifying or integrating the lesson."
+    },
+    {
+      "sentence_id": 67,
+      "text": "But other than that @PERSON2 and I had fun outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the outing's overall experience after the lockout."
+    },
+    {
+      "sentence_id": 68,
+      "text": "I had such a great time while I was in @LOCATION4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the vacation experiences as a whole and begins the closing reflection."
+    },
+    {
+      "sentence_id": 69,
+      "text": "Just being in @LOCATION4 is one of my favorite places to be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concluding reflection on the destination."
+    },
+    {
+      "sentence_id": 70,
+      "text": "Espicially when I'm with my friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the closing thought by identifying the company that makes the place meaningful."
+    }
+  ]
+}

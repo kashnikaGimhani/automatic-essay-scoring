@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author is writting about taking books off that the adult's don't want the book's the  end they won't have book's to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Opens by referring to the censorship issue and the author's warning, though the setup is unclear."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They take out the books that have bad words or pictures in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about what is removed without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well I don't really belive that they should take them out becuase they het intresting well some of them do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's opposition, giving the response a recognizable argumentative direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well I'm not a fan of reading I dont really like reading but I have to anyway and I dont think it should be taking out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the opposition immediately after the position without developing its reason, interrupting progression with repetition."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I don't really think it should be taken out for some reasons it's better to have them so kids can read and learn bout the pictures.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the stance and introduces a learning reason that overlaps with the earlier claim that the books are interesting, without clearly organizing the reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some book's aren't that bad to kid's like to elementary kid's the only book's they like are the one's with picture's in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example about younger children's preferences within the body argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The @CAPS1 school and middle school kid's like the chapter kind of book's and intresting book's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the age-based examples without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The parent's would like them to have educational book's that will help the kid's learn new word's and school related stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Introduces parents' preference for educational books as a distinct reason in the body."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The book's the adult's want are the kind that have meaning to like have alot of knowledge and school realated stuff.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the educational-content point from the preceding sentence rather than advancing to a distinct idea."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They want there kid's to learn about what they are reading.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reiterates the same parental learning point, prolonging the overlapping group without adding a new structural step."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But yea i din't think they should take out the bbok's that they have they shoul'd just leave them for the kid's becuase there atleast are educational to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "stance_restated",
+      "reason": "Returns to the main position and gathers the educational-book argument into a closing statement."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So the adult's would have more educational student's to relly on",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Adds an unclear, unfinished final thought after the attempted closing, leaving the ending unresolved."
+    }
+  ]
+}

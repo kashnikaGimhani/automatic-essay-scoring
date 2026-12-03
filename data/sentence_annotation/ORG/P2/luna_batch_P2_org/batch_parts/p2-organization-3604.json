@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that the books sould not be removed because people know what they are reading and if they dont like the book they sould leave it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the position on removing books and introduces the essay's argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There is no reson that the people would whant to remove any book for any reson because alot of people like different kinds of books",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Develops a distinct reason based on readers having different preferences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If they would remove any books they would be alot of people mad because those people mighit of really liked that book and wanted someone else to read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "supporting_reason",
+      "reason": "Adds a consequence of removal, developing the argument through the effect on readers who value the book."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That book might of also been in there family for a really long time and they want everyone in there family to enjoy that book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the reader-impact reason without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It would also not be good to remove a book because if they remove a book they have to get more books and that would cost more money to get more books it will also waste more papper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a separate cost-and-waste reason after the discussion of readers' attachment to books."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another reson that it would not be a good idea is that if you get another book replace the old one the people might not like the new book and the place where they have the book at will lose money and will not be good for them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Introduces replacement-book concerns as another reason but returns to the money consequence already raised, overlapping the preceding cost argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So thays what I think would be my opinion about removeing a book it would not turn out very good and the book store will lose alot of money because they got rid of a good book and broght back a reallty bad book",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and restates the position by drawing together the argument about removal and its consequences."
+    }
+  ]
+}

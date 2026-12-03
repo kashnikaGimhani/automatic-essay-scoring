@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There has been a problem with censorship in libraries recently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing library censorship as the essay’s subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Many books, movies, and music are being removed from libraries because they are found offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background on the issue without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are, however, libraries that do not remove items due to being offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a contrasting fact but does not distinctly advance the essay’s structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are many reasons as to why items are censored or not censored, but libraries should not have to censor certain items.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_body_setup",
+      "reason": "States the essay’s position and signals that reasons will follow."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One reason why offensive material should not be removed is because material that is considered offensive could be given a label that warns people of the material in the book or movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces a distinct first proposal as a reason supporting the position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If a child tries to check out a book or movie that has a warning label, they would have to have a parent with them to approve the item the child is getting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the warning-label proposal with an example of how it would work."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Whether or not children read or see the offensive material is the decision of the parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the first reason group by stating who makes the decision."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another reason offensive material should not be removed is because parents would have to approve the item that their child is getting.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "Introduces as a new reason the parental-approval point already developed in the preceding group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If they believe the material is too mature for their child, they could restrict them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Continues the second group by repeating parental control rather than developing a distinct reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If the item doesn't seem too harmful, they could allow it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Adds the other parental choice, but it continues the already established parental-decision argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That decision, however, is up to the parents.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the parental-choice point already made in the preceding groups, stalling progression."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Books or movies that are considered offensive could also be given their own section of a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_proposal",
+      "reason": "Introduces a distinct library-based proposal after the parental-control discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Children would not be allowed in that section without parental supervision.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the proposed section would operate."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And that, again, is the decision of the child's parents.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the parental-decision point already repeated across earlier groups, rather than advancing the section proposal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There are many reasons why offensive material should not be banned.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding summary of the position."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That sort of material, however, should have restrictions on who should and should not check them out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_closure",
+      "reason": "Closes with a qualification that ties the anti-ban position to the essay’s proposed restrictions."
+    }
+  ]
+}

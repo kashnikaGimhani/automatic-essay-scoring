@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am going to talk about what I think patience is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the subject that the following statement and example develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think patience is about waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_development",
+      "reason": "Narrows the opening topic to waiting, which the cotton-candy line illustrates."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example �you were very patience in line for cotton candy�, said the clown.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_example",
+      "reason": "Provides an example of patience in line that connects to the preceding idea of waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You know something like that",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers conversationally to the example without adding a distinct structural connection or development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I know this a short story, I�m sorry.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Ends with an apology about the story's length rather than connecting the example to the patience idea."
+    }
+  ]
+}

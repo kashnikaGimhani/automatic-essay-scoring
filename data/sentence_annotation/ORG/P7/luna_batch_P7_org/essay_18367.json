@@ -1,0 +1,82 @@
+{
+  "annotation_order": 390,
+  "essay_id": 18367,
+  "gold_score": 5,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 18,
+  "content": 5,
+  "organization": 5,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 5.0, 'organization': 5.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 18}",
+  "essay_text": "One day my dad needed his keys and I had them. His keys were some were in my room so I looked every were. After twenty minutes went by I still could not find them but my dad was still patient: I deystroyed my room looking for his keys, they were not in my dresser, closset, bed, or on my floor. I just had them to unlock the car and now the keys are gone then when I went to tell my dad who was being so patient for a hour I fond them in my pocket.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day my dad needed his keys and I had them.",
+      "start_char": 0,
+      "end_char": 46,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the key-related situation that motivates the subsequent search.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "His keys were some were in my room so I looked every were.",
+      "start_char": 47,
+      "end_char": 105,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the keys being in the room to the start of the search.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "After twenty minutes went by I still could not find them but my dad was still patient: I deystroyed my room looking for his keys, they were not in my dresser, closset, bed, or on my floor.",
+      "start_char": 106,
+      "end_char": 294,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the search from continued failure to a more extensive effort and specifies where the keys were not found.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "I just had them to unlock the car and now the keys are gone then when I went to tell my dad who was being so patient for a hour I fond them in my pocket.",
+      "start_char": 295,
+      "end_char": 448,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Revisits the keys' purpose and resolves the search when they are found in the pocket.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

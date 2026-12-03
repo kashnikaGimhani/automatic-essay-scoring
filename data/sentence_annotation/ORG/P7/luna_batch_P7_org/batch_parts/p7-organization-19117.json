@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Can you @CAPS1 a time in your life when you had to wait for something for a very long time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A question frames the topic but does not establish a distinct stage in the narrator’s experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to wait for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the waiting experience that the later Christmas Eve events develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Do you think you knew what it is?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Turns from the narrator’s waiting experience to an unexplained question directed at the reader."
+    },
+    {
+      "sentence_id": 3,
+      "text": "� it was @CAPS2 eve.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the occasion for the wait, connecting the initial situation to the following account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was only five at the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Places the Christmas Eve experience in the narrator’s past and provides context for the events that follow."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I woke upon @CAPS2 eve couldnt wait till tomorrow.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the occasion and age to the narrator’s anticipation of the next day."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I told my self that all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Extends the anticipation through the day, linking the wish to wait until tomorrow with the ensuing activities."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I went outside to try and waste some time but that didn�t help because it was freezing out side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces an attempt to manage the wait and explains why the cold made it unsuccessful."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So had to come right back in the house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the consequence of the freezing weather and continues the failed attempt to pass time."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I didn�t have nothing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Explains why the narrator remains without an activity after returning indoors."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So I just kept wait, then �@CAPS4� my brother got up and I just played with him the whole day till we had to go to sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Moves from being bored and waiting to playing with the brother, a new activity that carries the episode toward bedtime."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then it was time to go to bed and I ran straight up to my bed room and got right to bed and woke up the next morning and I was so happy that I  didn�t had to wait anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Advances from bedtime to the next morning and fulfills the earlier anticipation of no longer having to wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I had to wait for ever",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the long wait after the preceding sentence has already resolved it, without developing a new stage.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I had to wait for ever."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I was  so happy that day but know @CAPS5 thirteen and I real don�t care anymore but I would still love to hear about your step to someday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "weak_conclusion",
+      "reason": "Reflects on the past happiness and contrasts it with the narrator’s present age and changed feelings, though the final address to the reader is loosely connected."
+    }
+  ]
+}

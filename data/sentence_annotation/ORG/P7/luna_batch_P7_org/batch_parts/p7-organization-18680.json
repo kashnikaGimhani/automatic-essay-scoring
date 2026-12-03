@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central topic that the following question and definition develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "What is patience?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Poses the question that the next sentence answers with a definition."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Patience is waiting for something calmly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Answers the preceding question and establishes the idea elaborated by the examples that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its waiting for the right time to propose, or ask her on a date.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Applies the definition to a specific situation in which someone must wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Life is going to be hard unless your patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the specific dating example to a broad claim about life without connecting the two."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You need to be patient when getting a job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Provides a concrete situation that develops the preceding general claim about needing patience."
+    }
+  ]
+}

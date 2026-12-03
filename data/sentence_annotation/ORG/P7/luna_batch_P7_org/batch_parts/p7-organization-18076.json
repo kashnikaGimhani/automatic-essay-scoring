@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a time when I was patience and I was waiting for a long time",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode and long wait that the subsequent search and family encounter develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "me my cousin, @PERSON1 was walking around town and we was looking for silly bans",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes who is involved and what they are looking for, setting the goal for the following search events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "ok first we went to the @DATE1 store but when we got there they was closed",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the search with a failed first stop, motivating the continued walking described next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "so we started walking again and then we saw my brother and my other cousin @CAPS1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from the closed store to the next encounter during the search."
+    },
+    {
+      "sentence_id": 4,
+      "text": "they was on bikes and we walk",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes how the group was traveling but does not establish a distinct change or connection in the episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "so then @CAPS1 said it�s a @PERSON2 store down there so walk down there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The cousin's suggestion directs the group to another place, connecting the encounter to their next stop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then @CAPS1 and my brother told us to get on the bike and they walk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the travel arrangement after the new destination is proposed and precedes the group's arrival there."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So we went to @ORGANIZATION1 and see how much they casy and they coats @MONEY1 and some of them coat @MONEY2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the group checking the items and their prices at the next stop, developing the search before they move on."
+    },
+    {
+      "sentence_id": 8,
+      "text": "so we went to @PERSON2 tree and they was a @MONEY3 but we didn�t get them because @PERSON1 didn�t like the ones they had",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the group rejects another option, linking the search's continued progression to @PERSON1's preference."
+    },
+    {
+      "sentence_id": 9,
+      "text": "so we went all over the when we found them she didn�t want them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "After the previous stop already establishes that she did not like the available items, this says they searched all over and found them without clearly identifying what was found or how this relates to the earlier rejection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So we went to my grandma house and she asked me where we was all day",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves from the prolonged search to its aftermath at the grandmother's house, where the day's events are raised."
+    },
+    {
+      "sentence_id": 11,
+      "text": "and I said we was out looking for some dom silly bans.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Answers the grandmother's question by reconnecting the closing conversation to the search's original goal."
+    },
+    {
+      "sentence_id": 12,
+      "text": "And my grandma said don�t go where @PERSON1 want to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the grandmother's response to the account of the day's search, setting up the narrator's following statement about patience."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If your mama tell you to come over here come over here and I was trying to be patience by not trying to yell at @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the grandmother's admonition to the narrator's effort not to yell, bringing the episode back to the stated theme of patience."
+    }
+  ]
+}

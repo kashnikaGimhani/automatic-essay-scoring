@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Un Patience @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The title names the topic but does not establish a distinct event or structural relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My name is @CAPS2 and I have a very hipper non patience horse named @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the horse whose impatience becomes the focus of the examples that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 is a chestnut quarter horse with a white star on his forehead who is very un patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the horse's impatient trait, which the subsequent incidents illustrate."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He is always hipper and ready to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the horse's eagerness that is developed through the preparation and ride examples."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For example when we are getting ready to go on a horse ride in our back trains he dose not stand still when I am tacking him up at the post.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins a concrete example of the impatience introduced earlier, during preparation for a ride."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And when we are on the ride he always is so far up ahead that I have to stop him to wait for the group.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the example from getting ready to the ride and shows a new consequence of his eagerness."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And that�s when he gets unpatient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects being stopped to wait for the group with the horse's impatience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "No matter what he will not stand still and wait for the group so I have to spin him around and walk back to the group.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the ride incident by connecting his refusal to wait with the narrator's response."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Meany times I have tried training him to be patient but I have always failed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds repeated training attempts and their failure as a further development of the horse's impatience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I guess he just always has to be doing something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Offers a reflection that explains the impatience illustrated in the ride and training episodes."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But I will always love him no matter how un patience he is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by returning to the horse's impatience while expressing the narrator's lasting affection."
+    }
+  ]
+}

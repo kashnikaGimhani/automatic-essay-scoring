@@ -1,0 +1,82 @@
+{
+  "annotation_order": 859,
+  "essay_id": 19120,
+  "gold_score": 4,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 16,
+  "content": 3,
+  "organization": 4,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 5,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 4.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 5.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 16}",
+  "essay_text": "@CAPS4  @CAPS1 lives in ohio. He goes to @CAPS2 middle school and day after school he was walking home when @CAPS3 his friend asked him to wait in the parking lot for him so that he could call his mother and ask if  @CAPS4 could stay at his house for the weekend. @CAPS4 had to wait an entire half hour while @CAPS3 talked and argued with his mother. But after @CAPS3 finished talking thanked @CAPS4 for being patient and they all spent the weekend at @CAPS8 house.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@CAPS4  @CAPS1 lives in ohio.",
+      "start_char": 0,
+      "end_char": 29,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The residence detail does not establish a distinct connection to the waiting episode that follows.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "He goes to @CAPS2 middle school and day after school he was walking home when @CAPS3 his friend asked him to wait in the parking lot for him so that he could call his mother and ask if  @CAPS4 could stay at his house for the weekend.",
+      "start_char": 30,
+      "end_char": 263,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the walk home and the friend's request, establishing the reason and anticipated outcome for the wait.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS4 had to wait an entire half hour while @CAPS3 talked and argued with his mother.",
+      "start_char": 264,
+      "end_char": 350,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the established request into the actual waiting period and shows what delayed the outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "But after @CAPS3 finished talking thanked @CAPS4 for being patient and they all spent the weekend at @CAPS8 house.",
+      "start_char": 351,
+      "end_char": 465,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier phone call and fulfills the request to spend the weekend together.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

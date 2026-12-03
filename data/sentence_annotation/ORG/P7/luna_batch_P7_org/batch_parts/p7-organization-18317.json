@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was the day of central @LOCATION1 and it was after school that I was in the paraid with my football team and the line was going really slow and eventally we have done and it was off the home with my best friend @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the slow parade line and the transition with his friend that precede the later wait for food."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well his preparing me and I went to his house and played a little and then we left to go get some food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from leaving the parade with his friend to getting food, leading into the drive-through wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So when we pulled into @ORGANIZATION1�s there were about @NUM1 cars and they were all in the drive through and we sat in the car for about half an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the crowded drive-through and half-hour wait that the following sentences explain and resolve."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But it was lucky because the game didn�t start until @NUM2 and it was @NUM3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the wait to the later game start, explaining why the delay was manageable."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So we sat there patiently and ordered are food and left to go to the football game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Resolves the drive-through wait and advances the episode to the football game."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And that�s a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by identifying the preceding waiting episode as an example of patience."
+    }
+  ]
+}

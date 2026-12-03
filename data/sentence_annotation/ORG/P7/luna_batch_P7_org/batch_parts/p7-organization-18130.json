@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 was swinging with her friend all day when she was swinging so high that the chain came loose and @PERSON1 fell, she was screaming in pain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the swing accident and injury that prompt the subsequent trip for care."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So they waked in the house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the injured characters from the swing toward the house before they continue to the doctor."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When they got to the house @PERSON1 was screaming and crying they all got in the car and drove to the doctors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects her continuing distress after the fall with the decision to drive to the doctor."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The nurse said that she had to wait an hour to see the doctor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the required wait that sets up the following account of her patience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 wasn’t patient until her and her friend were talking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows a change in her patience during the wait and identifies talking with her friend as the change’s context."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When the doctor was ready to see her she had forgot all about why she was there, @PERSON1 found out that she broke her arm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the anticipated doctor visit and reveals the injury that explains the earlier trip."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Later that day she thanked her mom and then called her friend and thanked her for helping her be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by connecting her thanks to the friend’s role in helping her manage the wait."
+    }
+  ]
+}

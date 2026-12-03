@@ -1,0 +1,260 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a time when I went to @ORGANIZATION1 @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip that the later traffic, waiting, and rides develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were driving to @ORGANIZATION1 then there was a long line of traffic so we had to wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the trip to the traffic delay that establishes the first waiting episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So we waited on a bridge for @NUM1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the traffic delay into a specific period of waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was a night more coming true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This unclear description does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We got hungry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction during the wait that does not clearly motivate or change the sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We really didn�t compliments.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement has no demonstrable organizing effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But we were there for a long time, about @NUM2 we got into the pork.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the prolonged wait to arriving at the park, advancing the trip toward its activities."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So we were deciding which roller coaster to go on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects arriving at the park with choosing an activity."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We decided to go on the @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the choice of activity into a specific ride decision."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We looked at the line",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the ride decision toward assessing the wait before getting in line."
+    },
+    {
+      "sentence_id": 10,
+      "text": "it was a @NUM3 hr wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the expected duration of the wait that the following line and ride events develop."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We got in line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the stated wait estimate with the action of beginning to wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@PERSON1, @PERSON1, and my brother @PERSON1 were companing a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes companions during the wait but does not clearly develop a new stage or connection."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Again it was a nightmare coming true.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier nightmare description without adding a clear new development to the waiting episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So my dad and I were fine with the line for the @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the companions' reaction to the wait with the narrator and father's acceptance of the line."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Actually it didn�t take as long as I thought it would.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Revises the expectation of a long wait before the ride, changing the anticipated course of the episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After the wait we got on the roller coaster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier ride choice and waiting by moving the episode to boarding the coaster."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We were laughing and scared at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction during the ride without a distinct structural effect."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The coaster was over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the end of the ride and leads into the narrator's response to it."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I was sad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction to the ride's end that does not independently alter the progression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "But it was worth the three hour wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the ride's outcome to the earlier wait and resolves whether the wait was worthwhile."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Later that day we rode the @CAPS3 the first ever built standing coaster",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a later ride as a distinct episode following the first coaster."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I was scared again",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Reconnects the later ride to the earlier fear during the first coaster."
+    },
+    {
+      "sentence_id": 23,
+      "text": "the wait was @NUM4 hours long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the duration of the later ride's wait, which the following reactions and outcome develop."
+    },
+    {
+      "sentence_id": 24,
+      "text": "And @PERSON1 and my brother @CAPS4 dying from the wait.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds companions' reaction to the established wait without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 25,
+      "text": "But the wait only felt like an hour long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the stated wait duration with how it felt, developing the experience of the later wait."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I was scared of that coaster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the later coaster without clearly advancing the event sequence."
+    },
+    {
+      "sentence_id": 27,
+      "text": "But I loved it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts fear with enjoyment, giving the later coaster episode a change in response."
+    },
+    {
+      "sentence_id": 28,
+      "text": "It was a lot of fum to ride roller coasters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Broadens the positive response to the rides into a concluding reflection on the experience."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We left after a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from the rides toward the end of the day's outing."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It was a long day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Summarizes the day after the departure and provides a closing reflection on the outing."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The end.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A formulaic ending that adds no distinct structural connection beyond the preceding close."
+    }
+  ]
+}

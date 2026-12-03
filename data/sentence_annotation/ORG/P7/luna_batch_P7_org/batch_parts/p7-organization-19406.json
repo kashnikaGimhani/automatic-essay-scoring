@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My mom�s in the hospital!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central situation of the mother’s hospitalization that the account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom was in the hospital!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the hospitalization already announced in the opening without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She was getting a life-threting surgery.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the hospitalization into the surgery that motivates the narrator’s waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This is a story of a time I was of a time I was patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Frames the account, but does not establish a distinct connection among its events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom didn�t feel good for two years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Provides earlier background that leads into the doctor visit and diagnosis in the next sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And when she whent to the doctors for a �cheak-up� it turned out she had heart disease @NUM1 main artary block ages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the preceding prolonged illness to the diagnosis that explains the surgery and waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So I had to wait while she was getting  �preped�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the diagnosis and surgery preparations to the narrator’s need to wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It took two hours which felt like forever!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the preparation wait by specifying its duration before the narrator sees her mother."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then I got to see her for five minutes then she had to be taken to the surgery room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the preparation wait to a brief visit and then the transfer for surgery."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The surgery took five hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the length of the surgery, extending the waiting episode begun during preparation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I sat in the waiting room after school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Places the narrator in the waiting period during the surgery described immediately before."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I did my homework and read magizens.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Shows activities undertaken during the established waiting-room episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was very worried about my mom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an emotional reaction within the waiting episode but does not distinctly change its progression."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But then the doctor comes in and says no one can see her for a whole day!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the doctor’s news as a new obstacle that extends the wait beyond the surgery."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I had to be patient and wait till the next day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows through on the doctor’s news by establishing the next stage of waiting."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That was the time I had patients and it payed off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by revisiting the patience theme and presenting the wait as worthwhile."
+    }
+  ]
+}

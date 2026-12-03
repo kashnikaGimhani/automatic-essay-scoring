@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Last @DATE1 I went with some friends to the @ORGANIZATION1 @CAPS1 @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the concert outing that the later account of seeing the band and waiting for autographs develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The @ORGANIZATION1 is about christan rock music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background about the venue without establishing a distinct stage or connection in the episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The part that sticks out the most is seeing my favorite christan rock band, @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the band as the central event, which the following concert details and autograph wait continue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They played new songs and had a lot of guitar solos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds concert details without advancing the later waiting episode or creating a distinct structural transition."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I bought one of their cd's and it was amazing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concert-related detail but does not meaningfully connect or advance the autograph-wait episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The past that made me patient was the line that my friend @PERSON1 and I had to wait in to get autographs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode and establishes the autograph wait developed by the following sentences."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It almost streched out the gate into the parking lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the line's considerable length, developing the difficulty of the wait introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The bad part was we were pretty much at the end of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the further obstacle of being near the back of the long line, extending the established challenge."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Even though the wait was long the girl behind us was super nice so we ended up making a new friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the long wait to a positive development that changes the experience before reaching the front."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When we finally got to the front the wait was all worth it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the waiting episode and evaluates its outcome, fulfilling the earlier anticipation of getting autographs."
+    },
+    {
+      "sentence_id": 10,
+      "text": "All of the band members were super nice and I gave there lead singer @CAPS3 my lucky braclet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows what happened at the front of the line, supplying the outcome that explains why the wait was worthwhile."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That was the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by identifying the completed autograph-wait episode as the occasion of patience."
+    }
+  ]
+}

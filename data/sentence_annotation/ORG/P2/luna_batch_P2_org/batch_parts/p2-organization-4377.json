@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that not all books should be banned, but some books should.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a qualified position that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "For example their are many good books that are banned because it @MONTH1 have a little bit of cussing in them but I believe that is ok, I mean it isn't like the child wouldn't hear the same words maybe even worse if he turned on his @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the position with an example but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But if a book talks about certain things it should be banned, such as hate against other races, or it talks negatively about someones religion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Contrasts the preceding qualification and specifies a distinct basis for banning books."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example I read a very famous book called The @CAPS2 of @PERSON3 by @PERSON4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_example_introduction",
+      "reason": "Introduces a personal example to develop the preceding position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This was a very good book but for some reason it was banned in my @ORGANIZATION1 @CAPS4 so I couldn't check it out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail of the example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had to go to the @CAPS3 @CAPS4 to get it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example with a supporting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I don't understand what is so wrong with The @CAPS2 of @PERSON3 that it is banned by @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction within the example but does not alter the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This book @MONTH1 talk of a mischevious youngster who runs away, does alot of differnt crazy activites, and even smokes but this is no worst then what we are exposed too on @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details and comparison to the book example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If I was a administrator in a @ORGANIZATION1 I would look at what is the meaning behind the book and what it is trying to express.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "criterion_introduction",
+      "reason": "Shifts from the personal example to a general criterion for judging books, establishing the next idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For example if a book is offensive to some one for instance a book written by the @PERSON1, this piece shouldn't be aloud on the shelve.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example applying the stated criterion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But if it is a book about the @CAPS7 @CAPS8 and the @ORGANIZATION3's view on slavery this would be ok.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_example",
+      "reason": "Introduces a contrasting case that develops the distinction between harmful content and historical material."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Because the @PERSON2 book is more hate than anything it is for instance promoting the @PERSON2 and that isnt right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the first case within the comparison."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But the book on the @CAPS7 @CAPS8 and the @ORGANIZATION3's view on slavery is a part of our history it shows differnt ways of thinking of the time that we don't really know if they were right or wrong it is just what they believed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_reason_development",
+      "reason": "Returns to the contrasting historical case and explains why it belongs on the shelf, completing the comparison."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So my point I am trying to express in this piece is that don't hate a book because maybe the language in it or the events in it @MONTH1 not be what you agree with but judge the book because of the message that it is trying to express.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Summarizes the essay's central criterion and signals closure."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Hopefully you will agree with me in this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Completes the conclusion with an appeal to the audience."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But if a book talks about certain things it should be banned, such as hate against other races, or it talks negatively about someones religion.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "reopened_argument_after_closure",
+      "reason": "After the essay has signaled closure, it reopens an earlier reason without advancing it."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I have expressed my opinion on this matter I hope you agree with me and can maybe convince the @ORGANIZATION1 that they need to take a second look at what kind of books we keep on our shelves and what kind of books we take off our shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "audience_directed_closure",
+      "reason": "Ends by addressing readers and urging reconsideration, providing a newspaper-directed closing appeal."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a nice sunny day outside, in the middle of the @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outdoor setting for the outing that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was so hot outside, it was like the sahara desert.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds weather description without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�honey get your bathing suit on, and some shorts, and get into the car,� my mom shouted out the window.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the unexpected outing and prompts the narrator to get ready."
+    },
+    {
+      "sentence_id": 3,
+      "text": "�@CAPS1 mom,� I questioned.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The narrator's question advances the setup toward the explanation of the surprise."
+    },
+    {
+      "sentence_id": 4,
+      "text": "�it�s a suprice�she answered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's answer sustains the surprise and connects her instruction to the trip."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I did what she told me while wondering where @CAPS9 were going.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator following the instruction while carrying the unresolved destination question into the arrival."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When @CAPS9 got there, I knew exactly where @CAPS9 were.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the destination question raised during the drive."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@STATE1 @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the destination, but its structural role is already established by the preceding reveal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I got out of the car with a huge grin on my face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the arrival into the narrator's excited response at the destination."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�@CAPS3 going to go on @CAPS4 @CAPS5, want to come,� I asked my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the intended ride, leading into the wait at its line."
+    },
+    {
+      "sentence_id": 10,
+      "text": "�@CAPS6, sounds like fun she replied.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reply is routine dialogue and does not create a distinct structural shift."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When @CAPS9 got to this heart-throbbing roller coaster I looked, and the line was all the way to the end of the sidewalk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long line as the challenge that motivates the ensuing impatience and wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "�@CAPS7, I don�t want to wait mom, its too long of a line,� I complained.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the long line to the narrator's reluctance, setting up the mother's response about patience."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�@CAPS8 patient, sweety @CAPS9�ll @CAPS8 on the coaster in no time,� she replied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's reassurance responds to the complaint and frames the wait that follows."
+    },
+    {
+      "sentence_id": 14,
+      "text": "One hour later���",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the passage of time and advances the established waiting episode to a later stage."
+    },
+    {
+      "sentence_id": 15,
+      "text": "�mom its taking forever.� I whimpered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator still struggling after an hour, developing the earlier complaint through the prolonged wait."
+    },
+    {
+      "sentence_id": 16,
+      "text": "�@CAPS9 are the next ones in line,� she replied still smiling.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The news that they are next signals the wait nearing its end and leads into boarding."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So when the gates opend i was so excited and nervous, I couldn�t believe that I waited an hour to get on one ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Resolves the line-waiting episode by moving from the gates opening to the narrator's realization that the wait is over."
+    },
+    {
+      "sentence_id": 18,
+      "text": "�You were very patient,� my mom said with her hair sticking straight up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure and reflection",
+      "reason": "The mother's comment revisits the patience demonstrated during the wait as the ride episode concludes."
+    },
+    {
+      "sentence_id": 19,
+      "text": "�@CAPS6 I was, and @CAPS3 proud of that,� I said to myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends the episode by affirming the patience established through the preceding wait."
+    }
+  ]
+}

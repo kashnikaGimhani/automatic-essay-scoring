@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that all the bad books should be taken out of a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay’s position at the outset, establishing its central argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "All the bad books, music, magazines and movies no one really wants to read.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the opening claim while shifting from books to all media without developing a distinct reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If a kid picks up the book and reads it, and there are bad content in the books, magazines, music and movies that would be bad to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops a supporting concern without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If they are young enough and they don't know if the movies or anything else in the library are bad, then it's the library's fault for letting them get the book movies, music or magazines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the opening concern without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If the parent doesn't know that their kid read the book their parents will be wondering where they got bad phrases from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting consequence within the opening discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are people that think that any libraries should have any bad books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces an opposing view but leaves it unresolved before moving to separate media categories."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There are many things in books that parents don't want their children to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct book-focused reason group after the opening discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are things like books that talk about sex.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the book-focused group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There can also be language that the kids should not read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the book-focused group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I know for sure, that I don't want my kids to read anything bad when they grow older.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Closes the book discussion with the writer’s personal position before the essay shifts to music."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There are also music that parents don't want kids to listen to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly opens a separate music-focused reason group, continuing the media-by-media structure."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There is things like sex songs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the music-focused group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are also things that don't say sex directly, but imply it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the music discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I never want my kids to listen to bad songs like that, I want them to be responsible and not listen to terrible songs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Returns to the writer’s position and completes the music-focused discussion before introducing movies."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There is also movies that I don't want my kids to watch, because of the content of the movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens a distinct movie-focused group in the established sequence of media categories."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There are so many things in this world that contain bad things, which all have something to do with sex.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a broad supporting claim to the movie discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Latly all the movies that came out are very inapropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a further claim within the movie-focused group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Their is one more thing that I think is very important, which is magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals and introduces the final media category, continuing the essay’s orderly sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There are many things that can happen in magazines like porn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting example within the magazine-focused group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I hate when kids are tempted or forced to look at porn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal reaction to the magazine discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I think in general we should get rid of porn, and descusting pictures in magazines.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a recommendation limited to magazine content, leaving the essay’s broader position on removing bad materials without an overall conclusion."
+    }
+  ]
+}

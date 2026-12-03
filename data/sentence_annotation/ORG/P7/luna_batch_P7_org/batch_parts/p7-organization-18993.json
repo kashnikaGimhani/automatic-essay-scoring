@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you have a mother who is bisy all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the busy-mother situation that the next sentence confirms and the travel episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If not i do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Answers the opening question and establishes the narrator's busy mother as the focus."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For some reason I like travel every where with her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mother's busy situation to the narrator's reason for accompanying her."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One day we went to a place that I forgot the name of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the general travel context to a specific outing that the account of patience develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was so patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "States the central experience of patience before the next sentence explains its difficulty and the final sentence illustrates it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Being patient is kind of hard because, you really dont have nothing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why patience is difficult, giving context for the narrator's later account of waiting without complaining."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 took her like @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a reliable structural connection or progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was happy when we left but I wasnt say things like, come on, hurry up, @CAPS1�s taking to long, @CAPS2 hungry, @CAPS2 ready to leave and things like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the outing by linking the departure to the narrator's restraint from complaining, fulfilling the earlier claim of patience."
+    }
+  ]
+}

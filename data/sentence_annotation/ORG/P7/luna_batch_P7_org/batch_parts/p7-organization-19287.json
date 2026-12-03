@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient I was patient when I was in @CAPS1 or @CAPS2 appointment to wait in the waiting room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the waiting situations that the following examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My some teacher says wait a minit because teachers are talking to someone else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the speaker must wait, connecting the teacher's request to the delay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When I have any @CAPS3 teacher says don't open it so I always been patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another circumstance in which the speaker waits and connects it to being patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When someone tells me to wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the waiting instruction from the teacher examples without adding a distinct stage or development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I also be patient when I'm waiting for the buses, airplanes, trains to come.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Broadens the examples from teacher-related waiting to waiting for transportation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I be patient when I'm bored to wait sometimes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds boredom as another circumstance within the established examples of waiting patiently."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That's how I've been patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by referring back to the preceding examples as ways the speaker has been patient."
+    }
+  ]
+}

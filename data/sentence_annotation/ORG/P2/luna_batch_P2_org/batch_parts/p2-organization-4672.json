@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people i know would be very upset if there was'nt anymore books on the shelves of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing concern about removing books from the library."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think there should be books that are offensive, who wants to read a book that is boring and not exciting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay’s position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The libraries should have lables on the books so when people go to check them out the books there would have a lable that says this book @MONTH1 not be right for sertin people and my contain bad language.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "Develops the position with a specific proposal for how offensive books could remain available."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Thats just a example.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers to the preceding example without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There should be adult and children sections in the library maybe sections for every type of books like murder and mystery.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_proposal",
+      "reason": "Introduces a related, distinct way to organize library materials after the labeling proposal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "That also goes for the movies, music and, magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "scope_extension",
+      "reason": "Extends the preceding proposal from books to other materials named in the prompt."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I love going though the books in the library you never know what to expect out a book",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_ending",
+      "reason": "Ends on a personal observation without connecting it clearly to the proposals or completing the argument."
+    }
+  ]
+}

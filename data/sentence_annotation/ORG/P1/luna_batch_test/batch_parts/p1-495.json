@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local newspaper, @CAPS1 you know that every @NUM1 out of @NUM2 obese children spend @NUM3 or more hours a day on a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_hook",
+      "reason": "Opens in letter form and uses a question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computer @MONTH1 be fast and convient, but why of computer our country is one of the most obese countries in the world because of the \"technology\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim about technology without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are bad for humans because they keep people from enjoying nature, keep people from spending quality time with their families, and they give people less time to excersice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_preview",
+      "reason": "States the position and previews three reasons that organize the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First off, people can't enjoy nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Begins development of the first reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 4,
+      "text": "As you know, forest are being chopped down and pollution is destroying our world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the nature discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People need to see how beautiful our world is if we really want to save it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Second, being on a computer makes you stay inside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the next body point, maintaining a recognizable sequence of reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People stay inside for at least 6-@NUM2 hours a day depending on your job or if you are in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the point about staying inside."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Lastly, @CAPS2, computers take away from time that should be spent with friends or family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the family-and-friends reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 9,
+      "text": "First people will became anti-social.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When being on computer for a long time, people will forget how to interact with others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "With millions of people like that, our society will soon become choos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the existing discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2, some people do all of their they get obsessed and then their family @MONTH1 leave them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the family-related discussion, though its specific details do not establish a separate structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They will they fall into a depression.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the same idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Last, computers are a waste of time, money and effort.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_reason_signal",
+      "reason": "Signals a final reason but shifts to a new, undeveloped point instead of completing the previewed exercise reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This shows why computers are bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Appears to conclude the essay before another major reason is introduced."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Lastly, being on a computer gives you less time to exsecise and stay healthy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_body",
+      "reason": "Restarts the body with a previewed reason after an apparent conclusion, disrupting the progression."
+    },
+    {
+      "sentence_id": 17,
+      "text": "First of all, people will get fat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a supporting detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "With less time to exersize, people can't burn the calories and will get obese.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason with a related explanation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Then, without excersice, peoples' bobies will become more prone to diease and injury.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise discussion with a related consequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Last but not least, people without healthcare won't be able to pay the medical bills and @MONTH1 become homeless.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further consequence within the same idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This is why computers are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides an essay-ending statement that returns to the overall position."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1, Experts are concerned about the use of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "Uses a letter salutation and introduces the topic that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They say that they spend hours on the computer and less time exercising enjoying nature, and interacting with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly establishes the writer's stance before the reasons are developed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "While people use the computers, they don�t interact and meet new friends in person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They stay inside and don't get excersise, and kids might talk with strangers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds claims but does not clearly organize or connect the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When we use computers we chat with friends online and don't really interact with others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-interaction idea with a supporting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We meet new friends and chat online and never meet them and socialize, so that is one disadvantage of a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Summarizes the social-interaction discussion as a disadvantage, completing the first reason before the next one."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another problem is lack of exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a distinct second reason and advances the sequence of the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "While we are on the computer we spend a lot of time and sometimes causes us to even forget to exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then we slowly begin to get unhealthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the exercise argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Another major problem of computers is talking or chatting with strangers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces a distinct third reason, continuing the recognizable sequence of disadvantages."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some might meet some random people online and give them personal info.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the strangers argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Kids might even meet with some of the strangers they talked to online and get hurt!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting detail within the same reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "well thank you for reading my opinions about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Begins a conventional letter-style closing after the body reasons."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I hope you take them into consideration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_request",
+      "reason": "Completes the closing by addressing the reader and tying back to the persuasive purpose."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Kids and even adults dont interact with freinds, lack exercise, and give personal information to strangers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_closing_restart",
+      "reason": "After the letter has closed, it restarts the body by listing the reasons again without a clear recap signal."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "i believe that there shouldn't be any censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the position on censorship and gives the essay a clear starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The reason why I say that is because of our first amenment which is freedom of speech we should be able to put anything in books, magazines,music,movies, and etc..",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces freedom of speech as a reason and previews the kinds of materials covered."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The other reason why we shouldn't take them off the shelf is because we should be able to tell if the book is good enough for your age or your viewings, depends on your point of views.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Signals a second, distinct reason, shifting from freedom of speech to judging material by age or viewpoint."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first reason is the first amenment which is freedon of speech.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the first reason after introducing a second one, repeating the earlier reason instead of developing the announced age-or-viewpoint reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The reason why I say that is because we should be able to but what ever in our books that expresses our feelings in any way shape or form.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the freedom-of-expression point but does not resolve the gap in development of the other announced reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also, if we start taking stuff away because of censorship in books it will go farther than that and it will come to a point where the first amenment will become cease.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_progression",
+      "reason": "Advances the freedom-of-speech argument by extending it to a consequence of removing material."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In my culmination I have made my point that there shouldn't be any censorship in anything because of the first amenment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the ending and restates the central position as a conclusion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I also said the reason why we shouldn't have censorship is because it's another way to express yourself or your point of views.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Completes the ending by summarizing the expression-related rationale."
+    }
+  ]
+}

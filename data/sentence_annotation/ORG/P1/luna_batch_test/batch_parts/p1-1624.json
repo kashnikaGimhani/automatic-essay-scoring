@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 of the @ORGANIZATION2, @CAPS2 you know that computer have been around since the @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper recipient and opens the letter with a broad lead-in to the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Ever since then, many people have had a better life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers really help the elderly out a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct reason that the following sentences develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When they need to pay a bill, they could just log in, pay it and move on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the elderly-benefit idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another thing is if they need to write a letter, but their handwriting isn't that elegable anymore, they could type it, print it, and be done.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This way the person receiving the letter will be able to read the letter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers are a fad that will never die out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Abruptly leaves the elderly-benefit examples for an undeveloped general claim, interrupting the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Doctor @PERSON2 of the @ORGANIZATION1 in @PERSON1 said, \"The children I work with use computers everyday to build their hand to eye skills, ever since they have increased that skill @PERCENT1.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "supporting_reason",
+      "reason": "Introduces a separate benefit—children's hand-eye skills—with supporting testimony."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The corperate from @ORGANIZATION3 said that @NUM1 out of @NUM2 people agree that everyone should have a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a statistic without a distinct organizational function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computer help you out with projects and I think everyone should have one too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States another claim but does not establish a clear structural connection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Are you ever sitting home with nothing to do?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_section_opening",
+      "reason": "Opens a new appeal to readers that leads into the recreational-use discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well, why don't you go out and buy a computer to play with?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal without a distinct organizational function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Computers can help you do all types of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Introduces the broad claim developed by the following examples about games."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If you like to play video games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the recreational-use discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "then you'll love one of these machines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding thought without a distinct structural function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "They have all types of game systems out there just for computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the games discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They also have web sites you could go on just to play them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the same discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I'm sure most of you like to play games, so why not try it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal to readers within the games discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "A basic computer isn't that much if your worried about the money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a cost-related detail to the appeal."
+    },
+    {
+      "sentence_id": 19,
+      "text": "So go out and buy one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the recommendation without serving as essay-wide closure."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There is a lot of people in college now and mostly all of them have computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Introduces a distinct college-related reason for having computers."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They make research easier and faster to find.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a benefit within the college-related idea group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Which would you rather do get ready, jump in the car, drive to the library, search for a book, stand in line, and check it out, or, get on the computer, search what your looking for and be done?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research benefit with a comparison."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You make that decision.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the comparison but not the essay or a major idea group distinctly."
+    },
+    {
+      "sentence_id": 24,
+      "text": "When college students get stressed which happens all the time, they could turn on music from the computer to calm them down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another computer benefit within the college-related discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Computers have changed the world in a good way, and they continue too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the essay's broad position and signals closure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "You should buy a computer today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Ends with a direct recommendation that completes the persuasive letter."
+    }
+  ]
+}

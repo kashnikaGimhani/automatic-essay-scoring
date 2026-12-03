@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do I belive that ceratin materials should be removed from shelves if they are found offensive?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_opening",
+      "reason": "The opening question is immediately restated in the next sentence, delaying a clear progression into the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Wath I am going to discuss about is do I belive certain materials should be removed from shelves if they are found offensive?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_opening",
+      "reason": "It repeats the opening question instead of advancing the introduction toward the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I will also talk about my introduction, abody and conclution.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "It announces essay sections rather than organizing the subject, and the later ending does not fulfill this signal coherently."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Do I belive that books, music, movies, magazines, and anything else in any book shelves or any other shelves that is offensive to anyone should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "It states the essay's position and introduces the central issue for the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I think this because nobody should be offended by anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "It gives a reason for the position without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Everyone should not live offended by anything or anyone.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "It restates the preceding reason without developing it, interrupting progression within the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I just explaned and talked about if the offensive things in shelves should be removed, and I answerd yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "It recaps the central question and answer as an attempted concluding summary."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I also talked about the introduction, a boby, and introduction",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "After the attempted summary, it repeats section references, including introduction twice, and leaves the essay without a coherent ending."
+    }
+  ]
+}

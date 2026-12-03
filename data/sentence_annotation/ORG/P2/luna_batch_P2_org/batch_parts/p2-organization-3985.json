@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper staff, @CAPS1 @CAPS2 is @PERSON1 I @CAPS3 to @CAPS4 @CAPS5 @CAPS6 I am in the @NUM1 grade.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts to address the newspaper, but does not establish a clear organizational function beyond the greeting and personal introduction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The reson for this letter is that I belive that certain material, such as books, music, movies, magazines, etc. Should be removed from the shelves if they are offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay's position on censorship, establishing a recognizable direction for the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The reson why I think it should be done because kids know days minds be every where from pron to games to bad music etc.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_reason_group",
+      "reason": "Announces a reason but leaves its relationship to the claim unclear and does not organize the examples into a coherent argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In @CAPS7 books, magazines, movies, have things in it that shouldnt be in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the concern about offensive content in media, developing the stated rationale for removal."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When kids get a hole of it they act like they anit never seen nothing like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the concern about children and media without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When they get on the computer they get on web sites that they know they are not suppossed to be on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from offensive library materials to computer websites without clarifying how this separate example develops the argument about removing shelf materials."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If we didnt have these things we wouldnt have to worry about the loud music, the virus on the computer and the books being riped up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines music, computer viruses, and damaged books as consequences without establishing a coherent connection among these points."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But know a days there are so much stuff people can do to get all of things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a contrast about people obtaining these things but leaves its relationship to the preceding removal argument undeveloped."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If someone just removed all the things that are found offensive from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins a conditional proposal but leaves it as a fragment, disrupting the transition from the preceding discussion to the conclusion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That would be so wonderful for everyone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the preceding conditional thought and gives a local conclusion in favor of removal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If they leave all the materials out there its going to be more and more problmes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the claim that leaving materials available causes problems immediately after the preceding conclusion, repeating the argument without developing it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When they just take it off everything will be in grate shape",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a broad, unsupported assurance that restates the removal position rather than resolving the essay's scattered reasons."
+    }
+  ]
+}

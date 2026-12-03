@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Raded @CAPS1 for @CAPS2, violance and some nudety.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by identifying the kinds of material the essay argues should be removed."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This kind of movie shouldnt be on any kind of shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the position that the opening material should not be available."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Its to inapprope for kids, see or even read what the movie case says.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the position without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There shouldnt be any kind of movie or magazine with nude pictures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces a distinct argument about nude images, beginning the first developed reason group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its bad for the kids to see or here because one day a little boy/girl is going to do something that they see in a movie or a magazine and get in trouble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nude-images argument with a consequence but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Its just wrong to see other people naked if u ask me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal judgment within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The only person i want to see that way is my wife in ten or so years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal detail within the nude-images discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But i dont want to watch a movie and see a lady nude.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The nest thing is violance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from nude images to a distinct argument about violence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Man i just wish guns wernt invented or bombs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction within the violence discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Because I have lost alot of friends to guns.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal explanation for the preceding reaction, without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I lost about six cousins in the war from where a bomb hit there area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example developing the violence discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "More and more people and going out and buying guns and bombs because, of movies and what people say in books and in magazines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim about media and weapons within the violence group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "People are getting name of guns and what they look like from movies and magazines and getting them and getting bombs off the black market.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the preceding claim with related details."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People get these ideas because of movies.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the media-causes-weapons claim just made without advancing the violence argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Last but not least @CAPS2 it the main thing kids get in trouble for in schools.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a new, final reason after the violence discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They leard it from movies mainly because the actor say the words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the new reason with an explanation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Now the kids know how to say them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the same reason group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Sitcs say that kids say and do what there favorite actor says and dose on and off the air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the final reason group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "My conclusion says that all every thing with violance should be taken off the shelfs",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Signals a conclusion but closes only on violence, leaving the earlier arguments about nude images and @CAPS2 unaddressed."
+    }
+  ]
+}

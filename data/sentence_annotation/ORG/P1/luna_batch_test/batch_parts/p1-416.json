@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I strongly think we should have no more computers rather then looking on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter salutation and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I strongly think this because this could cause serious damage to the eyes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_reason",
+      "reason": "Introduces eye damage as a reason but leaves it undeveloped before shifting to the exercise argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My opinion for having computers is I don't think we should have them because you don't get enough exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Identifies exercise as a distinct reason and begins a recognizable body sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You would just sit there looking at the computer all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You would probley get all fat through the course of the year.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the exercise idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You would be like a couch potato.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same exercise idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My next opinion is we won't be able to get out of the house to see the beautiful nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a new, distinct reason after the exercise discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Like all the trees, flowers, wild life animals too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples related to the nature reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you don't go outside there will be no fresh air for you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the nature idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My last opinion is if we have computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final reason and advances the sequence of body ideas."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We won't be able to hang out with friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the content of the final reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You wont be able to see how big your family is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the final reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Or how small they are still small.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_idea_group",
+      "reason": "Adds an unclear, disconnected statement that disrupts the development of the family-and-friends reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Well these are my opinion's for having computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the end of the letter and closes the sequence of opinions."
+    }
+  ]
+}

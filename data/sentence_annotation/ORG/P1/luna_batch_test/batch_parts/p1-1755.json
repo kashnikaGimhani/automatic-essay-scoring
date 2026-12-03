@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, Computers are used everyday by millions of people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation to establish the letter format and open the piece."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that the technology of computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that organizes the essay's reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think computers have a positive effect on people because people use them for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces research as a reason supporting the stated position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People use computers to communicate with people far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reason-related detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers are even used as a news resource.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In my opinion, computers make things easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a claim but does not distinctly organize the discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers have a positive effect on people because they are very helpful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the position without establishing a new structural relationship."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can use computers to research different things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the research idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 you have a computer, you can learn new things about places you never knew existed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research reason with an example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For example, @CAPS1 you have a homework assignment, you don't have to use a book to get information, you can just use your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further example within the research discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So, for those reasons, I think computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the preceding reasons before the essay moves into further development."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers are always being used for several things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "However I think people used computers the most for communication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces communication as a distinct reason after the preceding research discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "On a computer you can communicate with friends and family members that live in other states.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication idea with a supporting detail."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Instead of sending letters to people by mail, now a days people use e-mails and instant message.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication discussion with an example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "You can talk to people faster this way and it's much easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the communication example without a distinct structural role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers have a positive effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the thesis without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It's makes some things in life much easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general supporting claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I don't understand why they would have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Interrupts the communication discussion with a broad rebuttal before the essay shifts to news."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It's the year @DATE1, and computers are used for basically everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a broad claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Remember how we used to have to read the newspaper to find out about breaking news and important things?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_setup",
+      "reason": "Sets up the news comparison that the following sentences develop."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Well, since we have computers a lot of people don't read newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the news comparison without a distinct organizing function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "On the computer you can read the whole newspaper, and even find out more about things that happen in our world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the news idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So what's the point of even reading the newspaper, @CAPS1 you have a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_closure",
+      "reason": "Concludes the news comparison with a rhetorical summary of its point."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I believe computers have a positive effect on people's life because you can do anything on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the thesis and signals the essay's closing section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "You can research information, commmunicate with people, and use it as news resource.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the essay's research, communication, and news idea groups in the conclusion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Doesn't that make lif a lot easier?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical appeal without a distinct structural role."
+    },
+    {
+      "sentence_id": 27,
+      "text": "So why do some people think computers have a negative effect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Ends the letter with a question that reinforces its stated position."
+    }
+  ]
+}

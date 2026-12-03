@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient, I got rewarded.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a patient experience and reward that the later project events develop and fulfill."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Just a few weeks ago, my science teacher my class a leaf project.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the project situation that motivates the subsequent collecting and preparation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We had to collect @NUM1 leaves to get @PERCENT1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Specifies the project goal and reward that give the later work a purpose."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I started collecting my leaves, I had to press and dry them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the project requirement to the concrete preparation stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "To do this to a leaf you will have to put the leaves in newspaper then put books on the newspaper so the water will come out of the leaves on to the newspaper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Explains the pressing process introduced in the previous sentence, clarifying the work involved."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It takes a long time to do this process and sometimes you half to do this a couple times for each leaf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows why the preparation takes patience, setting up the approaching deadline and decision to continue."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I had to be patient because the first due date was coming up, but mom said to form my project in the next due date.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the lengthy preparation to deadline pressure and a later due date, motivating the continued work."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So since I was patient, my project got done before the second due date and got @NUM2 extra points.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the project and deadline setup with completion and the promised reward."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So when your patient you can get rewarded",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Generalizes the opening reward idea from the completed project as a closing reflection."
+    }
+  ]
+}

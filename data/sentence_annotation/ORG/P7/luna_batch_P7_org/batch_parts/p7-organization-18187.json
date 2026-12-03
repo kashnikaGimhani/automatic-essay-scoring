@@ -1,0 +1,208 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I was patient was in @DATE1 at the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the concert experience that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was about @NUM1 in the @TIME1 when we claimed our seats right in front of the stage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Places the narrator at the stage before the waiting and performances begin."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We waited about @NUM2 minutes till the first @PERSON1 came on stage, the name of their @PERSON1 was @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the initial wait to the arrival of the first performer."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Their appearance was strange so they looked like a rock @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the first performer without changing the sequence of events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But they were just a regular @PERSON1 that played normal music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the first performer without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They played songs I've never heared of ever but now I hear them more frequently now.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail about the songs without advancing or connecting a major stage."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The second bad was another one I never heard of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the next act in the concert sequence after the first performer."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I can't remember their names, but they wern't my taste of music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator's reaction to the second act without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The next @PERSON1 was one I new lots about; their name is the @PERSON1, they were great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account to another performer and contrasts this act with the preceding one."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There lead lead singer had a long beared and an afro, it was very funny.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a description of the performer without changing the event sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They seemed to go the quickest because I enjoyed them so much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the enjoyable performance to the narrator's sense that it passed quickly."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Next was another singer I have heard of his name was @PERSON2, he was also great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the next act after the previous performance."
+    },
+    {
+      "sentence_id": 12,
+      "text": "He even made up a song at the top of his head about @LOCATION1 and never stoped for like four minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the current performer's set with a distinct song and its duration."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then he was done and the time was about @NUM3 @CAPS1 at night by now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the end of this act and establishes the late point in the concert before the next development."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And I was getting tired.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces fatigue just before the narrator's excitement at seeing the next act."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But right there I saw the @CAPS2 boys getting ready",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shifts from fatigue to the preparation of an act that renews the narrator's interest."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I was really excited, they opened up with a song named @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Follows the sight of the band getting ready with the narrator's excitement and the start of its set."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And there was strobe lights and regular lights every were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a visual detail from the performance without a distinct structural effect."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The staid that was holding the drum even moved.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a notable event within the band's performance, developing the episode beyond its opening song."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It did @NUM4?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The brief, unclear statement does not establish a distinct organizing effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": ", and a @NUM5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This fragment does not establish a reliable connection to the performance sequence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "and a @NUM5."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It went @NUM2 feet in the air and did flips and everything you can @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the moving-stage event with its height and actions."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Their lead singer @PERSON3 and their drummer even had a drum off, that was cool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another distinct performance event within the same band's set."
+    },
+    {
+      "sentence_id": 23,
+      "text": "That went till about @NUM7 it was amazing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the described performance by indicating its duration and the narrator's response."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I will probly never whiteness something like that ever again!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the extraordinary performance and gives the concert account a concluding endpoint."
+    }
+  ]
+}

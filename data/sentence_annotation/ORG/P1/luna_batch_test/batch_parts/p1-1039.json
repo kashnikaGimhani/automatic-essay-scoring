@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, Some parents are concerned about their child being on the computer all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and establishes the concern that frames the discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Now I'm going to talk about @NUM1 good things about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals the first major section of the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@NUM1 bad things, and @NUM1 things on what you should do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Completes the roadmap for the later sections, which the essay goes on to address."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One good thing is that you get to talk to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the first reason in the promised good-things section."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You could talk to your friends online about something in school or whatever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the established reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Thats good because what if you frogot what was homework or you need help on something, you could go online and ask them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the same reason without a distinct organizational role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another reason why is that you get to meet @ORGANIZATION1 people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly introduces a second reason within the good-things section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For example @CAPS1 or facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the current reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When you meet @ORGANIZATION1 people online they mostly come from a different country that you never heard about and then you just learned some thing @ORGANIZATION1 and you have a friend from @ORGANIZATION3, @CAPS2, or @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same reason with details and examples."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One more good thing their is, is that you learn @ORGANIZATION1 things online about anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces another distinct reason while continuing the promised good-things section."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It could be a @ORGANIZATION1 website that you never heard about and something that can help you in the future.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the newly introduced reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the current idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@ORGANIZATION2 could help you out a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct structural function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Now where going to talk about @NUM1 bad things that computers do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Marks the shift from the good-things section to the next section promised in the preview."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The first bad thing that computers do is that they make you adicted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the first reason in the bad-things section."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For example me I got adicted when I had a computer but not I'm not we got rid of ours and now I just play with my sisters.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example within the first bad-things idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The second bad things is viruses.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Signals a second distinct reason in the bad-things section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "My grandmothers computer got a virus off of a website that website was @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the viruses reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "When you get a virus it sucks you cant do anything or you can't look anything up for school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the same reason rather than advancing the essay structure."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Getting viruses are not cool you have to wait a week or so before they fix it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the viruses idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The last bad thing is that you never want to spend time wit your family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the final reason in the bad-things section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I know some people who do that like its not cool if company comes over get off the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example and advice within the family-time reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Since I dont have much time left I'm going to talk about one thing you should do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Signals the final advice section, fulfilling the roadmap introduced at the beginning."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You should have a certain amount of time on the computer and go have fun and do what you want to do except go on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the recommendation in the final section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Thats what I think you should for now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a brief concluding statement after the recommendation."
+    }
+  ]
+}

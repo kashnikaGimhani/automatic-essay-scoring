@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, Some people @MONTH1 thingk that computers are helping our society, but I disagree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter greeting and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People who are sitting on the computer are not getting exercise or seeing beautiful nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces supporting claims without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Do you want to get fat sitting next to a metal box?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise claim with a rhetorical question."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People are also not visiting friends and family and those are the most important.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People in your life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragment elaborating the preceding claim, not a distinct organizational anchor."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Do you want to be the one sitting on a coputer all day getting fat or do you wan't to be physically fit while getting exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise argument with a rhetorical question."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The only workout your getting on the computer is your fingers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example within the exercise argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So you should be getiting off your lazy bum, bum and getting some good old exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise argument with a recommendation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Yes computers teach you things, but exercise teaches you you things while you are getting fit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Contrasts computers and exercise within the existing argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Who wouldn't want to see the beauty of nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift from the exercise discussion to the nature argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Yes you can see pictures of nature on the computer, but those are just a bunch of pixels mushed together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the nature argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In the real world it is all natural and sometimes more beautiful than on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 12,
+      "text": "How doesn't that sound better than the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the nature argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "All of the cool, fit people are outside enjoying nature, so be one of the cool people and go outside and have yourself a ban looking at exotic plants and beautiful animals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature argument with an example and appeal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can do both of those with your friends and family while sitting on your computer you don't see them as much @PERCENT1 of @LOCATION1 love their family and friends and I bet you are one of them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Runs the nature-and-friends bridge into several claims about computer use and family without clearly separating or grouping them."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Friends and family can also help you get through hard times without them whi knows wgere you would be in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the friends-and-family argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So do yourself a favor get off the computer, and go visit some really great people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Uses a concluding recommendation to close the friends-and-family argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Its now or neve to get off that computer or your family and friends are going to leave you and you are going to get fat on top of that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates consequences from earlier claims as part of the concluding appeal."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Do you want to be that person?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the concluding appeal."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You are also going to miss out on the beauty of nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recalls an earlier reason in the concluding appeal."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So go, go, go, have yourself some fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends the letter with a final call to action."
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Author Katherine Paterson once said, 'All of us can think of a book that we hope none of our children or any other children have taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Opens with the prompt's quotation to establish the censorship issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But if I have the right to remove that book from the shelf--that work I abhor--then you also have exactly the same right and so does everyone else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted material without a distinct organizational function of its own."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And then we have no books left on the shelf for any of us.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quotation but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 quote is reflecting people wanting to rid of some of the literature, books, magazines, music, and movies in libraries, because they think that the material is inappropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Connects the opening quotation to the essay's specific library-censorship issue."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If we got rid of all of the books from @CAPS1 world, we would have nothing left to learn from, and some of the main sources of entertainment would vanish.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting consequence without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I believe that certain materials should not be replaced from the shelves, because the youth of today need to learn about the true past, people should learn about how cultures really are, authors and writers need to be able to express themselves, and parents should be able to control what they believe their children should and should not read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews the essay's main reason groups."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If it were not for books and novels from the past, the current generations would have no clue of what history was about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the first body group by developing the previewed history reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Children should be allowed to read books such as @ORGANIZATION1, The @CAPS2 @CAPS3, and @CAPS4 @CAPS5 in order to get a taste of how much times have changed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers examples within the history group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Stories from grandparents only take a person back about @NUM1 years; we need sources that can take us back thousands of years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the history claim but does not independently establish or alter the essay's organization."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Some families, such as an @CAPS6 @CAPS7 family, might get offended if their children are reading books that say things like 'nigger,' but that is our history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an illustration and relates it to the history discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is something we cannot change, and it is important for kids to know how things really were and how terrible people were treated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the history reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We also do not want today's youth making some of the terrible mistakes generations in the past made, so they need to be taught about the real but sometimes horrendous situations.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the existing history group rather than introducing a new structural move."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Learning about different cultures would be another issue if books and movies were depleted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals and opens the next distinct reason group, following the thesis preview."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Money is not available these days to just travel to different countries and experience their culture.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting detail within the culture group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "How is a young girl from a small town in @LOCATION2 supposed to find out how people in @LOCATION1 live their life?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the culture argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For all she knows, the people could be living in igloos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the same culture group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I believe that it is important for people to understand different cultures and religions in order to accept them in society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the significance of the culture reason without changing the structure."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Movies can teach a lot about different countries, and books do a wonderful job as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the culture group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If they are gone, cultures would be misunderstood and forgotten.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the consequence and completes the culture group's argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, authors and directors need to be able to express themselves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Introduces another distinct reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Every since people are young, they are taught that it is important to be unique and express their own style.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the expression reason without a separate structural function."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Not every writer is going to want to write about butterflies and rainbows.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting contrast within the expression group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "There are people that love writing about violence, gore, and segregation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the same group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Those things are part of the world today and everyone needs to face that reality.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's relevance without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Getting rid of all of those books from library shelves will not solve the problems; it would only cause people to not expect what might happen to them or @CAPS1 world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the expression argument by connecting censorship to its stated consequence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Now, some parents @MONTH1 have hard times when their young boy comes home from school with an offensive book, but parents should have control over their kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Introduces the final previewed reason and acknowledges the parental concern it addresses."
+    },
+    {
+      "sentence_id": 26,
+      "text": "If they have a problem with what their children are reading, then they should deal with that personally.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-responsibility argument within its group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "They do not need to influence other people's lives by trying to get rid of the materials off of public libraries' shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the parental-responsibility group with a direct recommendation."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Why people would even consider getting rid of history and learning materials about cultures and different subjects in @CAPS1 world is beyond me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Signals the concluding section and revisits the history and culture reasons."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It would be like asking someone to rewind time so that we would not have had slavery, depressions, world wars, and homicides.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a concluding illustration without a distinct structural function."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It is impossible to undo history, but we can learn about the things from the past in order to not make the same mistakes and things of the current world in order to be accepting and understanding.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_synthesis",
+      "reason": "Draws together the history and culture arguments as a concluding principle."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Books, magazines, movies, and music are wonderful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general concluding claim but does not independently organize the ending."
+    },
+    {
+      "sentence_id": 32,
+      "text": "They represent self-expression and freedom of speech, so people should let them be an entertainment and learning source.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_recommendation",
+      "reason": "Closes the argument with a recommendation that echoes the essay's position and reasons."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Without them, we would be and have nothing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final, emphatic closing thought for the newspaper-directed argument."
+    }
+  ]
+}

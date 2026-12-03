@@ -1,0 +1,192 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @LOCATION2 press, I wonder if you know that @PERCENT1 of people out of @NUM1 surveyed by the university out @LOCATION1 agreed that using lap tops and computers had a very good benefit on their life?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens with a question that introduces the computer-benefits topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I agree that computers benefit society and every day lifes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the writer's position and gives the following body a recognizable direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "With a computer, you can interact with people all around the world, they can help with school work, and make every day life eaiser.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists supporting benefits but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Five years ago I had to move from @LOCATION4 to @LOCATION3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a personal example that develops the previously introduced benefit of connecting with people."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We had to leave all of our family and friends behind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context to the personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "However, with this great tecnology, we could e-mail them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_connection",
+      "reason": "Connects the move and separation from family to the computer-based solution being argued for."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Instant message them, and video chat with them, instead on having to face out money to make long distance calls.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example with additional details."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Theres many people out their like me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim within the existing connectivity discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Who have friends and family far away, weather its family in different countries, old school mates and camp friends using a computer is a great way to keep in touch with one another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the connectivity argument with examples rather than introducing a distinct structural anchor."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Using a computer can also more life easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Signals a shift from keeping in touch to a second benefit, everyday convenience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Moms taking care of their kids might not be able to go to @CAPS1 & @CAPS2 with one kid not wanting to get off his video games, the other watching their favorite @CAPS3 show.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the everyday-convenience reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Thankfully that man and go online, pick the food that she and the quantity and she can get someone to deliver it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the convenience example with a proposed online solution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That mother also might not be able to get out and go shopping.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another circumstance within the same convenience discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So with her computer she can go to her favorite stores website and pick the clothes she wants.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the established convenience example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And then when @CAPS4 comes, a computer can be great not to worry about not having enough time to go and.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds to the convenience discussion; its incomplete wording alone is not organizational evidence."
+    },
+    {
+      "sentence_id": 15,
+      "text": "A computers just have life that much simpiler!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Provides a brief concluding statement for the everyday-convenience idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": ". Statistics how or people help online instant or going in.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Abruptly introduces an unclear statistics-related statement after the convenience section, without integrating it into the argument.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Statistics how or people help online instant or going in."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"Computers are great, I can homework and know that if they to write planner than they we to and out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a quotation-like passage whose relationship to the prior discussion and next claim is not established."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If, they can and more of information on the computer from @CAPS5.com, then they could find in their local library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the unclear quotation-like passage; the surrounding disruption is captured by its introduction."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You can find almost anything with search engins on your computer!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a supporting claim about computer research without a distinct organizational function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Some people do disagree with the use of computers, or some also believe that some people abuse the benefit of computers and spend to much time on it and not exercising and enjoying nature enough.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the opposing view as content, but does not itself establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This is true, not as long as you stay reasonable with usage or your computer, it benefits you in many ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Responds to the opposing view and returns the discussion to the writer's position."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Like I said, its great for keeping connections between people, simpling everyday life, and research for school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Closes by recapping the main benefits developed in the letter."
+    }
+  ]
+}

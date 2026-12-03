@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper editor, Have you ever been working on a paper, or reading something and theres that word you've never heard before?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_hook",
+      "reason": "The letter greeting and opening question introduce the computer-help topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And you just cant figure it at?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening example without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There where a computer can help you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introductory_connection",
+      "reason": "Connects the opening problem to the essay's central claim about computers."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Yes, some people do waste all their time, online but they have issues.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A counterpoint and response, but it does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers help us with all of our school projects and get research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can @CAPS3 reconnect woth old friends that you havent sen in years, learned many good things with the internet and computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews several benefits that recur as reasons in the body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "First off we would not be able to do some of the things we do without computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_transition",
+      "reason": "Signals the first body reason, which is then developed through schoolwork and research."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 us school projects, I use @ORGANIZATION1 word and powerpoint all the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the schoolwork reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Our teachers prefer us to do that instead of handwriting evert thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing schoolwork point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Getting information on the computer is so much faster and easier I mean the time it would take, you to look up the word \"elephants\" the encyclopedia is probably @NUM1 times more that it takes to it in can google.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research benefit with an example within the first reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Plus there about @NUM2 1/@NUM2 seconds google call all up millions of websites just what \"elephants\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the research example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another reason way computers are very beneficial is you can reconnect the old friends you havent seen or talked for a years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly introduces a second reason, returning to a benefit previewed earlier."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can @CAPS3 meet new @CAPS1 us dating and facebook especially is three things and theres websites like twitter where you can follow celebrities and @CAPS2, computers are internet gives great information people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "mixed_idea_grouping",
+      "reason": "After developing reconnection, it mixes social-media examples with a separate information claim without clearly grouping or connecting them."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some kids take online @CAPS3 @CAPS4 that does recieves around computers to do really have a choice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An unclear supporting detail, but no distinct organizational disruption can be assigned confidently."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So in conclusion, computers can be very beneficial to lets of people I know its not a good thing to sit there all day and play cmputer games, but we lets of things accomplished, like school projects, or any project really.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals an essay-wide conclusion and recaps the position and a previously developed benefit."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Its @CAPS3 nice to meet up with someone you havent talked to in a while sometimes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_restart",
+      "reason": "After the announced conclusion, it returns to the social benefit instead of completing the closure."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We have learned many great things from the internet.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_new_point",
+      "reason": "Adds another benefit after the conclusion, restarting the argument rather than closing it."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I hopre you consider my opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional final appeal to the newspaper readers."
+    }
+  ]
+}

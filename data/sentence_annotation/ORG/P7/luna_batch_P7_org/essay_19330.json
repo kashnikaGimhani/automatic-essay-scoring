@@ -1,0 +1,69 @@
+{
+  "annotation_order": 218,
+  "essay_id": 19330,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 12,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 3,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 3.0, 'voice': nan, 'overall': 12}",
+  "essay_text": "I had to be patient when I really wanted a @CAPS1 bike crank and I had to make money for it so I went to @CAPS2 houses picking leaves till I showed them shouveling drive ways. In @CAPS3 time I had the money for my @CAPS1 bike. It was hard to be patient but in the end it payed off.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I had to be patient when I really wanted a @CAPS1 bike crank and I had to make money for it so I went to @CAPS2 houses picking leaves till I showed them shouveling drive ways.",
+      "start_char": 0,
+      "end_char": 175,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the desired bike and the work undertaken to earn money, setting up the later outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "In @CAPS3 time I had the money for my @CAPS1 bike.",
+      "start_char": 176,
+      "end_char": 226,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier goal of earning enough money to get the bike.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was hard to be patient but in the end it payed off.",
+      "start_char": 227,
+      "end_char": 281,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by connecting the difficulty of waiting with the successful outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

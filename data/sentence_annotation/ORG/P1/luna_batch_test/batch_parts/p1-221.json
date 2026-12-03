@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some people @MONTH1 think that computers take up too much time for the important things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Introduces the concern the letter responds to, establishing its starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But really everything you would like to know is right there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Turns from the opening concern to the writer's favorable position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You can learn about nature, cool websites even history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews topics that are subsequently developed as the essay's main reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Here are my reasons on the effect on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_roadmap",
+      "reason": "Signals the start of an organized sequence of supporting reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First, you can learn so much about nature online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Begins the first body group, developing the nature topic previewed earlier."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can view many types of animals and study them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the nature idea group without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Learn about plant and the effect they have on life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the ongoing nature idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also, you can learn about many things on @LOCATION1 and how its changing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature-related examples without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Secondly, there are many coll websites you can join.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Clearly signals a second reason and begins a new idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Theres games you can play to keep you occupied during the day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the websites idea with an example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You can even chat online with friends or maybe find long lost friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the second idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "School sites are available for students of some studying or help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the websites idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Lastly, computers show you so much about history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason",
+      "reason": "Signals the final main reason and returns to the history topic previewed in the opening."
+    },
+    {
+      "sentence_id": 13,
+      "text": "People who things and world famous people from back then compared to famous people now.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Appears to add detail to the history group, without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Most important of all, the life changing story about and how it changes peoples life today.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Introduces another supposedly most important point in the history group, but its relationship to the preceding history detail is unclear."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I hope I've you enough to agree with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_signal",
+      "reason": "Signals that the body is ending and the writer is moving to a conclusion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "As you can see computers have many resources you can learn from learning websites and history arent even half of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the essay's learning-resource reasons as part of the closing."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Think about!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Provides a final brief appeal after the summary, continuing the closing."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Thank you for listening",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends the letter with a closing courtesy."
+    }
+  ]
+}

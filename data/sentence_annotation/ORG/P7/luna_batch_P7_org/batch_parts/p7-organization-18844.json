@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a day when I was patient and I was so nice and this girls was so in aher she was getting on my nrvise because she push me and hitting me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience claim and the conflict with the girl that the following actions address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So I just let her in front of me and we where in @CAPS1 and lot of people be ready for @CAPS1 lady said stop push her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the conflict through the narrator letting the girl go ahead and a bystander's intervention."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then we where in class and so I rise my hand and she said be patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the earlier setting into class and introduces the hand-raising and another comment about patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Then we where in class and so I rise my hand and she said be patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I said I am patient so shut up so shut up please so she don�t shut up",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeated requests to shut up extend the same exchange without a distinct development or change in circumstances.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I said I am patient so shut up so shut up please so she don�t shut up."
+    },
+    {
+      "sentence_id": 4,
+      "text": "so I my had a other time and the teacher call on me so she got mad at me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Returns to the hand-raising action and advances the episode to the teacher calling on the narrator and the girl's reaction."
+    }
+  ]
+}

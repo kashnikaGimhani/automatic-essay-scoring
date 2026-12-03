@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When my friend was getting his meds I waited until he got ready,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the friend’s medication visit and the waiting situation developed by the later actions."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was seating to wait for him.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the waiting already established in the preceding sentence without adding a distinct stage or development."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was getting my phone down loud @PERSON2 ping pong and uplift.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity during the episode, but its structural relationship to the waiting is not clear."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was looking for @PERSON1 and I was waiting for him to be done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the waiting episode with looking for the person and waiting for him to finish."
+    }
+  ]
+}

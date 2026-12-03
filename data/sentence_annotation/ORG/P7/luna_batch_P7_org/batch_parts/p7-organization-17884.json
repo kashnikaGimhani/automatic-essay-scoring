@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have lived in a lot of different.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a life of moving between places, which the next sentence develops by naming them."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Places through out my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Completes the opening idea about living in different places and frames the following list."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They are @ORGANIZATION1, @PERSON1, @CAPS1, @LOCATION2, @LOCATION1 and @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the places but does not establish a distinct progression or connection among them."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That's @CAPS3 different place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the number of places without advancing the narrative sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS6 was and still is land to about to @CAPS6 @CAPS4 somewhere along that long road in @LOCATION2 my parents got devased.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the parents' difficulty in @LOCATION2, which the next sentences connect to the father's move and the family's move."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My dad moved to @CAPS5 and eventually @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the family situation introduced in the previous sentence through the father's move."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We moved to @LOCATION1 with my mom (my sister and me).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the family's relocation after the father's move, establishing where the following experience happens."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS6 was fun there because @CAPS6 hadn't seen my cousin, my aunt, my uncle, and my grandma for about six years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Develops the experience of living in @LOCATION1 by explaining why being there was enjoyable."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS4 I hadn't seen my dad in almost @NUM1 months.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the separate, ongoing absence of the father that the following waiting and reunion details develop."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My grandma says to not to moving and till see him soon.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the expectation of seeing the father soon, which the next sentence contrasts with the actual wait."
+    },
+    {
+      "sentence_id": 10,
+      "text": "By soon @CAPS6 didn't think like meant @NUM2 months.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies how the promise of seeing him soon relates to the unexpectedly long wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In those @NUM2 months we wanted a house neat to a patch of works and a fresh water @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details from the waiting period without a distinct connection to the later reunion or progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My mom even got a boyfriend that she later broke up with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related family detail during the period but does not clearly advance the father's waiting thread."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then later she started and still is dating the guy we are renting awe house from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the mother's relationship detail, but its connection to the central waiting experience is not developed."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When my dad called and said that he was coming, @CAPS6 made me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The father's call fulfills the earlier expectation of seeing him and marks a change in the waiting situation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction to the call but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS6 @CAPS7 didn't that @CAPS6 could make @CAPS6 @NUM4 months without seeing my dad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the length of the separation, connecting the reunion to the earlier account of waiting."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS4 @CAPS6 did @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The sentence's structural role is unclear, so no distinct organizing effect can be established."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Now that he's settled in a see him once a match for one weekend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Returns to the father after the reunion and describes the ongoing arrangement for seeing him."
+    },
+    {
+      "sentence_id": 19,
+      "text": "With better than @NUM4 months or not at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Contrasts the new weekend visits with the earlier long separation, providing a closing connection to the central experience."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The @TIME1 time I was patient was @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the first patience episode, which the following sentences explain and develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because we had to go to @LOCATION1 city to pick something up and it took about @NUM1 @NUM2 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the trip required waiting, developing the initial episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then on the way back we took another @NUM1 @NUM2 minutes",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the trip episode with the return journey and its additional time."
+    },
+    {
+      "sentence_id": 3,
+      "text": "on both trips it was boring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the trip already described without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But I had to be patient also just this morning I had to be patient because my brother was taking a shower and I wanted to so I had to be patient because he takes like @NUM5 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "The time marker and contrast introduce a separate waiting episode, explaining the immediate reason for waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@TIME1 @TIME1 we  were having chocolate milk my mom gonna make it and we had to be patient for her to make it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces another time-marked example of waiting and explains the anticipated outcome: the chocolate milk."
+    }
+  ]
+}

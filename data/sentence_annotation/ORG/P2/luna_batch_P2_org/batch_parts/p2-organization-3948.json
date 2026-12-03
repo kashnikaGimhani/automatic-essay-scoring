@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people like different books, music, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the range of materials and differing preferences that frame the essay's argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people take offense to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context about reactions to the materials without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Others do not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the contrast in reactions but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For me I dont.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The abrupt, unclear aside interrupts the setup without stating a complete position or connecting clearly to the following argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I do not believe that certain materials such as books, music, movies, magazines, etc, should be removed from the shelves because there are different types for different types of people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_introduction",
+      "reason": "States the central position and gives a guiding reason for the body discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If a person took offense from a book or magazine I believe that person should just put it back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated position with a response to an individual objection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If books that offended people couldn't be on the shelves there would be no books on the shelves because I'm sure there's atleast one person in the world that would take offense to each book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands the book-related argument with a consequence and explanation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are o lot of people in the world after all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general supporting detail to the preceding point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For music there's different types also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Introduces a distinct music example group after the discussion of books."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There's rap, country, rock, pop and many more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the music group without a separate organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "For example if someone likes rap but not country that person has a choice to listen to rap and not country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music example with a specific illustration."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If that person doesn't like country though it shouldn't be removed because others @MONTH1 like country and want to listen to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the music example by connecting individual preference to others' access."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For movies there are many different types.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Clearly shifts from music to a distinct movie example group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There's horror, comedy, romance and many more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the movie group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That's why at the theater there's different rooms for different movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example related to the movie discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People always have a choice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concisely closes the movie example by restating its choice-based point."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Many people like different books, music, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the essay's opening verbatim at the end, restarting the setup rather than advancing the conclusion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some people take offense to them although some don't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the contrast in reactions as part of the concluding recap."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Every person is different.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Summarizes the diversity principle underlying the essay's grouped examples."
+    },
+    {
+      "sentence_id": 19,
+      "text": "People like different things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the concluding generalization without a distinct structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "That is, in my opinion, the beauty of human nature",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a final reflective statement that closes the essay."
+    }
+  ]
+}

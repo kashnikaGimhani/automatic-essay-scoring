@@ -1,0 +1,88 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is the time when I was patient to my friend @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following carnival events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@PERSON1 and me live in the same apartment building, so we hang out all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the existing friendship that frames the later interaction at the carnival."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One day I had an @CAPS1 to go to the carnival.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the planned outing that becomes the setting for the patience episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I noticed she wasn�t liking the @CAPS1 than she said �she was scared� of rollercoasters, but I told her it wont be a big deal, we will not go on big rides.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes her fear and the narrator's reassurance, setting up the later choice to begin with a small ride."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The day of the carnival, came I was exsited so was @PERSON1, as we got there she was really scared to go on the on therides,so I told her we could go on the smallest ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from arriving at the carnival to confronting the fear and choosing a manageable first ride."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After we went oh a few she wasn�t scared as much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the small rides easing her fear, which leads into her later willingness to try a bigger ride."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Than wall, we were walking she saw a ride, one of the bigest rides there, she said we should go on that",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change from fear to her proposing a major ride, advancing the episode beyond the earlier small rides."
+    },
+    {
+      "sentence_id": 7,
+      "text": "so than I told her if she wonted to I we could go on it, and she was sure, after that ride we kept going on differnt bigger rides",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the decision to try the big ride with succeeding on it and continuing to larger rides."
+    },
+    {
+      "sentence_id": 8,
+      "text": ", wall we were walking she said thanks for having patience and that I was a good friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Her thanks revisits the patience introduced at the start and gives the carnival episode a meaningful outcome.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "wall we were walking she said thanks for having patience and that I was a good friend."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In summary that was the time I had patience for a friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by explicitly returning to the patience episode established in the opening."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was in the sub line and in @NUM1 grade I waited patiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and patient waiting episode developed by the following events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If you cut infront of me, I would not care.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of the narrator's attitude but does not distinctly organize or advance the episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Than when I waited for @NUM2 minutes and the line was still big.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the established line-waiting situation by showing that the wait continued while the line remained long."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My patience meter went down after @NUM3 minutes",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prolonged wait to the narrator's declining patience before reaching the next stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I finally got to get a sub.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode from waiting in line to finally reaching the point of getting a sub."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I waited @NUM4 minutes for a sub that is like waiting to get pizza.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops a further wait for the sub after reaching the point of getting one, leading into the checkout event."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Once I got to the check-out center I had no money in my account, so I was really angry, angry as in you not being paid any money for a year.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Brings the sequence to the checkout problem and connects the lack of money to the narrator's anger."
+    }
+  ]
+}

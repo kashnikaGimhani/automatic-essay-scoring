@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you think that something should be taken off the book shelf just it affended someone or you disliked it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the essay’s central question about removing offensive material."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I dont just cause you dont like something or you dont approve of the reading material dosent mean it should be taken away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay’s opposition to removal, giving the opening question a clear direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If it was like that @DATE1 than there wouldnt be any reading material or books or magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the stated position with a consequence of removing disliked material."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In my opinion if affends you in some way or another than dont read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation",
+      "reason": "Presents a practical response that advances the essay’s argument against removal."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Plane and simple.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This fragment interrupts the recommendation without developing or completing a distinct idea."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Because im sure that theres thosands of books, magazines, news papers. ect, thats affends alot of people everyday.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The sentence fragment gives a broad example but leaves its connection to the preceding recommendation structurally unfinished."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I dont mean to be harsh in any way, thats just the way I feel.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the personal-opinion framing rather than progressing the argument toward a developed ending."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This is only my opinion.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reiterates the previous sentence’s opinion disclaimer, stalling the closing progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "that how I feel about this situation.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_closure",
+      "reason": "Ends with another incomplete, repetitive statement, leaving the conclusion fragmented rather than closing the argument clearly."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No i do not figure that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Opens by stating a position on the issue, giving the response a basic argumentative starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I say that there is some material for adults, teens and children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the age-group distinction that organizes the next part of the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The children aren't going to want to read the adult books and the adults aren't going to wanna read the childrerns books",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "age_group_development",
+      "reason": "Develops the introduced age-group distinction with corresponding examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "the teens aren't going to want to read the childrens books but they @MONTH1 want to read the adult books and thats ok.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "continued_reason_development",
+      "reason": "Continues the age-group comparison by addressing teens and linking that comparison to the writer's acceptance of their interests."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They will be adults soon they @MONTH1 be interested.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The reference to future adulthood and interest is not clearly connected to the preceding point about teens reading adult books."
+    },
+    {
+      "sentence_id": 5,
+      "text": "there is nothing wrong with that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the preceding acceptance of young people's interests before the essay shifts to parental oversight."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If the parents do not want there teens or children reading that kindf of material then they should go with them to the libary and make them  get you approvial befor checking out the books, magazines or wwhatever it is they wanna read at the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Introduces a separate parental-oversight response to concerns about young readers and develops it as a distinct idea."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Movies are the samje",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_connection",
+      "reason": "Signals that the argument about age-appropriate materials also applies to movies."
+    },
+    {
+      "sentence_id": 8,
+      "text": "there are different materials for each age group",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the movie comparison without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "some age groups @MONTH1 be interested in other age groups material and thats ok",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_main_reason",
+      "reason": "Returns to the essay's age-group argument and applies its acceptance of differing interests to other media."
+    },
+    {
+      "sentence_id": 10,
+      "text": "doesn't maen it's wrong just means thetre maturing more and are interested or couriouse",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim without independently changing the essay's organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "let them explore",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation",
+      "reason": "States a concise recommendation that follows from the discussion of young people's interests."
+    },
+    {
+      "sentence_id": 12,
+      "text": "they will figurt for them serlfs if the material is righrt for them or not",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "Adds a new concluding rationale after the recommendation, but does not clearly resolve the essay's earlier parental-oversight proposal or provide a focused overall conclusion."
+    }
+  ]
+}

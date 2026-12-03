@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a light breezey morning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a setting detail without a distinct structural connection to the later events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was @NUM1 @CAPS1, my parents were just finishing the packing for @LOCATION1 @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family’s preparations for the trip that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We're going to A @LOCATION1 because my sister has a laccrose  ternament in @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reason for the trip introduced during the family’s preparations."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is a terrifying thirteen hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the long journey as a challenge that gives context to the later account of passing the hours."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We started loding to a van with are soutcases.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the preparations into the next stage by showing the family loading the van."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My grandparents are coming with us because they usually stay for the @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds information about who is traveling without distinctly developing the journey’s progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That even more stress.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief reaction to the grandparents’ presence but does not establish a distinct next event or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We were just about ready to go, then I remembered that we have a tv in are van.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The remembered television changes the nearly finished preparations and prompts the next action."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I ran back in the house and unpluged my @ORGANIZATION1 gamecabe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Carries out the response to remembering the television and prepares the entertainment used on the trip."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I took all the wires and three game controllers and then went off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Completes gathering the game equipment before the family begins the trip."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We started on are trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from preparations at home to the journey itself."
+    },
+    {
+      "sentence_id": 11,
+      "text": "As we're just leaving I start pluging in all the wire and game controlles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the equipment gathered at home with its use as the trip begins."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The we start off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates that the trip begins after the preceding sentence has already placed the family on the road, without a distinct new stage."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For the first coaple hours we just liscened to the radio.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes how the initial hours of the journey pass before the later activity and milestones."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then came the affect of my brother and sister owe never get going well in a crowded place, so we started hunting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the siblings’ difficulty in the crowded van to a change in what the travelers do."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Now where @NUM2 hours this out and we were in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks elapsed travel time and the family’s location, advancing the journey after the initial hours."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We started seing mountains.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds a new travel-stage observation after the account of elapsed hours and location."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They were wonderful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a reaction to the mountains without a distinct effect on the sequence of events."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@NUM3 hours through.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks another point in elapsed journey time before the final-hour activity."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We decided to watch the???movie for the last hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces an activity for the final hour, following the earlier account of how the trip’s hours passed."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The hour went be like a flash.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Shows the last-hour activity passing quickly, completing the waiting period described in the preceding sentence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Finally done that is a time I was sort of patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the journey episode by connecting its completion to the narrator’s claim about being patient."
+    }
+  ]
+}

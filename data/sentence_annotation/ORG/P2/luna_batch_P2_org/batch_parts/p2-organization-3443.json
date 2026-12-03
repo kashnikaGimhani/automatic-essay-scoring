@@ -1,0 +1,328 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship or not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "engaging_opening",
+      "reason": "Opens by framing the central censorship question for readers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That is the question.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the opening question without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Many people @MONTH1 not realize it, but what they read and watch greatly affects them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "general_introduction",
+      "reason": "Moves from the opening question to the essay's broad rationale about media influence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If children watch a scary movie, then nightmares seem to occur more often.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of media influence within the introductory rationale."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If teens read a book where parties seem cool and bad  things are glorified, they too start to see bad as good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of media influence without a distinct organizational role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What if @CAPS2 article you are reading right now contained offensive language and inappropriate ideas?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a hypothetical example but does not establish a distinct structural transition."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Most people would be offended and complain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding hypothetical with an ordinary supporting claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I fyou saw an old man walking down the street yelling out obtrusive things, you would be mad and tell him to quit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another analogy within the introductory discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So then the question is arised, why is it alright for us to watch movies like @CAPS2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the central question, but does not advance the structure beyond the preceding rhetorical examples."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Yes, books and movies should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the essay's position and completes the introduction before the body reasons."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Children are very naive at a young age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the first distinct body reason, focused on children's vulnerability."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When a child starts getting exposed to violence, illegal acts, alcohol and drugs in books or movies, they start to think it's okay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the child-focused reason with an explanatory claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For instance, when I was younger, I watched the movie '@CAPS1.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustration_introduction",
+      "reason": "Signals a personal example to develop the preceding claim about children's exposure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS2 movie contains a profanity every other word, so it seems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail about the movie in the personal example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I saw my favorite actors on @CAPS2 movie saying bad words, so I figured it was alright.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example's development."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It's not okay for a child to talk offensively like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a related judgment within the child-focused argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "One day I even heard a little @LOCATION2 quoting lines from the '@CAPS3.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same reason group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS2 movie is hilarious but extremely suggestive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the movie involved in the example."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It made me sad to hear an innocent little @LOCATION2 talking about things that are way over his head.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closes the child-focused example by stating its effect and connects back to the concern about children's exposure.",
+      "original_model_polarity": "POSITIVE",
+      "validation_flags": [
+        "corrected_context_polarity"
+      ]
+    },
+    {
+      "sentence_id": 19,
+      "text": "Teenagers that listen to music from @LOCATION1 or @LOCATION2 are getting bad messages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct body reason about teenagers and music."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Although these two rappers are seen as modern day music heroes, they shouldn't be glorified the way they are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music-focused reason with a qualification about the performers' public image."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They're songs are all about smoking weed and getting high.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the music argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "They make it seem cool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the messages attributed to the songs."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So teenagers think, '@CAPS5 if they can do it, so can I!'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Shows the proposed consequence within the same reason group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They start to engage in activities that were once frowned upon.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the consequence described in the music argument."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If teenagers were't exposed to @CAPS2 kind of music, they wouldn't be as apt to take part in such things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_closure",
+      "reason": "Concludes the music reason by connecting the proposed restriction to its stated consequence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "As for adults, their movies and books should be censored too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals a new, distinct reason group about adults and broadens the argument beyond young people."
+    },
+    {
+      "sentence_id": 27,
+      "text": "One @MONTH1 think that once they're older they can do waht they want, but that's not the case.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an objection and response within the adult-focused section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Let me throw out an example to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Clearly signals that an example will develop the adult-focused argument."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Let's just say a husband and wife are watching a movie together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the example announced in the preceding sentence."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It's great until a rather, inappropriate ,shall we say, scene comes on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the scenario in the adult example."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Not only does it make things awkward, but it sends out the wrong message.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the claimed effect of the scenario within the adult argument."
+    },
+    {
+      "sentence_id": 32,
+      "text": "When adults or unmarried people see their favorite actors being naughty on television, it makes it seem right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related explanation of the adult-focused concern."
+    },
+    {
+      "sentence_id": 33,
+      "text": "They start to lose the concept that you are supposed to remain abstinant until marriage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the asserted effect on adults."
+    },
+    {
+      "sentence_id": 34,
+      "text": "After all, it is the only way to remain free of any diseases.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the adult argument."
+    },
+    {
+      "sentence_id": 35,
+      "text": "If movies, books, magazines, and music continue to be left uncensored, the world will become a giant brouhaha.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Shifts from the body reasons to a broad concluding warning about the consequences of leaving material uncensored."
+    },
+    {
+      "sentence_id": 36,
+      "text": "People will begin to lose the sense of what is right and what is wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the warning introduced in the conclusion."
+    },
+    {
+      "sentence_id": 37,
+      "text": "We are on the brink of violence and total chaos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concluding warning without introducing a new structural role."
+    },
+    {
+      "sentence_id": 38,
+      "text": "If we contiue to let our children and ourselves watch these types of movies and whatnot,things will get ugly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the conclusion's warning in conditional form."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Yes, if libraries or stores find anything offensive on their racks, then they need to censor it before it corrupts any more minds",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_recommendation",
+      "reason": "Ends by translating the essay's position into a direct recommendation to libraries and stores."
+    }
+  ]
+}

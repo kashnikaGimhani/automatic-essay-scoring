@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that certain materials should be removed from libraries if they are offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Establishes the essay’s central position at the opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Children shouldn't be allowed to read books that have inappropriate pictures on them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Censored material can have bad influences on children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim but does not distinctly group or advance the ideas."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Scary movies can make children have nightmares.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Introduces the scary-movie/nightmare reason briefly, which is repeated later as a separate body group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There should be restrictions against offensive materials.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the opening position, then the essay continues with further claims rather than progressing from this apparent wrap-up."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Libraries contain plenty of books, music, movies, and magazines for everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives background about library materials without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Libraries also have some offensive items in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related observation without distinctly advancing the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Offensive material should be removed from libraries.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the central position already stated in sentences 0 and 4 without developing a new reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Children don't need to see inappropriate material in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting claim within the censorship argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Inappropriate material can have bad influences on kids.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the bad-influence claim from sentence 2 without a distinct progression."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Censored material such as offensive language, smoking, and alchol are extremely bad influences on children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens a more specific body group about harmful language and behaviors, which the following sentences develop."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Children don't need to say cuss words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the language example within the current reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Smoking can lead to cancer or death.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the smoking example within the current reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Alchol is also addicting and can cause a person to become violent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples in the harmful-behaviors group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Children shouldn't be able to see these inappropriate items in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Returns from the examples to the group’s library-censorship point, completing that reason locally."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Scary movies can give children nightmares.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the scary-movie/nightmare reason already introduced in sentence 3, creating a scattered argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When I was a child, I saw a scary movie and I couldn't even sleep that night.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example developing the nightmare reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Inappropriate movies need to have ratings so that kids don't watch them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from removing offensive materials to rating them, without relating the distinct proposal back to the censorship position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Kids believe most of what they watch in movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim supporting the movie discussion without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Movies should be restricted from children to watch them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to restricting movies after introducing ratings, leaving the relationship between the two proposals unclear."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There is a lot of material in libraries that should be censored from children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Begins the concluding summary by returning to the essay’s central censorship position."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Bad influences can have a bad effect on children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the bad-influence reason already stated several times, rather than adding a distinct concluding synthesis."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I believe libraries need to restrict items that will have a bad influence on children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends by restating the position, giving the essay a recognizable closing."
+    }
+  ]
+}

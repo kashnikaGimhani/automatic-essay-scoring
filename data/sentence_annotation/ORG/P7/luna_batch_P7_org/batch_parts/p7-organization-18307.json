@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A  time   when   I  was  patient  was when  I  went  to  the  doctors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the doctor's visit as the patient experience developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When  I  went  to  the  doctors  for  a  checkup, my  appointment  was  at  @TIME1 and  we  didn�t  get  called  till @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Gives the appointment and delayed call time that establish the reason and duration for waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had to wait a long time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the wait's duration without adding a distinct stage or connection to the sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally  when  we  got into the  doctors room  the  nurse  did my blood pressure and then  I  had  to  wait  another  @NUM2 mins  for  the  actuall  doctor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from being called into the room, through the nurse's check, to a further wait for the doctor."
+    },
+    {
+      "sentence_id": 4,
+      "text": "By the time the doctor   actually came it was about @NUM3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established wait to the doctor's arrival and marks its timing."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I  got  my  flue  shot  and  the  swine  flue  shot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows what happened during the visit after the doctor's arrival, advancing the episode toward completion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When  I  was  all done  it  was  @NUM4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Marks completion of the visit and connects the preceding shots to the departure."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was  ready  to  go  home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Follows the visit's completion with the narrator's readiness to leave, closing the episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That�s  a  time  when  I  was  patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the framing idea from the opening and identifies the completed visit as an example of patience."
+    }
+  ]
+}

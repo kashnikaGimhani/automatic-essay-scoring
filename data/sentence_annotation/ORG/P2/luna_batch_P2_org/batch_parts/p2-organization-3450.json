@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "While their are many books written out thier @MONTH1 offened many types of people thier are some that just need to be wipped off the face of the earth, those who do not learn from history, are doomed to repeat it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Introduces the censorship position and frames the essay with a statement about learning from history."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That is one of my favorite quotes and i don't use it lightly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the quotation without further organizing the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Take from example 'The @ORGANIZATION1' the very book that gives instructions to build bombs, teaches you how to use firearms etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Begins a distinct example-based argument for removing a particular book."
+    },
+    {
+      "sentence_id": 3,
+      "text": "this book is all about hate amongst people we don't fully understand like thier religion and how they look.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first book example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This book frankly makes me sick to the stomach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the example without changing the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Thats why i think this book needs to be taken of the shelves for good, thier was alos hate properganda in the books about how the @CAPS1 shouldn't be alive and that's disgusting",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_argument_closure",
+      "reason": "Connects the stated objection to a removal recommendation and completes the first book's argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "i would be able to sleep better at night knowing this book was gone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal reaction after the first book's recommendation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "One other book that should be taken off the shelves is a book written by none other than one other @PERSON1 the man that put so many people into gas chambers and many others to thier undeserved graves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "Clearly signals a second example and begins a new reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He sent men, women, and childeren to his many death camps and work camps.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds biographical detail within the second example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One of those many childern was @PERSON2 who was in hiding from the gustappo or '@CAPS2 @CAPS3'.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "digressive_development",
+      "reason": "Shifts from the second book to a particular child and hiding without establishing how this episode develops the book-removal argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Because of this monster the @CAPS7 lost one of the worlds greatest and most deappest writers for the @DATE1's.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_detail",
+      "reason": "Continues the biographical detour rather than developing the reason this particular book should be removed."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This book was filled with hate messages and how the @CAPS4 people shouldn't be allowed to live amongst the 'supposed' @CAPS5 @CAPS6 @CAPS7.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_argument",
+      "reason": "Returns from the biographical material to the book's content, reconnecting with the censorship claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But if we did no have this book we would be sure to expect another @CAPS8 on our hands.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces an unclear consequence that conflicts with the recommendation to remove the book and leaves its relationship to the preceding reason unresolved."
+    },
+    {
+      "sentence_id": 13,
+      "text": "All in all censorship in the libraries should be a rule but to only the books worth keeping not these horrific Books",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by restating the overall position and qualifying which books should be censored."
+    }
+  ]
+}

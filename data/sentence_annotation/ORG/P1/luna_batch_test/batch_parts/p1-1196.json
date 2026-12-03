@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computers do not have a negitive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the letter’s central position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They keep you in touch with family, help you do work for school, also allow you to play video games and look up music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Previews the main reasons that the following body sections develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can keep you in with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins the first body group by developing the previewed contact reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Find locations to where the live.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the contact idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "How their doing and what have they been up to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the ongoing contact idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It allows you to e-mail and lets you see friends that moved far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the contact group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers also help you to work for school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason_transition",
+      "reason": "Moves to the next reason previewed in the opening list."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They help you find answeres to questions a teacher could ask.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the schoolwork reason with a supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They help you write reports or reports in general for any subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the schoolwork group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, there many site that you could go to; to help you with a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the schoolwork group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The sites could also bring you to your schools website.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples of educational websites."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That way, if you forgot your home work was you have a place to check.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a use of the websites within the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Even if you were absent most papers I questions are on the internet so you could make end to the homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the schoolwork group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Another common thing computers are used ten is to weecth movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift from schoolwork to a new entertainment subtopic."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Rather a old movie or a new release.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a detail within the movie example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers also do the same thing for music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_subtopic_connection",
+      "reason": "Connects music to the entertainment topic established by the movie discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Anything from @CAPS1 to @CAPS2 to country and back can be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the music example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "or new @CAPS3 shows and music all be find.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces another item without a clear relationship to the preceding music detail, disrupting the entertainment group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Video games are also popular.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason_transition",
+      "reason": "Introduces another reason named in the opening preview."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Many people play these because; people can friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The explanation shifts from playing games to an unclear friendship point without establishing how the ideas connect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Talk to friends that they havent seen in a long time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the friendship detail introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They to not be bored.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another brief detail to the video-game discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If it's raining out and nothing to to the here games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a circumstance related to playing games."
+    },
+    {
+      "sentence_id": 23,
+      "text": "And if you one to talk to thiers always someone there to lister to you and maybe become your friend.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier contact-with-friends idea during the game discussion without clearly integrating it into that reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "So computers are not a waste.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a closing judgment that returns to the letter’s opening position."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They can keep you in touch, you new friends get rid of find an serches everything in @CAPS4 shows, music and movies.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "The final recap combines several earlier reasons in an unclear, unresolved sequence, weakening the attempted conclusion."
+    }
+  ]
+}

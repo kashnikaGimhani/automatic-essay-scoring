@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Two summers ago I went to @LOCATION2 and @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip to both destinations that the later travel stages develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We had to drive for @NUM1 hours straight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long drive as the challenge underlying the account of patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I mostly just sat in the back seat and listened to my @NUM2 player.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an activity during the drive without creating a distinct stage or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 was a very boring car ride.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the drive but does not distinctly develop the event sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "On the way I looked for licence plates with different states on them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity during the drive without changing the progression of the trip."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We were half way there so we stopped at a dunkin donuts,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks a halfway stage and introduces the stop before the later arrival."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 was early in the @TIME1,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a time detail without a distinct structural connection to the trip's stages."
+    },
+    {
+      "sentence_id": 7,
+      "text": "my sister and I got donuts and hot chocolate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes what they did at the stop without establishing a new stage in the journey."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then we got to a whole bunch of little booths were you have to show your passport to got in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the trip from the halfway stop to the entry process before arrival."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And finally we were in @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier travel toward @LOCATION2 by marking arrival."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We stayed there for @NUM3 or @NUM4 nights.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the visit after arrival and sets up the subsequent departure."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then we were on the rode again for @NUM5 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the stay to the next leg of the trip."
+    },
+    {
+      "sentence_id": 12,
+      "text": "to go to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the destination of the preceding drive, connecting it to the trip's opening destination."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When we got there, all the patience paid off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects arrival at the destination to the patience required by the preceding travel."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And that�s a time  when I was patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by explicitly framing the completed trip as an example of patience."
+    }
+  ]
+}

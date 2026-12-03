@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "To: @CAPS1 this letter concerns,",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disorganized_opening",
+      "reason": "The salutation does not establish a clear letter opening or introduce a focused progression."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are apart of our daily life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_opening",
+      "reason": "Introduces the essay's subject and provides a basic starting point for the discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You can do many things on them such as play games, watch videos, search the web, and even communicate with people from all over the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples without establishing a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They are very useful for people who go to school bacause you can complete and save work for your classes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim about usefulness within the discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Sure maybe some people are addicted to the computer but others use it only when they need to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weakly_integrated_counterpoint",
+      "reason": "Introduces an addiction counterpoint without connecting it to the prior examples or developing it into a clear reason group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers have a massive affect on some peoples life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Restates the broad topic after the addiction point without clarifying how it advances or organizes the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sitting around on the computer all day can be harmful but informative in many ways.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "mixed_idea_group",
+      "reason": "Combines harm and informativeness, leaving the relationship between these contrasting ideas unclear."
+    },
+    {
+      "sentence_id": 7,
+      "text": "One of the informative ways is that you learn new information every time you log on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_idea_development",
+      "reason": "Returns to the informative point and identifies a supporting detail, giving that idea group a recognizable local progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That is why I think the computer has a great effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a closing statement that returns to the essay's overall position."
+    }
+  ]
+}

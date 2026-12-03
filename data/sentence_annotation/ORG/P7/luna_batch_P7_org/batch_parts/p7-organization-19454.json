@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My own way about patient is that when somebody is doing something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the situation of someone doing something, which the next sentences develop into advice about waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You have to wait until they done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "States the appropriate response to the situation introduced earlier: waiting until the other person finishes."
+    },
+    {
+      "sentence_id": 2,
+      "text": "An if you rush them they probably will make a mistake or do something wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the earlier advice to wait matters by connecting rushing to a likely mistake."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Being patient is a very important thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general judgment about patience without a distinct structural connection to the preceding example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Being patient is also a very respectful thing to another person because you not being rude.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the preceding general claim by giving respect, and avoiding rudeness, as another reason patience matters."
+    }
+  ]
+}

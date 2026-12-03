@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Last year t went to @LOCATION1 city with @CAPS1 mom, @CAPS1 step-dad, @NUM1 of   @CAPS1 brothers, @CAPS1 @CAPS2 @CAPS3 and, @CAPS1 her @NUM2 kids @PERSON1 and sack.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family trip that the following visit and waiting episode develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The first place we went was he state of liberty.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the visit that leads into the ferry queue and the later island events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We got in live for the ferry that takes you to the island where the statue of liberty is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the ferry-waiting episode that the next sentence repeats and later events develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We got in the line for the ferry that toves you to the island where the statue of liberty is.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Reannounces the same ferry line and destination without indicating a distinct occurrence, interrupting progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The line was hug antic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the established line without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I thought, \"@CAPS4 great\" because it was neatly @DATE1 outside and we were going to the waiting here for at least an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the anticipated long wait and outdoor conditions to the narrator's reaction."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After about a half hour I noticed that the live goes into a building.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Advances the wait with the discovery that the line enters a building, setting up the narrator's question."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What was in there?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Raises a question about the building that the subsequent observation and reveal carry forward."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I wondered.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the questioner's reaction without establishing a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "All of the kids except we were complaining, and @CAPS1 parents were starting to get irritated",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Shows the growing strain of the wait immediately before the group reaches the building and another line."
+    },
+    {
+      "sentence_id": 10,
+      "text": "we finally got in the building and guess what, another gigantic  line!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Reveals what the building contains and develops the established waiting episode with a further queue."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Yov what fun!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction to the new line that does not create a distinct structural connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "At least the building was air conditioned.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the building without changing the event sequence or connecting later stages."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We had to go through metal detects and stuff before we got on the ferry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the queue episode toward boarding by identifying the step before the ferry ride."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The ferry ride wasn't bad but it was quite full.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from boarding to the ride and introduces the circumstances leading to the island visit."
+    },
+    {
+      "sentence_id": 15,
+      "text": "On the bright side we got to sit down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the crowded ride without establishing a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We all got of the ferry and looked up at lady liberty.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the ferry ride to the group's arrival and visit to the statue."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It was actually really dig unfartunately they closed down the part where you get to go inside it because it was so hot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the island visit by explaining why entry was unavailable and the group could not go inside."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS4 well it was cool enough seeing it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the disappointment about closed access to the narrator's acceptance of seeing the statue."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We walked around the entire island and were trying to find the ferry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the visit toward departure and sets up finding and boarding the return ferry."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We found the ferry and waited in the live  @CAPS5 until we got on the boat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the established ferry-waiting thread and carries it through boarding the boat."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I was proud of way self for not complaining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the patience practiced through the waits, preparing for the mother's acknowledgment."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Apparently @CAPS1 mom was to because when we got back to the hotel she pulled me a side and thanked we for being so patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the experience by connecting the return to the hotel with the mother's recognition of the patience shown."
+    }
+  ]
+}

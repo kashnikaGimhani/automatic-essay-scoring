@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, Computers are a waste of time!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and states the letter's position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People that say they are helpful are just using that as excuse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about opposing views without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some people say they are good for research and talking to people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces examples of the opposing view within the opening argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Both of these things you can do without a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the examples without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers are just a money wasting thing that get in your way of life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim to the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People spend hours on computers talking to people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the discussion of computer communication."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You don't need to do that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can use a phone instead and call them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an alternative within the existing communication argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "After a study they proved that talking on a phone is cheaper then using the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information to the communication argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In this economy why wouldn't you want to save money while getting the same thing also on a computer you don't really talk to the person you are really just typing word to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication and cost claims without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This can be very dangerous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a danger claim that is developed by the following details."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Who know if the person talking to you is really the person you think.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the danger claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Why take the risk when you can just use a phone!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the communication argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Using the computer is like smoking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Signals a shift from communication to the separate concern about addiction and its effects."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It is very addicting!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People stay on computers for hours every day and don't get exercize.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the addiction and exercise discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If you just sit there moving your hand you are not really burning calories.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the exercise concern."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is a huge problem!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the preceding claim without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Obecety is already rising with the number of fast food places and computers are making it worce.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence to the exercise discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And the worst part is parents don't care some children go on the computer for @NUM1 hours a day and there parents don't encorige them to go outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim about children and parents within the same broad concern."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Children need encorigment to get moviing or they will never start, and they will get bigger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of children, activity, and weight."
+    },
+    {
+      "sentence_id": 21,
+      "text": "We need to form a group to help stop this or before you no it @PERCENT1 of the @LOCATION1 will be obeise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a proposed response and consequence within the obesity discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Another excuse that computer lovers do is they say they are doing research on a country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Clearly introduces research as a distinct additional reason, following the discussion of exercise and obesity."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Even though this @MONTH1 be true there are other way you can do this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the alternative examples in the research argument."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Why not ride your bike to the library and get a book on the country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example in the research argument."
+    },
+    {
+      "sentence_id": 25,
+      "text": "By doing this you will burn calories and get to learn the same stuff you would have on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefits of the proposed alternative."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Also not everything on the internet is true so you might have false information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the research argument."
+    },
+    {
+      "sentence_id": 27,
+      "text": "By getting a book you know it's true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the book-versus-internet comparison."
+    },
+    {
+      "sentence_id": 28,
+      "text": "People that love computers will never get away from them over night it @MONTH1 take a month or two but if we act new we can make a change and put a stop to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a call for change after the research argument without clearly closing the essay."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Computers are a waste of money.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like a concluding restatement, but the following sentences restart the argument with additional claims."
+    },
+    {
+      "sentence_id": 30,
+      "text": "You can live without then very easily, and without them the world would be a better place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the broad claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 31,
+      "text": "People are being lazy and use excuses on why they need a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim after the apparent conclusion."
+    },
+    {
+      "sentence_id": 32,
+      "text": "If you are stuck on a computer for @NUM1 hours a day you will never have any family memories.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a further consequence without a distinct structural role."
+    },
+    {
+      "sentence_id": 33,
+      "text": "All you will remembor is when you were on the computer, and who wants that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends with a rhetorical question that brings the final family-memory point to a close."
+    }
+  ]
+}

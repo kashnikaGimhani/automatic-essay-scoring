@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 people think that computers educate people for the future but I think that they actually harm children and adults as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_thesis",
+      "reason": "Uses a letter salutation and establishes the writer’s position as the essay’s opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First of all, kids are so wraped up in computer games that they never go out and exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Introduces the first reason in a sequence that the following sentences continue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Second, if you ask a child anything about nature they will probably not know what to say, but they would if they spent less time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Signals and develops the second distinct reason in the announced sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally, many families today never see each other because kids and their parents are too busy on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Introduces the final reason, completing the three-part sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These three reasons show why computers don't benefit society.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Summarizes the reasons as a completed set, but the essay then returns to elaborate one of them and moves to the other topics."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Obesity is a huge problem among the children in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a detail about the exercise reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The reason for this is that they are spending too much time online and not outdoors and exercising.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Kids are not getting any fresh air or exercise and this can lead to serious health conditions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related support within the exercise idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Parents sometimes don't do anything about it because they they have the same problem.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the discussion of the exercise problem."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This just shows that computers and other technology are effecting families around the country by making them overweight and.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_transition",
+      "reason": "Ends the exercise discussion with an unfinished claim that leaves its relationship to the next topic unresolved."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 children don't know the first thing about nature and.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins the nature topic with an abandoned fragment, disrupting the progression between idea groups."
+    },
+    {
+      "sentence_id": 11,
+      "text": "People say that computers educate people about things but nature and the environments is a big of our lives.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature claim but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The best learn about it and help.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_integration",
+      "reason": "Presents an unclear, incomplete thought that interrupts the nature discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Computers the time they are, the earth might become even worse so they need to get educated on nature and the environment so they can.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The thought trails off before completing its connection between computer use and learning about the environment."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I know from my own experience that computers take away time from your friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens the family-interaction reason after the nature discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Instead of playing games on the computer at home, you could be spending time with your family in the park or the pool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the family-interaction idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My dad always spend his time on the computer and we never had time to spend with him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the same idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When he realized this he rearanged his schedual so we could have more time together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It is very important to spend time with your family because they are such a big part of your life and less of computer will help families do that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_idea_closure",
+      "reason": "Closes the family-interaction group by restating its main point and connecting it to reduced computer use."
+    },
+    {
+      "sentence_id": 19,
+      "text": "As you can see, getting off the computer will help kids stay in shape and healthy, educate them on the enviornment, and help families interact with each other more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the essay’s three main reasons as a concluding synthesis."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If getting off the computer changed my families lifestyle then it will do the same to others as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding claim without a distinct structural function beyond the preceding recap."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Hopefully you agree with me because it will surely tak a positive affect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final appeal to the newspaper’s readers, functioning as the letter’s closing."
+    }
+  ]
+}

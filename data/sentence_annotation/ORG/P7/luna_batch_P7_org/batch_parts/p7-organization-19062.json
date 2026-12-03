@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have a lot of patience for example one I really wanted to know @CAPS1 I made volleyball team, and I had patience, I did not complain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience and a volleyball-team example that the following actions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe having patience is very respectful toward yourself and others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general belief without distinctly organizing or connecting the examples."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Once I had a test and really wanted to know when we were going to receive it, but I had patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a separate test example, extending the essay's sequence of patience experiences."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Others did not have Patience they kept asking what we are going to get @CAPS1 both were complaining they did not have Patience.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats that others lacked patience after saying they kept asking about the test, adding little progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another example is we�re going to go to @LOCATION1 on @DATE1 and we still had planned the day I did not have ruler here that time, and it made it worse leaving the patience the more thinking about it and that made it work .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals another example, connecting the new planned outing to the preceding sequence of patience experiences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Men @CAPS1 sometimes more  on and patient and sometimes not so much",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The uncertain final statement does not establish a distinct connection to or conclusion for the examples."
+    }
+  ]
+}

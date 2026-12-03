@@ -1,0 +1,264 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was off, I was off to the onto rama to be exact.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip setting for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS3 @CAPS1 got to see a whole bunch of cool old cars, @CAPS1 also got to see some old ones.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides sightseeing detail without a distinct structural effect on the later waiting episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some cars were old and rusty and some are new and state of the art.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the cars without advancing or connecting the main event."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS4 @CAPS1 saw a sign.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the sign that prompts the next action."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It read come see chip foose!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Identifies what the sign advertises, motivating the narrator to go look."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So @CAPS1 went and looked around.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the action taken in response to the sign."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 found him!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the search by establishing that the narrator has found Foose."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I exclaimed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an attribution to the discovery without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "\"@CAPS2\" @CAPS8 brother yelled.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides dialogue attribution without changing the event sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS3 is!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The brief utterance does not establish a distinct structural connection.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "\"@CAPS3 is!\""
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS4 @CAPS1 went and looked at the end of the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from finding Foose to locating the line, setting up the wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It was @CAPS5!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies what was at the end of the line without a distinct structural effect beyond the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So @CAPS1 figured to would die down after a half an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expectation that the line will shorten, which the following sentences overturn."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS1 were very wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Explicitly reverses the expectation of a shorter wait established immediately before."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It was @CAPS5!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the identification without a distinct new structural contribution."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The line @CAPS1 thought was big was nothing compared to the line now so @CAPS1 had to wait, and wait, and wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the wait became necessary and develops the reversal of the earlier expectation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS8 brother go to the point to where he could run a mile if he didn't he was going to explode.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Shows the brother's increasing restlessness during the established wait."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So I had to go walk around with him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the brother's restlessness to the narrator's decision to walk with him."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I was relived because standing and doing nothing for @NUM1 hours gets boreing real fast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Explains why walking is welcome during the prolonged wait."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I was getting to the point where I had to get up and walk around or I was going to fun asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Develops the narrator's own difficulty with waiting, reinforcing the reason for a break from standing."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So I went for a walk with him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the already established walk with the brother without indicating a distinct new occurrence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@CAPS1 got back and I sat back down @CAPS1 waited, and waited, and waited and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns from the walk to the line and resumes the central waiting episode."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS4 @CAPS1 heard stop!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces an announcement that changes the circumstances of the wait."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS6 body behind these people have to go and come back after the break.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Provides the announcement's instruction, explaining what happens to the people ahead."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS7 the security guard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the speaker without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@CAPS1 were the last people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Clarifies the narrator's position in line after the announcement and before the couple's intervention."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The people in front of us was a nerdy couple who had no life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the couple who become important to the brother's outcome."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@CAPS8 brother started to cry because he didn't get fooses autograph.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the brother's disappointment, motivating the couple's response."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The kind nerdy couple @CAPS7 \"here have our spat @CAPS1 have all day and you @CAPS2 like you really wanted this autograph.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the brother's disappointment to the couple's offer, setting up his eventual autograph."
+    },
+    {
+      "sentence_id": 29,
+      "text": "@CAPS8 brother replied \"sniff @CAPS9 won't it!!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the brother's response to the couple's offer before the outcome is reported."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS1 got it after 51/@NUM1 hours of waiting and waiting and waiting and dying.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier goal of getting the autograph and the prolonged wait."
+    },
+    {
+      "sentence_id": 31,
+      "text": "That was the time I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed episode by identifying it as an experience of patience."
+    }
+  ]
+}

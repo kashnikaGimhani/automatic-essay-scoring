@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is a time when I was patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic generally, but does not establish a distinct situation beyond the following episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A time when I was patient was when my mom went to go buy me a new pair of shoes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the shoe-buying episode that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My mom was buying me some new pair of shoes because I haven�t had a new pair of shoes in months.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the shoes were being bought, connecting the initial situation to the anticipated outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was very patient that my mom would get me a new pair of shoes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the narrator’s expectation of receiving the shoes, which the waiting and ending develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I know when my mom has some money, and I need something new she gets it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the narrator’s reason for expecting the shoes, supporting the anticipation established earlier."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was waiting patiently for my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established expectation into the waiting period before the delivery."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I had confidence that my mom would by me the shoes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the expectation already stated in sentence 3 after sentence 4 has explained its basis, without adding a new stage before the outcome."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then I heard a knock on the door, I opened the door, and it was my mom standing there with my new pair of shoes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the waiting and expectation to the arrival of the shoes, resolving the episode."
+    }
+  ]
+}

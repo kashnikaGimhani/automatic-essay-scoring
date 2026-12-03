@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One person's strong negative opinion effects everyone else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_claim",
+      "reason": "Opens with the essay’s central concern about individual opinions affecting everyone."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That doesn't seem logical or fair.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the opening claim without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A library is a sanctuary for people to go read their favorite books for free, containing books from all types of genres.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_context",
+      "reason": "Establishes the library setting and the range of materials that frame the opening argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There is a book for everyone in the library; it's a matter of finding it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening point without independently organizing a new section or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Therefore, finding a book offensive or unsuitable does not give one the right to take that privaledge away from everyone else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Draws a conclusion from the opening setup and states the essay’s position against removal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books have a way of putting our mind at ease, whether that's because it's an escape or measured on how enjoyable it is to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct body idea about the varied value books can have for readers."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Books found offensive to one person could have a completely different impact on the next reader; some @MONTH1 even find the books relatable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides development within the reader-differences idea without a separate organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For example, if there was a scene that one reader thought was too graphic or horrific for other readers, there @MONTH1 be someone out there who would find this scene enjoyable because they can relate to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the preceding point within the same idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People who aren't capable of relating to such a scene would only find it as inappropriate and try to remove it from another's reach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example’s contrast between readers without a distinct structural shift."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One person's opinion is not of any more importance than the next person's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the reader-differences group and closes it with the principle that frames the next example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The book '@CAPS1' is a professionally written, fictional novel that has been praised for it's quality, hence the numerous awards won.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_group_opening",
+      "reason": "Introduces a specific book as a new, focused example for the censorship argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Although, this book contains a rape scene and numerous other inappropriate events that this woman was succumbed to throughout her life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_setup",
+      "reason": "Introduces the contrasting concern about the book’s content that the following sentence addresses."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Even so, it is still on the list of suggested college level reads for @CAPS2 @CAPS3 @CAPS4 classes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_resolution",
+      "reason": "Connects the content concern to the book’s continued recommendation, advancing the example’s contrast."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It is disappointing to think that people nowadays focus on the graphic scenes in a novel, versus the exceptional writing style.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the writer’s response within the example group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If all readers were able to look past the surface amoung these scenes, less books would be contemplated on shelf removal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same example-based argument without independently changing its organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "One person's negative interpretation of a novel effects everyone else's right concerning the censorship in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the essay’s recurring claim within the example group but does not clearly advance or close it."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Readers are fully warned beforhand of the maturity of the contents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct practical argument about existing ways readers can assess materials."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The books are ranked, critiqued, summarized (back cover summary), and even sorted in a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists details supporting the practical argument without a distinct organizing function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If one finds a book offensive, look in a different section.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a recommendation within the practical-choices group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Books are sorted by genre for that reason as well; different genres apeal to different people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the recommendation within the same group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "This applies to the maturity of the reader as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_connection",
+      "reason": "Extends the sorting argument from genre to reader maturity, linking the next point to the existing group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Books are sorted according to what appeals to what age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the reader-maturity point."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If you find a book offensive, instead of having it removed from the shelf altogether, look in a section for younger peoples, or a different genre completely.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "practical_resolution",
+      "reason": "Brings the proposed alternatives together as a direct resolution to the removal question."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If someone finds the book offensive, the fault is not of the book being there, but of the person being in the wrong section.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the practical-choices group by stating its implication for responsibility."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The main problem concerning book censorship in libraries is not the content, but how the interpretations differenciate towards such content.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Signals a concluding synthesis by reframing the essay’s central issue."
+    },
+    {
+      "sentence_id": 25,
+      "text": "On this issue, the other readers' opinions on specific books being removed are being significantly overlooked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding claim related to the essay’s position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 26,
+      "text": "For one to complain about a book's contents automatically give someone else the right to protect the book's contents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the reciprocal-rights argument in the closing section without a distinct organizational function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "For libraries to remove books in order of censorship is viewed as favoritism and is completely against the rights @LOCATION1 has stood for",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_claim",
+      "reason": "Ends by tying the anti-censorship position to a final public principle, providing a closing claim."
+    }
+  ]
+}

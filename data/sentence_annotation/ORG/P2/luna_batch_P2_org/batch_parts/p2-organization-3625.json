@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship at  the library is not needed at all times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_introduction",
+      "reason": "Opens with a qualified position that frames the essay's argument about when censorship is needed."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is the parents who should take the books away from the kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces parental responsibility as a distinct reason supporting the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It isn't the libraries job to tell people what to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the position without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are certin cases when it's needed though.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_qualification",
+      "reason": "Signals that censorship is sometimes needed, but the following discussion does not clearly identify which cases justify it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It's the parent's job to tell the kids what to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_continuation",
+      "reason": "Returns to the parental-responsibility reason and begins its development after the qualification."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They are the ones in charge of the kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-responsibility claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "they are the ones who should tell teach them right from wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail within the parental-responsibility group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They are the ones who are raising the kids, not the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same reason with supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Other wise, they parents are having their job done for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the parental-responsibility group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The libraries have the right to get what ever books they want as long as there isn't anything really bad in them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from parents deciding what children read to libraries selecting materials, without clarifying how this relates to the earlier claim that censorship is sometimes needed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I do get it if they pull off books, movies, and magizines for adults, but if there is one little word in there, people will just have to get over it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_development",
+      "reason": "Develops the preceding distinction by specifying an exception for adult materials while qualifying objections to isolated words."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Isn't that why people are wanting classic books, such as '@CAPS1 @CAPS2's @CAPS3' and 'The @CAPS4 of @ORGANIZATION1,' changed?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct example-based reason about changing classic books, advancing the argument from the prior discussion of offensive words."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Because black people find it offensive?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Leaves the preceding question's proposed explanation as a separate fragment, weakening the integration of this reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It's not rignt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People are trying to rewrite history; to sugar-coat the truth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the classic-books argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Well, the books are like the real world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_connection",
+      "reason": "Connects the concern about changing books to the following explanation of what books represent."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People aren't always going to be nice to you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the real-world comparison with an example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They can be down right mean some times.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the same comparison."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The whole world is just corupted.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a broad claim to the comparison without a distinct structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "There shouldn't be a problem with just one little bad word in great works of liturature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_return",
+      "reason": "Returns to the earlier point about isolated offensive words and applies it to literary works, reconnecting the body arguments."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People will cuss you out if they feel like it while in books, the language limited to one or two bad words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a comparison supporting the point about offensive language."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They shouldn't be trying to change great books because the minority find it offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim within the argument about changing classic books."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The library shouldn't be the ones who tell us what we can and can not read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_restated_position",
+      "reason": "Returns to the essay's central opposition to library control and begins the closing statement."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The library shouldn't censor their books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes with a concise restatement of the central position."
+    }
+  ]
+}

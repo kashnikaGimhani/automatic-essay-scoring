@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It had been about one??? after I got my ipod touch and I really wanted to get this certain??? no it was a movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes getting the iPod and wanting a particular movie, which the next sentences identify and develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The movie was I @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the movie anticipated in the opening, connecting the initial desire to the account that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had already seen it once from my cousins ipod but it was so cool, I had to watch it again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the earlier viewing to the desire to watch the identified movie again."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It had so much action in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the movie without establishing a distinct new stage or connection in the account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And zombies??? attack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another movie detail, but no distinct structural effect is clear."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Multiple words @CAPS3",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The fragment is too uncertain to establish a distinct structural effect."
+    }
+  ]
+}

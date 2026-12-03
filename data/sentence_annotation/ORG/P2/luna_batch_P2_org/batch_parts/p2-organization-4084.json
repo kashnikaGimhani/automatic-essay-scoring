@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Today in our day and age we have books, music, movies, and magazines that say or show materials that young children and teens should not be seeing at their ages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the issue as young people's access to potentially inappropriate media."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am writting your newspaper company to tell you that I think the censorship should be implied more in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_position",
+      "reason": "Addresses the newspaper and states the essay's position on library censorship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Their should be something like a warning label on the magazines, movies, music, etc. that the parent has to sign before that says, '@CAPS1 child can see or hear the materials being displayed.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "Develops the opening position with a concrete proposal for restricting access to materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In this centry we have @ORGANIZATION1 and @ORGANIZATION2 @CAPS2 @CAPS3 shows showing violience, sexual content, alcohol, and drugs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_scope_shift",
+      "reason": "Moves from the proposed library restrictions to television content without connecting that example back to library materials."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its almost impossible to keep all children away from these things, but we should at least try to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reasoning_transition",
+      "reason": "Connects the media examples to the broader claim that adults should try to limit children's exposure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are shows on @ORGANIZATION2 @CAPS2 now showing teenage pregnencys, and they are pursading the viewers that its okay to have children without being married, or even in a relationship with the person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the television-content discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@ORGANIZATION1 shows are now showing things like stealing in stores and the actor or actress getting away with the prize with no conserquence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the same discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also they have violence and uneeded langauge.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the television-content examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I know from @CAPS1 own experience watching @ORGANIZATION2 @CAPS2 @CAPS1 dad has came into @CAPS1 room, and told me to turn it off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_experience_group",
+      "reason": "Introduces a personal-experience group after the media examples, giving the body a distinct new line of support."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That they shouldn't be allowed to do somethings they are showing the viewers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The fragment leaves the preceding experience's point structurally unsettled rather than clearly integrating it with the censorship argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I know when I am married and have children I will keep @CAPS1 kids away from certain materials as long as I can until they are old enough to understand, and know the right thing to do in the situation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parental_responsibility_reason",
+      "reason": "Develops the personal example into a distinct argument about parental guidance and children's maturity."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some of the language they use such as 'retard' I find offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific detail to the preceding discussion without changing its organization."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In @CAPS1 opition the censorship in libraries and in households have really declined.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Broadens the subject from the personal example to both libraries and households, repeating the access-control concern without clearly organizing the two settings."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some parents have no idea what their child might be watching behind closed doors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies support for the parental-awareness point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A good parent would make sure that the materials their child is watching is appropraite for there age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parental_responsibility_development",
+      "reason": "Follows the concern about parents' awareness with a related recommendation, completing this local parental-guidance group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Even books have sexual contact, and language.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "media_type_transition",
+      "reason": "Shifts from household viewing to books, returning the discussion toward materials found in libraries."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When I have children I will make sure that they are reading materials that fit them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a parental example within the discussion of books."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Magazines these days are even worse.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "media_type_progression",
+      "reason": "Advances the materials discussion from books to magazines."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The call the @CAPS7 '@CAPS6 @CAPS7' for a reason, and young teens are picking it up off the shelves at conveniate stores and are reading it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine example with a detail about young readers."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Most music you hear on the radio has some sort of offensive words, refuring to sexual activity, or they are singing about drinking or drugs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "media_type_progression",
+      "reason": "Continues the organized sequence of materials from magazines to music."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Parents need to get more involved in their childrens life, and what they are reading or seeing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Returns to parental involvement after the media-by-media discussion, repeating an earlier recommendation without clearly advancing or integrating it."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I am not saying that all materials need to be removed from the shelves, because some movies or reading materials send off great messages to kids and teens.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Qualifies the censorship position and distinguishes harmful materials from beneficial ones before the conclusion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I am just concerned about some things people can get so easily without any censoring.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_restated",
+      "reason": "Restates the central concern after the qualification, reinforcing the essay's position."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I hope you read this essay and really take it into concerderation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_closure",
+      "reason": "Directly addresses the newspaper audience and signals the argument's conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I hope to hear back from you soon.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Continues the letter-like sign-off and closes the appeal to the newspaper."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Thank you for your time",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final courtesy that completes the newspaper-directed closing."
+    }
+  ]
+}

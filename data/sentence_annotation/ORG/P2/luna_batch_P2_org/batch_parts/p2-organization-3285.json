@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that if certain materials are offensive that they should be taken off the shelf, depending on how they are offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_introduction",
+      "reason": "Opens with a qualified position that establishes the essay’s subject and direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If they are offensive by rachism or being prejudice i think they shouldnt be on the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces the first specific basis for the position, focusing on racist or prejudiced material."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also if it is offensive to women or men then it should be taken off of the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Adds a distinct gender-related reason after the discussion of race and prejudice."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People should be able to read and listen to stuff without being offended by it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general supporting belief without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I think that if it is offensive to different races then yes it should be taken off the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Reopens the race-based reason already introduced, making the progression circular rather than advancing to a new point."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think this because, children can read this and then, they would beleieve that it is right to be races against other races.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation for the repeated race-based claim without a separate organizing effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think that children and other people should be able to read and listen to stuff without it offending others.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the earlier general claim about reading without offense, interrupting development of the race-based explanation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also they should be able to do this and not learn how to be offensive to others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence to the preceding explanation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People reading these things that are offensive could cause problems with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_idea_group",
+      "reason": "Begins a consequence-based point, shifting from the effects of reading offensive material to problems it may cause."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It could cause problems for the libraies also, doing this by people not wanting to come back due to the fact of they have offensive material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the library-related consequence introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Then with people not wanting to be there then the libraies wont have enough service and they will have to close.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_progression",
+      "reason": "Completes the consequence chain by explaining how reduced attendance could lead to libraries closing."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I also believe that if the masterial is offensive to women/men then it should be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the gender-related reason from the opening after moving to a separate consequence group, without signaling a new development."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The magazines that have women and men in them can be offensive, because  alot of people look at them like they are trash.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the returned gender-related idea."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It makes a bad impression on some people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the magazine example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Its rude for it to be there.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the claim that the material is objectionable without advancing the gender-related discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It puts not very good thoughts in some peoples heads.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another consequence within the same idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I believe that if material being read of listened to is offensive then it should be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Signals a return to the central position and begins the essay’s concluding summary."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It can cause many problems with others.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_summary",
+      "reason": "Repeats the consequence claim already developed in the body without adding a new closing connection."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It could cause us to lose libraies if others choose not to go anymore.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_consequence",
+      "reason": "Reopens the library-closure consequence already developed earlier rather than extending the conclusion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Things should not be left around if they are offensivce in any way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends by restating the position as a final, general recommendation."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "annotation_order": 430,
+  "essay_id": 19101,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 11,
+  "content": 2,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 11}",
+  "essay_text": "I was patient when I went to cediar point. I had to wait in line along tine for ??? for priencse ther was a lot of people @CAPS1 the longest word ??? drogster. I had almost anhour for a ride that @NUM1, teen  ??? that is the ???.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient when I went to cediar point.",
+      "start_char": 0,
+      "end_char": 42,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the outing and patience experience that the following account develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to wait in line along tine for ??? for priencse ther was a lot of people @CAPS1 the longest word ??? drogster.",
+      "start_char": 43,
+      "end_char": 159,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the outing by introducing the crowded line as the difficulty that makes patience relevant.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had almost anhour for a ride that @NUM1, teen  ??? that is the ???.",
+      "start_char": 160,
+      "end_char": 229,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Appears to add a ride-related detail, but its connection to the wait or a further event stage is too unclear to establish a distinct structural effect.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

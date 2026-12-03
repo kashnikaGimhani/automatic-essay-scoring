@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 you know how long you go on the computer for?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with a question that introduces the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well get up and go outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Thats one of my reasons why I think people spend to much time on it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signal",
+      "reason": "Signals that the body will present reasons for the writer’s position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "my other reason is your eyesit can go bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces another reason in the same span as the first, leaving the reason sequence poorly separated."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its a nice sunny day dont wast your time on the computer!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an appeal within the existing argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Go outside!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the appeal without establishing a new organizational relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All, kids @CAPS1 is sit on the computer all day not getting exercis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the argument about time on computers."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Did you know @NUM1 out of @NUM2 kids that sit on the computers all day gain at least @NUM3?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the same idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON1 told me that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides attribution for the preceding claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I mean I believe him because its true kids dont get up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There missing a nice day out",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "would you wanna miss a nice sunny day?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the existing point rather than advancing the organization."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My finall reason is kids eyesight can go bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a final reason and returns to the eye concern introduced earlier."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I mean having them stare at a screen all day, thats bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the announced reason without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON1 told me if your on the computer for @NUM4 hours on the computer for @NUM4 hours straight your eyes can get worst.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the eyesight idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I remember a tiny when I was on the computer for @NUM4 1/@NUM4 hours my eyes were killing me everything I blink.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the same eyesight idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I know the computer is fun playing games, talking to friends but you should take a break and @CAPS1 something ples.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a recommendation and examples without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "In conclusion just go outside and have fun!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the conclusion and restates the essay’s central recommendation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS1 you want to wast a nice sunny day by staying in doors hurting your eyes?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the central appeal within the conclusion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I know I @CAPS1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ends the letter but adds no distinct organizational function."
+    }
+  ]
+}

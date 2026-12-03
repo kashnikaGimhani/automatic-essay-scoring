@@ -1,0 +1,363 @@
+{
+  "1": {
+    "description": "Write a persuasive letter to a local newspaper stating your opinion about the effects of computers on people. Take a clear position, address a public audience, and persuade readers with relevant reasons and details.",
+    "rubric": "High-scoring responses are focused persuasive letters with a clear controlling position on the effects of computers. content: strong central claim, balanced explanation, relevant and carefully selected support, and insights that fit purpose and audience. organization: letter-to-the-editor form with clear flow of ideas, self-contained points, and a recognizable beginning, body, and conclusion. word_choice: precise, vivid, natural vocabulary that strengthens persuasion. sentence_fluency: smooth, varied, readable sentences with good rhythm and control. conventions: strong control of grammar, spelling, capitalization, punctuation, and usage. If evidence is limited or the essay is too short to justify a higher score, prefer the lower score.",
+    "genre": "Persuasive letter",
+    "prompt_type": "independent_persuasive",
+    "source_dependent": false,
+    "traits": [
+      "content",
+      "organization",
+      "word_choice",
+      "sentence_fluency",
+      "conventions",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Clarity, focus, and development of the central argument.",
+        "high_score": "Clear and engaging main idea with rich, relevant, well-selected support and strong audience fit.",
+        "mid_score": "Clear main idea with relevant but somewhat general or limited support.",
+        "low_score": "Unclear or minimal purpose, weak development, irrelevant or repetitive details."
+      },
+      "organization": {
+        "definition": "Structural quality and logical sequencing.",
+        "high_score": "Clear letter structure and strong flow across self-contained ideas.",
+        "mid_score": "Basic introduction-body-conclusion structure is present.",
+        "low_score": "Little organization; awkward or fragmented sequencing."
+      },
+      "word_choice": {
+        "definition": "Precision, variety, and effectiveness of vocabulary.",
+        "high_score": "Specific, vivid, natural vocabulary with strong persuasive effect.",
+        "mid_score": "Functional vocabulary that generally works.",
+        "low_score": "Vague, repetitive, flat, or misused vocabulary."
+      },
+      "sentence_fluency": {
+        "definition": "Readability, rhythm, and variety of sentence structure.",
+        "high_score": "Smooth, varied, well-controlled sentences that read naturally.",
+        "mid_score": "Mostly readable with some variation but less grace.",
+        "low_score": "Choppy, rambling, repetitive, or confusing sentence patterns."
+      },
+      "conventions": {
+        "definition": "Control of grammar, spelling, punctuation, capitalization, and usage.",
+        "high_score": "Very few minor errors; conventions support readability.",
+        "mid_score": "Noticeable but non-disruptive errors.",
+        "low_score": "Frequent errors that distract or block meaning."
+      }
+    },
+    "scoring_policy": {
+      "prefer_lower_if_insufficient_evidence": true
+    }
+  },
+  "2": {
+    "description": "Write a persuasive essay to a newspaper explaining your view on censorship in libraries. State whether offensive materials should be removed from shelves and support your position with convincing arguments from experience, observation, and/or reading.",
+    "rubric": "High-scoring responses are focused persuasive essays that take a clear stance on censorship in libraries and defend it with convincing support. content: strong central claim, relevant and carefully selected details, balanced explanation, and insights suited to audience and purpose. organization: coherent newspaper-style argument with clear progression and effective overall structure. word_choice: precise, vivid, persuasive vocabulary. sentence_fluency: smooth, varied, controlled sentences. conventions: strong control of grammar, spelling, capitalization, punctuation, and usage. If the essay is too short or evidence is not strong enough to justify the higher score, prefer the lower score.",
+    "genre": "Persuasive essay",
+    "prompt_type": "independent_persuasive",
+    "source_dependent": false,
+    "traits": [
+      "content",
+      "organization",
+      "word_choice",
+      "sentence_fluency",
+      "conventions",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Strength and development of the censorship argument.",
+        "high_score": "Clear stance with strong, relevant, well-developed support.",
+        "mid_score": "Clear stance with relevant but somewhat general or limited support.",
+        "low_score": "Weak or unclear stance, minimal development, irrelevant or repetitive details."
+      },
+      "organization": {
+        "definition": "Argument structure and sequencing.",
+        "high_score": "Strong flow and coherent structure suitable for a public argument.",
+        "mid_score": "Basic structure is present but may be formulaic.",
+        "low_score": "Weak organization or fragmented sequencing."
+      },
+      "word_choice": {
+        "definition": "Precision and persuasive effect of vocabulary.",
+        "high_score": "Specific, vivid, audience-appropriate language.",
+        "mid_score": "Functional vocabulary with limited energy.",
+        "low_score": "Generic, vague, repetitive, or misused language."
+      },
+      "sentence_fluency": {
+        "definition": "Sentence rhythm, variation, and readability.",
+        "high_score": "Natural, varied, expressive sentence flow.",
+        "mid_score": "Readable but with some repeated patterns.",
+        "low_score": "Mechanical, choppy, rambling, or confusing."
+      },
+      "conventions": {
+        "definition": "Control of standard written English.",
+        "high_score": "Few minor errors and strong readability.",
+        "mid_score": "Some distracting errors but meaning remains clear.",
+        "low_score": "Frequent errors that impede readability."
+      }
+    },
+    "scoring_policy": {
+      "prefer_lower_if_insufficient_evidence": true
+    }
+  },
+  "3": {
+    "description": "This is a source-dependent analytical response. Explain how features of the setting affect the cyclist, and support your explanation with examples from the source text.",
+    "rubric": "High-scoring responses directly answer the question using relevant evidence from the source. content: explain how the setting affects the cyclist and support the explanation with sufficient textual evidence. prompt_adherence: stay tightly focused on the task and show accurate understanding of the text and question. language: use strong grammar, spelling, and reasonably varied vocabulary. narrativity: present ideas in an interesting, smooth, coherent way using transitions and linking words. Low scores reflect weak understanding of the source, off-topic response, minimal evidence, limited language control, or disjointed delivery.",
+    "genre": "Source-based analytical response",
+    "prompt_type": "source_dependent_analysis",
+    "source_dependent": true,
+    "traits": [
+      "content",
+      "prompt_adherence",
+      "language",
+      "narrativity",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "How well the response answers the question and uses source evidence.",
+        "high_score": "Answers the question and uses sufficient evidence from the story.",
+        "mid_score": "Addresses some points with some evidence.",
+        "low_score": "Little evidence or weak understanding of the text."
+      },
+      "prompt_adherence": {
+        "definition": "Alignment to the task and source meaning.",
+        "high_score": "Excellent understanding and consistently on topic.",
+        "mid_score": "Good understanding with occasional drift.",
+        "low_score": "Misreads the text/question or is repeatedly off topic."
+      },
+      "language": {
+        "definition": "Grammar, spelling, and vocabulary control.",
+        "high_score": "Strong grammar and spelling with varied structures and vocabulary.",
+        "mid_score": "Generally good control with some minor errors.",
+        "low_score": "Many errors and limited or inappropriate vocabulary."
+      },
+      "narrativity": {
+        "definition": "Smoothness and interest of presentation.",
+        "high_score": "Interesting, smooth flow with effective linking and transitions.",
+        "mid_score": "Somewhat interesting with partial use of transitions.",
+        "low_score": "Disjointed, uninteresting, and hard to follow."
+      }
+    }
+  },
+  "4": {
+    "description": "This is a source-dependent analytical response. Explain why the author ends the story with Saeng's vow to take the test again in the spring, using details and examples from the story.",
+    "rubric": "High-scoring responses explain the purpose of the ending clearly and support the explanation with relevant story details. content: answer the ending question directly and support points with sufficient textual evidence. prompt_adherence: stay closely aligned to the question and show accurate understanding of the story. language: use strong grammar, spelling, and an adequate to strong range of vocabulary. narrativity: present the explanation smoothly and coherently, with transitions that help the response flow. Low scores reflect misreading, off-topic writing, weak support, poor language control, or disjointed presentation.",
+    "genre": "Source-based analytical response",
+    "prompt_type": "source_dependent_analysis",
+    "source_dependent": true,
+    "traits": [
+      "content",
+      "prompt_adherence",
+      "language",
+      "narrativity",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "How well the response explains the ending using textual support.",
+        "high_score": "Answers the question and uses sufficient supporting evidence.",
+        "mid_score": "Addresses some points with some evidence.",
+        "low_score": "Weak explanation or limited evidence."
+      },
+      "prompt_adherence": {
+        "definition": "Task alignment and understanding of the text.",
+        "high_score": "Excellent understanding and stays on topic.",
+        "mid_score": "Good understanding with occasional drift.",
+        "low_score": "Misreading or consistent off-topic response."
+      },
+      "language": {
+        "definition": "Grammar, spelling, and vocabulary control.",
+        "high_score": "Strong language control with varied structures and effective vocabulary.",
+        "mid_score": "Generally good control with minor errors.",
+        "low_score": "Frequent errors and limited vocabulary."
+      },
+      "narrativity": {
+        "definition": "Smoothness and readability of the explanation.",
+        "high_score": "Interesting, coherent, and easy to follow.",
+        "mid_score": "Some transitions and some smoothness.",
+        "low_score": "Uninteresting, disjointed, and hard to follow."
+      }
+    }
+  },
+  "5": {
+    "description": "This is a source-dependent analytical response. Describe the mood created by the author in the memoir and support your answer with relevant and specific information from the memoir.",
+    "rubric": "High-scoring responses clearly identify and explain the mood and support the explanation with specific evidence from the memoir. content: answer the question directly and use specific support tied to the memoir. prompt_adherence: stay very clear and on task, showing understanding of both the text and question. language: use strong grammar, spelling, and vocabulary control. narrativity: present ideas smoothly and coherently; transitions and linked sentences should help the response read clearly. Low scores reflect minimal answer quality, weak or inaccurate evidence, off-topic drift, poor language control, or very weak flow.",
+    "genre": "Source-based analytical response",
+    "prompt_type": "source_dependent_analysis",
+    "source_dependent": true,
+    "traits": [
+      "content",
+      "prompt_adherence",
+      "language",
+      "narrativity",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Quality of the mood explanation and support.",
+        "high_score": "Clearly answers the question with specific supporting evidence.",
+        "mid_score": "Mostly answers the question with sufficient evidence.",
+        "low_score": "Minimal response, little evidence, or misrepresentation."
+      },
+      "prompt_adherence": {
+        "definition": "Clarity and task alignment.",
+        "high_score": "Very clear, specific, and tightly on task.",
+        "mid_score": "Shows understanding but may wander somewhat.",
+        "low_score": "Misreads the task or is off topic."
+      },
+      "language": {
+        "definition": "Grammar, spelling, and vocabulary control.",
+        "high_score": "Excellent control with varied structures and effective vocabulary.",
+        "mid_score": "Good control with only some errors.",
+        "low_score": "Many errors and limited vocabulary."
+      },
+      "narrativity": {
+        "definition": "Flow and readability of the response.",
+        "high_score": "Interesting, smooth, and well linked, with evidence integrated effectively.",
+        "mid_score": "Somewhat interesting with partial transition use.",
+        "low_score": "Disjointed and unable to deliver content well."
+      }
+    }
+  },
+  "6": {
+    "description": "This is a source-dependent analytical response. Based on the excerpt, describe the obstacles the builders of the Empire State Building faced in trying to let dirigibles dock there, using relevant and specific evidence from the excerpt.",
+    "rubric": "High-scoring responses clearly describe the obstacles and support the explanation with specific details from the excerpt. content: directly answer the question and ground claims in relevant source evidence. prompt_adherence: stay clear, specific, and aligned to the source and question. language: show strong grammar, spelling, and vocabulary control. narrativity: organize the explanation smoothly with useful transitions and linked sentences. Low scores reflect minimal answer quality, weak or inaccurate source use, off-topic drift, poor language control, or disjointed flow.",
+    "genre": "Source-based analytical response",
+    "prompt_type": "source_dependent_analysis",
+    "source_dependent": true,
+    "traits": [
+      "content",
+      "prompt_adherence",
+      "language",
+      "narrativity",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Quality of the obstacle explanation and source support.",
+        "high_score": "Clearly answers the question with specific supporting evidence.",
+        "mid_score": "Mostly answers the question with sufficient evidence.",
+        "low_score": "Minimal response, little evidence, or misrepresentation."
+      },
+      "prompt_adherence": {
+        "definition": "Clarity and task alignment.",
+        "high_score": "Very clear, specific, and tightly on task.",
+        "mid_score": "Shows understanding but may wander somewhat.",
+        "low_score": "Misreads the task or is off topic."
+      },
+      "language": {
+        "definition": "Grammar, spelling, and vocabulary control.",
+        "high_score": "Excellent control with varied structures and effective vocabulary.",
+        "mid_score": "Good control with only some errors.",
+        "low_score": "Many errors and limited vocabulary."
+      },
+      "narrativity": {
+        "definition": "Flow and readability of the response.",
+        "high_score": "Interesting, smooth, and well linked, with evidence integrated effectively.",
+        "mid_score": "Somewhat interesting with partial transition use.",
+        "low_score": "Disjointed and unable to deliver content well."
+      }
+    }
+  },
+  "7": {
+    "description": "Write a story about patience. You may write about a time when you were patient, a time when someone you know was patient, or an original story about patience. The response should remain clearly focused on patience and tell a coherent story.",
+    "rubric": "High-scoring responses are narratives that stay clearly focused on patience and develop events with relevant detail. content: ideas are focused on the task and thoroughly developed with specific details; in the official rubric this trait is called Ideas and is weighted more heavily in overall scoring. organization: events and ideas are logically sequenced and clearly connected. style: command of language, effective word choice, and varied sentence structure support purpose and audience. conventions: grammar, usage, spelling, capitalization, and punctuation are controlled appropriately for grade level. Low scores reflect unfocused ideas, weak sequencing, limited language support, or ineffective control of conventions.",
+    "genre": "Narrative",
+    "prompt_type": "independent_narrative",
+    "source_dependent": false,
+    "traits": [
+      "content",
+      "organization",
+      "style",
+      "conventions",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Focus on patience and development of story ideas; corresponds to Ideas in the official rubric.",
+        "high_score": "Clearly focused on patience with thorough development and specific relevant details.",
+        "mid_score": "Somewhat focused with a mix of specific and general details.",
+        "low_score": "Minimally focused or undeveloped."
+      },
+      "organization": {
+        "definition": "Clarity and logical sequencing of events and ideas.",
+        "high_score": "Clear organization and logical sequencing.",
+        "mid_score": "Generally logical sequencing.",
+        "low_score": "Weak or absent organization."
+      },
+      "style": {
+        "definition": "Effectiveness of language, word choice, and sentence structure.",
+        "high_score": "Compelling language and varied sentence structure that support audience and purpose.",
+        "mid_score": "Adequate language and clear sentences.",
+        "low_score": "Limited variety and weak language support."
+      },
+      "conventions": {
+        "definition": "Control of standard written English conventions.",
+        "high_score": "Consistent, appropriate control for grade level.",
+        "mid_score": "Adequate control with some errors.",
+        "low_score": "Limited or ineffective control."
+      }
+    },
+    "special_notes": {
+      "content_maps_to_ideas_trait": true,
+      "content_weighted_more_heavily_in_overall": true
+    }
+  },
+  "8": {
+    "description": "Tell a true story in which laughter is one important element or part of the experience. The response should be a clear, engaging narrative with well-developed events and strong control of language.",
+    "rubric": "High-scoring responses are true narratives in which laughter is an important part of the experience and the story is clear, focused, and engaging. content: rich, relevant development with strong support and insight. organization: effective sequencing, paragraph-level progression, and satisfying closure. voice: expressive, audience-aware, and genuinely engaging personal presence. word_choice: precise, vivid, natural vocabulary. sentence_fluency: smooth, varied, readable sentence flow. conventions: strong control of grammar, spelling, capitalization, punctuation, and usage. Low scores reflect weak focus, poor development, flat voice, vague language, awkward sentence flow, or frequent convention errors.",
+    "genre": "Narrative",
+    "prompt_type": "independent_narrative",
+    "source_dependent": false,
+    "traits": [
+      "content",
+      "organization",
+      "voice",
+      "word_choice",
+      "sentence_fluency",
+      "conventions",
+      "overall"
+    ],
+    "trait_guidance": {
+      "content": {
+        "definition": "Clarity, focus, and development of the narrative.",
+        "high_score": "Clear, focused, engaging story with rich and relevant detail.",
+        "mid_score": "Clear main events with relevant but more limited support.",
+        "low_score": "Unclear, weakly developed, or minimally supported story."
+      },
+      "organization": {
+        "definition": "Sequencing, progression, and closure.",
+        "high_score": "Compelling order, smooth progression, effective closure.",
+        "mid_score": "Clear organization though somewhat predictable.",
+        "low_score": "Weak, skeletal, or confusing structure."
+      },
+      "voice": {
+        "definition": "Appropriateness and strength of personal presence and audience awareness.",
+        "high_score": "Expressive, sincere, engaging, and audience-aware voice.",
+        "mid_score": "Voice is present but not fully consistent.",
+        "low_score": "Flat, mechanical, or inappropriate voice."
+      },
+      "word_choice": {
+        "definition": "Precision, vividness, and naturalness of vocabulary.",
+        "high_score": "Specific, vivid, and effective vocabulary.",
+        "mid_score": "Functional vocabulary that generally works.",
+        "low_score": "Vague, repetitive, or inaccurate language."
+      },
+      "sentence_fluency": {
+        "definition": "Rhythm, variation, and readability of sentences.",
+        "high_score": "Natural, smooth, varied sentence flow.",
+        "mid_score": "Readable with some repeated patterns.",
+        "low_score": "Choppy, rambling, or confusing sentence construction."
+      },
+      "conventions": {
+        "definition": "Control of standard writing conventions.",
+        "high_score": "Strong control with very few minor errors.",
+        "mid_score": "Generally controlled with some distracting errors.",
+        "low_score": "Frequent errors that reduce readability."
+      }
+    },
+    "special_notes": {
+      "official_resolved_score_uses_composite_rules": true
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience perso is someone that deal with difficulties without complaining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central idea of patience that the following doctor's-office example illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Like when your waiting in the docters office fora checkup.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the definition of patience to a specific waiting situation developed in the following sentences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Or in the eye doctors maybe a dentist.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers another possible setting but does not establish a distinct stage or connection in the example."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When your in the doctors office it all quiet then there a phone ringing!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the doctor's-office setting from quiet waiting to the phone ringing."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then the doctor walks in or dentist all there is is waiting and waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the waiting episode with the doctor's arrival, returning to the ongoing wait introduced earlier."
+    }
+  ]
+}

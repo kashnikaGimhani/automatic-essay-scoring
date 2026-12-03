@@ -1,0 +1,64 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remmeber a time when I was six",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the remembered experience that the following waiting episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was waiting In the walking clinil @CAPS1 almost @NUM1 hours so l asked them if  they could change the @LOCATION1 channel  to @ORGANIZATION1, after  @CAPS2 got over I @CAPS3 asleep @CAPS2 @CAPS5 like forever @CAPS1 them to say ''@CAPS6 salslory,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the waiting through a request and the subsequent event ending, followed by the speaker falling asleep."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\" my mom tried wakeing me up she couldn't until I @CAPS7 off the cach seat that they had In the kid's are.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the sleeping episode with the mother's unsuccessful attempts and the eventual change when the speaker falls off the seat.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " my mom tried wakeing me up she couldn't until I @CAPS7 off the cach seat that they had In the kid's are."
+    },
+    {
+      "sentence_id": 3,
+      "text": " I was there at the walking clinic @CAPS1 one reason my athsmua @CAPS2 bad @CAPS1 a while because I'd been sick.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the earlier clinic visit by connecting the speaker's asthma and recent illness to being there."
+    },
+    {
+      "sentence_id": 4,
+      "text": " Whe  they called me dawm my mom said that I was really patient and the nurse evan  said I was actually Patient to be patient that long so she gave me a lolly pop, (small one).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_narrative_episode",
+      "reason": "Brings the waiting episode to its outcome: the speaker is called, praised for waiting, and given a reward."
+    },
+    {
+      "sentence_id": 5,
+      "text": " After all of that was done I went home and went to bed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the clinic episode by moving from its outcome to the speaker going home and resting."
+    },
+    {
+      "sentence_id": 6,
+      "text": " Thats the time I was Patient @CAPS1 two hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the remembered patience experience and summarizes its duration as a final reflection."
+    }
+  ]
+}

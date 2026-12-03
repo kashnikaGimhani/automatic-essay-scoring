@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was when I was in science class taking a test.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the test situation that the following account develops as an example of patience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was patient because I went up to the teacher because I needed help and so did the kid in front of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator and the other student were waiting for the teacher."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It took him a while but I just stood there and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from the need for help to the narrator's response while the teacher assists the other student."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It took him around @NUM1 minutes because he needed help with a lot of thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds a reason for the extended wait, developing the preceding account of the teacher helping the student."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That is the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by identifying the described waiting episode as the example introduced at the beginning."
+    }
+  ]
+}

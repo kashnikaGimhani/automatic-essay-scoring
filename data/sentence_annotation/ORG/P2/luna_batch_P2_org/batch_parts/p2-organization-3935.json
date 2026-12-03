@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Leave @CAPS1 on the Shelves",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The title identifies the topic but does not establish a distinct organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In every library it is intitle to have all types of books, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens the argument with a general claim about what libraries should contain."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Even if they are good or bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief qualification to the preceding claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Not everyone in this world is going to have the same likings.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces differing preferences as a basis for the position that follows."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If there are people that are offened of what types of sources they find in the library I don't think it should be taken off of the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's position and connects it to the issue of differing reactions to library materials."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Everyone in able to agree or disagree in what types of things they like.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the differing-preferences idea from sentence 3 without advancing the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If the library didn't how would people learn about things today that are going on in this world, because not everything that is said on television is true.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces learning about the world as a distinct reason for keeping materials available."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Every library in the world should not take certian books, movies, and magazines down just so kids or anyone else can't read @CAPS1 or watch @CAPS1 because there might be other people who would like to read @CAPS1 or watch @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the general keep-materials position and the differing-preferences rationale, overlapping earlier claims rather than developing the learning reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If the libraries took down certain books, movies, and magazines then it shouldn't even be called a library because it is suppose to have all types of sources.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the broad claim that libraries should retain all types of materials, already introduced in sentence 1 and reiterated in sentence 7."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Not everyone is going to have the same opinion on whether or not certain books,movies, or magazines should be in the library, but all types of these sources should stay in the library beacuse if they are offensive to some people there aren't going to be like that for everyone so that wouldnt't be fair for the other people who enjoy reading, looking at magazines to see whats new ,or watching all different types of moive, and listening to music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the differing-opinions and fairness rationale already presented, repeating it at length rather than progressing to a distinct idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I think that the librarians should not take anything down in their libraries because they know what they are doing when they put those sources on the shelves and also they should stay on the shelves because if they didn't want people to feel offended then they wouldn't have made books, moive, or magazine that would offend people today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct rationale based on librarians' judgment, shifting the body to a new supporting idea."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Libraries don't leave the sources on the shelves on perpose for people to feel offended, they leave @CAPS1 for other people to read.With this being said all types or books, magazines, or movies should be left on the shelves to help other people learn what they want to learn about",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier fairness and learning rationales while repeating the keep-materials claim, so the ending does not consolidate the intervening librarian rationale."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "annotation_order": 54,
+  "essay_id": 9388,
+  "gold_score": 1,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 1,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 1,
+  "language": 1,
+  "narrativity": 2,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 1.0, 'language': 1.0, 'narrativity': 2.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "I think the author ended this story with this conclusion because, every one should have fresh starts, or second chances. I guess the author was leaving in a message stating if you fail once you should at least try again. When Saeng failed the test it seems as though her self-esteem lowered, and her mother tried cheering her up, and eventually she realized it will be bad giving up and not trying again with a fresh start.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think the author ended this story with this conclusion because, every one should have fresh starts, or second chances.",
+      "start_char": 0,
+      "end_char": 120,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "Identifies the ending’s message of second chances as a reason for concluding with Saeng’s vow to try again.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I guess the author was leaving in a message stating if you fail once you should at least try again.",
+      "start_char": 121,
+      "end_char": 220,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the idea of trying again after failure without adding distinct interpretation or evidence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "When Saeng failed the test it seems as though her self-esteem lowered, and her mother tried cheering her up, and eventually she realized it will be bad giving up and not trying again with a fresh start.",
+      "start_char": 221,
+      "end_char": 423,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "evidence_explanation",
+      "reason": "Connects Saeng’s failed test and her mother’s encouragement to her realization that she should try again rather than give up.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

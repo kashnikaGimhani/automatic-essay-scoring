@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when iwas patient was a last @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patient experience that the following trip and wait develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My friend, @CAPS1, took me to cedar point in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes who is involved and where the experience begins."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The place was so packed, it took five minuites to get from the car to the entrance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The crowd explains the slow approach to the park entrance and sets up the delays that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "As we got in, the place looked amazing!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from the slow approach into the experience inside the park."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was almost like a dream.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the park without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They even had a ride to take you from one part of the park to another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a park detail that is not developed as part of the waiting episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The first ride we went on  was the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ride that becomes the focus of the waiting and ride sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We waited, and waited for about ten minuites and then things got boring.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins the wait for the established ride and shows its effect on the experience."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It had been almost fifteen minuites and we weren�t even close to the ride!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the wait and establishes that the riders remain far from their goal."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So we waited , and waited about ten more minuites, and things got a little faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the established wait and introduces a change in the line's pace."
+    },
+    {
+      "sentence_id": 10,
+      "text": "At this part, the line was moving a little faster.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates that the line was moving faster, already conveyed in the preceding sentence, without adding a distinct stage."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Finally, it was our turn to ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier wait by bringing the riders to their anticipated turn."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We had a yellow car, and you could feel the adrenallen already.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from reaching their turn to preparing for the ride."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After we were strapped in, the person who locks people�s seats said �go!� and we took off like a bird.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Connects being secured in the car to the signal and the ride's beginning."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In the end, it was worth being patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by reflecting on the outcome of the preceding wait."
+    }
+  ]
+}

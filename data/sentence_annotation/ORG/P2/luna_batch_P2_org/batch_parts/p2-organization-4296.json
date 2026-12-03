@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper,      I would like to start off by saying yes, books, magizines, music, movies, etc., are great for the kids in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address_and_introduction",
+      "reason": "Addresses a newspaper audience and opens by introducing the subject and the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think thats the best thing for them to do when they dont have anything to do, go to the library and read or work on stuff in the library and I think that some things should be in the library because we are in high school and we need to learn some things here but some of the things we learn are not very appropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_argument_setup",
+      "reason": "Develops the opening into a qualified position that sets up the discussion of inappropriate materials."
+    },
+    {
+      "sentence_id": 2,
+      "text": "In high school just walking down the hall ways your going to learn alot of things you probably dont need to know yet but when you walk into  a library they dont need to encourage it by putting  books of drugs, alcohol, and sex on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_argument_transition",
+      "reason": "Connects the introductory concern to the body’s argument about materials in the library."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Books about drugs are alright to an extent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Opens a distinct body group about drug-related books and signals a qualified view."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If your reading about medicanes you can take and being in the doctors office and getting percriptions is alright but when you got books about pot, weed, crank, or meth thats a little much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the drug-books discussion without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We need to learn about those drugs and what they could do to us if we use them or abuse them but we dont need to know how to roll a blunt or make meth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the drug-books reason but does not independently change the essay’s organization."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Books about alcohol are the same way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces a separate alcohol-books group while explicitly relating it to the preceding drug discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We need to know the dangers of drinking but we dont need to know about teen parties and things to do when your drunk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the argument within the alcohol-books group without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Advertisements, magizines, etc., are the worst things for us kids because everyone of them have something to do with drugs, alcohol, or sex and trying to get us to do those thing in high school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Begins another identifiable body group, shifting from books about particular subjects to advertisements and magazines."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The front cover of magizines always have people who have got caught with drugs who is dating or sleeping around with who and ik that we will and need to know these things but i dont think we need to read them out of books because then we read it and see how other people did it and we feel the need to do it or try it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples and explanation within the magazines group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I believe these books that are over the line about alcohol, drugs, and sex need to be taking out of the librarys so that the kids have something to learn about and ask there parents about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_restatement_and_conclusion",
+      "reason": "Returns to the central position and brings the body’s recurring subjects together as a concluding recommendation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I have been in the librarys and I know for a fact that the first books I go for have one of those three invloved in it because those are interesting and we like reading about stories at parties or someone getting pregnant or an @ORGANIZATION1 but also when I read I think about it and I think I want to go to a party they made them sound fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal experience and its effect as support for the conclusion, without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This is what I think about some of those books on the selves and what I think should happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Signals the essay’s final wrap-up after the position and supporting discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Sinceraly,                                                            @LOCATION1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_signoff",
+      "reason": "Provides a sign-off that reinforces the newspaper-directed letter form."
+    }
+  ]
+}

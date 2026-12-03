@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I was patient was when @CAPS4 went to @LOCATION1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip that the subsequent packing, waiting, and arrival develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\"mom!\" I exclaimed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The exclamation gives a reaction but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\"@CAPS1's go I want to leave I'm packed and ready to go.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the narrator's eagerness to leave, which shapes the later waiting and impatience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS2 mom and I were in the house packing everyone's things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the trip setup into the preparations that must happen before departure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was a beutiful @DATE1 in @LOCATION2 and it was also @CAPS2 step dad's birthday.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides setting and background without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "\"@CAPS3 you need to be patient okay, @CAPS4 have a long drive, do you have everything you need.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator must wait and connects the long drive to checking the needed supplies."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS5 got me there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief statement does not clearly advance or connect a distinct stage of the trip."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I had to get, coloring materials, the portable @CAPS6 player, ect�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins the concrete preparations prompted by the question about what is needed for the drive."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I had @CAPS7 @CAPS8 what else @CAPS4 needed until @CAPS2 stomach growled it sounded like a bear protecting it's cubs, fierce, and starving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The growling stomach changes the preparation from checking belongings to recognizing that food is needed."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then I remembered, ding, I thought in @CAPS2 head, food thats what I need to get.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the stomach growling to the realization that leads to packing food."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So I rushed into the kitchen like a race car trying to win a race.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from realizing food is needed to acting on that need."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I packed turkey sandwiches, pb&j sandwiches, chips. Saltandvinager, sour crean and onion (caross) and jolepenyo ceddar(yum).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Specifies the food gathered in response to the newly recognized need."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now I have everything I thought, \"of @CAPS4 go.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Completes the earlier preparations and returns to the narrator's anticipation of leaving."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS9 @CAPS2 mom and again I rushed out the door \"got the address,\" asked @CAPS2 father.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the action from being ready to go into a final departure check."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS10 @CAPS3 I got it.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Answers the address question and completes the departure check immediately preceding the trip.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "\"@CAPS10 @CAPS3 I got it.\""
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS11 when @CAPS4 started to go @CAPS2 sister fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the transition from departure preparations to the journey."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS5 was sleeping lik arock the whole way there although, I don't think rocks shore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Develops the journey stage by describing the sister sleeping throughout the drive."
+    },
+    {
+      "sentence_id": 17,
+      "text": "after @NUM1 hours of being awake in the car I thought maybe I should try to sleep, but the excitment was rushing so fast I could feel it then I fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator's excitement and eventual sleep during the drive, developing the wait before arrival."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I thought I would be able to stay awake the whole way but I was marked impossible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Reflects on the failed expectation to stay awake and connects it to falling asleep on the journey."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Finally @CAPS2 step father yelled \"wake up!!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Signals the end of the sleeping-through-the-drive stage and prompts the narrator to wake."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I was so tierd when I woke up, \" are @CAPS4 there yet, first thing that came out of @CAPS2 mouth \"yeah\" and, of course, the first things I did was jump up and out of the care!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects waking to asking about arrival and then jumping out of the car."
+    },
+    {
+      "sentence_id": 21,
+      "text": "\"@CAPS12!\" @CAPS2 mother shouted.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The shout adds a reaction but does not clearly establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I paused as if I was a charactor in a video game and the player press pause.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The pause responds to the mother's shout and interrupts the narrator's immediate rush out of the car."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS13 take in some off the bags.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Redirects the narrator from jumping out to the practical task of carrying bags inside.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "\"@CAPS13 take in some off the bags.\""
+    },
+    {
+      "sentence_id": 24,
+      "text": "\"@CAPS14\" I said with a scowse on @CAPS2 face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The response expresses reluctance but does not itself establish a distinct progression or connection."
+    },
+    {
+      "sentence_id": 25,
+      "text": "\"@CAPS15 youhave to be patient\" as I took in the bag there it was to condo of @CAPS2 dreams and the first thing I did was sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the reminder to be patient with finally reaching the anticipated destination and ending the episode with sleep."
+    }
+  ]
+}

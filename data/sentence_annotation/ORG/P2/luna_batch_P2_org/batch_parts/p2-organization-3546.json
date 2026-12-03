@@ -1,0 +1,368 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "To whom it @MONTH1 concern;",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address",
+      "reason": "Directly addresses the intended public reader in a letter-like opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "As a student, I find myself reading frequently: at home, at school, in the library, in the car, basically any place I can get my hands on a novel.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_introduction",
+      "reason": "Introduces the writer's experience with reading as a starting point for the position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "However, the novels that I have read are not always novels I have chosen for my personal gain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal context without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I must admit, I am not an avid reader on my own.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal background without independently organizing the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I am the kind of student that enjoys reading a book that interests me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another personal detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Many of the books I choose are relatable to reality, which often involves content that @MONTH1 be considered explicit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Links the reading background to explicit content but does not establish a distinct structural move."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I believe books, magazines, movies, music, etc. should not be taken off shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the central position after the introductory personal context."
+    },
+    {
+      "sentence_id": 7,
+      "text": "As @CAPS1 citizens, we have the right to free speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the first major supporting reason, grounding the position in freedom of speech."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This allows us the freedom to speak our mind and express our thoughts without restricting our personalities.This law allows authors and producers the right to base their work on what they want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the freedom-of-expression reason without a separate structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Media that @MONTH1 be considered explicit is appealing to a variety of people, and to some it is considered disturbing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification within the existing freedom-and-choice discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "With the freedom we have as @CAPS2, we have the choice to see said movies, or read said books, but we also have the choice to avoid those situations.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the freedom claim to individual choice, advancing the first reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When producers produce movies containing sexual content, language, or violence, they aren't producing the movie, expecting every citizen to see it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an explanation within the established choice argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They know some citizens are against that content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There is no law forcing us to see movies that we do not desire to see.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the choice argument without a distinct shift or structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We have the ability to choose what we want and do not want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the choice idea within its group but does not materially advance or disrupt its organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Explicit material is available everywhere you look.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals a new body discussion about the availability of explicit material."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Walking in @LOCATION2 and @LOCATION3, we see books, music, and magazines lining the walls, most containing explicit material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the availability discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Though many novels contain explicit material, there are still numerous amounts that do not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_development",
+      "reason": "Introduces a contrast that develops the point that material is not uniformly explicit."
+    },
+    {
+      "sentence_id": 18,
+      "text": "People complain about explicit content in novels when in actuality, there are many novels without explicit content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the contrast in the preceding sentence without a separate structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We are trained as humans to look for the bad in situations.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Shifts from the availability of non-explicit material to a broad claim about pessimism without establishing a clear connection."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We lead pessimistic lifestyles.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding general pessimism claim, stalling the material-availability argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Citizens need to learn to realize not everything is terrible.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Continues the pessimism discussion rather than developing the preceding point about access to varied material."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Look for the good in situations.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "The imperative extends the aside about outlook without reconnecting it to the essay's argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There is an abundance of media that contains no explicit content or sexual material and we are given warnings as to what contains and does not contain this material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_reason",
+      "reason": "Returns to the availability point and connects it to warnings about explicit content."
+    },
+    {
+      "sentence_id": 24,
+      "text": "These warnings are required!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes a detail in the warnings discussion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Labels such as @CAPS3 or @CAPS4 are set to prove that the following is open for general audiences with and without parental supervision.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the warning system within the existing discussion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Parents have the authority to monitor what their child involves himself or herself in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct parental-responsibility point that follows the discussion of labels."
+    },
+    {
+      "sentence_id": 27,
+      "text": "They can set rules for their children, saying they @MONTH1 only see @CAPS3 rated movies, or they have to have parental consent to read a magazine or novel.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-monitoring point with examples."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Parents are guardians for a reason; they need to monitor their child and care for him or her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the parental-responsibility point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 29,
+      "text": "If they do not like the music, novels, movies, etc. that their child watches, change it!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "practical_application",
+      "reason": "Applies the parental-responsibility reason as a practical alternative to removing material from public access."
+    },
+    {
+      "sentence_id": 30,
+      "text": "They have the authority and right to do so.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the preceding practical suggestion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Instead of taking explicit material off the market to everyone, limit what you, personally, want to be off limits to your family on your own, and talk to them about it!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_closure",
+      "reason": "Brings the parental-responsibility discussion to a clear alternative to broad censorship."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Katherine Paterson is completely correct when she says, 'If I have the right to remove that book from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_section_opening",
+      "reason": "Introduces the quotation as a new supporting line of argument about the consequences of allowing removals."
+    },
+    {
+      "sentence_id": 33,
+      "text": ". . then you also have exactly the same right and so does everyone else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted idea without an independent organizational effect.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": ". . . then you also have exactly the same right and so does everyone else."
+    },
+    {
+      "sentence_id": 34,
+      "text": "And then we have no books left on the shelf for any of us.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quotation, but the sentence itself does not independently organize the essay."
+    },
+    {
+      "sentence_id": 35,
+      "text": "If we were given the right to remove and books, movies, magazines, etc. that we do not believe should be on the market, it is likely that we would have no media anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "quote_application",
+      "reason": "Applies the quoted warning to the essay's position and develops the consequences argument."
+    },
+    {
+      "sentence_id": 36,
+      "text": "With the billions of citizens we have in @LOCATION1 alone, each individual is bound to find some flaw in a certain book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting explanation within the consequences argument."
+    },
+    {
+      "sentence_id": 37,
+      "text": "With each flaw found, we would want to eliminate that book, movie, or magazine from society, thus leaving us with no variety of material to choose from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the consequence chain without a distinct organizational shift."
+    },
+    {
+      "sentence_id": 38,
+      "text": "People who feel strongly about eliminating explicit material would act quickly upon this law, rather than people who are against it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence within the same argument."
+    },
+    {
+      "sentence_id": 39,
+      "text": "This would create a corrupt society, with a lot of fighting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the consequences argument with another predicted result."
+    },
+    {
+      "sentence_id": 40,
+      "text": "We, as humans, enjoy the freedoms we are given and the choices we are allowed to make.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to freedom and choice in support of the censorship argument, without materially disrupting the consequences discussion."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Taking the freedom of what we read or watch away from us would take away or personality and sense of expression.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Relates freedom of expression back to the central position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Books, movies, and magazines are meant to be read based on opinion, and it should remain that way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_section_closure",
+      "reason": "Summarizes the freedom-and-choice reasoning before the final restatement of the position."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Books, movies, and magazines should be allowed to stay on the market even when they include explicit material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the central position as an essay-wide closing."
+    },
+    {
+      "sentence_id": 44,
+      "text": "The choice to read or watch this material is up to the person, and should have no influence on other humans opinions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_rationale",
+      "reason": "Closes by linking the final position to the essay's recurring individual-choice rationale."
+    }
+  ]
+}

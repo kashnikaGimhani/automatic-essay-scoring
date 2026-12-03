@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time, when I was being patient, I got somewhere that I always like to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience and the destination developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This place is called @CAPS1 point.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the destination without adding a distinct organizational connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I always look forward to this place and once we get there, I�m very excited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes anticipation for the destination, which gives context to the later mention of waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One small downer to this place is called waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces waiting as the challenge that qualifies the preceding excitement about the destination."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another word would be being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the waiting challenge to the essay’s central idea of patience, developed in the next sentences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Being patient is when you wait for someone or something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Explains the patience term just introduced, preparing for the concrete waiting situations that follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You have to be patient everywhere at @CAPS1 point like on the way there, getting a campsite, and also in lines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting idea through several situations at the destination, leading into the final payoff."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But in the end, it�s all worth it because there is lots of fun after being patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the waiting challenge by explaining that the fun at the destination makes the patience worthwhile."
+    }
+  ]
+}

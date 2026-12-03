@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient was when we were flying to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the flight as the experience developed through the waiting and in-flight events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were in @LOCATION2 waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Locates the initial wait before the plane arrives and the trip continues."
+    },
+    {
+      "sentence_id": 2,
+      "text": "God I thought how long can this take.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses impatience during the established wait without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But evenaly the plane came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Resolves the initial wait and advances the account toward boarding."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Once on I thought ok this is the last plane we have to take today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account onto the plane and establishes an expectation about the remaining trip."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But then the pilot said it was to be a @NUM1 @NUM2 flight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the long flight, changing the expectation and motivating the extended in-flight account."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then I looked around to see what I had to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Transitions from learning about the long flight to considering ways to occupy the time."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I had my I-pod, a book, and the @CAPS1 in front of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Introduces the available activities that the following sequence uses to manage the flight."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Once we were in the air I thought I would take a nap.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the sequence of activities after takeoff with the first way to pass the time."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But that only killed a hour so then I decided to watch a movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The nap passes only part of the flight, prompting the next activity."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I watched @CAPS2 @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the movie within the established activity sequence without adding a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That took off another two hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows time passing through the movie and advances the long-flight sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "By then I was starting to get bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change in the experience that leads into another attempt to pass the time."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I decied I would read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the boredom to a new activity in the continuing sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "But after an hour and � a � half I finished the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the reading attempt and sets up the switch to another activity."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Then my I-pod come out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the next activity after the book is finished."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I listened to music until lunch came a hour later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the music activity through the next time marker, lunch."
+    },
+    {
+      "sentence_id": 17,
+      "text": "After eating lunch which took @NUM3 minutes I decided to watch another movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Uses lunch as a transition to the next activity in the flight."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I watched @CAPS4 @CAPS5 which killed off enough @NUM4 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the second movie passing time and advances the account toward the flight's remaining hours."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Then with only @NUM4 hours left I wanted to watch season @NUM6 of the office.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the remaining time and introduces another activity near the end of the flight."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Then when there was only @NUM7 minutes left when they cut everything down I watched us land in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Brings the sequence of waiting and time-passing activities to the anticipated landing."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It was long but I was patient and stuck through it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed long flight and connects its outcome to the essay's patience theme."
+    }
+  ]
+}

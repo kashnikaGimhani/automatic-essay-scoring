@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I were a patient was when I broke my arm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the broken-arm experience that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was there for @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Refers to being “there” without establishing the place or how this time reference connects to the broken-arm episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was playing outside and was climbing a pole and I droped down and I put a @CAPS1 on it and it swore up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the broken-arm situation through the fall and the subsequent care for the injury."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My doctor was very peaceful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the doctor without a distinct connection to a later event or stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And nice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a description of the doctor but does not establish a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In conclusion this is a time I was a patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening claim and frames the broken-arm account as an example of being patient."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, The effects Computers have on people is that people realie on them and thats not good because they have less time exercising, enjoying nature, and interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduction_and_preview",
+      "reason": "Opens the letter with a position and previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First of all, having less time exercising is not good because @NUM1 out of @NUM2 people ent up fighting obesscicley.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Begins the first body reason in the sequence previewed by the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\"You don't want to be one of those people trust me\" said @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting quotation within the existing exercise reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Second, enjoying nature is a good thing to do instead of playing with a computer because you get your daily dose of air by enjoying nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Marks a distinct second reason and continues the sequence introduced in the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "\"You also have a lot of fun\" said @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the nature reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Lastly, interacting with family and friends is fun and who doesn't love that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason",
+      "reason": "Introduces the final previewed reason and signals progression toward the essay's end."
+    },
+    {
+      "sentence_id": 6,
+      "text": "\"Spending time with the family is fun cause you get to go places,\" said @PERSON3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final reason with a supporting example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "\"Who doesn't love going out and spending time with friends on the weekends,\" said @PERSON2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the final reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Those are my reasons why the effects computers have on people are not good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes the letter by referring back to the reasons and restating the position."
+    }
+  ]
+}

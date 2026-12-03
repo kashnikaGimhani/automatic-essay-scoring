@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This past @DATE1, my family and I went to @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family outing that the later ski-slope events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When were in flagstaff we were going to the???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the outing by introducing the family's intended activity before the ski-slope description."
+    },
+    {
+      "sentence_id": 2,
+      "text": " It was basicly a big ski slope.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the place without establishing a distinct progression or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": " When we went to the top on???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the outing from the initial destination toward the top, where the following fear and dizziness occur."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was scard that I?? going to follow.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces fear during the ascent, developing the difficulty that precedes the narrator's later distress."
+    },
+    {
+      "sentence_id": 5,
+      "text": " When we got to the top I could see flagstaff and sort of the??? .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the ascent sequence by placing the narrator at the top before the subsequent dizziness."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I got dizzy and I didn�t like hights, I started to through up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's discomfort with heights to becoming dizzy and throwing up, developing the central difficulty."
+    },
+    {
+      "sentence_id": 7,
+      "text": " I was happy to get in line to go down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the decision to go down as a response to the distress at the top."
+    },
+    {
+      "sentence_id": 8,
+      "text": " When I got down I fell better and then I yet like I was going to through up again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the decision to go down with the descent's aftermath, including both temporary relief and renewed nausea."
+    },
+    {
+      "sentence_id": 9,
+      "text": " ???I love my mom and???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear fragment does not establish a reliable structural connection to the outing or the following reflection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That day was the worst day of my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the day after recounting the difficult events, giving the episode a summative close."
+    },
+    {
+      "sentence_id": 11,
+      "text": " I was happy the next day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the worst day to the following day, adding a temporal aftermath to the episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": " When we went to the @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unfinished statement provides no clear further event or connection to the preceding aftermath."
+    }
+  ]
+}

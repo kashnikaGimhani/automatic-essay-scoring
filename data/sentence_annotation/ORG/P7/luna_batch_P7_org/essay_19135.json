@@ -1,0 +1,69 @@
+{
+  "annotation_order": 343,
+  "essay_id": 19135,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 9,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 9}",
+  "essay_text": "I was being pationt when I was waiting for my own phone so I cam text my friends and call them and more. I was also waiting for to get my own snowmoble licens so I can ride my own snowmible on the troils. Know  matter what you are always be patient.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was being pationt when I was waiting for my own phone so I cam text my friends and call them and more.",
+      "start_char": 0,
+      "end_char": 104,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes waiting for a phone and the reason for wanting it, introducing the first patience situation.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was also waiting for to get my own snowmoble licens so I can ride my own snowmible on the troils.",
+      "start_char": 105,
+      "end_char": 204,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds a second waiting situation with the same patience theme, extending the initial example through the parallel phrase “also.”",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Know  matter what you are always be patient.",
+      "start_char": 205,
+      "end_char": 249,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the two waiting examples with a general statement of the patience lesson they illustrate.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

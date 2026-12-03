@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I had to be patient was on the drive to @LOCATION1 @CAPS1 took a few hours so here is @CAPS2 story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the long drive as the patience experience developed by the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were leaving the house when I realized I forgot something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the departure sequence and sets up the return inside described next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I quickly ran inside to get @CAPS2 dog penny [she is real not fake] @CAPS2 dog bitted out the door and I put her in the truck.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the forgotten-item moment into retrieving the dog and getting her into the truck before the trip continues."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We stopped at @CAPS2 grandmas and grandpas house and rest.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the trip through a stop before the subsequent travel toward the highway."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We travelled through lots of roads until we got to the highway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the journey from the earlier stop to the highway, establishing the next stage of travel."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS1�s gonna be a long ride� I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the expectation of a long ride that frames the travel events and later patience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We passed so many cars.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a new driving event in the journey before the cars pass them."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then they passed us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the preceding traffic event by showing the cars passing them."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For a second we lost our grandparents car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a brief complication in the drive that is addressed by looking back in the next sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I looked back and behind about twelve cars I found them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Resolves the preceding loss of sight of the grandparents’ car by describing how it was found."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We reached @LOCATION3 in about four hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks arrival after the driving events and advances the journey to its next stage."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I knew @CAPS1 was going to be a long trip so I decided to take a nap.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the expectation of a long trip to the decision to nap during it."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Daring @CAPS2 nap @CAPS2 parents [@CAPS2 mom] took pictures of me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an incident during the nap but does not distinctly change or connect the trip’s progression."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I thought that @CAPS1 wasn�t nice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the pictures without developing a later event or changing the sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We now have one more state to go through and then were in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the remaining travel expectation that the next sentences develop."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That state was @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the state mentioned in the preceding sentence, clarifying the next part of the route."
+    },
+    {
+      "sentence_id": 16,
+      "text": "By the time we reached @LOCATION2 @CAPS1 was already @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the route to the identified state and establishes when the following overnight stop occurs."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We decided to get a room like a hotel.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the overnight stop after reaching the state, setting up the morning departure."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In the morning we stopped and ate breakfast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip from the overnight stay into the next morning’s travel."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Then on the road again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the breakfast stop to the resumed drive described in the next sentence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I had to be patient because we still had a two hour drive to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the remaining drive directly to the need for patience, returning to the essay’s central experience."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Longest five hours even but I was patient so @CAPS1 was fine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficult duration to the narrator’s patience and its outcome, developing the preceding account of the remaining drive."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We arrived in @LOCATION1 and had no clue where we were going.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves the journey to its destination and introduces the navigation problem addressed next."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So @CAPS2 dad turned his gos and we found our way to our cabins.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Resolves the preceding uncertainty about where to go by describing how they found the cabins."
+    },
+    {
+      "sentence_id": 24,
+      "text": "That is a story about a time I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by explicitly connecting the completed journey to the patience experience introduced at the start."
+    }
+  ]
+}

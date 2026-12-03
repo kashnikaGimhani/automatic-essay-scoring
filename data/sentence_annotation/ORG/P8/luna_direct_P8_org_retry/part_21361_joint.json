@@ -1,0 +1,444 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@DATE2 I woke up on a very beautiful day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the day and morning that become central to the later date confusion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The sky was clear and the sun was shining, which was unusual for a day in @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides scene-setting detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I got out of bed, as I usually do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine action within the opening sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I ate my breakfast, went to the bathroom, and brushed my teeth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine actions move the morning along without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I left the house feeling a bit tired but great.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary transition from the morning routine to the trip to the bus stop."
+    },
+    {
+      "sentence_id": 5,
+      "text": "As I walked to my bus stop, I watched people go by, saying @CAPS4 every now and then.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds scene detail without advancing a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When I got to my bus stop, @CAPS5 one was there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the missing bus that initiates the central problem."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I thought that maybe the bus had already come and picked the kids up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator's first explanation for the missing bus, beginning the problem-solving thread."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I waited and waited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary action within the bus-stop episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Almost fifteen minutes went by.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides elapsed time without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was starting to get worried.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction to the problem, without independently changing the organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If I had missed the bus, I couldn't go to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Clarifies the consequence that makes the missing bus a significant problem."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My parents worked until the @TIME1 and there was @CAPS5 one to drive me there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator cannot rely on another ride, reinforcing the established stakes."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I then decided to walk to the next stop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A straightforward action in the ongoing search for the bus."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS5 one was there either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next observation without a distinct organizational contribution beyond the ongoing search."
+    },
+    {
+      "sentence_id": 15,
+      "text": "By that time, I was sure that the bus had come earlier and left me behind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the narrator's mistaken explanation after both stops have been empty."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I started to walk back to my house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary movement to the next stage of the episode."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When I got there, I opened the door and went to check the @ORGANIZATION1 calender hanging on the wall.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Moves the investigation from the bus stops to checking the school calendar, setting up the eventual date reveal."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There was nothing written on @DATE3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An observation in the calendar check, without a distinct structural effect on its own."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS7 was a normal @ORGANIZATION1 day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "failed_explanation",
+      "reason": "Rules out the possibility of a school closure and prompts the narrator's further search for an explanation."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS2 could I have missed the bus?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Frames the narrator's confusion as a question that the later conversation resolves."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I never miss the bus!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the narrator's reaction without adding a separate organizing relationship."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I started to ask myself of other possibilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shifts the investigation from the missed-bus assumption to considering other explanations."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Maybe there were weather problems and the schools got closed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "One possibility considered within the ongoing investigation."
+    },
+    {
+      "sentence_id": 24,
+      "text": "That wasn't possible because the weather was great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Tests and rejects the weather explanation, advancing the narrator's search."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Maybe something happened to the bus, like an accident and @CAPS7 couldn't come, but that wasn't @CAPS7 either because then the kids would have been at their bus stops.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Considers another explanation and rejects it through reasoning about what the other students would have done."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The more I thought about @CAPS7, the less @CAPS7 made sense to me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the narrator's confusion but does not add a distinct organizing step beyond the preceding rejected explanations."
+    },
+    {
+      "sentence_id": 27,
+      "text": "What was going on that day?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Reinforces the unresolved question that the phone call will answer."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I got frustrated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emotional reaction within the investigation."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I set my backpack down so that I could look for my daily planner.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine action leading into the phone call."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I opened @CAPS7 up and searched for the @ORGANIZATION1's phone number.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the concrete step that moves the narrator from speculation to seeking an answer."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Then, I took the phone and called the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Carries the investigation into the conversation where the misunderstanding is resolved."
+    },
+    {
+      "sentence_id": 32,
+      "text": "\"@CAPS1've reached @ORGANIZATION1,\" a woman on the phone said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the caller's response within the phone conversation."
+    },
+    {
+      "sentence_id": 33,
+      "text": "\" @CAPS2 @MONTH1 I help @CAPS1?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine dialogue within the call."
+    },
+    {
+      "sentence_id": 34,
+      "text": "\"@CAPS3, I'm a student there and I was wondering if something was wrong because I didn't see the bus today?\" I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "States the unresolved problem to the person who can provide the answer."
+    },
+    {
+      "sentence_id": 35,
+      "text": "There was a moment of silence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Creates a brief pause before the unexpected response, building anticipation in the call."
+    },
+    {
+      "sentence_id": 36,
+      "text": "The woman didn't answer me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the pause in the conversation without a separate structural function."
+    },
+    {
+      "sentence_id": 37,
+      "text": "This was making me angry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emotional reaction to the silence."
+    },
+    {
+      "sentence_id": 38,
+      "text": "\"@CAPS4, are @CAPS1 still there?\" I asked, with anger showing through my voice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue and reaction within the phone call."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Brief continuation of the silence before the woman's response."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Then, the woman started laughing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Changes the direction of the call from apparent silence and anger to the key revelation."
+    },
+    {
+      "sentence_id": 41,
+      "text": "@CAPS8 laughed for almost a minute.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the woman's reaction without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 42,
+      "text": "This had made me mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's reaction to the laughter."
+    },
+    {
+      "sentence_id": 43,
+      "text": "What had I said that would make her laugh like that?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Focuses the unresolved question immediately before the explanation is given."
+    },
+    {
+      "sentence_id": 44,
+      "text": "\"Was @CAPS7 something that I said?\" I asked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue within the exchange, without a distinct structural effect beyond the established question."
+    },
+    {
+      "sentence_id": 45,
+      "text": "\"@CAPS5, @CAPS5, I'm so sorry,\" @CAPS8 said, trying to keep herself from laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The woman's apology is part of the conversation leading to her explanation."
+    },
+    {
+      "sentence_id": 46,
+      "text": "\" @CAPS5, @CAPS7's just that, do @CAPS1 know what day is today?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces the clue that redirects the conversation toward the date misunderstanding."
+    },
+    {
+      "sentence_id": 47,
+      "text": "\"@CAPS7's @DATE3, isn't @CAPS7?\" @CAPS8 laughed again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the narrator voicing the mistaken date that the earlier calendar check and confusion have set up."
+    },
+    {
+      "sentence_id": 48,
+      "text": "\"@CAPS5, today isn't @DATE3, @CAPS7's @DATE2.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Supplies the answer that resolves the missing-bus mystery and the narrator's earlier questions."
+    },
+    {
+      "sentence_id": 49,
+      "text": "I was shocked to hear that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reaction to the revealed answer."
+    },
+    {
+      "sentence_id": 50,
+      "text": "I had spent all of my time trying to figure out what had happened.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the preceding investigation without adding a distinct organizing effect."
+    },
+    {
+      "sentence_id": 51,
+      "text": "The only possibility that I hadn't thought of was that @CAPS7 was @DATE2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the mistaken assumptions throughout the investigation to the answer just revealed."
+    },
+    {
+      "sentence_id": 52,
+      "text": "I felt like an idiot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reaction to realizing the misunderstanding."
+    },
+    {
+      "sentence_id": 53,
+      "text": "I set down the phone and started to laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Turns the phone conversation's laughter into the narrator's own response after the misunderstanding is resolved."
+    },
+    {
+      "sentence_id": 54,
+      "text": "I laughed and laughed like I hadn't in years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with a satisfying return to laughter after the date confusion is resolved."
+    }
+  ]
+}

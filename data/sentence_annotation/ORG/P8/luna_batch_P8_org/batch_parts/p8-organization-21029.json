@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " the @CAPS1 @CAPS2 trip",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A title identifies the trip but does not itself establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I just woke up when I herd a laughing sorta noise from down stairs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Opens with the laughter that leads into the scene and initiates the narrated experience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I went down stairs and saw @PERSON2 , my  manger laughing with @PERSON1 one of my staff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the sound with the narrator discovering who is laughing, clarifying the opening scene."
+    },
+    {
+      "sentence_id": 3,
+      "text": "she drove me and @PERSON2 and @PERSON3 time for the plane ride to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary travel background without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was scared because my dad jack died on a plane .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains the narrator's fear of the flight by connecting it to a significant prior experience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "i wont focus on that i m going to focus on this topic.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Explicitly sets aside the plane-related fear without developing how it connects to the story that follows."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When we landed that was the funnest of the ride :)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from the flight to the landing, marking a clear next stage in the trip."
+    },
+    {
+      "sentence_id": 7,
+      "text": "the bumps in the @CAPS2 were so bumpy ,@CAPS3 we found our luggage and went to the shuttle were we drove to the hotel .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports ordinary travel actions and a ride detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We paid for the shuttle and went on our way to the hotel rooms ( i laughed at @LOCATION2 because he spill soda on his shirt ).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the travel sequence and gives a brief laughter-related incident without shaping the larger progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS3 since we only had two day park hopper we had to stay at the hotel for the first day, for dinner we had food from a restaurant named chubby s it was the nastiest food I have ever had the fries were cold and the meat was not cooked all the way and there was no ice in our soda.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "awkward_pacing",
+      "reason": "Combines the reason for staying at the hotel, the dinner, and an extended list of food complaints in one lengthy span, slowing the progression."
+    },
+    {
+      "sentence_id": 10,
+      "text": "the next day we got ready i wore a polo and some sunglasses and some shorts and the shoes I wore were converse (low cut )",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "The extended outfit inventory shifts attention to minor preparation details without connecting them to the earlier trip events."
+    },
+    {
+      "sentence_id": 11,
+      "text": "what a really fashionable dont you think @CAPS4 ( laugh out loud )",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Ends on an outfit-focused aside rather than resolving or reflecting on the trip's established events."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when I was at @CAPS1 @CAPS2 and I was waiting to get on the dragster the line was suppa long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the park, the desired ride, and the long line that motivate the waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We waited for @NUM1 hours long and we still was in line being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the initial long-line situation by showing that the wait continued for hours."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Finally we got up there and they said that the ride will be closed   for a while that have to check something and it took them a whole hour for them to fix it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the ride's temporary closure after the initial wait, creating a new obstacle before the ride can be tried."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So we went to the other side of the park and we were waiting for the train to come and it came it took the train @NUM2 minutes and when we got to the other side of the park the ride I wanted to get on which was shoot the rapids the line was really long so we waited and waited and finally it was our turn we got on it was fun then when it was over we got back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the closure to a trip across the park, a second long wait, and riding the rapids before returning."
+    },
+    {
+      "sentence_id": 4,
+      "text": "On the train and went back to the other side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Continues the return journey begun at the end of the prior sentence, linking the rapids episode back to the dragster."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We went back to the dragster then the line was back long and we waited and waited and then it was our turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the original ride after the detour and completes the earlier expectation by reaching their turn."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That day was the worst day because I had to wait and wait that was my first day that I ever had to hold my patience that long I was about to lose my mind but we had don.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the accumulated waits and connects the day's events to the narrator's experience of patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And we are going back this @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a future plan, but does not clearly develop or resolve a distinct thread from the narrated events."
+    }
+  ]
+}

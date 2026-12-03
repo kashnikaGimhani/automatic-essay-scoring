@@ -1,0 +1,296 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Middleton middle school, I�m one of their students.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the narrator’s school but does not establish a distinct stage in the patience episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My name is @CAPS1, I�m new here, but you @MONTH1 think that I�m a boy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background about the narrator without yet connecting it to the later conflict."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well if you do you better listen and listen hard @CAPS16",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Addresses the reader but does not distinctly organize the subsequent narrative events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I�m not going to say this twice; patience is a vurture.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the topic, but does not clearly preview or connect to a later event."
+    },
+    {
+      "sentence_id": 4,
+      "text": "On my first day, I walked into @PERSON1�s class I sat next to a girl with wavy blond hair, sparkling blue eyes, and a genuine smile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the first-day classroom setting and introduces the girl who becomes central to the later episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS2.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An introductory greeting in the conversation, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS3 said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the greeting but does not add a meaningful stage or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "�my name�s @CAPS4.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the introductory exchange without changing the episode’s direction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 said in a perky voice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the introduction and adds a manner detail, without a distinct organizing role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�@CAPS2.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reply within the introductory conversation, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I said back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the reply but does not advance the episode to a meaningful new stage."
+    },
+    {
+      "sentence_id": 11,
+      "text": "�I�m @CAPS6, but you can call me @CAPS1.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the narrator’s name during the introductory exchange.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "�I’m @CAPS6, but you can call me @CAPS1.�"
+    },
+    {
+      "sentence_id": 12,
+      "text": "�@CAPS8, uh @CAPS1.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the name exchange without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS4 replied.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the reply without advancing the episode’s organization."
+    },
+    {
+      "sentence_id": 14,
+      "text": "�@CAPS11 let me show you around.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an activity in the introductory exchange, but its role in the later conflict is not developed."
+    },
+    {
+      "sentence_id": 15,
+      "text": "�@CAPS12!�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief conversational response without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I answered back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the response but does not create a meaningful new stage."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS4 and I became fast friends,but when @CAPS3 introduced me to her friends they all made fun of me for having a boy�s name.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Moves from the new friendship to the teasing that creates the central conflict."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS4 yelled at them, but I said @CAPS13 was @CAPS17.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the conflict by contrasting the friend’s intervention with the narrator’s response."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS4 just woulden�t let @CAPS13 go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows that the friend continues intervening, setting up the narrator’s later effort to take over."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Finally I said to her, �@CAPS13�s @CAPS17 @CAPS4!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks the narrator’s decisive intervention after the friend’s continued involvement."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Just let me handle this.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes the narrator’s request to take charge, directly responding to the friend’s intervention."
+    },
+    {
+      "sentence_id": 22,
+      "text": "�@CAPS15?� @CAPS3 asked crossing her arms and tapping her foot the way @CAPS3 did when @CAPS3 coulden�t do same thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the friend’s reaction to being asked to step back, developing the disagreement."
+    },
+    {
+      "sentence_id": 23,
+      "text": "�@CAPS16 you just don�t have any patience!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the dispute to the story’s patience theme and prompts the narrator’s response."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I said, getting a little angry @CAPS3 coulden�t understand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the narrator’s reaction as the disagreement intensifies before the friend leaves."
+    },
+    {
+      "sentence_id": 25,
+      "text": "�@CAPS17 be that way  @CAPS1!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The friend’s angry reply follows the disagreement and leads into her departure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@CAPS3 said storming out of the room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the argument into a departure that the narrator then responds to."
+    },
+    {
+      "sentence_id": 27,
+      "text": "�@CAPS4 wait!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator calls after the friend, motivating the pursuit described next."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I cried but I hat to run after her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues directly from the friend’s departure and brings the narrator after her."
+    },
+    {
+      "sentence_id": 29,
+      "text": "�@CAPS20, please you don�t get @CAPS13.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins the narrator’s explanation after catching up with the friend."
+    },
+    {
+      "sentence_id": 30,
+      "text": "You can�t keep getting mad at them for making fun of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the friend’s response to the teasing is part of their disagreement."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I know your trying to protect me, but its @CAPS17.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Acknowledges the friend’s motive while clarifying the narrator’s position in the conflict."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Have you ever had of patience before?� I asked ready to run if @CAPS3 ran from me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects the patience theme to the narrator’s appeal and shows anticipation of the friend’s possible response."
+    },
+    {
+      "sentence_id": 33,
+      "text": "�@CAPS21.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Provides the friend’s response to the narrator’s question, moving the conversation toward its resolution."
+    },
+    {
+      "sentence_id": 34,
+      "text": "@CAPS3 said, looking down at the scuffed floor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Attributes the response and gives a reaction that leads into the narrator’s final account."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Then, I told her everything I knew about @CAPS13 and we never had a problem again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the misunderstanding and closes the conflict introduced by the teasing and disagreement."
+    }
+  ]
+}

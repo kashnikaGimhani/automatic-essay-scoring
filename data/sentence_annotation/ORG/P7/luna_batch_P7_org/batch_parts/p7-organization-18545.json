@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My name is @PERSON1, I�m in the @NUM1 grade.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides speaker background but does not establish or develop a later event or idea."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But the problem we have today is patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central topic developed through the subsequent claims and examples."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One thing you have to know is that if have no kind of patience, you want get any where in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_development",
+      "reason": "Introduces the idea that patience affects life, which the following general claims and examples elaborate."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Every where you go you need some patience.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preceding broad claim that patience is needed in life without developing a distinct point or transition."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You will not have any friends when you do not be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_development",
+      "reason": "Adds a specific social consequence to the preceding general claims about the importance of patience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Patience will grow you in life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the broad life-benefit claim from sentence 2 without adding a new stage or connecting it to the friendship claim."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Let�s just say if you got a letter in the mail saying you have to be at the social security office by two days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a concrete waiting example that develops the essay's central claim about patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So when you do go you have to get your ticket number and sit, it might be for hours, but you cant just leave because if you do, you want get what you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the office example from arrival to waiting and explains why leaving would prevent the expected outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Here�s another example let�s just say if you had to go to the doctor because your sick, you have to wait, you should because what if the doctor make you go pick up the medicine,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a second example and connects waiting at the doctor to the need to obtain medicine, extending the central idea."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 are some results about patience.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Attempts to summarize the examples, but the concluding claim is only loosely connected to the specific waiting situations."
+    }
+  ]
+}

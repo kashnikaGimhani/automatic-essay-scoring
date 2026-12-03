@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that a library should be just books because that what they are made for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a clear position that establishes the essay's central subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If we started putting movies in the librarys why put books in the libraries.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Raises a question about adding movies, then shifts to books without clarifying how the question supports the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think it should be one or the other.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_argument_connection",
+      "reason": "Introduces an either-or position without resolving how it relates to the preceding question about books and movies."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If movies were in libraries i think that people would get more movies than books, and just think how it would be if you put music in a library also.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Extends the books-versus-movies point by adding music, but leaves the relationship among these reasons loosely grouped."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I do think that a magazine is a book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Introduces a magazine classification without connecting it to the preceding media comparison or developing its relevance to the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Movies should stay in a movie store of at the movie theater.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Begins a concrete recommendation about where movies belong, developing the essay's position in a recognizable new group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "not in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_completion",
+      "reason": "Completes the preceding recommendation by explicitly excluding movies from libraries."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Music should stay on the radio or in stores not in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parallel_reason",
+      "reason": "Adds a parallel recommendation about music, extending the media-placement idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People would lose intrest in books if people started putting movies and music in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation for the position without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I think they are trying to put technology in libraries and im not for that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from where movies and music belong to a broad claim about technology without integrating that claim with the preceding explanation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If music and movies were at libraries their would be no need for books and people would stop buying books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the earlier prediction that media in libraries would displace books, repeating the argument without advancing it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We need books they are the oldest but most acreart way to express yourself or tell a story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "supporting_reason",
+      "reason": "Develops the case for retaining books with a distinct reason, following the repeated concern about their displacement."
+    },
+    {
+      "sentence_id": 12,
+      "text": "but now they want movies or music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends by returning to the media issue without summarizing or resolving the preceding reason for keeping books."
+    }
+  ]
+}

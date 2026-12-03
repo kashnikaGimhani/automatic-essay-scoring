@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I belive that offensive books should be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear stance that establishes the essay's central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some books are offensive and some are inaproprate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general claim without establishing a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The libarian could get rid of the books, so the little kids can'@CAPS2 get the inaproprate book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting reason for the position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Movies that are rate '@CAPS1' and above should be removed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Switches from books to movies without connecting this new media category to the preceding argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Anything that has an 'A' rating should be removed, the libaries are a public place to rent and return, buy or sell, or to trade movies, books, and etc.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Moves from a rating-based restriction to an unrelated description of library services, disrupting the grouping of the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Keeping the books that are safe for kids is important for their mental health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting claim but does not distinctly organize or connect the ideas."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Anything inaproprate could be censored by a black marker.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a different approach to censorship without relating it to the preceding claims about removal and child safety."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The old libuary I used to go to, had all the slang, cus-words, and etc, all marked out with a black sharpie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_development",
+      "reason": "Develops the black-marker approach with a concrete example, linking it to the immediately preceding proposal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Some of the movies were thrown out of the rating '@CAPS2' to all the above, the magazines, had marks on the pages also, censored the slag in the magazine.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines movie removal and magazine marking in a muddled continuation, weakening the organization of the example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The music at the libuary was blocked, some music was not blocked, and the rest were the censored part of the songs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the library example with another media type without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The librares should do the same like the old one did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the personal example and closes with a recommendation for libraries."
+    }
+  ]
+}

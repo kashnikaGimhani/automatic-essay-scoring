@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "BAD @CAPS1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The heading does not establish a distinct organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Do you really want your kids to see bad immages or read bad prompts?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens by directly engaging readers with the essay’s concern about children encountering offensive material."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I dident think so!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Answers the opening question and establishes the writer’s position before the body examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "you can help by teaching them what is right or wrong good or bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces teaching as the proposed response, but the ensuing body focuses on avoiding or removing material instead."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You need to help them have a clere cnochience so when they come across these obsticalls in life they will know what to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the teaching idea, without a distinct additional structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You could do what my aunt @PERSON1 does.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_group_opening",
+      "reason": "Clearly opens a body example of how someone responds to material they consider inappropriate."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Whenever she goes through the check out ile at a local @CAPS2 @CAPS3 or other stores she turns the magazines that she thinks is innaproperate around.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the specific action within the example group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My mom and dad say this is a silent protest, because she is hurting no one else she just simply dosent like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It makes my dad upset when ever he watches tella vision with us and thier is some thing that they never saw on @CAPS4  like half naked girls on the comershals so he will turn the channel or shut it off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_example",
+      "reason": "Adds a related family example of avoiding material, extending the body’s examples of responses."
+    },
+    {
+      "sentence_id": 9,
+      "text": "because he dosent want us exposed the bad thngs of the world.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Begins as a dependent explanation after a period, interrupting the otherwise complete preceding example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mom is the same way but she wont let us watch @NUM1 movies if i wanted to watch thies i was usually at my friends house.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_example_group",
+      "reason": "Continues the family-media examples but runs the mother’s restriction together with a separate account of watching at a friend’s house, weakening the grouping."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My mom would probably be a little upset.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the preceding account without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I think books are ok because you dont see alot of picture books you have to read them and imagine the image i their head.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a qualification about books after examples of restricting other media, but does not connect it to the opening teaching approach or explain how it fits the position."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In conclusion i hope you would feel the same way i do so next time you go through that check out stop and say to your self do i want little eyes to see this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and returns to the earlier magazine example to address the reader."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then you should turn that maggizne around turn off the @CAPS4 and the music,you should also ead the book so you know what it is  about",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "After the conclusion signal, it resumes listing actions and adds a new recommendation about reading books, leaving the ending without a clear final summary."
+    }
+  ]
+}

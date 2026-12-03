@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do not really read books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_opening",
+      "reason": "This opening is not connected to the censorship position or the reason that follows, so it does not establish a functional introduction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that offensive things sould be tooken off shelves because there could be a sene if they are'nt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the position and introduces the essay's central reason, giving the following sentence a clear idea to develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are many people who will fight if they are truely offended and it is not a pretty sight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated reason with a supporting detail but does not create a distinct organizational function."
+    }
+  ]
+}

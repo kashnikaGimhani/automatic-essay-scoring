@@ -1,0 +1,264 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I patience is a privilege I generally don't have, @CAPS1, I made an exception, though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator's usual impatience and an exception, framing the patient response developed in the story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS3 brother, @PERSON1 ran out to the car running from the pouring rain that described the mood @CAPS6 that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the brother's arrival and the tense setting that lead into their conversation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS14 opened the car door, and the first thing out of his mouth was,\" @CAPS2 need to talk.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the brother's arrival to his announcement that he wants to talk."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS3 @CAPS5 responded.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief response attribution without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS4 about at @NUM1?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The question continues the exchange but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "\" I knew @CAPS5 didn't want to talk about what happened to @PERSON1, @CAPS4 @CAPS14 got an in-school suspension, around me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the sensitive subject behind the conversation and prepares for the brother's account of what happened.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I knew @CAPS5 didn't want to talk about what happened to @PERSON1, @CAPS4 @CAPS14 got an in-school suspension, around me."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If @CAPS3 brother hadn't of cared about me hearing, I don't think I would've put up a fight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the brother's concern about being heard to the narrator's willingness to resist listening."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This was not the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals the narrator's decision to listen despite the reluctance just described, leading into the story."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON1 divulged into his story causing tension in the air.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the brother's account and shifts the episode from the opening exchange into its central events."
+    },
+    {
+      "sentence_id": 9,
+      "text": "\"@CAPS6, some guys who I realized aren't really very friend poured water purposely on @CAPS3 sweatshirt, @CAPS12 I went to tell the principle, @CAPS3 @LOCATION1\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "The brother's account supplies the incident that explains the suspension and develops the reason for the tense conversation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "\"@CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief dialogue fragment has no distinct structural effect beyond continuing the exchange."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That's what you're supposed to do,\" @CAPS3 @CAPS15 interrupted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "The interruption responds to the brother's account and leads into the narrator's fuller explanation of the consequences."
+    },
+    {
+      "sentence_id": 12,
+      "text": "\" @CAPS9.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief dialogue fragment does not establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS12 the person, who did it, @PERSON2, got in trouble and went into timeout.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds what happened to the person responsible, extending the account of the incident that prompted the conversation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When @CAPS14 came out, @CAPS14 started to follow me, and I felt threatened.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a later stage in the brother's account and explains the threat that precedes his punching the other person."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I held @CAPS3 breath, looking straight ahead of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the narrator's reaction as the brother's story is being told, connecting the past incident to the present conversation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Tension was what I was breathing, not @CAPS10.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the narrator's reaction without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"@CAPS3 @CAPS5 filled in the next part, \"@CAPS12 you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Signals that the conversation is moving from the brother's account to the next part of the exchange."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Started punching him?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The question identifies the brother's response to feeling threatened, clarifying the action addressed in the conversation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "\"@CAPS13, yes.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Confirms the action raised by the preceding question and keeps the discussion of the incident moving."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS14 admitted miserably.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an attribution and reaction without a distinct structural effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "\"@PERSON1, you need to find constructive ways to release your anger.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator responds to the admitted punching with advice that addresses the behavior just discussed."
+    },
+    {
+      "sentence_id": 22,
+      "text": "There are going to be a lot of jerks out there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the brother will face similar provocations, supporting the advice about handling anger."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You can't start punching them,\"@CAPS15 scolded.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes the advice by connecting future provocations to the need not to respond violently."
+    },
+    {
+      "sentence_id": 24,
+      "text": "\"I know, I know now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the brother's response to the advice and moves the conversation toward resolution."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I 'm sorry,\" @CAPS3 brother shuttered in his very annoying fashion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the brother's apology, carrying the exchange from accepting the advice toward the narrator's response."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I timidly asked @PERSON1, \"would you like a hot dog when @CAPS2 get home?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shifts from the tense discussion to a tentative offer of food, showing a change in the narrator's response."
+    },
+    {
+      "sentence_id": 27,
+      "text": "\"@CAPS16\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief dialogue fragment does not establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I bit back any rude response to the mean tone @CAPS14 was using.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator acting patiently in response to the brother's tone, following the offer and his reaction."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I understood that @CAPS14 had a bad day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the narrator's restraint by connecting it to understanding the brother's circumstances."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS1, I realized that being patient and understanding with @CAPS3 brother was the best thing I could do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure and reflection",
+      "reason": "Reflects on the narrator's response and connects the earlier choices to the story's central idea of patience."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I think I gained a little more patience that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by connecting the day's events to the narrator's stated growth in patience."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, local newspaper, Some people are starting to belive that the computers are effecting people @CAPS1 also on that side because some people would stay on it all day, get edictded to it and want do nuthing all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_introduction",
+      "reason": "Addresses the newspaper and introduces the topic and a position, though the opening is unclear."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First reason why computers are effecting people because some people would study on it all day",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first reason and begins an identifiable ordered progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "some people when get homw from school or wry they go right on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting example within the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They would stay on from @NUM1 to @NUM2 at night on the computer and do it nthe next day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with a detail."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another reasons why computer are effecting people edictded to it because there off all those freind, plus when think on the computer things",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_reason_group",
+      "reason": "Introduces another reason but mixes unclear, unfinished points, disrupting the progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "final reason computer people siting computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Signals a final reason after the preceding unfinished point, leaving the reason sequence fragmented."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So those are reasons are stay on some edictded do anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Signals a concluding summary, providing a recognizable ending despite its unclear connection to the reasons."
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I strongly think that manypeople are not benefiting fromusing computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are so many more things people can do besides go on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "By using the computer, people are getting less exercise, not enjoying the nature, and not interacting with family or friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three major reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "By using the computer, people are not getting many benefits.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without advancing the essay’s structure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "As i mentioned, people who use computers too much are getting less exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_opening",
+      "reason": "Returns to the previewed exercise reason and begins its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "By not exercising, this could really affect people's health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the exercise claim within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "From recent studies by @ORGANIZATION1, @PERCENT1 of people whouse computers too much are overweight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That is an extremly high statistic!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the preceding evidence without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "By computers affecting this many people's lives is ridiculous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the response to the statistic within the same idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This many people really shouldn't be over weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the ongoing health discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If these people aren't getting exercise they could become addicted to the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_integration",
+      "reason": "Shifts from exercise and weight to computer addiction without establishing how the ideas connect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If peopole are getting addicted to the computer they @MONTH1 start to do bad things with the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction idea introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They could publish bad things go on ridiculous websites, and watch horrible things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples within the addiction discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The worst is probably watching bad things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Selects an example within the same discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It really puts a bad influence on everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the preceding example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Lastly, if you are on the computer too often it could affect your eyes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_sequence_signal",
+      "reason": "“Lastly” signals the final point, but the essay continues with a separate nature reason and then a family reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If you are staring at the computer all day, your eyes @MONTH1 not be used to seeing everything else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the eye effect introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It's hard for your eyes to transfer from seeing one thing to the next.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds explanation within the eye-effect discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Clearly, being on the computer is bad for health.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the health-related discussion before the next major reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Not enjoying nature is also something that people aren't benefiting from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_opening",
+      "reason": "Introduces the next reason from the earlier preview."
+    },
+    {
+      "sentence_id": 20,
+      "text": "As you @MONTH1 know, getting freshair is good for everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim within the nature discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Its always nice to smell the nice @DATE1 air after being in school all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the nature discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Many people dont do this because as soon as they get home its to the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the nature example to computer use within the same reason group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "These people are losi a lot of refreshment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequence within the ongoing nature discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I recently interviewed @PERSON1 she told me that, \"many people don't get to see what's on in the world because of computers.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example supporting the nature reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They never take that to look at anything thats going on around them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the preceding point about missing the world around them."
+    },
+    {
+      "sentence_id": 26,
+      "text": "By keeping updated.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This standalone span does not complete or clearly connect the preceding thought to the next one."
+    },
+    {
+      "sentence_id": 27,
+      "text": "You never know what topic @MONTH1 pop up in school you could always benefit from checking on mother nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about the benefits of nature within the same reason group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Lastly, there are always animals that need help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the nature discussion; it does not disrupt the overall reason grouping."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Have you ever been in a situation where a stray dog needs a home",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example supporting the animal point."
+    },
+    {
+      "sentence_id": 30,
+      "text": "i have and by helping these animals you're saving life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example within the nature discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Many people dont have this opportunity because they are on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the animal example back to the essay’s computer-use concern."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Obviously, there are many people missing out on the beauty of nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the nature reason before moving to the final previewed reason."
+    },
+    {
+      "sentence_id": 33,
+      "text": "My last reason is hat by being on the computer you're not interacting with family or friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_opening",
+      "reason": "Introduces the final major reason previewed earlier."
+    },
+    {
+      "sentence_id": 34,
+      "text": "In some cases, the person who is addicted to the computer is the parent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the family-interaction discussion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "If you're a parent you need to help your family with everyday chores.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parent example within the family reason."
+    },
+    {
+      "sentence_id": 36,
+      "text": "I know, they can be innoying to have to do but you're helping your family and thats all you can do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding point about chores."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Also, if you are a parent that has children they always need help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the parent-and-family discussion with a related point."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Some kids are younger and don't know how to find information for a project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the family-support discussion."
+    },
+    {
+      "sentence_id": 39,
+      "text": "But, that's why a parent is there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the example to the parent’s role within the same idea group."
+    },
+    {
+      "sentence_id": 40,
+      "text": "But, if the parent is on the computer they aren't able to fulfill this requirement.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Links computer use to the preceding family-support point."
+    },
+    {
+      "sentence_id": 41,
+      "text": "I know that my brother is always looking for help because he is younger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the same reason group."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Lastly, family parties and computers do not mix.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another related example within the family-interaction reason."
+    },
+    {
+      "sentence_id": 43,
+      "text": "From past experience, when family has come over my brother has sat on the computer without even coming to say \"hello\" to anyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family-party example."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I find this extremly rude.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the preceding example without a distinct structural function."
+    },
+    {
+      "sentence_id": 45,
+      "text": "I just hope that family members don't get offened by this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a response to the personal example."
+    },
+    {
+      "sentence_id": 46,
+      "text": "Clearly, using the computers takes time away from family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the family reason before the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 47,
+      "text": "In conclusion, people should have limited time on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay-wide conclusion and states the final recommendation."
+    },
+    {
+      "sentence_id": 48,
+      "text": "By using computers people don't have enough exercise, aren't enjoying nature, and spend less time with family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Recaps the three body reasons, completing the progression from the earlier preview."
+    },
+    {
+      "sentence_id": 49,
+      "text": "Thank you for reading my opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a courteous closing suited to the newspaper letter."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is the key to life some say.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea that the following statements define and explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don�t really know if it is or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses uncertainty about the opening claim without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Patience is when your quite, you can wait for things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Begins a series of explanations of patience by connecting it to waiting, which later statements expand."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is when you can do hardstuff with out feeling frustration, anger, or sadness.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Extends the preceding definition of patience with how it applies to handling difficulty."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When you have patience is when you can do things with ease",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Continues the explanation of patience by describing its effect on doing things."
+    },
+    {
+      "sentence_id": 5,
+      "text": "you can do it without difficulties.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a closely related claim about ease without establishing a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Patience is self respecting, kind fair and not self seeking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Shifts from describing patience's effects to a related group of qualities."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Patience is respect not disrespect, patience has no evil, paticence does not boast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Continues the grouped description of patience through additional related qualities."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Patience does not lie, it makes things better when they are difficulty.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Adds further related effects and qualities to the ongoing explanation of patience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It makes it easier to focus and do things better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the preceding claim that patience improves difficult situations by describing another benefit."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It helps to wait for things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the waiting idea already stated in sentence 2 without adding a new stage or meaningfully closing the sequence."
+    }
+  ]
+}

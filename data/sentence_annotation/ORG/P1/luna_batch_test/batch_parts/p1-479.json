@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, Some people are debating whether advances in technology, such as computers, are benefitial to our daily life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and introduces the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that computers are a good addition to life for a few reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and signals that the body will give reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For one, information and knowledge are at your fingertips.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces the first reason in the announced sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It takes merely seconds to know anything you want or need to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the information reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Email, @CAPS2, @CAPS1, etc. can be labeled as wasteful or dangerous.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Introduces a concern without connecting it to the information reason or developing the concern."
+    },
+    {
+      "sentence_id": 5,
+      "text": "New friends can be made everyday.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a social benefit but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Lastly, there can be limits set so no more worrying about to much time spent on the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Signals the final reason in the essay's sequence, later developed as a response to concerns about screen time."
+    },
+    {
+      "sentence_id": 7,
+      "text": "One of the reasons computers can be benefitial to our daily life is what it can give us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Returns to and opens the first reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Knowledge is just seconds away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the information benefit within its existing idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Anything you might be interested in learning is all on the web.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the information group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Homework, school projects, and even work need information that isn't found anywhere else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the information argument with examples."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The library is a great place to find what you're looking for, but if you're in a hurry and need what you're looking for quick, there is the online encyclopedia, world book, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison and example within the information group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Technology is becoming a huge part of our life today, many opinions are up in the air about it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_restart",
+      "reason": "Restarts with a broad statement about technology and opinions after the information section, without a clear connection to the next reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If, there's one thing everyone can agree on, it's fast and can make daily tasks easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Establishes a distinct convenience reason that the following online-task example develops."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Ordering clothes, books, movies, tickets for trips and more all can be done online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of the convenience claim."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That's not all the computer has to offer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_new_reason",
+      "reason": "Signals a move from online convenience to another benefit."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Friends/family are a necessary part of life, but they're not always living right around the corner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the distance problem that the following communication discussion addresses."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They @MONTH1 live on the other side of the state, country, even world!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands the distance point with examples."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS2, @CAPS1, email, etc. can allow you to connect with anybody around the world at anytime.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication solution within the social-benefit group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "E-mail has been around longer than other websites like @CAPS2 and myspce which allow you to keep daily tabs on them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about communication tools within the same idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS1 or ichat allows you to instantely talk to anybody that you want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example in the communication group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "These websites can't replace being together in person, but it can help keep in touch for the meanwhile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Qualifies and closes the discussion of online communication by relating it back to in-person contact."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Some are worried about spending too much time face to face with the screen, there is even something to prevent that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "problem_solution_transition",
+      "reason": "Introduces the screen-time concern and signals the solution developed in the next idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Time spent inside on the computer is becoming a problem.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the concern within the screen-time group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Not enough exersise or time spent outside can be unhealthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the screen-time concern."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Time limits can fix this problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_transition",
+      "reason": "Connects the concern to the solution previewed earlier."
+    },
+    {
+      "sentence_id": 26,
+      "text": "A certain amount of time can be plugged in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the proposed limit works."
+    },
+    {
+      "sentence_id": 27,
+      "text": "When there's @NUM1 minutes left, it gives you a warning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a procedural detail to the solution."
+    },
+    {
+      "sentence_id": 28,
+      "text": "That way more time can be spent outside in the open, and less inside staring at the screen all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_closure",
+      "reason": "Closes the screen-time group by stating the outcome of the proposed limits."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Many different opinions about whether computers belong in our life have been shared.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the shift from body discussion to the conclusion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I believe they're a beneficial part of our life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Restates the letter's position as part of the conclusion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "They allow you information at the touch of your fingers, access to friends/family, plus there's time limits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Recaps the major benefits developed in the body."
+    },
+    {
+      "sentence_id": 32,
+      "text": "In this day/age, the computer is something we can't live without.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final concluding statement to end the letter."
+    }
+  ]
+}

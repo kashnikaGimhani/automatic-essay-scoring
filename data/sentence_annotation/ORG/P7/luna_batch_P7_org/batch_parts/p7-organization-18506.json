@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time me and my dad were at a store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the store setting where the waiting episode takes place."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There was a line about @NUM1 people",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the queue that explains why the narrator and dad must wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "my dad and I were starting to get impatient so I told myself to calm down and wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects impatience in the line to the narrator's effort to calm down and wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But I was still not calming down then the very first person left and then was starting to calm down and just wait for the next person to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the waiting episode from continued impatience to a person's departure and the narrator's renewed effort to wait."
+    }
+  ]
+}

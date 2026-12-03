@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 name is @PERSON1 and I am a @ORGANIZATION1 citizen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and introduces the writer in a functional letter opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that computers do NOT benefit society of all!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position near the beginning, establishing the essay's direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "In @CAPS1 opinion, they make our town worse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People spend way too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main concerns that the body later develops as separate reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "All of these things are @CAPS3 computers are doing to our society and it's time to make a stop to it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the position without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First of all, people are on the computer way too much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Signals the first body reason, beginning the development of the previewed concerns."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Teens are on social networking sites, adults are on chatrooms, and kids are playing computer games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the first reason without a distinct organizing role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Instead of that, people should be playing outside, or going for a walk in the park.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Did you know that @PERCENT1 of adults are overweight?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting detail within the first reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If people cut back the amount of time indoors, we could probably bring that number way down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding detail within the same idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also, who knows @CAPS3 teens are doing on the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from time spent indoors and activity to uncertainty about teens' online behavior, interrupting the first reason's progression."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers have good things but they can also be bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim but does not itself establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For example, chatrooms who knows @CAPS3 kind of people are in chatrooms.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a detail in the online-safety tangent."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Children need to be careful about @CAPS3 they say or show on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the online-safety tangent without a distinct structural function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Instead of playing games or talking to their boyfriends and girlfriends, teens should go outside and exercise.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Returns to the original time-and-exercise reason after the intervening online-safety discussion, leaving the argument's progression interrupted."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Second, more citizens need to enjoy nature and the beautiful senery around them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Clearly signals a second main reason, continuing the sequence previewed in the introduction."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Were all so busy running to check our e-mail, we don't notice @CAPS3 a beautiful day it is outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature reason with a related explanation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "On a nice @DATE1 or @DATE2 day, people should take this kids to a local park or pond.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related example within the nature idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This reminds me of last @DATE2 when I went to @CAPS1 cousins house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an anecdote related to the nature discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS1 aunt only allowed us to watch one hour as a day, that included the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides context for the anecdote within the same idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We were outside every single day, even if we were just staring into the clouds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the related anecdotal example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This kept us active and enjoy the environment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closes the anecdote's point about being outdoors, but does not add a distinct essay-level structural function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS1 last reason why computers are badly affecting society is that computers take time away from interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason",
+      "reason": "Signals the final main reason and completes the sequence of concerns previewed earlier."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I know @CAPS3 your thinking, when your on the computer you are talking to family and friends, but it isn't the same.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family-and-friends reason by addressing a related counterpoint."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Instead of instant messaging call them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related suggestion within the current idea group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Maybe even invite them our to talk face to face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the related suggestions without a distinct organizational role."
+    },
+    {
+      "sentence_id": 26,
+      "text": "That reminds me of @CAPS1 sister.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related example within the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "When I get home, she will normally be on @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies context for the related example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Now, instead of getting up and coming to talk to me she will text me \"@CAPS3's up?\" or \"@CAPS4 was your day?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example illustrating the current reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Computers help people communicate, but they also take communication away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Summarizes the family-and-friends argument, giving that final body reason local closure."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As you can see, I have given you three reasons why I strongly believe computers are badly @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and recaps the essay's three-reason structure."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Not only @ORGANIZATION1 but everywhere!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 32,
+      "text": "You need to open your eyes and understand that people spend way too much time on computers, they allow people to not enjoy nature, or interact with their families.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recap",
+      "reason": "Returns to the main reasons in the concluding section, reinforcing the essay's established structure."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Please I'm asking you to understand that our society will crash it we don't fix this issue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Continues the concluding appeal to readers after the recap."
+    },
+    {
+      "sentence_id": 34,
+      "text": "So @CAPS3 are you going to do about it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_question",
+      "reason": "Ends with a direct question that functions as a final appeal."
+    }
+  ]
+}

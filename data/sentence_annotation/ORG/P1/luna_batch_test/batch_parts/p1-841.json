@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation to establish the letter format, though no position is introduced."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers don't take exercising, enjoying nature, and no interacting with friends and family away from you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_claim",
+      "reason": "Begins the body with a claim addressing the prompt's concern about computers and offline activities."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Your family can sey time limits on the computer if they think your.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces time limits but ends without completing the thought, disrupting the start of the proposed solution."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Spending to much time on it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "An incomplete fragment follows the unfinished time-limit sentence, leaving the connection and idea broken."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you have time limits then people will have a certin time they go on and off of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_development",
+      "reason": "Develops the time-limit idea into a recognizable explanation of how it would work."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example a child is on the computer @NUM1 and you can't get them off, time limits will stop that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the ongoing time-limit idea without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The child is on a game and if the time limits are on, when your time is done the computer logs off automaticaly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same example rather than establishing a separate organizational relationship."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That way your child can't get back on till thier next time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the time-limit example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The computer can do many things you can play online games and chat with friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from the developed time-limit argument to online activities without connecting this new reason to the preceding discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Chating will let you talk to friends over the computer and you won't need to call them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the chat activity introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Online games will still let you talk to your friends but you can have an avatar you can dress up and be creative with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the online-games discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example an online game can let you chat make friends,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example in the existing online-games idea group; its unfinished ending does not by itself establish an organizational weakness."
+    }
+  ]
+}

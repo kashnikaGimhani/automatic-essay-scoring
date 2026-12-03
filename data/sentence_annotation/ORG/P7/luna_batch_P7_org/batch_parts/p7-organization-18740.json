@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The key for a long road trip is to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience during a road trip, the idea developed by the story that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This important because it actuly makes the trip go faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why patience matters in the road-trip situation introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Here is a story about how I had really great patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the personal story that develops the opening claim about patience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS5 were loading up for a three-hour drive to the @CAPS1 water park in @LOCATION1, @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip setting and destination for the ensuing wait and events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Everyone is in and ready to go, except of course my parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the delay—the parents are not yet ready—that the next sentence explains."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Who went inside to check on everything, got directions, call my unlce to see if @CAPS3 was ready, and all this time us kids are sitting in the car waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the parents' delay and connects it to the children's waiting in the car."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Of course my brother @CAPS2 was getting antey and couldn't stop moving around until @CAPS3 finaly couldn't take it anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the waiting into the brother's growing impatience, leading to his outburst in the next sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "\"That's it!\" @CAPS3 exclaimed, \"I'm going in to get them!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the brother's impatience turning into an intended action in response to the continued wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 was the least patient of us all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the brother's outburst to the story's broader comparison of patience among the family."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Even my two little sisters had a longer patience than @CAPS3 had.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the comparison established in the previous sentence, underscoring the brother's impatience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Which tells you a lot?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Concludes the comparison of the family's patience before the story returns to the wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Tyler comes out @NUM1 minutes later and tells us their coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode with an apparent update that the family is about to leave."
+    },
+    {
+      "sentence_id": 12,
+      "text": "WRONG!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals that the apparent update was mistaken and sets up the correction in the next sentence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They didn't come out for another @NUM2 minutes which my brother mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Corrects the earlier expectation and shows the continued wait causing the brother's anger."
+    },
+    {
+      "sentence_id": 14,
+      "text": "\"@CAPS4 took you so long?\" @CAPS3 asked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the brother voicing his frustration after the family finally comes out."
+    },
+    {
+      "sentence_id": 15,
+      "text": "\"@CAPS5 had to make sure uncle @PERSON1 was ready to leave.\" my dad awnsered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the reason for the family's delay in response to the brother's question."
+    },
+    {
+      "sentence_id": 16,
+      "text": "As soon as @CAPS5 got going everyone fell asleep accept for my dad who was driving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the episode from the delay and departure to the family's subsequent experience on the drive."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So no one really did much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes what happened during the drive without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 18,
+      "text": "At least @CAPS5 were all patient, except for my brother @CAPS3's still like that now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the family's patience and contrasting it with the brother's impatience established earlier."
+    }
+  ]
+}

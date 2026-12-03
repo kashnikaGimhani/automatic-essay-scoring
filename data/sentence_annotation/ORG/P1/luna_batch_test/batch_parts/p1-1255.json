@@ -1,0 +1,308 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I read an article in the paper @DATE1 debating whether or not computers have a positive or negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and introduces the issue, establishing the letter's opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Even though, I love my computer, I know that computers can have a bad effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can cause people to have a lack of exercise, lack of family and friend time, and lack of enjoying nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews three reasons that are subsequently developed as separate idea groups."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Although, computers can help people in so many ways, they can also make things worse for people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general contrast without establishing a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In @LOCATION1 the obesity rate has reached an all time high of @PERCENT1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the exercise and health idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "A computer is a non active activity, so if you do use it you get no exersise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the health claim within the existing idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "One time I played on the computer for two whole hours and gained two pounds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the health discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Your health is also very important.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the health topic without a distinct organizing role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When you become overweight you get the risk of diabettes, high colestral, heart failure, liver failure, and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds consequences within the health idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My uncle is overweight and was just diagnosed with diabettes and now he regrets all the time he gave to his computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example supporting the health discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Lastly, people @MONTH1 say that computers create great hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Introduces hand-eye coordination inside the health group, disrupting the progression from the previewed exercise reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers might do that but is the hand-eye coordination ever used?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye coordination point introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "No, because that person is too busy playing on the computer can you see how computers can effect your health?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Shifts from the hand-eye coordination point back to health without clearly integrating the two ideas."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Eighty eight percent of @CAPS1 voted that the most important thing in their life was their family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the family-and-friends reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The other twelve percent said that their computer or cell phone is their most important thing in life because they cannot live without it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Not spending time with your Family and friends is an awful thing to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the established idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When my mom lost contact with one of new friends, @CAPS2 regretted not spending so much time with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also, if you do not spend time with people it could lead to socializing problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence within the existing group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If the only thing you do is talk to people on the computer you develope speech problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the socializing-problems point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "My neibor, who I have never talked too never really came out of his house he always seemed to be on his computer, and no one over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the socializing discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "One day someone came over and they started talking outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example about the neighbor."
+    },
+    {
+      "sentence_id": 21,
+      "text": "When I overheard a little of their conversation I could the words he had trouble saying and he did not have a good vocabulary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the neighbor example."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Lastly, you can also develope relationship problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related consequence within the family-and-friends reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Not being able to see a real relationship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail to the relationship-problems point."
+    },
+    {
+      "sentence_id": 24,
+      "text": "That is why computers can have a negative effect on not only you, but your family and friends too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_closure",
+      "reason": "Summarizes and closes the developed family-and-friends reason before the next previewed topic."
+    },
+    {
+      "sentence_id": 25,
+      "text": "In our daily lives we observe nature, and it's beauty.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the nature idea group, another reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Spending time on the computer instead of enjoying nature is awful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the claim within the nature group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "For example, if I was to not go outside for a whole day, and I got to spend my time on the computer I would be miserable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the nature claim."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Nature is a gift that should be given to everybody.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the nature discussion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Also the @CAPS3 air is good for your body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail in the nature group."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Without @CAPS3 air you would be taking in chemically changed air, which is not good for your body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding air-related point."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Lastly, everyone reads on the internet about @CAPS4 warming but why do we not take action!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another nature-related point within the established group."
+    },
+    {
+      "sentence_id": 32,
+      "text": "If you spend your time on the computer you would not be able to help nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects computer use to the nature argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I remember when I read about @CAPS4 warming on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal example supporting the nature discussion."
+    },
+    {
+      "sentence_id": 34,
+      "text": "So I took action and cleaned our lakes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example begun in the preceding sentence."
+    },
+    {
+      "sentence_id": 35,
+      "text": "That is why computers have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_closure",
+      "reason": "Closes the nature discussion and restates the essay's central position."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Computers can be great in so many ways but it is how much time you give to your computer that is bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position as part of the final wrap-up."
+    },
+    {
+      "sentence_id": 37,
+      "text": "That is why computers have a negative effect on our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_conclusion",
+      "reason": "Ends the letter by returning to its central position."
+    }
+  ]
+}

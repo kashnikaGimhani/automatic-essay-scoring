@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hello my name is @PERSON1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief self-introduction does not establish the essay’s position or organize its argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "one day me and a friend were in the librairy on @DATE1 @TIME1 looking at some books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unframed_anecdote",
+      "reason": "Begins a narrative about a library visit without connecting it to a clear position or organizing purpose."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Later that day my @CAPS1 and I were at school reading our books",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_scene_shift",
+      "reason": "Moves the anecdote to a new setting without resolving or explaining the relationship to the library visit."
+    },
+    {
+      "sentence_id": 3,
+      "text": "she came up to me in the hallway.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary event within the anecdote without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 said that her book was offensive and she was going to tell somebody about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the book complaint as narrative detail but does not organize the essay’s argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So school went by",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_transition",
+      "reason": "The transition shifts the story forward without developing how the complaint relates to the essay’s central issue."
+    },
+    {
+      "sentence_id": 6,
+      "text": "the bell rang it was time to go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A routine event in the anecdote without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When she got home she went and told her parents he parents said that she should go and tell the librarian.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the chronological anecdote without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "On our walk to the librairy @CAPS1 and I stopped at the store to get something to drink.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_narrative_detail",
+      "reason": "Adds a side event that does not advance the complaint or establish a connected argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "While were were there she got a newspapaer to read about what was going on at the scool when she noticed something about books about how they needed to be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poorly_integrated_development",
+      "reason": "Introduces the removal issue through a crowded narrative turn without clearly integrating it with the preceding complaint."
+    },
+    {
+      "sentence_id": 10,
+      "text": "when we walked in the doors to the library the librarian was sitting at her desk she asked us if we needed any help.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_scene_shift",
+      "reason": "Returns to the library scene without clearly resolving the intervening newspaper information or grouping the events."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS1 said no but I need to talk to you about a book the librarian said she was way ahead of her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Narrative dialogue continues the episode without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That she had already had complaints about the books and she was taking them off the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Presents the librarian’s response as a detached fragment, weakening the connection between the dialogue and the account of her decision."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And moving the to the back closet.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Adds another detached fragment rather than completing the preceding explanation in a self-contained idea."
+    },
+    {
+      "sentence_id": 14,
+      "text": "About a week or so later @CAPS1 and her mother were reading the newspaper about the library it said that all the offensive books were being taken off the shelf and they were replacing them with newer and better ones.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_follow-up",
+      "reason": "The time marker advances the account and reports the outcome of the earlier library episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Some people thought it was wrong and they shouldnt do it because of one person said it was offensive but they did it any way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument",
+      "reason": "Introduces opposition to removing books but ends without clarifying the writer’s position or connecting the objection to a developed conclusion."
+    }
+  ]
+}

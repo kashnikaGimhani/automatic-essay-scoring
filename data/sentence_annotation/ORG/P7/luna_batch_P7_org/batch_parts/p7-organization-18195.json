@@ -1,0 +1,112 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was around the age @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete opening gives an age reference but establishes no distinct organizational relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I went to @CAPS1 with my grandpa, grandma, and mom, and dad for a family reunen, we stoped so menny times I cant even count.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family trip and its repeated stops, setting up the later account of impatience during the journey."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think it was to but I did not want to stop or be patient because I wanted to get there and see what everything looked like like it was big but the dad post was we hade to leave are dog home for a week, was in patient to get home to because as soon as I got home I was going to sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the desire to reach the destination and return home with the narrator's impatience, developing the reason for the reaction to the trip."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We got up to leave from are house at @TIME1 and we got to the motel at @TIME2 am",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip from departure to arrival, establishing the travel sequence developed in the following account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "the after noon I was sick of sitting in the car",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the account from arrival to the narrator's discomfort after spending time in the car."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I did not want to get back in the car to go home because if you think of it that is long ways to white in the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prospect of another long car ride with the narrator's reluctance to travel home."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was very impatient because if I could of gotten there in a half of a hour or a have would have been a lot better than like, @NUM2 hours of time",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the impatience through the contrast between the desired short trip and the actual travel time."
+    },
+    {
+      "sentence_id": 7,
+      "text": "but it was a lot of fun to see new things that you have never seen befor on your way there because on are way home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Balances the complaints about the journey with an enjoyable part of the same trip, linking the reflection to the travel episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was just sleeping.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail about the return trip without establishing a distinct stage or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But I was not very patient I was so board that every stop I would switch cars and I did not have tating at that time but I did have my @CAPS2 until it died then I made my I pod and my cells all I could do was call and play games on that",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the impatience during the trip through repeated stops and activities used to pass the time."
+    },
+    {
+      "sentence_id": 10,
+      "text": "but I was so impatient at the coner to cuzz I rather go to the hotel and sleep than sit there lission to older people talk bout what has happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's impatience with the choice between going to the hotel and listening to the adults, extending the account of boredom on the trip."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I don�t know hardly any of them",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why listening to the older people was unappealing by noting the narrator did not know them.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I don�t know hardly any of them."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I could not tell you who every one was.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding point that the narrator did not know the people, without adding a distinct stage to the explanation."
+    }
+  ]
+}

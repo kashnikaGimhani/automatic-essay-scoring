@@ -1,0 +1,380 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct situation or connection developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Two weeks ago @CAPS4 @CAPS2 said her @CAPS1 was coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expected visit that motivates the subsequent waiting and attempts to find out if she has arrived."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS4 grandma was happy so she bought her sister a bus ticket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the expected visit became possible by connecting the grandmother's happiness to buying a ticket."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Bus tickets cost a lot of money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail about tickets without clearly advancing or connecting the visit."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It is @NUM1 dollar.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a ticket-cost detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "That was a lot of money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the cost assessment without changing the progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She @CAPS11't miss this bus because I really want to see her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the strong desire to see her to the concern that she not miss the bus."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I could not wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the narrator's anticipation before the expected arrival date and later check-ins."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So she was suppose to be coming on @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Specifies when the anticipated visit was due, setting up the subsequent report that she did not come."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She didn't come.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the missed arrival that prompts the narrator's later calls and uncertainty."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was sick so I called @CAPS4 @CAPS2 at her job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's circumstances and concern to a call asking about the expected visitor."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I said, \"@CAPS2 why didn't @CAPS3 come.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The question directly follows the missed arrival and advances the search for an explanation."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS4 @CAPS2 said,\" @CAPS5 she is coming you just have to be patient.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Answers the question about the missed arrival and gives a reason to continue waiting."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS6, I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief reaction that does not establish a distinct change or connection in the episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Next day was @DATE2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the waiting episode forward to the next day's check-in."
+    },
+    {
+      "sentence_id": 15,
+      "text": "\"@CAPS2 is she here yet\" I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the established inquiry about whether the expected visitor has arrived."
+    },
+    {
+      "sentence_id": 16,
+      "text": "\"@CAPS8, @CAPS5 be patient she will be here tomorrow.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Responds to the check-in and extends the expectation of arrival to the following day."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"@CAPS6, I understand.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Acknowledges the reply without adding a distinct structural step."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I gave up",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change in the narrator's response to the ongoing uncertainty before the next call."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I thought that she was not coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the narrator's decision to give up by stating the belief that the visitor would not come."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So @CAPS4 mom called @CAPS4 godmom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces another attempt to obtain information after the narrator believes the visitor may not come."
+    },
+    {
+      "sentence_id": 21,
+      "text": "She said it was @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a reliable structural connection to the visit."
+    },
+    {
+      "sentence_id": 22,
+      "text": "So she told me she was going to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds information about where the visitor was going in the ongoing effort to learn what was happening."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I love @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal comment without a distinct connection to the waiting episode's progression."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I so good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The brief unclear statement has no reliably identifiable structural effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I asked @CAPS4 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Returns to the established effort to get information by asking the person previously contacted."
+    },
+    {
+      "sentence_id": 26,
+      "text": "\"@CAPS11 I have a @CAPS12. @ORGANIZATION2 cheese burger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The dialogue is unclear and does not establish a distinct structural relationship to the visit."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I said @CAPS13 to @CAPS4 uncle and @CAPS4 mom said she was not coming.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The exchange abruptly reports that she was not coming, without clarifying how that claim relates to the earlier assurances that she would arrive."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I told @CAPS4 mom I was not giving up",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Reverses the earlier decision to give up and renews the narrator's expectation."
+    },
+    {
+      "sentence_id": 29,
+      "text": "she was coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "States the expectation underlying the narrator's renewed decision not to give up."
+    },
+    {
+      "sentence_id": 30,
+      "text": "So I said I am hanging up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ends the call but does not clearly change or connect the larger progression."
+    },
+    {
+      "sentence_id": 31,
+      "text": "So I air hustled.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear action does not establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 32,
+      "text": "@CAPS4 mom said to @CAPS4 uncle @CAPS14 \"should I get her something to eat.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces the food question without connecting it to the ongoing uncertainty about the visitor's arrival."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I thought she ment @CAPS4 grandmother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the food question to the narrator's mistaken belief that it concerned the expected visitor."
+    },
+    {
+      "sentence_id": 34,
+      "text": "So I thought for a while her who is her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the misunderstanding introduced by the food question by showing the narrator's confusion about who was meant."
+    },
+    {
+      "sentence_id": 35,
+      "text": "So I called back @CAPS4 mom said ohh I get food for uncle @CAPS14 dog.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Resolves the preceding confusion by explaining that the food was for the uncle's dog."
+    },
+    {
+      "sentence_id": 36,
+      "text": "I said, @PERSON1's?  For a dog?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the same misunderstanding with the narrator's reaction to learning the food was for a dog."
+    },
+    {
+      "sentence_id": 37,
+      "text": "She said know dog food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Clarifies the dog-food exchange and completes this brief side episode."
+    },
+    {
+      "sentence_id": 38,
+      "text": "So @CAPS4 mom got me from @CAPS4 god mothers house I could not walk because @CAPS4 legs, back, arm and every part that I @CAPS11 move on @CAPS4 body hurt.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Shifts from the completed dog-food exchange to being picked up and being unable to walk, without clarifying how this relates to the visitor's arrival."
+    },
+    {
+      "sentence_id": 39,
+      "text": "So @CAPS4 grandmother came to her house because we have a keys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the sequence toward the grandmother's arrival at the house."
+    },
+    {
+      "sentence_id": 40,
+      "text": "So she said where @CAPS16?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces a question at the house that leads into the narrator's discovery that the visitor is there."
+    },
+    {
+      "sentence_id": 41,
+      "text": "@CAPS4 uncle whispered something and I said she here!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The whispered information changes the narrator's uncertainty into the realization that she has arrived."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Ran in @CAPS4 uncle room and hug her I said how are you because when I went for @CAPS4 grandmother birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the discovery with the reunion and connects the greeting to the narrator's earlier visit for the birthday."
+    },
+    {
+      "sentence_id": 43,
+      "text": "She live in south caroline so yeah.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about where she lives without a distinct effect on the episode's organization."
+    },
+    {
+      "sentence_id": 44,
+      "text": "The is @CAPS4 writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a structural connection to the preceding events."
+    },
+    {
+      "sentence_id": 45,
+      "text": "That is when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the essay's patience framing after the arrival and reunion."
+    },
+    {
+      "sentence_id": 46,
+      "text": "So I could wait for @CAPS4 mom's @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Closes by returning to waiting as the central idea after recounting the visitor's arrival."
+    }
+  ]
+}

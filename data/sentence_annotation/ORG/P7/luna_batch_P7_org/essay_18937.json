@@ -1,0 +1,56 @@
+{
+  "annotation_order": 558,
+  "essay_id": 18937,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "My mom and I were were on are way to are house from sonco. We got stop by a trane, and it was going varey slow and my mom and I were waiting vary patiently but my mom, after  afew minutes wanted to ternanon but we stod  than and it was done.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My mom and I were were on are way to are house from sonco.",
+      "start_char": 0,
+      "end_char": 58,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip with the narrator’s mother, the situation in which the later delay occurs.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "We got stop by a trane, and it was going varey slow and my mom and I were waiting vary patiently but my mom, after  afew minutes wanted to ternanon but we stod  than and it was done.",
+      "start_char": 59,
+      "end_char": 241,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the interruption into waiting, the mother’s wish to turn around, and their remaining there until the event was over.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When we drive to @CAPS1 I have to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip and the need for patience that the following sentences explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When we are in the car I really have to be patient because it takes @NUM1 hours plus the extra time we spend going to the restroom, out for lunch, plus we stay for the night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains the long trip and its pauses as the reason patience is needed."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But when we are on the road it is so @CAPS2,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the road experience as a difficulty within the established long trip."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That is how I need to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the road condition just mentioned to the need for patience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I have to bring a car bag to entertain me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Introduces an action for managing the established long wait in the car."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I contains a book, ped of paper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists items in the car bag without adding a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My dad�s laptop also.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another item to the bag list without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "A big factor is my ipod.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names another item or consideration in the established car-trip account without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Exposcally I don�t like that my legs got all??? and the??? ???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces discomfort as another difficulty of the long road experience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "??? ??? hate that felling.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discomfort thought, but the unclear wording does not establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But at the end result I love??? you just have to be patient enough to get there and the end factor is the best.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the trip’s destination and patience, closing the account with its eventual positive outcome."
+    }
+  ]
+}

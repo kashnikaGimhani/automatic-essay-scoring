@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Sometimes I done show patience and sometimes I Do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the speaker's experience with patience, which the following sentences develop into general claims and advice."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Being patience is being @CAPS1, @CAPS2, And @CAPS3 the good charater traits that a leader has.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the opening mention of patience to the essay's subsequent advice about leadership."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Without patience you�ll @CAPS5 up at every thing hard you Do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains a consequence of lacking patience, providing a reason for the leadership advice that follows."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So be leader, a person who @CAPS4�t @CAPS5 up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "The advice follows from the preceding warning about giving up when things are hard."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Be a person who you love in addition be every thinG you can be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds general advice, but does not establish a distinct connection to the earlier reasoning about patience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Remember, patience is every thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to patience at the end, closing the advice-focused progression with a final reminder."
+    }
+  ]
+}

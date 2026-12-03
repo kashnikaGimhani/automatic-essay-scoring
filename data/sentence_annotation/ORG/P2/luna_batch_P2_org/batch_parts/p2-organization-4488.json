@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that movies, and magazines should be censured to kids at the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the position and identifies the media addressed by the essay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are many reasons these things should be censured and in this paper I am going to explain why they should be censured.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals that the opening position will be developed with reasons in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I am also going to give a few examples of some stuff that shouldn't be possible for kids to get.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_preview",
+      "reason": "Previews examples that are subsequently supplied in the discussion of movies and magazines."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The main reason movies should be censured is because movies that are rated @CAPS1 are not only supposed to be rented by children but it wrong to rent these movies to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Opens a distinct, movie-focused reason group after the introduction's general preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I mean if there is a sex scene or something and your only like eight years old this would be awkward for the parents to explain what the actors are doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie argument with an example but does not independently change the essay's organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I mean if you were a parent would you want to explain to your eight year what sex is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same movie-related explanation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The next thing that I think should be censured at the library is magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly moves from the movie reason to a separate magazine-focused reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I know three in perticular off the top of my head, and they are @CAPS2, @CAPS3, and @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specifics_within_reason_group",
+      "reason": "Introduces the particular magazines that anchor the ensuing development of this reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "These three magazines talk about how to be better in bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the listed magazines without a distinct organizational function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I really don't any kid, teenagers included should need to know how to be better in bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the magazine discussion but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They also have several unhealthy diets that teenagers might try.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another magazine-related concern within the established reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This could cause them to get very sick and if they're already skinny, they could possibly die.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the diet concern but does not independently alter the organization."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Well this pretty much sums up what I think about library contents being censured.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals that the argument is summed up before the essay adds a new discussion of books."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I don't really think there are many books that are that bad for kids ears and eyes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_new_topic",
+      "reason": "Introduces a book-focused qualification after the essay has announced that it is summing up."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I mean there are romances but I don't think any kid is going to last thru a whole romance, because they are pretty boring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the book qualification without introducing a separate organizational disruption."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Well I hope this will prevent libraries from letting kids get ahold of this kind of content",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a final appeal that closes the essay's argument."
+    }
+  ]
+}

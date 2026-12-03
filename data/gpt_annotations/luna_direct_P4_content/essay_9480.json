@@ -1,0 +1,43 @@
+{
+  "annotation_order": 62,
+  "essay_id": 9480,
+  "gold_score": 0,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 0,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 0,
+  "language": 0,
+  "narrativity": 0,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 0.0, 'language': 0.0, 'narrativity': 0.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "I think that the concluding paragraph means after everything   else   important and what is meant to happen happens then she will take the test because its  basically the last  thing has to happen and I think she will pass it because it meant to happen.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that the concluding paragraph means after everything   else   important and what is meant to happen happens then she will take the test because its  basically the last  thing has to happen and I think she will pass it because it meant to happen.",
+      "start_char": 0,
+      "end_char": 253,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unsupported_claim",
+      "reason": "Claims without textual support that Saeng will pass because it is “meant to happen,” leaving the explanation of the ending unsupported.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

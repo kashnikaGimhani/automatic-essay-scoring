@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember my freshman year when I was on the soccer team when we played against the bull dogs in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the time and setting for the game that the narrative develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were losing in first half and before first half got over one of our goalies got his hand hurt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the score and the goalie’s injury, setting up the substitution and the next complication."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So they took him out and they put in the other goalie and one of the other team players kicked the ball so hard it hit the goalie in the stomach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next actions in the game without a distinct organizing effect beyond ordinary sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So it knocked his wind out and me and the hole soccer team started laughing because it was funny how he was jumping up and down and saying that he was going to pass out and he just got his wind knocked out of him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the ball striking the substitute goalie to his reaction and the laughter that becomes the story’s focus."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So then out first goalie that got injure he had to go in because no one wanted to go in as a goalie because they were to scared that they would score on them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the practical consequence of the goalie substitutions as part of the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After first half we scored @NUM1 goals so we won @NUM1 to @NUM3 .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the game’s result, with no distinct resolution of the central laughter-related event."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The reason that we where laughing at the goalie was because it was funny how he reacted when they knocked his wind out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the reason for the laughter already given in the account of the goalie’s reaction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also because he was our friend because if he was then we wouldn't have laugh about it but after the game was over we asked him if he was alright and he said that he was just faking it even though he really wasn't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Returns to the laughter’s reason and follows it with the postgame check-in, giving the incident a concluding outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The main reason that this was all funny was because one of our goalie got his wind knocked out and he was over reacting when he only got his wind knocked out and how he was saying that he was going to pass out and when he said it he said it with a smile on him like if he was faking it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the explanation of the laughter and the goalie’s reaction already given, adding no meaningful new development after the postgame resolution."
+    }
+  ]
+}

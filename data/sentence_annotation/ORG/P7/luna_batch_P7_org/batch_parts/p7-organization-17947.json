@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@CAPS1 @CAPS8! Really?� it was a @DATE1 @TIME1 at @LOCATION1 pritz.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the surprising situation at the baseball game that the following weather and waiting events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The forcast was @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a weather detail but does not distinctly connect or advance the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS8 and @CAPS1 @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief statement has no clear distinct structural effect beyond the surrounding weather details."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The tigers were play the �@CAPS2 @CAPS3 @CAPS4.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes that the baseball game is underway before the rain interrupts it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 was pitching for the @CAPS4 and justin @CAPS6 for the tigers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides player detail without a distinct role in the progression of the waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My dad + my mom and my brother and I were just two rows from the front row.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Locates the family but does not distinctly advance or connect the main events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was the bottom of the first and I feel a huge drop of @CAPS8 touch my head.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the game underway to the rain beginning, setting up the interruption."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then I feel another than another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds immediate sensory detail within the rain's onset without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "�@CAPS7 upstairs for shelter!� my dad yelled.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The father's response to the rain motivates the family's move to shelter."
+    },
+    {
+      "sentence_id": 9,
+      "text": "As soon as we got up in the selter area complete down poor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the move to shelter and establishes the downpour that keeps the game from proceeding."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That�s all I have to say.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals an ending immediately after reaching shelter, but the account then resumes with the players, forecast, and extended wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The players went into the dugduts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the game's response to the downpour and advances the interruption of play."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My mom called my grand pa to see what the forecast is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the effort to find out how long the rain will last, which informs the waiting that follows."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�@CAPS8.� @CAPS9 said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Provides the forecast response to the mother's call, linking the weather update to the expected wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My mom took her sweatshirt off and gave it to me and my brother and said �its gonna be a long @TIME1 so rest up now� at first I didn�t understand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Connects the forecast of a long delay to the mother's preparation and the narrator's initial understanding of the wait."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But after she explained to me I knew it was indeed gonna be long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Follows the narrator's initial confusion with the mother's explanation and recognition of the extended wait."
+    },
+    {
+      "sentence_id": 16,
+      "text": "At the time of this I was only @NUM1 or @NUM2 so waiting is not really my thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Explains why the prolonged delay is challenging for the narrator, framing the patience theme."
+    },
+    {
+      "sentence_id": 17,
+      "text": "An hour past by it was still raining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait and confirms that the rain continues after an hour."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@NUM3 hours, than, @NUM4, than finally 41/@NUM3 hours past by.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the established waiting period through successive time markers toward the next update."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It was @NUM6 at @TIME1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a time reference within the ongoing wait without a distinct new structural connection."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The game still wasn�t starting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Confirms that the delay remains unresolved after the time has passed."
+    },
+    {
+      "sentence_id": 21,
+      "text": "My mom called my grandpa again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The renewed call follows the continued delay and sets up another forecast update."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS9 said we still have another good hour of @CAPS8 left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The forecast explains why the family must keep waiting despite the time already elapsed."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We sat there for ever!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the family enduring the additional wait predicted by the latest update."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Me and my family were so bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the experience of waiting by showing its effect on the family."
+    },
+    {
+      "sentence_id": 25,
+      "text": "But my mom said patience will pay off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Counters the boredom with the mother's encouragement, connecting the difficulty to the patience theme."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@NUM7 � hours later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the passage of time before the rain clears and the game can resume."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It cleared up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Resolves the weather obstacle that has driven the extended wait."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They wiped down the seats for us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the preparation that follows the clearing weather and precedes the family's return to watching."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We were ready to watch a game at @NUM8 am!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Returns the account to the anticipated game after the storm and seat preparation."
+    },
+    {
+      "sentence_id": 30,
+      "text": "My dad bought all of us ice cream for being so patiente.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds a family reward that connects the long wait to the patience theme."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The game ended at @NUM9!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the resumed game toward the family's departure."
+    },
+    {
+      "sentence_id": 32,
+      "text": "we only stayed till @NUM4.00 though because of the drive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the family left before the game was fully over, connecting the ending time to their departure."
+    },
+    {
+      "sentence_id": 33,
+      "text": "In the end I got to see an awesome baseball game (and get ice cream.)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the anticipated game and the earlier ice-cream reward as the outcome of the wait."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I learned patience pays off!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Closes the account by connecting its outcome to the patience lesson introduced during the wait."
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A while back, I had a friend named @PERSON4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the friend whose shared experience anchors the narrative."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were best friends; like two peas in a pod.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides relationship background without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We would hang out everyday, all day @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary background about the friendship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One random day we walked up to our other friend @PERSON1's house to see if she could hang out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves from the general friendship background into the specific outing being narrated."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We all were hanging out all day when @PERSON1 came up with an idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the idea that shifts the outing into an overnight plan."
+    },
+    {
+      "sentence_id": 5,
+      "text": "She wanted both me and @PERSON2 to stay the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the overnight plan that frames the subsequent events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We stayed out a little past dark and just walked around @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate activity in the outing."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We stopped at @LOCATION1's house so she could get her clothes then left to go back to @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine movement between locations in the ongoing outing."
+    },
+    {
+      "sentence_id": 8,
+      "text": "On our way there, we stopped, again, at @LOCATION2's house and chilled for a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the route and gathering without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We were there for @CAPS9 @NUM1 minutes just laughing @CAPS9 all the crazy stuff that has happened over @DATE1 already!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the friends' conversation and laughter within the gathering."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When we were finally giving hugs to go to @CAPS2's, @CAPS3, @LOCATION2's older brother, smacked @PERSON1 on her butt and told her it was nice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the incident that prompts the following teasing."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We made fun of her for the longest time for that!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group's reaction to the preceding incident."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Not to mention how @CAPS3 kept talking @CAPS9 that until he moved to @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail about the same teasing episode."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When we left, @LOCATION3, @PERSON4 and I were singing to @ORGANIZATION2's new @CAPS5 when some random person stopped and asked for directions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Transitions from the earlier gathering to the next incident during the group's departure."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then I directed him to where he was going and he said, \"@CAPS6 you,\" and drove away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the interaction that sets up the friend's reaction."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When he had gone, @PERSON4 looked at me and screamed, \"That was the hottest guy I have @CAPS7 seen!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the stranger's departure to the friend's emphatic reaction, setting up the later comparison."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS8 @CAPS9 the time we reached the @CAPS10 down the road we saw the guy again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Brings the earlier stranger back into the story so the initial reaction can be reconsidered."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS8 this time he wasn't so hot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Reverses the friend's earlier impression upon seeing the man again."
+    },
+    {
+      "sentence_id": 18,
+      "text": "He had a scruffy face and long, brown, straggly hair tied in a ponytail and was dressed like a hobo.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the man during the return encounter."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I, still to this day, give her crap @CAPS9 it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Connects the past incident to an ongoing consequence in the friendship."
+    },
+    {
+      "sentence_id": 20,
+      "text": "That was the greatest @TIME1 of @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief evaluation of the outing without completing its broader narrative."
+    },
+    {
+      "sentence_id": 21,
+      "text": "We ended up going to the @CAPS11 @CAPS12 to buy some drinks when @PERSON1 started freaking out @CAPS9 losing her @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the lost item, changing the outing from social episodes to a search."
+    },
+    {
+      "sentence_id": 22,
+      "text": "So we all had to retrace our steps all the way back to @LOCATION2's house, hoping we'd find it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows how the loss directly leads to the group's search."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Re-retracing our steps, we came across this guy who tried to help us find it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an encounter during the search without a distinct structural effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "By then it was probably @CAPS9 @NUM1 @CAPS14'clock @LOCATION4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a time reference during the search."
+    },
+    {
+      "sentence_id": 25,
+      "text": "We finally gave up and decided to head back to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Closes the search and advances the group toward the next consequence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Before We even stepped foot in her front door, her mom comes darting out and starts screaming at @LOCATION3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces a new obstacle just as the group returns."
+    },
+    {
+      "sentence_id": 27,
+      "text": "So her mom took me and @PERSON4 back to my house @CAPS8 by the time I knocked on the door, because it was locked, and everyone was asleep so we had no where to go.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The compressed account of being taken home and finding the door locked leaves the transition to having nowhere to go difficult to follow."
+    },
+    {
+      "sentence_id": 28,
+      "text": "So for that @TIME1 @PERSON4 and I were stuck homeless.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "States the consequence of the failed return home, clarifying the predicament that drives the final episode."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We walked around all @TIME1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate action while the friends are without shelter."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Almost fell asleep in the laundromat when i remembered that my aunt @PERSON3 was looking at a small, white truck for sale in the @CAPS15 parking lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects their immediate need for somewhere to sleep with the remembered truck."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The truck had a bed in the back, no, i don't know why, and it sounded better than the hard floor of the laundromat so we crawled in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Explains why the truck is a viable alternative and how they act on that possibility."
+    },
+    {
+      "sentence_id": 32,
+      "text": "It was a tight squeeze, @CAPS8 we managed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief detail about settling into the truck."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Plus it wreaked of dirty socks and pee.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a sensory detail about the truck."
+    },
+    {
+      "sentence_id": 34,
+      "text": "It was, for sure, the worst thing 've @CAPS7 smelled.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the description of the truck's unpleasant condition."
+    },
+    {
+      "sentence_id": 35,
+      "text": "@CAPS8 no doubt was it the funnest @TIME1 I've had with that girl.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by reflecting on the night as a whole and returns the focus to the friendship."
+    }
+  ]
+}

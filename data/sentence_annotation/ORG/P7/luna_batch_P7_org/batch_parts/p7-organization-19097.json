@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My story in own way about being patience is when there is like @NUM1 people in front of a line a ceter point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a line-waiting situation that the following sentences use to explain patience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You have to be patient in the lines because other were before you so you have to wait your turn in line before you go because thats called cutting and you will get kicked out of places if u do that",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects waiting for those ahead of you with the consequence of cutting, developing why patience matters in the introduced line situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "you don�t want that to happen because like say that you want something to eat",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the stated consequence of being kicked out to a prospective example of wanting food."
+    },
+    {
+      "sentence_id": 3,
+      "text": "you have wait your turn in line so you don�t get kick out of the rides you have to wait your turn so you don�t get the secrety on you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The food example shifts to rides and security without clarifying their connection, and repeats waiting your turn without establishing a distinct event."
+    }
+  ]
+}

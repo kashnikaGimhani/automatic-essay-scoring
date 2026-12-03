@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Anna sat there waiting patiently, come on come on come on!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes Anna waiting for her chance, the situation developed by the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She thought to herself, meets, and was very excited to perform her now improved beam routine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Identifies the beam routine Anna is anticipating, connecting her waiting to a specific upcoming event."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Anna was one of the last gymnasts to go,only making her situation more difficult",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why waiting is difficult: Anna is among the last gymnasts to perform."
+    },
+    {
+      "sentence_id": 3,
+      "text": "she took a deep breathe,and sat down patiently, waiting for her chance to shine to the judges",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows Anna sitting and continuing to wait for the performance introduced earlier."
+    }
+  ]
+}

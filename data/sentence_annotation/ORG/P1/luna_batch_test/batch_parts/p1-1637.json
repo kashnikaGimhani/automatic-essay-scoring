@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "To @CAPS1 @CAPS2 @ORGANIZATION1, Computers are a benefit to our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter opening to state the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "These computers are an advantage to our learning and knowledge.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_introduction",
+      "reason": "Introduces learning as the first identifiable reason supporting the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "By using computers students can get there work done quicker and more efisent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the learning reason with a supporting detail."
+    },
+    {
+      "sentence_id": 3,
+      "text": "While typing your report on the computer you might spell a word wrong well every computers has spell check.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the learning-and-schoolwork discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also you @ORGANIZATION1 need to look up a word because you don't know the deffinition all you have to do si go to @LOCATION1 and type in the word and automatically you have the deffinition.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another related example of computer use for schoolwork."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You @ORGANIZATION1 have been given a book report so you can go online and copy and paste @CAPS2 do @CAPS2 no @CAPS2 want let you but @CAPS2 you had a piece of paper and your pen you could write @CAPS2 down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the schoolwork examples without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A computer has made the life of a school student so much easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the preceding schoolwork examples and closes that reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You @ORGANIZATION1 need a job but cant stand, walk, talk well you could get a job working on a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Begins a distinct reason about computers providing work opportunities."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Computers allowed more jobs to be made and replaced.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the jobs discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Without a computer how would teachers get mail sent to them without wasting paper.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from job opportunities to paper use without connecting the new topic to the jobs discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Sure a computer uses electrisity but paper wastes trees.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the paper-and-environment point introduced immediately before it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Anyway you think about @CAPS2 the computer is a good thing to invest in.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like a concluding judgment, but the essay proceeds to introduce further reasons."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Going to college not everyone has enough time in a day to drive to school, well with your computer you can go to school right online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct education-access reason after the earlier schoolwork discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So if you don't have money to by a back pack you don't need one your mates stay right where you left them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the online-schooling point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So a computer is a good invention.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Provides another apparent conclusion before the essay adds more claims and reasons."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS2 has made life quicker, eco friendly and even has saved trees.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps benefits raised in earlier schoolwork and environmental discussions."
+    },
+    {
+      "sentence_id": 16,
+      "text": "On the brightside @CAPS2 has even produced many jobs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the jobs reason after the essay has shifted through other topics, without framing it as a recap."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Last minute things can even be online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Each computer bought has given someone else a new expense.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends on an unexplained expense claim rather than completing the preceding benefits discussion or offering a clear conclusion."
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " I sat at the table, speechless, as they told me their story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Opens with the narrator listening to the family's story, establishing the frame for the account."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The @CAPS1 had been through a lot in the past seven years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Frames the family's history as the background that the following story recounts."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@PERSON1's youngest son was born three weeks early and the doctor told her he would only live for three days at the most.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an early event in the family's history without a distinct organizational function beyond the chronology."
+    },
+    {
+      "sentence_id": 3,
+      "text": "As she told me, she stared off into the distance as if she were reliving the moment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the speaker's demeanor during the account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She told me that her baby, @PERSON2, had a rare disease.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the child's condition."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Half of his brain was smooth, instead of the the normal rigid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further medical background without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She told me about those first days and how scared she was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the account of the family's early experience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Seeing @PERSON2 next her was the only thing that kept me from bursting into tears.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the narrator's emotional reaction to the story."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He had lived longer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reports survival beyond the doctor's prediction."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@PERSON1 told me about how as @PERSON2 grew older he couldn't walk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the family history forward from the newborn crisis to a later developmental challenge."
+    },
+    {
+      "sentence_id": 10,
+      "text": "His pediatrician told her that @PERSON2 would never be able to take his first steps and would have to live life confined in a wheel chair.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the prognosis associated with the walking difficulty."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@PERSON2 was given another miracle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Signals a turn from the bleak prognosis toward the next positive development."
+    },
+    {
+      "sentence_id": 12,
+      "text": "He walked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Fulfills the setup that he was expected never to take his first steps."
+    },
+    {
+      "sentence_id": 13,
+      "text": "With the aide of a camouflage cane he beat the odds once again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about how he walked, without a separate organizing effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON1 told me about how @PERSON2 couldn't talk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces another aspect of his condition after the account of his walking milestone."
+    },
+    {
+      "sentence_id": 15,
+      "text": "He only speaks through sign language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the communication detail."
+    },
+    {
+      "sentence_id": 16,
+      "text": "She also taught me how to take care of him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports another part of the narrator's interaction with the family."
+    },
+    {
+      "sentence_id": 17,
+      "text": "He was a normal kid who liked to play with cars and @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Establishes his ordinary interests, framing the later experiences as shared activities rather than defining him only by disability."
+    },
+    {
+      "sentence_id": 18,
+      "text": "He wasn't any different then the rest of the kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the preceding characterization without a separate structural role."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This was going to be a roller coaster of a week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the week's eventful course before the narrative shifts to the camp experience."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I had only met the @CAPS1 early that @TIME1 when they had arrived to @CAPS4 @CAPS5, a @DATE1 @CAPS4 for disabled kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Reorients the account to the meeting at camp and explains the circumstances for the ensuing week together.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " I had only met the @CAPS1 early that @TIME1 when they had arrived to @CAPS4 @CAPS5, a @DATE1 @CAPS4 for disabled kids."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I had only known them for a few hours and they were telling me their life story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the early timing of their conversation, reiterating the framing already established."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I got the next week to become best friends with @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Bridges the brief initial meeting to the week-long relationship that forms the narrative's next stage."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We went swimming in the river, played with sticks, went on nature walks, even rode a horse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists ordinary activities during the week."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The smile on @ORGANIZATION1's face lit up my day every time I saw it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the narrator's response to the child's smile."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@PERSON2 got to experience things that a child of his kind would never be able to in a lifetime.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the experiences without making a distinct connection between narrative stages."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We got to go tubing, ride on jet skis, and fish in a stock pond where we were sure to catch something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds more examples of the week's activities."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Having the best time of our lives we parted each night to bed, him in his cabin, and I in my tent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the routine end of each day's activities."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Each night as I left I could hear the family laughing and talking about how great the day was and how much fun we were having.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Connects the repeated nightly laughter to the enjoyment of the shared week."
+    },
+    {
+      "sentence_id": 29,
+      "text": "To be a part of making a child happy was the cherry on top of my @CAPS4 experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief reflection on the camp experience before the central bike episode."
+    },
+    {
+      "sentence_id": 30,
+      "text": "One event in particular from @CAPS4 that week will always stay close to my heart.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Clearly previews a particular episode and directs attention from the general week to the coming bike story."
+    },
+    {
+      "sentence_id": 31,
+      "text": "@PERSON2 had been experimenting around on a tricycle made specifically for children with disabilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the specific tricycle attempt that initiates the central episode."
+    },
+    {
+      "sentence_id": 32,
+      "text": "He tried for hours to make it go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Establishes the sustained effort that makes his inability to move the tricycle consequential."
+    },
+    {
+      "sentence_id": 33,
+      "text": "No matter how hard her tried he couldn't move.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the unsuccessful result of the attempt."
+    },
+    {
+      "sentence_id": 34,
+      "text": "My heart broke when I saw him start to cry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Shows the narrator's emotional response to the setback."
+    },
+    {
+      "sentence_id": 35,
+      "text": "He was so frustrated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the child's reaction to the difficulty."
+    },
+    {
+      "sentence_id": 36,
+      "text": "@PERSON2 gave up and moved on to the swings instead.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Ends the failed attempt and shifts the episode toward the narrator's response."
+    },
+    {
+      "sentence_id": 37,
+      "text": "The rest of the day was filled with the look of sorrow and frustration on his face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Shows the continuing effect of the setback."
+    },
+    {
+      "sentence_id": 38,
+      "text": "I wanted to fix it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the narrator's motivation that leads to seeking a solution."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I had to fix it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the immediately preceding motivation without adding a new organizing function."
+    },
+    {
+      "sentence_id": 40,
+      "text": "He needed to be happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further restates the motivation for the response."
+    },
+    {
+      "sentence_id": 41,
+      "text": "That night I went to our @CAPS4 directer, @PERSON3, and I told him about what had happened and he brought me to the garage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the action taken because of the tricycle problem and advances the attempted solution."
+    },
+    {
+      "sentence_id": 42,
+      "text": "The garage was so chaotic and unorganized.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the setting for the search."
+    },
+    {
+      "sentence_id": 43,
+      "text": "I didn't quite understand what he was doing until he emerged with a brand new shiny bike.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the uncertainty about the director's activity by revealing the bike."
+    },
+    {
+      "sentence_id": 44,
+      "text": "One with foot straps and supportive seat complete with dragons, and a bell.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes features of the new bike."
+    },
+    {
+      "sentence_id": 45,
+      "text": "It was the perfect thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evaluates the bike without adding a distinct structural relationship."
+    },
+    {
+      "sentence_id": 46,
+      "text": "I was so excited to let @PERSON2 try it out in the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Builds anticipation for the promised test of the newly obtained bike."
+    },
+    {
+      "sentence_id": 47,
+      "text": "The next @TIME1, after a delicious blueberry pancake breakfast, we set off to try out the new toy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves the narrative from the night of preparation to the next morning's test."
+    },
+    {
+      "sentence_id": 48,
+      "text": "This moment was big for @PERSON2 and his parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the importance of the upcoming attempt."
+    },
+    {
+      "sentence_id": 49,
+      "text": "He was told he'd never walk, or ever be able to ride a bike, or talk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the bike challenge to the earlier account of his predicted limitations."
+    },
+    {
+      "sentence_id": 50,
+      "text": "He had lived through miracles before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Links the forthcoming attempt to his earlier walking milestone."
+    },
+    {
+      "sentence_id": 51,
+      "text": "He could do it again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Builds expectation that the earlier pattern of overcoming predictions will continue in the bike attempt."
+    },
+    {
+      "sentence_id": 52,
+      "text": "@PERSON3 strapped @PERSON2 on the bike, put a helmet on him and started him off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Begins the test in a clear sequence that leads directly to the outcome."
+    },
+    {
+      "sentence_id": 53,
+      "text": "The anticipation was almost too much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses suspense during the wait for the result."
+    },
+    {
+      "sentence_id": 54,
+      "text": "After a few seconds passed, the wheels began to turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Delays and then signals the decisive result after the stated anticipation."
+    },
+    {
+      "sentence_id": 55,
+      "text": "@PERSON2 was riding a bike.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Delivers the outcome of the anticipated test and fulfills the earlier setup."
+    },
+    {
+      "sentence_id": 56,
+      "text": "Tears streamed down our faces, this was the greatest moment of @ORGANIZATION1's life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reacts to the successful ride and conveys its emotional importance."
+    },
+    {
+      "sentence_id": 57,
+      "text": "The way he smiled and laughed at his new found capability was a great sight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the child's reaction to the outcome."
+    },
+    {
+      "sentence_id": 58,
+      "text": "To be part of something so special was an honor.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the moment without separately completing the episode's organization."
+    },
+    {
+      "sentence_id": 59,
+      "text": "@PERSON2 rode his bike all around @CAPS4 that day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports what followed the initial successful ride."
+    },
+    {
+      "sentence_id": 60,
+      "text": "He even rode it into his cabin, and continued to ride in circles around his bunk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds further activity after the successful ride."
+    },
+    {
+      "sentence_id": 61,
+      "text": "I left the family to enjoy their night and went off to bed myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closes the day's events with a routine departure."
+    },
+    {
+      "sentence_id": 62,
+      "text": "The rest of the week was filled with a great deal of fun, but when the end came the goodbyes were hard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Summarizes the remaining week and advances the narrative to its ending.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " The rest of the week was filled with a great deal of fun, but when the end came the goodbyes were hard."
+    },
+    {
+      "sentence_id": 63,
+      "text": "We didn't want to leave each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the emotional response to the impending separation."
+    },
+    {
+      "sentence_id": 64,
+      "text": "I had become part of @LOCATION1's family, they trusted me and I felt at home with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the relationship arc by showing the closeness formed during the week."
+    },
+    {
+      "sentence_id": 65,
+      "text": "@PERSON2 and I were new best friends and couldn't wait until the next @DATE1 when we would meet again at @CAPS4 @CAPS5 where we could do it all over, and make new memories.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes with the friendship and a forward-looking reunion that completes the week-long experience."
+    }
+  ]
+}

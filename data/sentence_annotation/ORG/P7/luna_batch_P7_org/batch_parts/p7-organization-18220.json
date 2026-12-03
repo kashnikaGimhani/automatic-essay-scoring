@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was when I was at basketball practice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the basketball-practice experience that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It didn�t happen until the end.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the anticipated incident late in practice, orienting the event that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "no one knew that this was going to happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the unexpected incident without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It just happened out of nowhere.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats that the incident was unexpected, already stated in the preceding sentence, without advancing the account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I hit the wall.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the central accident that the later explanation and waiting episode develop."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had an accident.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the accident at a general level without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We were running suicides.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Identifies the practice activity that provides context for the running and collision described next."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was running to fast and I couldn�t stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the running activity led to the collision with the wall."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I went head-first  into the wall.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the collision into a specific account of how the accident occurred."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was a brick wall too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the wall without changing or connecting the event sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I didn�t panic because I knew I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the accident to the narrator’s response and frames the patient waiting that follows."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I had to wait on a lot of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the series of waits developed through the ambulance, stitches, and discharge papers."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I had to wait on an ambulance, which took a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the first specific stage of the waiting introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I had to wait on a doctor to give me stitches which didn�t take long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode from the ambulance to treatment by a doctor."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Lastly I had to wait on the doctor to give me the discharge papers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the final waiting stage after the ambulance and stitches, completing the sequence of waits."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It happened here at @ORGANIZATION1 .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the accident and waiting account to its location, which the next sentence specifies."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We were in the gym for basketball practice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies setting detail for the already established basketball-practice episode without a distinct structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It was in the @DATE1 but I cant remember the exact date.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a time reference but does not establish a distinct progression or connection."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I was also in the sixth grade.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the narrator without a distinct structural effect on the episode."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It happened because I couldn�t stop in time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the cause already explained by running too fast and being unable to stop, without advancing the sequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "When I hit my head it didn�t hurt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the collision and begins a sequence of effects that continues through stitches and their removal."
+    },
+    {
+      "sentence_id": 21,
+      "text": "When I got my stitches some parts hurted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the account of physical effects from the initial collision to treatment."
+    },
+    {
+      "sentence_id": 22,
+      "text": "When they took them out it didn�t hurt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the treatment sequence by describing the later removal of the stitches."
+    },
+    {
+      "sentence_id": 23,
+      "text": "But I had massive headache.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds a continuing consequence of the accident after the treatment details."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I was glad when everything was over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the accident and waiting account by reflecting on its completion."
+    }
+  ]
+}

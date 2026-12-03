@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day I woke up and looked outside",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the day and the narrator’s observation that begins the illness episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it was snowy +cold.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds weather detail without a distinct effect on the episode’s progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I went to the living room and told my mother that I wasn�t feeling well so my mother checked my tempture and said I had a??? .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Moves from feeling unwell to the mother checking the narrator, establishing the illness that motivates the care that follows."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I also had a runny nose so she said I probably had a cold.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds a symptom and the mother’s resulting assessment, developing the illness situation established just before."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She had to go to work @DATE1 and she said she would stay from work to stay home with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the mother’s work obligation and her decision to stay home, setting up her subsequent care."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So she made my hot chocolate and breakfast",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the decision to stay home with an initial act of care."
+    },
+    {
+      "sentence_id": 6,
+      "text": "every time I need something she just got up and got it for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the care episode from breakfast to the mother repeatedly responding to the narrator’s needs."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Every time I needed something like a drink, food or even another blanket she got up and got it for me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding sentence’s pattern of asking for something and the mother getting it, adding examples but little new progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She was patient because every single time I asked for something she got it without complaining she just did what I asked her to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Interprets the repeated acts of care as evidence of patience, connecting the episode to the essay’s central idea."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She even went up town to get me my medication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another act of care—the trip for medication—to the established illness episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That is why my mother is the best and patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by drawing a judgment about the mother from the patience and care described in the preceding episode."
+    }
+  ]
+}

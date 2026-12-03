@@ -1,0 +1,192 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 wanted a dog.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the central desire that motivates the repeated requests and later events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She really did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the desire without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She had been asking her @CAPS1 for a while now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ongoing requests that lead to the parent’s condition and the protagonist’s efforts."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Every time she would ask her @CAPS1, would reply “You can’t get a dog until you earn it.”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The parent’s condition gives a reason for the protagonist’s subsequent effort to show responsibility."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 didn’t know how @CAPS7 earn it, she thought about it for a while she didn’t really know what her @CAPS1 meant, she figured that her @CAPS1 meant that she needed @CAPS7 @CAPS8 her some responsibility.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Moves from uncertainty about the condition to an interpretation that motivates her later effort to help."
+    },
+    {
+      "sentence_id": 5,
+      "text": "She looked at the clock it said @NUM1, almost time for dinner, she thought her @CAPS1 was probably, working on it, so she walked out @CAPS7 the kitchen & there was her @CAPS1 making dinner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from her thinking about responsibility into the dinner scene where she can offer help."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON1 asked a little more than loud “what’s for dinner?”",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the dinner conversation but does not itself connect the effort to a later stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "steak & mashed potatoes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the answer to the dinner question without a distinct structural effect.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " steak & mashed potatoes."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That was @PERSON1’s favorite.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the meal without changing the event’s progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She nodded & said “can’t help!”",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the dinner exchange without establishing a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "“why not?” her @CAPS1 questioned.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine dialogue within the dinner scene."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@PERSON1 asked her what could she could do & her @CAPS1 said @CAPS7 get the salt & pepper @CAPS7 put on the cooking steak.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the offer to help into a specific responsibility tied to the earlier goal of earning a dog."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Her @CAPS1 felt pretty happy that @PERSON1 was willing @CAPS7 help out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the parent’s response to the help, connecting her action to its immediate consequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERSON1 did what she could then went upstairs @CAPS7 her room, she was hoping her @CAPS1 would get the message.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects her dinner help to her expectation that it will influence her parent about the dog."
+    },
+    {
+      "sentence_id": 14,
+      "text": "She ate dinner with her @CAPS1 then she went @CAPS7 bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary actions close the evening but do not add a distinct connection to the later outcome."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The next day she ran down the stairs @CAPS7 find her @CAPS1 sitting on the coach.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly advances the story to the next day and resumes the interaction with her parent."
+    },
+    {
+      "sentence_id": 16,
+      "text": "She said quickly “what are we doing today?”",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the next-day interaction without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 17,
+      "text": "her @CAPS1 answered “I was thinking we could just hang around the house.”",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the parent’s reply but does not itself establish a meaningful new stage."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERSON1 was getting impatient she wanted a dog & she was trying her @CAPS6 @CAPS7 be good, then finally she last it and shouted “are we ever gonna get a dog???”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects the prolonged effort and impatience to her outburst, shifting the interaction toward the parent’s response."
+    },
+    {
+      "sentence_id": 19,
+      "text": "her @CAPS1 surprised of @PERSON1 said “well……”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The parent’s surprised, hesitant response develops the outburst into the explanation that follows."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERSON1 interrupted “@CAPS1 I @CAPS2 @CAPS3 ONE AND I @CAPS4 @CAPS5 @CAPS6 @CAPS7 @CAPS8 YOU!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Her interruption escalates the exchange and sets up the parent’s clarification about waiting."
+    },
+    {
+      "sentence_id": 21,
+      "text": "“her @CAPS1 answered well if you were more patiet I was gonna say maybe we could go look at anne”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The parent’s response revisits the earlier condition and reveals that patience could lead to looking for a dog."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@PERSON1 felt bad for veiling & realised things will turn out better if she wailse later that day her & her @CAPS1 went and out a day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the consequence of impatience and ends with a later outing that follows the dog-related discussion."
+    }
+  ]
+}

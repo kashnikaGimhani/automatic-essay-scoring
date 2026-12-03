@@ -1,0 +1,340 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that none of the books should be removed from the shelves of a libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position and establishes the essay's subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that everyone should have a change of reading any book they want to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_development",
+      "reason": "Restates the position as a principle that begins the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Just because a person or few people don't like it dosen't mean remove it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct reason against removal based on differing preferences."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They don't have to read that book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Completes the preceding point by explaining how a person who dislikes a book can respond."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If I did like a book i just don't like it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "The unclear, self-contradictory phrasing interrupts the preference-based argument rather than advancing it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "everyone has their own choice of what kind of stories they are into.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_restatement",
+      "reason": "Returns to and generalizes the essay's earlier point about individual reading preferences."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Like im in to freaky novels.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Everyone I hangout with is not in to freaky novels.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example of differing preferences without changing the argument's structure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In I mite not be into what they are into.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The incomplete, unclear thought interrupts the examples without clearly connecting or completing the point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Like I dislike a lot of love stories not them all just a few of them I don't like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another personal preference example within the same idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I can say I am in to abnormal stories.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the personal-preference examples without advancing the already established point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I like fiction stories then nonfiction.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Continues the string of preference examples, overlapping the same point without a new structural step."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My most favorite novels is 'The @CAPS1 @CAPS2'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names a personal favorite without a distinct organizational function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Most people would want to remove the stories with bad lauguage or vocabulary off the shelevs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from personal tastes to a recognizable censorship concern, introducing a new argument group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I know a lot of poeple that are into those kind of stories.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers support for the concern without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I think that would be unfair to do that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_conclusion",
+      "reason": "Draws a conclusion from the preceding concern about removing books that some readers value."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Why take away what they like in not what you like.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the previously developed differing-preferences reason without clearly progressing the new argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Like I am into all kind of sex books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example relevant to the censorship concern."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Some poeple wouldn't want those books on the shelves either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a contrasting preference within the existing examples."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Just by removing someones type of book could make people don't want to read anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Introduces a distinct consequence of censorship: discouraging people from reading."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I know it would make me stop reading if I can't read what I want to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the new consequence with a personal illustration."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Now think to yourself would you risk taking away someones favorite book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reader_address",
+      "reason": "Directly addresses newspaper readers to extend the argument about the consequence of removal."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In the results of them not reading anymore.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Leaves the preceding question's consequence as an incomplete fragment, interrupting the argument's flow."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If you do theirs something wrong with you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an opinion about the reader's response without a distinct structural function."
+    },
+    {
+      "sentence_id": 24,
+      "text": "How would you feel if that was to happen to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reader_address",
+      "reason": "Connects the consequence to the audience by inviting them to consider the same situation personally."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So you all way pose to look at it in anothers persons point of veiw.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_conclusion",
+      "reason": "Concludes the preceding appeal by stating the perspective-taking lesson."
+    },
+    {
+      "sentence_id": 26,
+      "text": "You should look at all the possitive way first.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Begins a new discussion of benefits without clearly connecting it to the preceding call for perspective-taking."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Like how happy dose that makes that person that reads the books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "benefit_development",
+      "reason": "Begins developing the announced positive-effects idea with a reader-focused benefit."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Not olny would it effect the read but the person who wrote the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "benefit_extension",
+      "reason": "Extends the benefit discussion from readers to writers, adding a related group affected by removal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "You will be doing a lot of damage to a lot of people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general consequence within the benefits-and-harms discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "You would be putting someone out their job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific consequence without a distinct organizing function."
+    },
+    {
+      "sentence_id": 31,
+      "text": "You could mess up someones family of living.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Continues the list of harms without clearly developing or organizing the preceding job-related consequence."
+    },
+    {
+      "sentence_id": 32,
+      "text": "You could take away somones belifes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Adds another loosely connected harm to the accumulating list, leaving the benefit discussion poorly grouped."
+    },
+    {
+      "sentence_id": 33,
+      "text": "You can make what they thought was a good thing into something bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_argument",
+      "reason": "Repeats the general harm claim without advancing the preceding list of consequences."
+    },
+    {
+      "sentence_id": 34,
+      "text": "You can drive a person crazy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Adds another undeveloped consequence to the already accumulating list of harms."
+    },
+    {
+      "sentence_id": 35,
+      "text": "You can make what that person stand for meaning nothing at all.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Continues the unstructured list of harms rather than developing a distinct, integrated point."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Books could be a way people escape the real world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Introduces a distinct reason for keeping books available, focused on their value to readers."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Reading books could give people more things to talk about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Adds a related benefit that develops the books-as-a-resource idea."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Books can be a way of learning how to deal with thing in a better way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Adds another related benefit, continuing the new group of reasons about books' value."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I suggest that people should just leave the books wear they are at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the central position and gives the essay a recognizable concluding recommendation."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Books are way people express how they feel, they life style, and what they been threw etc.......",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_shift",
+      "reason": "After the recommendation signals closure, this sentence introduces additional reasons rather than completing the conclusion."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Life is hard in books makes it eaiser for some people",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a new, unclear claim after the earlier concluding recommendation, leaving the final idea unresolved."
+    }
+  ]
+}

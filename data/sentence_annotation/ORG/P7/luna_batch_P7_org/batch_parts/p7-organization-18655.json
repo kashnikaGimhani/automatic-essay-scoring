@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day when I was in third grade @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Places the story in time before the school-day events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom was driving me to school and she said �When I pick you up today I have surprise for you at how.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the promised surprise that motivates the anticipation and waiting developed next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 that whole day I had to be patient but I couldn�t I just had to get home to see what is was",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the promised surprise to the difficulty of waiting and the desire to get home."
+    },
+    {
+      "sentence_id": 3,
+      "text": ".I could have pretended I was sick and went home but I decided to just calm down and be patient .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the temptation to leave with the decision to remain calm and wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I could have pretended I was sick and went home but I decided to just calm down and be patient"
+    },
+    {
+      "sentence_id": 4,
+      "text": "I told myself the school day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete thought does not independently establish a clear structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Will be over soon.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This fragment appears to continue the previous thought, but does not establish a distinct structural effect on its own."
+    },
+    {
+      "sentence_id": 6,
+      "text": "At @NUM1 left school and my mom pick me up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the school-day wait to the anticipated pickup."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I told her I was @CAPS1 excited to see what she had for me but I told her I was patient the whole school day!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the earlier anticipation and reports that the narrator remained patient through the school day."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally we got and she told me to  � go to my room �",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the pickup to the mother directing the narrator toward the awaited surprise."
+    },
+    {
+      "sentence_id": 9,
+      "text": ",I said  �okay�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator following the instruction, leading into the reveal.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I said  �okay�"
+    },
+    {
+      "sentence_id": 10,
+      "text": "when I got inside I sawa  little  cute ,black  pup pled",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reveals the surprise promised at the beginning, fulfilling the earlier expectation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I was soon happy I got a dog !",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the puppy reveal to the narrator's happy response and completes the central episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I said thank mom thank you sos much dad I end naming her chioe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the family's response and the puppy's name after the reveal, extending the episode's ending."
+    }
+  ]
+}

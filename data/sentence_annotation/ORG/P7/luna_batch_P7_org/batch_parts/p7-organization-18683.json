@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A kid in my school, @PERSON1, has had a crush on my best friend my coarse for who knows how long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces @PERSON1's long-standing crush, the situation developed by his repeated asking and patience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He has asked her about fifty times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established crush by showing his repeated efforts to get her attention."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She likes him as a friend but nothing more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies why @PERSON1's efforts have not led to the relationship he hopes for."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She has dated many guys since @PERSON1 first asked her out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the continuing crush in time by connecting her later dating history to his first attempt."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Mycaela can be a little boy obsessed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general description of Mycaela without distinctly advancing or disrupting the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In fact she is now dating a boy who I asked out two days ago, sorry of topic.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Shifts from @PERSON1's crush to the narrator's dating situation, explicitly marked as off topic, interrupting the established thread."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Anyway, @PERSON1 is always very patient, hoping mycaela will come around someday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Returns from the aside to @PERSON1's situation and connects his patience to the hope introduced by the crush."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It�s been almost two years with him stalking her and she still hasn�t come around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the account to the current outcome after nearly two years, showing that his hope remains unfulfilled."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I just think that @PERSON1 is very patience and be is a great kid.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with a judgment of @PERSON1 that reflects the patience shown in the preceding events."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct newspaper salutation to establish the letter format."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am an @NUM1 grade student at @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides writer background without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was reading your paper and I notice you had an article on how people are spending too much time on the computer and not enough time going outside, getting exercise, enjoying nature, and that it doesn't benifit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_setup",
+      "reason": "Identifies the article's position that the letter will address."
+    },
+    {
+      "sentence_id": 3,
+      "text": "i completly disagree with these comments.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the writer's opposing position after introducing the issue."
+    },
+    {
+      "sentence_id": 4,
+      "text": "let me explain...",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Signals that the writer is moving from the opening position into supporting discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Having computers definatly benifits for all students.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_sentence",
+      "reason": "Introduces the first major supporting idea, focused on benefits for students."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sometimes kids forget their text books at school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the student-benefits idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But if they have a computer, they can just google the information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That way they get there homework done, and don't have to take a zero.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the same example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another thing is, I am sure you have heard of a website called, study island.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_supporting_point",
+      "reason": "Signals a further student-related benefit within the established major idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If you havn't, i'ts a website for all the students in the @LOCATION1 to take online courses for math, reading, and science.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the website introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They are time consuming, but they count for a huge chunk of our grade.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same example with a related detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So, if we get an @CAPS2 on study island we get an @CAPS2 in one of our classes..",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the Study Island example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Not only does the computer help students but it helps me in a kind of personal way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Connects the student-benefit discussion to a distinct personal-benefit idea."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I love the piano.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides personal context for the instrument-learning example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But, there are no instructions in my area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a circumstance within the personal example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "However, there is a program on the computer called synewnisia.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents the solution within the same example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It helps you learn all kinds of songs on your keyboard or piano.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains what the program does."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The piano helps my hand-eye coordination as well as it teaches discipline and dedication.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds benefits related to the instrument example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Now, synewnesia isn't the only free instrument learning program.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_extension",
+      "reason": "Broadens the personal example from one program to a wider category of programs."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There are many others!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a brief detail within the instrument-program subtopic."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This helps people who can't afford lessons, and learning an instrument can help you acheive things later in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains further benefits within the same subtopic."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Now, one thing you said in your article is that people aren't getting enough exercise because of sitting in front of a computer all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Returns to the article's concern and introduces a distinct response to it."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This is not completly true.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterclaim_response",
+      "reason": "Directly signals the writer's response to the concern just introduced."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In fact, most people go on the computer researching diet plans or local gyms.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim within the response to the exercise concern."
+    },
+    {
+      "sentence_id": 25,
+      "text": "How do I know this?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces evidence for the preceding claim, without a distinct structural role."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Well one day when I went on google the top search of the day was, \"weight watchers diet plan\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the diet-plan claim."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Also, my mom uses an online video workout website, for her bad back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example supporting the response about computer use and exercise."
+    },
+    {
+      "sentence_id": 28,
+      "text": "So not only does the computer help for diets, they can help physical therapy also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_summary",
+      "reason": "Connects and summarizes the diet and workout examples as benefits of computer use."
+    },
+    {
+      "sentence_id": 29,
+      "text": "So with this letter I hope you realize that the computer does benifite our society, yes, we should not spend too much time on it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the overall position and offers a qualified closing statement."
+    },
+    {
+      "sentence_id": 30,
+      "text": "But, online learning sessions can be time consuming.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification related to an earlier student-benefit example."
+    },
+    {
+      "sentence_id": 31,
+      "text": "It helps many people figure out the right deit and workouts so they can stay happy and healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final supporting detail related to the earlier diet and exercise discussion."
+    }
+  ]
+}

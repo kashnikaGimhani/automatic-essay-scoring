@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper writers, I belev that difrent web sites have difrent effeks on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses a letter salutation and introduces the essay's broad topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "For exam pull @ORGANIZATION1 has news about what is going on in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of a website without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Other websites all difrent types of games on it could be bad for some people because some of the games are not vary apropreit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another website-related claim within the topic introduced by the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Most edicatinal web sites are ment fo help people learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another website detail without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One person can learn so much with a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the learning idea in the preceding sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can buy and sell a iturn that you own an get many all on one web site.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Shifts to buying and selling without connecting it to the preceding learning idea, adding to the essay's disconnected progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A computer can be used for many difrent perpests.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a broad new assertion rather than resolving the preceding ideas or establishing a clear conclusion."
+    }
+  ]
+}

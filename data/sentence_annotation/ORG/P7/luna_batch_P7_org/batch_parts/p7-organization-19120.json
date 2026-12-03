@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@CAPS4  @CAPS1 lives in ohio.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The residence detail does not establish a distinct connection to the waiting episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He goes to @CAPS2 middle school and day after school he was walking home when @CAPS3 his friend asked him to wait in the parking lot for him so that he could call his mother and ask if  @CAPS4 could stay at his house for the weekend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the walk home and the friend's request, establishing the reason and anticipated outcome for the wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS4 had to wait an entire half hour while @CAPS3 talked and argued with his mother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the established request into the actual waiting period and shows what delayed the outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But after @CAPS3 finished talking thanked @CAPS4 for being patient and they all spent the weekend at @CAPS8 house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier phone call and fulfills the request to spend the weekend together."
+    }
+  ]
+}

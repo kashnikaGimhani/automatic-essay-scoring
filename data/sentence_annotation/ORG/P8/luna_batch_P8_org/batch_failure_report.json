@@ -1,0 +1,452 @@
+{
+  "total": 723,
+  "successful": 660,
+  "failed": 63,
+  "pending": 0,
+  "collection_complete": true,
+  "retry_attempted_count": 0,
+  "failures": {
+    "20726": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1571: '\"lifetime\" of laughter? @CAPS1 almost feels as something as powerful as the sun just warms'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20748": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20754": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': 'dabb69c1-506b-4eef-bea7-c11a5409c18f', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "20763": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': '7a3987d8-1625-4286-9e1b-cd46d514f344', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "20783": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': 'c0088656-9c2b-41d9-b5a9-5688950262c5', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "20809": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 4227: '   \"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "20812": {
+      "category": "response_validation",
+      "reason": "sentence 19: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "20839": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20870": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20914": {
+      "category": "response_validation",
+      "reason": "sentence 28: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "20938": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20947": {
+      "category": "response_validation",
+      "reason": "sentence 30 text differs too much at offset 2443; similarity=0.70; model='I hate @CAPS14 guys!\" @CAPS12 screamed.'; original='I hate @CAPS14 guys!\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20959": {
+      "category": "response_validation",
+      "reason": "sentence 42 text differs too much at offset 3531; similarity=0.87; model=' I never thought that something as small as laughs could create or better a frie'; original='You are just one person. I never thought that something as small as laughs could'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "20973": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "20977": {
+      "category": "response_validation",
+      "reason": "sentence 42 text differs too much at offset 2987; similarity=0.64; model='@CAPS3 is one of the worst situations anyone would want to go through, I can say'; original='I need to know that @CAPS3 person will make me laugh and smile and not make me b'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21022": {
+      "category": "response_validation",
+      "reason": "sentence 33 text differs too much at offset 2673; similarity=0.81; model='It was getting dark at @LOCATION2 @LOCATION4 as we arrived at the @LOCATION4 for'; original='By now we were practically boyfriend girlfriend. It was getting dark at @LOCATIO'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21032": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21039": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': '98fe5fa3-e7f2-4a73-8d51-5eaab2794275', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21057": {
+      "category": "response_validation",
+      "reason": "sentence 15 text differs too much at offset 1381; similarity=0.66; model='\"I mean, @CAPS11 never know unless @CAPS11 ask.\"'; original='@PERSON1 gave me @CAPS15 sort of confusing look. \"I mean, @CAPS11 never know unl'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21059": {
+      "category": "response_validation",
+      "reason": "sentence 15 text differs too much at offset 1811; similarity=0.73; model='Her intentions were about the @CAPS4, but I believe everyone in the room heard '; original='\"@CAPS5 about @CAPS6?!\". Her intentions were about the @CAPS4, but I believe eve'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21081": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 4185: ' \"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21091": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21111": {
+      "category": "response_validation",
+      "reason": "sentence 32 has empty or whitespace-only text",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21118": {
+      "category": "response_validation",
+      "reason": "sentence 22 text differs too much at offset 2538; similarity=0.85; model=' When the initial incident occurred, the whole family was in a state of shock.'; original='Instead, it was my @CAPS6. When the initial incident occurred, the whole family '",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21161": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21175": {
+      "category": "response_validation",
+      "reason": "sentence 56: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21182": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21186": {
+      "category": "response_validation",
+      "reason": "sentence 46 text differs too much at offset 4080; similarity=0.89; model='If I could only hear one more sound, it would be your laugh @PERSON1, and if I c'; original='It always brings joy to my heart. If I could only hear one more sound, it would '",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21205": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': '043428da-f567-4cb4-ad28-9134a6fcbd95', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21206": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21222": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21274": {
+      "category": "response_validation",
+      "reason": "sentence 31 text differs too much at offset 2345; similarity=0.55; model='And the best thing to always remember is to let go laughing.'; original='It can help resolve feuds, lighten moods, and have good effects on your mental a'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21290": {
+      "category": "response_validation",
+      "reason": "sentence 14 text differs too much at offset 1175; similarity=0.85; model='\"Laughter is the shortest distance between two people.\" Someone once said.'; original='\"Laughter is the shortest distance between two people.\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21296": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21324": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 4314: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21351": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21356": {
+      "category": "response_validation",
+      "reason": "sentence 39 text differs too much at offset 2407; similarity=0.25; model='No, loves rap.'; original='All his look from shoes to attitude were just screaming about how much he likes '",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21361": {
+      "category": "response_validation",
+      "reason": "sentence 49 text differs too much at offset 2642; similarity=0.69; model=\"The only possibility that I hadn't thought of was that @CAPS7 was @DATE2.\"; original='I had spent all of my time trying to figure out what had happened. The only poss'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21367": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 2956: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21379": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21383": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21394": {
+      "category": "response_validation",
+      "reason": "sentence 33 text differs too much at offset 3070; similarity=0.65; model='I think its good to have a healthy laughing relationship with your kid.'; original='I think as a adult you need to be a positive influence on your kid/teenager. I t'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21437": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21443": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21452": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21456": {
+      "category": "response_validation",
+      "reason": "sentence 53 text differs too much at offset 3401; similarity=0.82; model='After we ate and @CAPS3 drove me home we smiled and laughed as @CAPS3 told me jo'; original=\"I don't think any boy has ever done that. After we ate and @CAPS3 drove me home \"",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21458": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21482": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 1922: \"'\"",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21491": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21512": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21516": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 3228: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21522": {
+      "category": "response_validation",
+      "reason": "sentence 29 text differs too much at offset 2757; similarity=0.63; model='@PERSON1 had left my life as quickly as he entered.'; original='He was going to stay there, without a thought of going back. @PERSON1 had left m'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21526": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': 'a6b4ec39-1ddc-4f36-99fc-7f2b3dfedd37', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21533": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': 'f5d480eb-e5f9-48c9-9a77-6717eb1b09f5', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21535": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21536": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21539": {
+      "category": "response_validation",
+      "reason": "LLM segmentation omitted text after offset 4582: '\"'",
+      "attempt": 1,
+      "batch_id": "batch_6b0df452a19081908a4a2de71538ab06",
+      "retry_attempted": false
+    },
+    "21547": {
+      "category": "response_validation",
+      "reason": "sentence 16 text differs too much at offset 1313; similarity=0.85; model='The golden rule at lunch time was: @CAPS3 person had to raise their hand to be e'; original='We all just really wanted to sit outside and eat. The golden rule at lunch time '",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21552": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21584": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21599": {
+      "category": "api_failure",
+      "reason": "Request error: {'status_code': 503, 'request_id': 'a93960bd-ca57-4cc9-bc26-a1aa2777f402', 'body': {'error': {'code': 'server_is_overloaded', 'message': 'Our servers are currently overloaded. Please try again later.', 'param': None, 'type': 'service_unavailable_error'}}}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    },
+    "21601": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44afc208190b2a9715d97ec5ea1",
+      "retry_attempted": false
+    },
+    "21611": {
+      "category": "api_failure",
+      "reason": "Request error: {'code': 'batch_expired', 'message': 'This request could not be executed before the completion window expired.'}",
+      "attempt": 1,
+      "batch_id": "batch_6b0df44f1164819094dda588cb160d19",
+      "retry_attempted": false
+    }
+  },
+  "collection_diagnostics": []
+}

@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Books are part of history",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting idea, but does not independently establish the essay's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "no book should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position and gives the opening idea a clear direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They show and teach us about history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the historical-books point without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If the book is based on true events nothing should be censored.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reasserts the censorship position with a new condition, leaving its relationship to the broad opening claim unclear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Many books from the @DATE1's and earlier have words that younger children should not see yet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a concern about younger readers without clearly organizing it with the preceding historical-books point."
+    },
+    {
+      "sentence_id": 5,
+      "text": "With how the human race is everyone is going to hear something bad or even see something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a response about exposure to harmful material but does not clearly resolve the concern about younger readers."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Its just like saying all websites should be cenerosed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an analogy without a clear structural connection that advances the preceding point."
+    },
+    {
+      "sentence_id": 7,
+      "text": "A book that needs to be censored should not be in an @CAPS1 school.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from the opening claim against censorship to endorsing removal from schools, without reconciling the positions."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I would have to say any book that teaches a lesson or helps a teacher should be used no matter the content in it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "contradictory_position",
+      "reason": "Reverses the preceding school-removal claim without explaining how the two positions fit together."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is why a teacher needs to read the book before assigning it the students.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces teacher review as a practical qualification to the claim that useful books should be used."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If he/she thinks the students will not act apporiate, then the book should not be used in the class room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the teacher-review qualification, though it does not resolve the conflict with the preceding broad claim."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A lot of books would be removed or cenersored from shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a broad consequence of the classroom discussion without clarifying its connection to the earlier position or teacher's decision."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If you do not want to hear those words or see certain images you should not have gotten that book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces a separate argument about individual choice and responsibility in response to offensive material."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Many people would be made mad if this did happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the individual-choice argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I would be two because sometimes a whole chapter could be bad or in music a whole lyric could be bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The unclear opening leaves its relationship to the preceding consequence and the essay's position unresolved."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Many people are mad now, but everyone else would be mad if censerorship happened",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the claim about people being mad from sentence 13 without clarifying the preceding point or advancing the conclusion."
+    }
+  ]
+}

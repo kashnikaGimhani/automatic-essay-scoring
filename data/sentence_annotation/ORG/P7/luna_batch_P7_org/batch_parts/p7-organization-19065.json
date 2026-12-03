@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a time that I didn�t want to be patient but had to be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the experience of having to be patient, which the ensuing travel delay develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We as a family were going to go to @PERSON2 common for a holiday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned family trip that is delayed by the events on the highway."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On the way   while we were on the highway, about @NUM1 yards ahead of us, two was nurchaged and bath pulled over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip into the highway incident that precedes the family's wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They were beside the?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear fragment supplies no demonstrable structural connection or disruption."
+    },
+    {
+      "sentence_id": 4,
+      "text": "With anger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief fragment does not establish a distinct role in the sequence of the delay."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Soon after that the cops came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the highway incident by showing the police arriving after the vehicles pull over."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Keep in mind that we were waiting behind all this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the incident and police response to the family's central experience of waiting."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The cops investigated everything and called in something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the police response, leading into the later arrival of a truck."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@NUM2 minutes later a truck came around the traffic jam and started fixing the road.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the response forward from the investigation to road work before the family is let through."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I don�t know why there was nothing to be fixed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Contradicts the preceding statement that the truck was fixing the road, leaving the reason for the delay unclear."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Finally around and how later we were let past, and continued over ride to @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the waiting established earlier by having the family pass the obstruction and continue the trip."
+    }
+  ]
+}

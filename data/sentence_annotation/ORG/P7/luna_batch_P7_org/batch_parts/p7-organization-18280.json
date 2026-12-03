@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I went to the doctors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor visit as the situation developed through the waiting and treatment that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The docter said to wait in this room with my brother, sister, and mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the waiting situation and the family members who remain part of it."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She said a nother docter will come in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the expected doctor's arrival, giving a reason for the subsequent wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "we waited three hours in that room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the announced wait by showing its duration in the room."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom was mad, they forgot about us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prolonged wait to the family's frustration and the belief that they had been forgotten."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The docter that was spose to come in went in the wrong room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Explains why the expected doctor did not arrive and integrates the earlier wait and frustration."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The worst part was I had to get three shots and I hate shots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the doctor-visit episode from waiting to the treatment and identifies it as the worst part."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In conclusion.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "The isolated conclusion marker announces closure before the following sentence supplies the actual reflection and outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I learned my mom is not that patient and I got ice cream after the docters so patience always has a reward.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the visit by reflecting on the mother's patience and connecting the post-visit ice cream to the patience theme."
+    }
+  ]
+}

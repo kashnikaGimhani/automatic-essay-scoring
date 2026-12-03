@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 you think computers have a positive or negative effect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens by framing the topic for the reader."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I personally think computers have a positive effect on people because with computers many people @CAPS1 research about the past.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the writer’s position and begins the body with a supporting reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also I don't agree that computers have a negative effect on anybody because with computers many people learn hand-eye coordinations, gives them the ability to learn about faraway people and places, they also allow people to talk to old friends or family members.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting claims and examples without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then, computers can also be used to help someone find information about nature such as different trees, plants, animals, and many other things that are involved in nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_reason",
+      "reason": "Introduces another identifiable use of computers within the sequence of supporting reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "After that, computers are also sometimes used to contact people who live faraway from you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from researching nature to contacting people, shifting to a separate reason without connecting it to the preceding idea."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some ways to contact people on a computer are using e-mails, instant message, facebook, myspace, and many other websites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples that develop the preceding contact idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In addition, I think computers have a positive effect on people, but others maya not agree which is fine because not everybody has the same opinion on stuff in the world.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Shifts from examples of computer uses to a general opinion about differing views, interrupting the progression of reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then, computers can be very useful to many people because they can use computers if they need to find information on history, any events that might have went on in the past that might not still be done in the present.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "Returns to the earlier information-research reason after intervening topics, with no clear recap or connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally, computers are useful to scientists, business workers, many adults, and even children use computers if they need to type something for school or need to find information for a project they're doing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_body_reason",
+      "reason": "Signals and supplies a final supporting use, giving the essay a recognizable sequence of reasons."
+    }
+  ]
+}

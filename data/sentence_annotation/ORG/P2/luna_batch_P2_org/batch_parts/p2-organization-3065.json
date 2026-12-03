@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "From my own observations I do not beleive that any materials should be removed from libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with the writer’s position on removing library materials, establishing the argument’s direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "All students have the right to read/learn about different subjects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct reason supporting the position: students’ access to different subjects."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Even if that includes some of them being offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding claim but does not add a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some subjects might be considerderd offensive, like the holocaust for example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_introduction",
+      "reason": "Introduces a concrete example that develops the point about access to potentially offensive subjects."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If we didnt learn about what happened during that horrific time it could possibly happen again without us even knowing that it has happened before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the educational value of the example without changing the organization of the idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But it is the students choice to read about that subject or to simply ignore it if it is cosidered offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_reason_development",
+      "reason": "Connects the concern about offensive material to a qualification: students can choose whether to read it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In conclusion I do not beleive that materials in libraries should be censored or removed from shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and restates the central position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People need to learn a little about everything that goes on in this world to be a better, more educated, well-rounded individual.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_rationale",
+      "reason": "Completes the conclusion by returning to the essay’s educational-access rationale."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear The @ORGANIZATION1 @MONTH1 say that people are spending too much time foucusing on the computer and not on their homework, or getting some fresh air outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_position",
+      "reason": "Opens in letter form and introduces the opposing concern that frames the writer’s response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I say those people are @CAPS1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Directly answers the opening concern and establishes the writer’s position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are a giant step into new technology.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim but does not establish a distinct organizational connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example, you can use the computer to do research for school, communicate with friends online and give children some down time where they can learn about far away places and people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples supporting the claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you were doing a research paper for school and you have checked out all the books on the subject of your paper, but you suddenly relized that you forgot one of the most important books!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_setup",
+      "reason": "Sets up a concrete school-research example that the following sentences develop."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You race back to the library only to find out that it is closed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers then come in handy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_connection",
+      "reason": "Connects the problem in the example to the computer-based solution that follows."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can google the book and find an online copy of the book, so you make the grade on that paper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example’s solution but does not add a separate structural contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also, possibly you are having trouble with math homework and you are home alone, what do you do then?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a further schoolwork example, extending the preceding argument about computers helping with homework."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That is what computers are there for!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a claim within the example rather than advancing the essay’s structure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So you can easily go to your teachers website and there would be the explanation on how to do that specific lesson.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the solution to the math example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Children @CAPS2 to commonicate with their friends, to some extent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct communication reason after the schoolwork examples."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Such as a homework question or just to talk for fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the communication idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Without friends children would be knowhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the communication discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Statistics show that @PERCENT1 of all children who are permitted to talk with friends, out of school stay off of drugs and promote a stronger education and grades.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the communication idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The internet was not just created for the heck of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "broadening_transition",
+      "reason": "Shifts from specific communication benefits toward a broader summary of purposes for computers."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It was invented so people can communicate, childeren can do reaserch, and for fun and exploring as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_summary",
+      "reason": "Collects the essay’s communication and research reasons while adding exploration as a broader benefit."
+    },
+    {
+      "sentence_id": 17,
+      "text": "For example - learning about far away places, people, and culture, exploring animals, and even online shopping is now availble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples of the broad benefits without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 18,
+      "text": "These are necessities for all people to have access to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the importance of the preceding examples but does not create a distinct structural link."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Without computers @CAPS3 would not know the important news when @CAPS3 needed to or information needed for a specific moment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim about computer benefits within the broad discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Computers are the future (yes I am repertative) @CAPS3 @CAPS2 to have computers in our lives for communication, shopping, learning purposes, teaching, research on places, animals, people, and culture.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restatement_and_synthesis",
+      "reason": "Restates the central position and gathers several previously discussed benefits into a concluding summary."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Also for email purposes and to get important news around to everyone applicable to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details to the preceding list without a separate organizational function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "This is why @CAPS3 @CAPS2 to continue forward with computers, and technology for the future.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a conclusion and reaffirms the essay’s position."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So all the people of @LOCATION1 keep your computers, they are an important stepping stone needed for growth and moving onto the future of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Provides a final audience-directed appeal that reinforces the position and closes the argument."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Plus who would not want a good computer game once and a while.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_afterthought",
+      "reason": "Adds a casual new benefit after the essay’s apparent final appeal, weakening the closure."
+    }
+  ]
+}

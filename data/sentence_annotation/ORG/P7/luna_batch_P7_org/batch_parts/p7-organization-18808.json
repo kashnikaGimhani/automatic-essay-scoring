@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you know what patience is?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An opening question introduces the topic but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever been patient?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A second opening question continues the topic without advancing a distinct idea or event."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well being patient is something you need in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the essay's central idea about patience, which the following examples elaborate."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I�m going to tell you a little bit about being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews a discussion of patience that the following statements and examples develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "(@NUM1) patience is a big thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the importance of patience without adding a distinct connection or organizing role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Patience is something we need for when we go shoping, or when your in the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Groups shopping and car situations as examples of where patience is needed, leading into the car example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You must be patient when you are in the car because if you don�t then you could get into an accident.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the car situation from the previous sentence by explaining the consequence of impatience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Patience has many qualities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces qualities that the following examples of impatience and its effects illustrate."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you aren�t patient when you are place then you are going to become annoying.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Presents an example of how impatience affects others, developing the preceding claim about patience's qualities.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "If you aren’t patient when you are place then you are going to become annoying."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When their are long lines or something and your not patient people are going to get very frustrated and annoyed with you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a specific long-line situation and its consequence, extending the preceding example of impatience affecting others."
+    },
+    {
+      "sentence_id": 10,
+      "text": "(@NUM2) being patient is important.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the broad claim that patience matters after the opening already stated this, interrupting the progression of examples."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you have kids your impatient, then your going to teach your kids to be impatient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the preceding importance claim with a cause-and-effect example about how a parent's impatience influences children."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That�s not a good thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief judgment on the preceding example without adding a distinct organizational connection."
+    },
+    {
+      "sentence_id": 13,
+      "text": "As you can see I have told you as much as I can about patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals the end of the discussion and returns to the stated topic of patience."
+    }
+  ]
+}

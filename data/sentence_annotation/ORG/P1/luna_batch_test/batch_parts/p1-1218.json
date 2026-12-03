@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are over @NUM1 students at @ORGANIZATION2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_opening_detail",
+      "reason": "Opens with an isolated statistic that is not connected to the essay’s later organization."
+    },
+    {
+      "sentence_id": 1,
+      "text": "& out of @NUM2 students have computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_opening_detail",
+      "reason": "Continues the detached statistic without establishing how it relates to the argument that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_thesis",
+      "reason": "States the letter’s position before the supporting idea groups."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Students who use computers are more skilled than kids who don't by learning all the software and hour to be safe when online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers teach kids hand eye coordination, which can come in handy when playing sports.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first of the essay’s main reasons, which is developed in the next idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also they give people the ability to learn about faraway places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Adds a second distinct reason to the opening sequence of main points."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally it allows people to talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the three-part preview of reasons developed in the body."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers make people develop hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the body’s development of the first reason previewed earlier."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When someone plays a sport live baseball or basketball, hand eye coordination is definetly needed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the hand-eye-coordination idea group.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "When someone plays a sport live baseball or basketball, hand-eye coordination is definetly needed."
+    },
+    {
+      "sentence_id": 9,
+      "text": "say your a catcher, and then catch it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sports example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Almost every sport needs hand eye coordination and computers help you get it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further supports the existing hand-eye-coordination idea group.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Almost every sport needs hand-eye coordination and computers help you get it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Hand-eye coordination can also be useful to people with jobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If you work with computers for a job, it is helpful to be well known wit the keyboard for fast results.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the related job example without a separate structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Mostly any job along with sports requires hand-eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the existing explanation of coordination in sports and work."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some people have the gift that they have hand-eye coordination when there born, but for people who don't practice is the best thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the hand-eye-coordination discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Learning about faraway places/ people is always facinating.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Signals the next major reason from the earlier preview and begins its body discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "On computers towns can put up webpages with pictures, information or even ways to help you plan a vacation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the faraway-places idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Theres also @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting example within the existing idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@ORGANIZATION1 can help you find any place or you can find out anything about that place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Computers even give you the abilty to plan or visit a loc location by buying tickets online or maybe you just want to read what the place is like, you can do all that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related examples to the faraway-places discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Finally, computers can be taken any place with you and say you go to @LOCATION1, and you don't speak there language, well you can go to a translating site and figure out what things mean.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example connected to using computers while traveling."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Facebook, @CAPS1, @CAPS2, all of these sites make it possible for you to talk with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the final major reason previewed earlier and names its central topic."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Personally, I have a facebook, aim, and even a e-mail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives personal examples within the online-communication idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "A lot of the time I will go on facebook and talk to my friends from school and even my cousins that I don't get see a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizing role."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Talking online helps you interact with other people that you might not see in school or around town, and also your friends that might not have a cell phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of online communication within the existing idea group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It helps you learn social skills that everyone needs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related supporting claim to the communication discussion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Computers give you all that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes a benefit within the body group but does not clearly close the essay."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Its easy and free way to talk to anyone you know whenever you want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the online-communication idea group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "In conclusion, computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_conclusion",
+      "reason": "Clearly signals the conclusion and restates the essay’s central position."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Almost everyone uses computers, and they aren't difficult to use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a concluding claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Computers teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_of_main_reasons",
+      "reason": "Recaps the three main reasons in the same sequence as the earlier preview and body."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Computers are one of the best things that has ever been made.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final evaluative statement that completes the letter."
+    }
+  ]
+}

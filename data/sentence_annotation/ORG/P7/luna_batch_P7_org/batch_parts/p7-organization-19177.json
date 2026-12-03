@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "People with patients are great teachers my mom is one of those great leader she has a great level of patients she has a family and many responsibilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the mother’s patience and responsibilities, which the following examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When we  ask for things over and over again she doesn`t get angry and out bust she just says no or yes you @MONTH1 with a smile or when she comes home from a long day at work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Provides examples of the mother responding patiently to repeated requests and returning from a long workday."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She never complains she just keeps a smile on her face and finishes the rest of the adventures day.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the no-anger and smile details from the previous example, weakening progression despite adding that she finishes her day."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When she wakes up in the morning to take us to school she has a bright smile on her face and she never complains.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the preceding day to the next morning and gives a distinct example of her patience while taking the children to school."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom is very patient women and a great teacher and leader.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the opening characterization of the mother as patient and a leader without advancing the examples."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I apreciates everything she does for me, my brother, and dad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the examples with the narrator’s appreciation for the mother’s actions toward the family."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What race are you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An opening question that begins the topic but does not independently establish an organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "What religion are you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening list without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "What have you been taught?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the opening list but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Almost anything like these could be considered offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Draws the opening questions together into a general framing of what may be offensive."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So should these types of things be taken out of libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "central_question",
+      "reason": "Connects the opening framing to the essay's central censorship question."
+    },
+    {
+      "sentence_id": 5,
+      "text": "No, these types of things are everywhere.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the position and introduces the ubiquity argument that the following examples develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You just can't get away from them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates that the materials are everywhere without advancing the reason, briefly stalling the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Today you can find so many offensive television shows and commercials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Moves from the general ubiquity claim to a specific group of examples in other media."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example the commercials for @CAPS1 gum with that @CAPS2 woman, some people might consider that offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the television-and-commercials group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You might ask, '@CAPS3', well there might be a person who has a diesease who can't get that 'clean feeling' and always has bad breath.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the commercial example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That person might take offense to these commercials.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example's explanation but does not independently structure the essay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another example might be television shows, like @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same media group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some @CAPS4 and just other races get offended by these types of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail about the television-show example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Does that really mean we should get rid of them though?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "link_to_central_question",
+      "reason": "Returns from the examples to the essay's central question about removing materials."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People everywhere are somehow offended by something, the world isn't perfect.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Recasts the already established ubiquity argument as a new broad claim, weakening the distinction between reasons."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Even if we did take out these types of offensive material in libraries, it could still be seen.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier claim that offensive material is unavoidable without developing a distinct point."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So whats the point?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_rhetorical_turn",
+      "reason": "Restates the implication of the preceding repeated claim rather than advancing the argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If you tried to take it all out, like everywhere in the world everything would be crazy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the already stated idea that offensive material cannot be removed everywhere, without clearly advancing it."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There is no such thing as a perfect world, I believe if there was people would go crazy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding sentence's claim that a fully controlled world would be unreasonable, stalling the progression."
+    },
+    {
+      "sentence_id": 19,
+      "text": "For example in the movie '@CAPS5 @CAPS6,' the main character finds a town that is suppose to resemble 'The @CAPS7 @CAPS8' or a perfect society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an illustrative example for the perfect-society claim."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In the town at first everything is nice, but then everyone is so perfect that he can't stand it and leaves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie example but does not independently alter the essay's organization."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The best thing to do is let these materials stick around because there is nothing you can do to get them gone from everywhere else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_reason_recap",
+      "reason": "Returns to the central position and summarizes the essay's main ubiquity reason as a conclusion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Also they help kids learn, if you keep them locked up and not knowing anything, then how far are they going to get in life?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_new_argument",
+      "reason": "Introduces a separate educational reason after the conclusion-like restatement, disrupting the closure."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So should these things go away or not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restatement_of_central_question",
+      "reason": "Returns to the central censorship question as the essay moves toward its ending."
+    },
+    {
+      "sentence_id": 24,
+      "text": "What do you think?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "audience_address",
+      "reason": "Directly invites readers to consider the question, providing a brief newspaper-directed ending."
+    }
+  ]
+}

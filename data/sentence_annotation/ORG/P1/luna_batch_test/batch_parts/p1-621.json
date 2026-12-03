@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @PERSON1 I think that computers are good for people",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "The salutation and stated opinion establish the letter's opening position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it helps them find where their for like a good to people and also with '@CAPS1' to show a computer @CAPS2",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This is an unclear supporting detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "you go to look for a jobs you have experence with computers to get a good paying job to be fliping biggers @CAPS2 you got older",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The job-related point runs into an unclear continuation about getting older, disrupting the progression of the idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I know I had I got older I whow to be a starter in life",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_connection",
+      "reason": "The sentence shifts from getting older to starting in life without a clear connection to the preceding job point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I want to get normal life even than no is normal",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This is a personal detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "also the computer is goodis look for like even tell you how it has a five star a @NUM1 star you dont want to go to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "It abruptly introduces an unclear new point about stars and where to go, interrupting the preceding personal-life idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You rather go to a fire that is whyt a computer is so much more better a computer tells you I have hand good @NUM2 for if your is making fingers if pots of people use computers my teachers use computers every day on a regular they look send them into the computers and give them names.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "The sentence combines a fire comparison, an unclear computer claim, and teachers' computer use without organizing their relationships."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What I am doing the cmr's I of my teachers is this computer",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This unclear detail does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That is what I think which computers are good for people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "It signals the end of the letter by returning to the writer's opinion."
+    }
+  ]
+}

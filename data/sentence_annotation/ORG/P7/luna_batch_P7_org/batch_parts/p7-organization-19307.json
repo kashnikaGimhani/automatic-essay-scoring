@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient can be a very hard thing for me to have at times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces difficulty with patience, which the restaurant example and later ankle episode illustrate."
+    },
+    {
+      "sentence_id": 1,
+      "text": "For example, when I go to resturaunts when we wait for our food I get board very easially.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related example, but does not establish a distinct progression or connection to the later ankle episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On time when I had a sore ankle from an injury in soccer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ankle experience that the following sentences develop into a prolonged wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "A couple months later, it still hurt in the same spot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the soccer injury to its persistence months later, setting up the doctor's appointment."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 my mom set up an appointment with my doctor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The continuing ankle pain leads to an appointment, advancing the established problem."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When I did go to the doctor she felt for a lump or fracture in my ankle and said �I don�t think there is anything wrong, but we won�t be sure.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Presents the examination and uncertainty that motivate the next step in the ankle episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 she sent my mom and me to the urgent case out on @NUM1 with a note that said I needed an x-ray.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The doctor's uncertainty leads to an x-ray referral, carrying the episode toward the next location."
+    },
+    {
+      "sentence_id": 7,
+      "text": "After about a twenty five minutes car ride, we were there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the participants from the referral to their arrival for the x-ray."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When the kind lady checked us in we waiting in the x-ray waiting room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the arrival into the waiting-room stage that leads to the extended wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My mom texted my sister saying we would be a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes that the wait is expected to last, developing the waiting-room situation before the hour-long wait."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I had to have patient because we were waiting there for a whole hour!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the expected wait into its significant duration and connects it to the patience challenge."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Clearly, this was a time I had to have patience because I was already nervous about a possible broken ankle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed wait and connects the patience challenge to the earlier ankle concern."
+    }
+  ]
+}

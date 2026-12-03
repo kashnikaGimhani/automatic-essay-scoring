@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A beaker bubbled in @LOCATION1 lab.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the laboratory setting for the scientist’s cure and the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I could smell the sulfur smell wafting from the beaker.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds sensory detail to the established setting without advancing the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS1 what�s going on!� I yelped across the room",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "The narrator’s question initiates the exchange that introduces the claimed cure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "�@CAPS2 found the cure for the cancer!� @CAPS3 said as @CAPS3 had a little jublee dance that @CAPS3 showed off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The scientist’s claim answers the narrator’s question and sets up their attempt to use the cure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I am a doctor and I wasn�t so sure but I told him I had a patient with extreme brain cancer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the patient and the narrator’s uncertainty, motivating the proposed trial of the cure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS4�s go try it out!� @CAPS3 screamed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The scientist’s proposal moves the cure discussion toward an attempted treatment."
+    },
+    {
+      "sentence_id": 6,
+      "text": "As I zoomed to the car and waited while @CAPS3 packed up his lab equiptment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the trip and establishes the packing delay that prompts the narrator’s later waiting."
+    },
+    {
+      "sentence_id": 7,
+      "text": "After @NUM1 minutes I was pondering where @CAPS3 could be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the established delay into the narrator’s concern about the scientist’s whereabouts."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3�s just having a hard time packing up I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator’s explanation connects the delay to the decision to keep waiting."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So I turned on the radio and fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows how the narrator passes the waiting time and leads into waking much later."
+    },
+    {
+      "sentence_id": 10,
+      "text": "After a couple hours I woke up in shock.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the narrator’s discovery that much more time has passed."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I had been sleeping @NUM2 � hours!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Clarifies the extent of the delay and motivates the narrator’s rush back inside."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I rushed inside to find him holding a ball of fur wrapped in his lab coat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Reveals what the scientist did during the delay, redirecting the scene from the cancer patient to the kitten."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�I saved this kitten�s life with my cure for cancer.� @CAPS3 said out of breath.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Explains the kitten reveal and gives a reason for the delay in packing and waiting."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was glad I was patient or the kitten would have not lived.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure",
+      "reason": "Connects the waiting episode’s outcome to the story’s patience theme."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Just as I was thinking about how nice it was that @CAPS3 saved the kitten, my pager dinged.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Uses the pager to transition from the kitten episode back to the previously introduced cancer patient."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@PERSON1, the lady with extreme brain cancer needed our help.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reactivates the patient introduced earlier and establishes the next urgent episode."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS3 got one vial of his cancer solution and we rushed to the hospital.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the patient episode from the call for help to the planned treatment at the hospital."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There I saw @PERSON1 laying there as translucent as light hitting off paper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the patient’s condition at the hospital before the narrator and scientist act."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I quickly got her heart rate down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the hospital episode from the patient’s condition to the narrator’s intervention."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At this moment I wasn�t sure if she would live.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Raises uncertainty about the outcome before the scientist asks whether to administer the cure."
+    },
+    {
+      "sentence_id": 21,
+      "text": "�@CAPS6 give it to her?� the mad scientist asked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The question about administering the cure prompts the narrator’s decision and patient waiting."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I made a risky choice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the narrator’s decision, which is immediately specified in the following dialogue and action."
+    },
+    {
+      "sentence_id": 23,
+      "text": "�@CAPS7, not yet.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator’s instruction explains why administering the cure is delayed."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I waited five minutes and then poured it in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the deliberate wait and subsequent treatment, completing the decision sequence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@PERSON1 came back to life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the uncertainty about the patient’s survival after the treatment."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Even though @PERSON1 couldn�t talk, I could tell by her smile that she was very thankful I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the patient’s recovery and response to the narrator’s patience, bringing the central theme to a close."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Her daughter walked into the room and said, �@CAPS8 you�.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a final visitor and incomplete speech without a clear structural connection to the resolved treatment episode."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I only smiled back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief reaction to the unfinished exchange without establishing a distinct connection to the preceding resolution."
+    }
+  ]
+}

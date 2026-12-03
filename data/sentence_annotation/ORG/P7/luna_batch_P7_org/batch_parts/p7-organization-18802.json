@@ -1,0 +1,128 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you know someone who is patient?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the topic of a patient person that the response develops through examples about the mother."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I do",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Answers the opening question and leads into the identification of the patient person."
+    },
+    {
+      "sentence_id": 2,
+      "text": "my mom is vary patient with us kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the mother as the central subject of the following examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I just blow my top my mom is still cool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins an example that develops the claim about the mother's patience through her response to the narrator's anger."
+    },
+    {
+      "sentence_id": 4,
+      "text": "All the time my littlel borther makes me so mad that I can�t stand it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the recurring conflict that provides context for the mother's calm response."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But she barly over is like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the brother's effect on the narrator with the mother's comparatively calm behavior."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even when my grandma died she stayed cool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a distinct, more serious circumstance as another example of the mother's composure."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Two of my ants just brock.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another circumstance, but the sentence break leaves its relationship to the following fragment unclear."
+    },
+    {
+      "sentence_id": 8,
+      "text": "down that week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The fragment appears to continue the preceding circumstance, but does not establish a distinct structural effect on its own."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But thir good now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Provides an outcome for the preceding mention of the aunts' difficulty."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Every day thing don�t make her vary uptite.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_connection",
+      "reason": "Broadens the examples into a general claim about the mother's response to everyday difficulties.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Every day thing don’t make her vary uptite."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When my sister makes her mad she always regrets it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a specific family situation that continues the account of the mother's reactions."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I whant to punch her when she mackes mom mad because it wares off on me",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the sister's actions to the narrator's reaction and explains how the conflict affects the narrator."
+    },
+    {
+      "sentence_id": 13,
+      "text": "she crancke.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an unclear continuation of the preceding explanation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So as you can see my mom ceps her patients so well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the central claim about the mother's patience after the examples and closes the account."
+    }
+  ]
+}

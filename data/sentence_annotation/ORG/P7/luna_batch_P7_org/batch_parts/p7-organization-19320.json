@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is the way to being a only ???????",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The incomplete, unclear statement introduces the topic but establishes no distinct structural relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "patience is waiting a while for something,as ???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Defines patience as waiting, which the following sentence develops through an example of waiting without getting mad."
+    },
+    {
+      "sentence_id": 2,
+      "text": "IF you wait a long time without getting mad on reading out, you are what people all patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Extends the definition into a condition for being patient, then the next sentence gives a consequence of keeping up the habit."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If your kept up this habbit, your will have a good life that ????",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects continuing the patient behavior described earlier with a stated outcome."
+    }
+  ]
+}

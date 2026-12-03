@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There were many times when I was patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as a broad topic before the essay narrows to a specific dog-adoption experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Maybe like waiting for a doctor appointment or waiting for your teacher to stop instructing so you could finish your home work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers examples of waiting, but they do not develop the later dog-adoption episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Maybe waiting days for your teacher to stop instructing so you could finish your homework.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the teacher-waiting example from the prior sentence without connecting it to the dog-adoption story."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@MONTH1 be waiting days for your teachers to come and give your tests back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another waiting example but does not establish a distinct connection to the later story."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But today I am going to talk about when I had to be patience to get my first dog.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Transitions from general examples to the specific dog-adoption experience developed in the following sentences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 was last year when we went looking for a dog to adopt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes when the adoption episode begins and the goal that subsequent events develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We couldn�t find the right one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces an initial obstacle that explains why finding and adopting a dog takes time."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 took @NUM1 weeks til we saw the cutest chichuacua.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the search from not finding a suitable dog to finding one after several weeks."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He was only one year old.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the dog without changing the sequence or connecting the search to a new stage."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We were rushing through the papers scared some one else was planning to adopt him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the urgency behind completing paperwork after finding the dog."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When we turned @CAPS1 in the lady said we had a back side too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds a paperwork complication that extends the adoption process after the family begins submitting papers."
+    },
+    {
+      "sentence_id": 11,
+      "text": "After the paper work we had to wait another week because they had  to fix him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects completion of the paperwork to another week of waiting, with the dog's procedure explaining the delay."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My mom went shopping for dog store they told us we could pick him up on @DATE2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the waiting period toward a pickup date."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We were so excited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the expected pickup without creating a distinct structural connection."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Instead of @DATE2 we thought we could pick him up on @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces a changed expectation about the pickup date before the account of collecting the dog."
+    },
+    {
+      "sentence_id": 15,
+      "text": "On that @DATE1 we picked him up",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier pickup expectation by describing the family collecting the dog."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS1 took @NUM2 years of patience for my sister and only @NUM3 years for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the long wait for the dog immediately after its pickup, connecting the outcome to patience."
+    },
+    {
+      "sentence_id": 17,
+      "text": "A year later we went back to adopt or just look for another dog.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces a later, related adoption search that extends the account beyond getting the first dog."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We didn�t find one, but we waited and if your patient you will get something for that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Connects the later unsuccessful search and continued waiting to a concluding reflection on patience."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We are still patient to maybe get another dog if our parents allow @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the possibility of another dog and extends the patience theme into the present."
+    }
+  ]
+}

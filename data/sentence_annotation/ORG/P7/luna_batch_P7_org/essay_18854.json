@@ -1,0 +1,82 @@
+{
+  "annotation_order": 190,
+  "essay_id": 18854,
+  "gold_score": 5,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 17,
+  "content": 5,
+  "organization": 5,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 5.0, 'organization': 5.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 17}",
+  "essay_text": "A person I know thats paitent is my dad he is very paitent like one time we were in the drive through at mc donalds and soon as we pulled up the lady was like just one second and she but ??? sitting there for @NUM1 minutes and I saw like getting out the ??? and go in the resturant and order my food but my dad he just sat there adjusting gas until the lady came back and I was so mad that the lady made us sit there for @NUM2 minutes, but then I was happy cause I got my food. Then when we were putting off my dad said see that�s why paitients got ??? and my double chess barger and my large ice tea with chocolate chip cookies and my dad taught me a ??? lesson??? ??? ??? ??? nothing but drama and not happiness.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A person I know thats paitent is my dad",
+      "start_char": 0,
+      "end_char": 39,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the dad, whose patience is illustrated by the later drive-through episode.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "he is very paitent",
+      "start_char": 40,
+      "end_char": 58,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the central quality that the following anecdote develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "like one time we were in the drive through at mc donalds and soon as we pulled up the lady was like just one second and she but ??? sitting there for @NUM1 minutes and I saw like getting out the ??? and go in the resturant and order my food but my dad he just sat there adjusting gas until the lady came back and I was so mad that the lady made us sit there for @NUM2 minutes, but then I was happy cause I got my food.",
+      "start_char": 59,
+      "end_char": 477,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the introduced example through the wait, the dad's response, and the narrator eventually getting food.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then when we were putting off my dad said see that�s why paitients got ??? and my double chess barger and my large ice tea with chocolate chip cookies and my dad taught me a ??? lesson??? ??? ??? ??? nothing but drama and not happiness.",
+      "start_char": 478,
+      "end_char": 714,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the drive-through aftermath as the dad comments on the experience and presents it as a lesson.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

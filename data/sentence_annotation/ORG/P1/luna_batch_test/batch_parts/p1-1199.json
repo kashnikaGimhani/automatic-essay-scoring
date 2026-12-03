@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computers are helpful in everyone's life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with the letter's broad positive position on computers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "New things can be learned from them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews a benefit without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They can provide a way to contact others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews another benefit within the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And they make writing a lot easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the opening's list of benefits."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Overall, they have a good effect on the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the overall position after previewing benefits, setting up the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Technology lets everyone explore new topics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins development of the learning benefit previewed in the opening."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If something is typed into @ORGANIZATION1, results will pop up within seconds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning and research idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Click on these, and information that is needed is displayed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example of finding information online."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The computer is also helpful for research papers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related application within the learning idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The internet allows a more elaborate final draft.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another detail related to research papers."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Learning benefits a grade in school or in work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a benefit of learning without a distinct organizing function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It is always good to be able to contact anyone who is wanted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the learning discussion to the next previewed reason, communication."
+    },
+    {
+      "sentence_id": 12,
+      "text": "With the computer, people are abel to @CAPS1, talk on @CAPS2, or even talk to a loved one on a webcam.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists communication examples within the established reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "On @CAPS2, pictures be added so anyone who wasn't able to be at an event can now see what is was like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops one of the communication examples."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Webcams hooked up to the computer let people talk face to face with someone else they might not have seen in months.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the communication idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "These are all good examples of why computers have a positive impact on the human race.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the communication examples and closes that idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Writing out papers can be a hard, tedious task.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Opens the writing benefit, another reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 17,
+      "text": "On the computer, it is possible to type out words and not have to get out on eraser for an spelling mistakes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting detail within the writing idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "These are picked up by spell check.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding detail without a distinct structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This way, no points are deducted for wrong spellings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a consequence within the same writing argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Sometimes people @MONTH1 have sloppy handwriting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related writing difficulty."
+    },
+    {
+      "sentence_id": 21,
+      "text": "These dificulties can all be solved by a typing program on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the preceding writing difficulties to the proposed solution."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Therefore computers must have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals a concluding restatement before summarizing the main benefits."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They teach new things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a previously developed benefit."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They allow people to contact others who are far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps another previously developed benefit."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They can also make grading a paper easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps the writing benefit in the concluding sequence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This concludes that computers benefit the society we live in today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Closes the letter by reaffirming its overall position after the recap."
+    }
+  ]
+}

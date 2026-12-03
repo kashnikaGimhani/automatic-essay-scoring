@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The only true story that I can remember that involves laughter was about @NUM1 years ago at the beach.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the account as a remembered laughter-related beach story, establishing what the following events will develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was with my mom and my sister @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the companions in the scene without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was running from incoming waves when I decided to run into just one wave which that wave sweep me off my feet and spun me around for what seemed like forever, but wasn't even @NUM2 seconds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Moves from running from waves to choosing to enter one, then establishes the incident that prompts the subsequent laughter."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I laughed so hard that I tripped and i started spinning again, my mom had to get me up because I could not stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the laughter to a renewed fall and the need for help, developing the consequences of the wave incident."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I got so many cuts from the sand that it was hilarious.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief reaction to the incident without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "after I got changed I got a big chest that my dad could fit inside it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces an unexplained event after the beach incident, leaving its relationship to the established story unclear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That's the only time I remember laughter being my true friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_closure",
+      "reason": "Returns to the opening frame of a remembered story about laughter and closes the account."
+    }
+  ]
+}

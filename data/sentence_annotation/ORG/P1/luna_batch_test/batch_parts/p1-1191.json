@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1 @CAPS2 you think that children spend to much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens by addressing the audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The issue that is going around is @CAPS2 computers have good effects on people or bad ones.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the issue that the letter will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I strongly believe that they have bad effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position before the reasons are developed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe this because people spend more time on the computer than they @CAPS2 exerciseing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first reason that is later developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another reason is that people argue it teaches hand eye coordination, well so does sports and just playing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals a second, distinct reason in the writer's argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My last reason is that people argue that it is some thing that helps you learn about people and far away places, but books @CAPS2 the same thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces a final reason that is subsequently developed."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I know alot of people feel that computer have good effects but the truth is they have bad ones.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "First, people spend more to on the computer than they @CAPS2 exerciseing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_development",
+      "reason": "Begins the body by returning to the first previewed reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People rather stay inside and play games on the internet then go outside and play tag or any sport.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the first reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "On a talk it was said that, \"In @LOCATION1 people are alot over wieght\", and it was also said that the number of over wieght people in the world was the of @LOCATION2\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the exercise argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So I believe that people should get of the computer and exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the existing first-reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Secondly, people think that it teaches hand eye coordination but so @CAPS2 sports.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly shifts to the second previewed reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Instead of being on the computer learning hand eye.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the second reason; its fragmentary form is not an organizational issue."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You could be out side learning hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related alternative within the second reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Again instead of just sitting at the computer your outside running around haveing fun while you learn hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the same reason with a related example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My last reason is, that people argue that people use it to learn about far away places and people, but they have books for that too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Moves to the last previewed reason and begins its development."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People rather look stuff up on the computer but as soon as they're finsh the start playing games or the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the final reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also some of the information might not even be true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting claim within the same reason group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Because people hack sights all the time and change things but you can't hack a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim within the final reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The only thing you can @CAPS2 to change it is to rip out pages and that only waste your money to a new book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the book comparison with a supporting detail."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So I believe that books are more reliable.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws the final reason group to a clear local conclusion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Now is the time to make your disicion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the shift from body reasons to the essay's closing appeal."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS2 computers have good or bad effects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the issue without a distinct organizational role."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I believe that computers have bad effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_restatement",
+      "reason": "Restates the central position in the conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Other things could teach you remarkable hand eye coordination and other great sources to about other place then the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the earlier hand-eye-coordination reason as part of the conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Most importantly people should spend more time exerciseing the they @CAPS2 on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Returns to the exercise reason in the concluding summary."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Now it time for you to go ahead and put this on the front page of your newspaper and let the whole world know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends with a direct closing appeal to the newspaper audience."
+    }
+  ]
+}

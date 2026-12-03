@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I ride a beautiful paint horse named @CAPS1, she has one blue eye and one brown eye.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the horse and describes her appearance, without a distinct structural role in the patience episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One side of her is completely with and the other side has brown patches.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds appearance detail without advancing or connecting the patience-related events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 is a plump horse, and she loves treats!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives background about the horse and treats, but does not yet develop the later waiting sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I am putting tack on her she knows that she will get treats, but she has to wait unit I put her bridle on, and until she takes her bit, then she can have her treat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the treat expectation and the steps that require the horse to wait, framing the later treat episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Since I am a new rider I make mistakes quite frequently, so @CAPS1 has to be patient with me when I ride her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the riding challenge and explains why the horse's patience with the narrator is relevant."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When I make mistakes or I upset @CAPS1 she is patient most of the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the riding challenge by connecting the narrator's mistakes or upsetting the horse to her patient response."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I try my best and so does @CAPS1, but I'm no where near being the perfect rider so @CAPS1 has to put up with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrator's continued efforts and imperfect riding to the horse's ongoing need for patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "After @CAPS1 and I are done riding I untack and brush her, after I'm done my instructor tells me to get @CAPS1 a treat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the riding episode into its aftermath and establishes the treat errand that leads to the horse waiting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 watched me walk down the long role of stall, and patiently waits until I come back with her treat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the treat sequence by showing the horse waiting while the narrator goes to get the promised treat."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Once she done with her treat I let her out into the paddock to play with her friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the treat-waiting episode and moves the horse into the next activity, going out to play."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 then run to her friends after, a drink of water, and doesn't have to patient anymore for a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the sequence by showing the horse with her friends and indicating that her period of patience is over for now."
+    }
+  ]
+}

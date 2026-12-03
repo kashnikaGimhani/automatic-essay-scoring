@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day on earth an alien race came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the alien arrival that becomes the story's central conflict."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They were called �@CAPS1�.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the aliens without establishing a distinct connection or stage in the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They wanted these thing called the @ORGANIZATION2 balls which would summon a @ORGANIZATION2 & it would grant you a wish.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains what the aliens seek and why the balls matter to the conflict."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@NUM1 strong fighters, @CAPS2, @ORGANIZATION1 had to stop them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Introduces the response to the aliens' pursuit of the wish-granting balls."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But they were to strong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows that the fighters' attempt to stop the aliens fails, setting up the need for another response."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@ORGANIZATION1 was already dead then trained with king @CAPS3 but the others were waiting for @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the fighters' difficulty to the absent character's training and the others' wait for his return."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally he came & beat the crud out of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation that @ORGANIZATION1 would return and address the threat."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The earth was saved.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the conflict by stating the outcome of the return and defeat of the aliens."
+    }
+  ]
+}

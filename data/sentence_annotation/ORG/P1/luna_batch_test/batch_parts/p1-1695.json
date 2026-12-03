@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, @CAPS1 you @MONTH1 know, @CAPS2 people are starting to buy and own computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and introduces the essay's subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some experts say this is a bad thing and that we should spend more time outdoors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an opposing view but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I disagree with this statement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "Clearly states the writer's position after introducing the opposing view."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First, computers help us with every day life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first reason in an ordered presentation of the writer's points."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We check news on computers, some people even use their computers @CAPS1 a @CAPS3 and watch important shows.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the first reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Second, a computer is a great way to comunicate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals a distinct second reason, continuing the announced order."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS10 its friends, family or even buisness, a computer is a excelent way of communication.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication reason with examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "finally, a computer is help when it comes to school or work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces the final major reason in the essay's ordered list."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You could write a paper on the computer for example",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example of the school-or-work reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "read on to see how I support my reasons of why computers are helpful in peoples lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Signals the move from the initial outline of reasons to their further development."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Have you ever had a time when you see something on the news that you want to learn more about?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a question-based example within the everyday-life reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well, @CAPS10 you had a computer, you could go online to the news website and read more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example without a distinct structural role."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This is only one way a computer comes in handy in every day life, there are plenty more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with a general claim about further examples."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Another way is @CAPS10 you don't own a @CAPS3, you could watch your favorite show on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the everyday-life discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My english teacher @PERSON1 says \"I never owned a @CAPS3, I only watch @CAPS3 on my computer and I like it better\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the same everyday-life point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In fact @PERCENT1 of people who watch videos on the computer like it better than @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing everyday-life discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This is how computers come in handy in every day life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the everyday-life reason before the essay moves to communication."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I love how computers have @CAPS2 ways of comunicating.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the next major idea group, communication, matching the earlier outline."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I like it because I have @CAPS2 relatives who live far away and I use my computer to comunicate with them from time to time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication group with a personal example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Skype is my favorite, I can see the person @CAPS8 talking to at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related communication example."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Also computers can be good for business for large companies who need to comunicate out of the contry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related communication example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I'm sure being a amazing newspaper company, you could use a way of easy comunication.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Applies the communication point to the newspaper audience."
+    },
+    {
+      "sentence_id": 22,
+      "text": "finally, comunication with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names another related communication topic within the established group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "These are @CAPS2 programs for this, @CAPS9 @CAPS1 facebook and myspace.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of programs for communicating with friends."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This is why a computer is a good way of comunication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the communication group before the next major reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "finally, computers can be useful for schools and work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the final major idea group, completing the sequence previewed earlier."
+    },
+    {
+      "sentence_id": 26,
+      "text": "You can type a paper or news article on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the school-and-work group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It's much faster than writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Also, @CAPS10 you need more info on something, you could look it up online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the school-and-work discussion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "like @CAPS10 you are writing an article on dolphins, you could learn more about them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the preceding example."
+    },
+    {
+      "sentence_id": 30,
+      "text": "In conclusion I think computers are good things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Clearly signals the essay's conclusion and restates its overall position."
+    },
+    {
+      "sentence_id": 31,
+      "text": "They help with everyday life,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Begins a concise recap of the essay's three developed reasons."
+    },
+    {
+      "sentence_id": 32,
+      "text": "They are good for comunication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Continues the recap of the essay's major reasons."
+    },
+    {
+      "sentence_id": 33,
+      "text": "And last they help at school or work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Completes the recap and provides a final closing point."
+    }
+  ]
+}

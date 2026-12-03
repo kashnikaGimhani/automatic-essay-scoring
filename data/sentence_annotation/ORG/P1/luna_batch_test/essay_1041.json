@@ -1,0 +1,82 @@
+{
+  "annotation_order": 913,
+  "essay_id": 1041,
+  "gold_score": 2,
+  "prompt_id": 1,
+  "trait": "organization",
+  "essay_set": 1,
+  "overall": 6,
+  "content": 2,
+  "organization": 2,
+  "word_choice": 2,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': 2.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 6}",
+  "essay_text": "I think that people shouldnt use the computer's that much because it make's you want to be on it and on it day. Like yea you can play games on it and talk to people like other people you use of lec see I can understand that but the other people around you like that live's with you people that on the computer all day can spend time with there family and friends and to other places then going to look at them on the computer's I mean like to see other people that you see on the computer like chat or like webcam on the computer, you can maybe go see in a other state and go visited them. then being on the computer people that always on the computer should get out because there never going to do things is they are always on the computer, like when @CAPS1 on the computer @CAPS1 on it for a hour are so the I do things with family and friends, but not all the time that @CAPS1 on it, like i understand if you work on the computer at work and then finishing things at home for your work, but once in a you get to spend some time with family and friends, not @CAPS4 be on it all the time. Some people @CAPS4 come home and @CAPS4 go on the computer and that how people get lazy the start getting fat because they @CAPS4 go on the it and maybe stop to eat and back on the computer, then when they get off of it they will eb all tierd and stuff not feeling like going anywere @CAPS4 to sleep or like if they had sometimes to do after they would be all lazy an not wanted to do anything at all, that why people should get out more and do thing withe there family and friends to have fun withe there like.",
+  "genre": "Persuasive letter to a local newspaper",
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative Organization evidence aligned with the gold score; CONTEXT marks sentences without distinct structural evidence and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that people shouldnt use the computer's that much because it make's you want to be on it and on it day.",
+      "start_char": 0,
+      "end_char": 111,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "States the writer’s position and gives the essay a recognizable starting point.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Like yea you can play games on it and talk to people like other people you use of lec see I can understand that but the other people around you like that live's with you people that on the computer all day can spend time with there family and friends and to other places then going to look at them on the computer's I mean like to see other people that you see on the computer like chat or like webcam on the computer, you can maybe go see in a other state and go visited them.",
+      "start_char": 112,
+      "end_char": 589,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines a concession, family-time claim, and visiting people in one tangled progression, leaving their relationships unclear.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "then being on the computer people that always on the computer should get out because there never going to do things is they are always on the computer, like when @CAPS1 on the computer @CAPS1 on it for a hour are so the I do things with family and friends, but not all the time that @CAPS1 on it, like i understand if you work on the computer at work and then finishing things at home for your work, but once in a you get to spend some time with family and friends, not @CAPS4 be on it all the time.",
+      "start_char": 590,
+      "end_char": 1089,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The argument against constant computer use shifts among getting out, a personal example, and a work exception without clearly organizing those points.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some people @CAPS4 come home and @CAPS4 go on the computer and that how people get lazy the start getting fat because they @CAPS4 go on the it and maybe stop to eat and back on the computer, then when they get off of it they will eb all tierd and stuff not feeling like going anywere @CAPS4 to sleep or like if they had sometimes to do after they would be all lazy an not wanted to do anything at all, that why people should get out more and do thing withe there family and friends to have fun withe there like.",
+      "start_char": 1090,
+      "end_char": 1601,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Develops the inactivity point and ends by returning to the recommendation to spend time with family and friends.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

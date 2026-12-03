@@ -1,0 +1,82 @@
+{
+  "annotation_order": 404,
+  "essay_id": 19328,
+  "gold_score": 4,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 12,
+  "content": 2,
+  "organization": 4,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 4.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 12}",
+  "essay_text": "I was so bored “I was so bored but I know it would pay iof. I was on a flit to??? and it took/heavers. In that I hoven I went to the bathroom, eat lunch, plaed with my more sellfon, I sleped and then soller then I @CAPS1?? it we when there so ??? ??? ???.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was so bored",
+      "start_char": 0,
+      "end_char": 14,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces boredom, but the fragment alone establishes no distinct connection or progression.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "“I was so bored but I know it would pay iof.",
+      "start_char": 15,
+      "end_char": 59,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Connects boredom with an anticipated payoff, setting up the later flight and activities.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was on a flit to??? and it took/heavers.",
+      "start_char": 60,
+      "end_char": 102,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces a journey and its duration, giving context for the activities that follow.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "In that I hoven I went to the bathroom, eat lunch, plaed with my more sellfon, I sleped and then soller then I @CAPS1?? it we when there so ??? ??? ???.",
+      "start_char": 103,
+      "end_char": 255,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Lists activities during the established journey, developing how the narrator passed the time before an unclear ending.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

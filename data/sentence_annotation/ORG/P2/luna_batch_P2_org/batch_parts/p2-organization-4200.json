@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I dont think that they should remove music, movies, magazinwa, etc., Should be tooken away because if you take all of that away then there really wouldnt be anything to do in your spaire time but be bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_initial_reason",
+      "reason": "States the position and introduces boredom as the first reason for opposing removal."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I know alot of people couldn't handle being bored.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the boredom point without advancing the reason introduced in sentence 0."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I know I couldnt handle it if all I was bored all the time because someone took away music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the same boredom claim and extends the repetition rather than progressing to a distinct idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now it would be a different story if we never had music, movies, and all that other good stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related hypothetical, but does not by itself establish a distinct structural function or disruption."
+    },
+    {
+      "sentence_id": 4,
+      "text": "None would really care becaused they new what it was or hurd about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hypothetical in sentence 3 without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "How would you feel if you had to drive for @NUM1 hours and didn't have any music or magazines to read?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the already-developed boredom reason after the hypothetical, without integrating that detour into the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I'm thinking you would be really bored im guessing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_ending",
+      "reason": "Restates the boredom point and ends without resolving or closing the argument."
+    }
+  ]
+}

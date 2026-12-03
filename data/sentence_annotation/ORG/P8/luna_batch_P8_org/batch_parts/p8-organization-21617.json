@@ -1,0 +1,388 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Morose and somnolent, I woke up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator’s gloomy state, which frames the day’s progression toward its unexpected laughter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I woke up to go to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the destination without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Going to @LOCATION1 to watch a few basketball games, I was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the immediate purpose of the trip without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Although I was unable to partake in the activity because I was @CAPS1 injured in the previous week of practice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the injury that explains the narrator’s limited role during the games and contributes to the gloomy opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Unfortunately though, I still had to go and support my friends and teammates.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Clarifies the circumstance that brings the narrator to the event despite being unable to play."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was about @NUM1 o'clock when we all got onto the bus and set off to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the departure as an ordinary chronological step."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All of my friends were mirthful and talkative; but me on the other hand, I was in a lackadaisical stare.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Establishes a contrast between the group’s mood and the narrator’s, framing the emotional change resolved at the end."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The bus ride seemed to last a whole lifetime; but in two hours we arrived at our destination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the group to the destination in chronological order."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@LOCATION1 had a nice school; but we were all about to find that it sometimes resembled a ghost town.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the unexpected deserted atmosphere that the following sentences explain."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The high school seemed lifeless in comparison with other schools we had played at in the past.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the setting introduced by the preceding anticipation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There was nobody around and not a soul to be heard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary elaboration of the deserted setting."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We all sat there patiently waiting; then, after maybe five minutes or so a man showed up and led us to the locker rooms.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the wait to the arrival that enables the group’s next stage at the venue."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The boys had to wait till the girls were done playing their game; so, we all went and started shooting on one of the auxiliary courts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the boys use the auxiliary court while waiting, connecting the delay to the next activity."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Although, sadly due to my injury I could not participate in the activity.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the narrator’s inability to join the activity as a local detail."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They were all having so much fun screwing around down there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the group’s activity without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Just the thought of not being down there with them made me ill.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator’s reaction to the established exclusion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After the girls game we all went to change.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Marks an ordinary chronological transition."
+    },
+    {
+      "sentence_id": 17,
+      "text": "After that we all sat there, joking around and waiting for our coach to come in and give us our pre-game pep talk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the wait before the coach’s talk as a routine intermediate step."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It seemed like ages before our coach finally came into the locker room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the waiting episode without adding a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 19,
+      "text": "He talked about what we should and shouldn't do in order to get the win.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies ordinary information about the pre-game talk."
+    },
+    {
+      "sentence_id": 20,
+      "text": "When the game started I was really getting depressed, but I sucked it up and cheered on my team.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Shows the narrator responding to the earlier gloom by choosing to support the team."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The first half of the game was great and we were on top.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the team’s initial performance as part of the game sequence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Although the second half wasn't so great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Signals the reversal from the promising first half, setting up the loss and its emotional consequence."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We only scored six points and ended up losing the game by a large margin.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the outcome of the game reversal."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My friends tried to be stoical; but I could tell that they were ashamed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the friends’ reaction to the loss."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Ashamed of their performance in the second half.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the immediately preceding sentence’s explanation that the friends were ashamed of their second-half performance."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This once again made me feel sad and depressed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the team’s loss to the narrator’s reaction without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Next, I had no choice but to go and watch two more games in the old, vulgar, and uncomfortable bleachers of @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves the narrative from the team’s loss to the additional games the narrator must watch."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The first of the two games was a great one; we won by two points.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the first additional game and its outcome."
+    },
+    {
+      "sentence_id": 29,
+      "text": "The next game on the other hand, was a very boring one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Distinguishes the second game from the first as ordinary episode detail."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It seemed to take forever; but the worst of it was the fact that we lost.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the second-game account with its outcome."
+    },
+    {
+      "sentence_id": 31,
+      "text": "After that final game I had to wait for my cousin to come out from the locker room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Transitions from the games to the departure sequence with the cousin."
+    },
+    {
+      "sentence_id": 32,
+      "text": "When he did, we went to check out with our coaches; we had to check out in order to ride home with our parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the required check-out step that enables the ride home."
+    },
+    {
+      "sentence_id": 33,
+      "text": "So off we went; but first we had to get something to eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Carries the departure sequence forward while introducing the meal stop that leads to the central humorous incident."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Once again, like all the times before we chose to eat at @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the familiar restaurant as setting detail."
+    },
+    {
+      "sentence_id": 35,
+      "text": "We went through the drive through, got our food, then pulled over so we could eat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports routine actions leading into the meal."
+    },
+    {
+      "sentence_id": 36,
+      "text": "At first everything seemed right; but then my cousin noticed he didn't receive the @CAPS2 he ordered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the first order problem and shifts the meal from routine to the developing comic incident."
+    },
+    {
+      "sentence_id": 37,
+      "text": "So we went in to get the problem solved.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate response to the first order problem."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Afterwords, we were all kind of joking about the restaurant not getting the order right; then I took a bite of my burger.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Connects the first mistake and the group’s joking to the narrator’s discovery of another mistake."
+    },
+    {
+      "sentence_id": 39,
+      "text": "It was then that I realized I had received a burger without a patty.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Delivers the unexpected second mistake that escalates the restaurant episode into the day’s central comic event."
+    },
+    {
+      "sentence_id": 40,
+      "text": "I was really upset that @ORGANIZATION1's made such a silly mistake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the narrator’s immediate reaction to the discovery."
+    },
+    {
+      "sentence_id": 41,
+      "text": "So once more me and my cousin went in to the restaurant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the response to the second mistake."
+    },
+    {
+      "sentence_id": 42,
+      "text": "When told what the problem was they were all just in shock.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the restaurant staff’s reaction within the unfolding incident."
+    },
+    {
+      "sentence_id": 43,
+      "text": "They couldn't believe what they had done.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the staff’s shock without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 44,
+      "text": "So after they all settled down they made me another burger.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the order problem and completes the restaurant incident before the return-home reflection."
+    },
+    {
+      "sentence_id": 45,
+      "text": "Me and and the family were all having a ball about the events at the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the restaurant mishaps to the family’s shared amusement, turning the incident into a collective experience."
+    },
+    {
+      "sentence_id": 46,
+      "text": "It was a great trip home fillled with lots of fun and laughter; which was not what me, my cousin, or anybody else expected.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_closure",
+      "reason": "Returns to the earlier expectation of a gloomy day and completes the emotional arc with the unexpected laughter on the trip home."
+    },
+    {
+      "sentence_id": 47,
+      "text": "So in the end of my once gloomy day, I found myself stricken with laughter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by resolving the opening gloom through the narrator’s eventual laughter."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 my name is @CAPS3 and I do not no where to start this letter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Begins with a direct salutation and establishes the letter's opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Im writing you this letter to let you know that I think that not everyone should use a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the writer's position and introduces the letter's subject."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason not everyone should use a computer is because they get so distracted in the computer they forget about school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first reason in a sequence of announced reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My second reason not everyone should use a computer is because they @CAPS4 dont spent time with there parent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Continues the announced sequence by identifying a second reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My third reason they shouldn't have people use the computer often is because they would get sick.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the opening sequence by identifying a third reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My firs reason computer shouldnt be used often is because they forget about school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_development",
+      "reason": "Returns to the first previewed reason to begin developing it in the body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They forget about it in the way that there so distracted writing or chating or playing @CAPS4 that they forget about school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS5 reason is because their grades get low.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail related to school without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They dont do homework either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the school-related idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My second reason is because they dont parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from the first reason to the second previewed reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Are more could be there so the computer they dont.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_progression",
+      "reason": "Introduces an unclear, disconnected idea that interrupts development of the second reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My third reason is because their get computer there get @CAPS4 they dont and not @CAPS5 could that they dont get no education for being in the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Although it signals the third reason, the ensuing ideas do not form a coherent development of that reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That is why is bad to use a computer a lot I hope u understand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding summary and closes the letter."
+    }
+  ]
+}

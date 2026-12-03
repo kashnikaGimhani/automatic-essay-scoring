@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " So many people sing songs and write stories about sad depressing events, like it's the only thing life consists of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opens with a general observation that introduces the topic but does not yet establish the personal narrative."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We seem to never stop and focus on the little things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening reflection without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If we could stop and appreciate those little things, everyone would realize just how much they really have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a related general claim, but does not establish a specific narrative development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In some way or another we all seek pity and for some reason we want to have the worse story.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Extends the generalized opening discussion of sad stories and appreciation, delaying the personal examples."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Like it's some sort of competition.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Repeats and elaborates the preceding claim that people compete to have the worse story."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I personally don't want to have the worse story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the writer's perspective within the opening reflection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you just \"go with it\" things seem more lighthearted, care free, and people would rather be around someone that makes them feel good and happy than someone that makes them feel sad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a general explanation of the writer's outlook before the examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There is many times where I could have chosen to stay mad and upset, but instead I chose to just laugh, and not make a big deal out of a small mistake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Frames the subsequent experiences around choosing laughter rather than remaining upset."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example, @DATE1 was the @CAPS1 dance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the first concrete experience that illustrates the preceding framing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was supposed to be there early to finish decorating, but I was late (like always).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies ordinary background for the dance-day incident."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It didn't really matter that I was late because when I got there I found out that it was canceled.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Reverses the expectation established by the plan to arrive early and introduces the incident's main complication."
+    },
+    {
+      "sentence_id": 11,
+      "text": "By the time they decided to cancel it (due to a power outage) my parents already drove away and they didn't have their cell phones with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the cancellation leaves the narrator without an immediate ride."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was stuck at the school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the immediate situation after the complication."
+    },
+    {
+      "sentence_id": 13,
+      "text": "While I was trying to get hold of somebody to pick me up, two of my friends showed up, even though I told them that the dance was canceled.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next event in the episode without a distinct organizing effect beyond its chronology."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My friend's mom was nice enough to come pick us up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the practical next step after the friends arrive."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We met the rest of our friends downtown, where we decided to go to @LOCATION1's and play arcade games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the group to the next activity in the chronological account."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We had an amazing time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly characterizes the outing without a distinct structural role."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We all got matching rings and I got two lollipops.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary details from the outing."
+    },
+    {
+      "sentence_id": 18,
+      "text": "When we were done we went up to our friends house, where we watched movies and ate popcorn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the events in time order."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I had eaten way to much sugar and was super hyper!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background for the narrator's behavior at the gathering."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I kept saying a ton of random things, but it made for a great evening full of laughing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Connects the narrator's hyper behavior to the laughter that fulfills the essay's framing."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I could have been really upset that the dance was canceled, all of us could have, but we made the most out of what we had and ended up having a really good time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the cancellation episode by explicitly contrasting the possible disappointment with the group's successful response."
+    },
+    {
+      "sentence_id": 22,
+      "text": "And I personally think it was more fun than the dance would have been.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Reflects on the outcome of the first episode and reinforces its unexpected resolution."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Another example is when I was a freshman.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly signals a second, thematically related example rather than leaving its relation to the first implicit."
+    },
+    {
+      "sentence_id": 24,
+      "text": "There was one day that seem particularly hard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the difficult situation that the second example develops."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I felt like nobody wanted to be my friend or hang out with me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the narrator's feelings during the difficult day."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I remember sitting in the hall by myself, feeling like nobody cared.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a concrete detail of the narrator's isolation."
+    },
+    {
+      "sentence_id": 27,
+      "text": "A senior that year came up to me and started talking to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the interaction that changes the direction of the isolated scene."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I remember him telling me that it's harder frown than it is to smile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Supplies the advice that prompts the narrator's shift in perspective."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I realized that he was absolutely right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the narrator's response to the senior's advice and completes that interaction's immediate development."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Even though smiling takes more muscles, frowning in the long run has a worse effect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the preceding realization without changing the episode's organization."
+    },
+    {
+      "sentence_id": 31,
+      "text": "If I could go back to that day I wouldn't be such a drama queen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Looks back on the established difficult day and interprets the narrator's response to it."
+    },
+    {
+      "sentence_id": 32,
+      "text": "I was making a big deal out of something that wasn't even true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the narrator's retrospective judgment of the situation."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I always say things that I latter regret, but if I just \"go with it\" it doesn't seem near as bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Broadens the reflection from the resolved example to a recurring claim without clearly connecting that claim to the specific event."
+    },
+    {
+      "sentence_id": 34,
+      "text": "If I could, I would write a dozen songs that have no sad or depressing meaning.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Moves from reflection on the personal examples to an imagined writing project that is not developed as part of either episode."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Or a millions books based on the happiest things in life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Continues the undeveloped imagined-project aside rather than advancing or resolving the personal narrative."
+    },
+    {
+      "sentence_id": 36,
+      "text": "If you fall down, it's better to laugh than to run away crying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general maxim consistent with the essay's theme."
+    },
+    {
+      "sentence_id": 37,
+      "text": "What won't kill you will make you stronger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general saying without a distinct connection to the narrated episodes."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Lots of things make you stronger, like: breakups, heartaches, @CAPS2.E class, and of course laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples in a general reflection on strength and laughter."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Laughing also makes you live longer; so why wouldn't you laugh as much as you possible could?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Ends with a generalized claim and rhetorical question rather than returning to or resolving the personal experiences."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient because I was hunting it was a cold @DATE1 play I am sitting in blind with my dad waiting for a deter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the hunting situation and the wait with his dad that the later events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It`s almost eight �o� clock and we have been out there since @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Adds the duration and time of the established wait, framing the approaching animals as an anticipated outcome."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We hear the ducks and geese making noises in the marshland next to us, we could see the trees dance in the wind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides sensory detail about the setting without distinctly advancing or connecting the hunting events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Smell the trash dance of grass and the morning fog.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another sensory detail, with no distinct structural effect on the event sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then out at nowhere at @TIME1AM then came another doe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces an animal appearing during the established wait, advancing the hunting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They went by us with caution so I got the gun ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the animals' cautious passage to the narrator's action of preparing the gun."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then out came the eight point bunch",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the next animal encounter after the doe, setting up the shot that follows."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I shot him through the heart and lung.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the encounter with the eight-point buck from its appearance to the shot."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I also gutted him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds the next action after the shot, continuing the episode's sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The year at @DATE2 in the youth hunt I was patient and it paid off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the idea of patience and frames the hunting outcome as its payoff, closing the account."
+    }
+  ]
+}

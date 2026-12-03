@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 @CAPS3,           I have been through some different libraries lately to see what other kind of information they had.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_opening",
+      "reason": "Addresses a public audience and opens with an observation that leads into the library issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am also afraid to tell you that i have seen a censorship problem with our public libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the central issue after the opening observation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I can understand why they might censor some of the more mature/graphic novels because of the children going in and out of the library all day, but, i do not believe that everyone else shouldnt be able to get the books they want because of content issues.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_qualification",
+      "reason": "States the position and acknowledges a qualification that frames the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One reason why i think there shouldnt be censorship in libraries is because some people need to find information on certain topics and there might not be any reliable information on it on the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly signals and introduces the first reason supporting the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "if students in highschool or college dont have the information they need to write a paper or do a project for their classes then their grade could drop and also they could fall behind in work becauase theyre trying to catch up to where everybody else in their class are working.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the academic consequence within the first reason without a separate structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another reason I think censorship in our libraries is because some of the things they censor could be the only copy of the book or the only one thats close to where you live.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_transition",
+      "reason": "Marks a new reason and distinguishes book availability from the preceding information-access argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If they censor the one book that you need then that could possibly ruin the whole book for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the availability reason but does not independently shape the essay's organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I believe that if a person is over the age of @NUM1, they should be able to take out any book they want and have it be uncensored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_development",
+      "reason": "States a specific age-based qualification that develops the essay's position."
+    },
+    {
+      "sentence_id": 8,
+      "text": "some people @MONTH1 take offense to some things written in these books, but if they dont like something, they shouldnt check it out in the first place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Presents an objection and responds to it, extending the position's development."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are plenty of people around this world that have interest in millions apon millions of different topics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Introduces a further interest-based argument after the age and objection discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also, some people @MONTH1 not be able to reasearch or explore their topics as much as they would like to because of the censorship problem in public libraries.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to limited access to information, overlapping the earlier access reason rather than clearly distinguishing this argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "if people could learn more about their interests they could go on to bigger and better things or maybe even just get a little bit smarter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the interest-based argument without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In conclusion, I believe that censorship in libraries should be banned because of the problems it can cause and the effect it has on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and restates the central position."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Censorship is a problem that needs to be dealt with as quickly and effecintly as possible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final call to action that completes the essay's public argument."
+    }
+  ]
+}

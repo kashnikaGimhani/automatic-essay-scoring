@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A @DATE2 ago my @CAPS1 was brought into the @ORGANIZATION1 because of her incision from a previous operation panste open.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family member’s medical situation that explains the later visits and missed school."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because of @DATE2 physical coller coaster, I have missed three days @DATE1 and one day @DATE2 of school so far because I was gone visiting her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the medical situation and visits to the narrator’s absences, establishing the problem of catching up."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Now I'm back and trying to catch up with all my classes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the absences to the narrator’s return and establishes the goal developed in the following sentences."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So far I've achieved that goal with @CAPS2 and social @CAPS3, but have yet to catch up in the other subjects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the catch-up goal with partial progress and identifies the remaining challenge."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Although students are only allowed one day to make up what they missed per day they were gone, my other teachers have been extremely patient and helpful to me and willing to hold off grading me until and the time catch up in their class I think I'll make it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the make-up-time constraint to the teachers’ patience and accommodation, then closes with the narrator’s confidence about catching up."
+    }
+  ]
+}

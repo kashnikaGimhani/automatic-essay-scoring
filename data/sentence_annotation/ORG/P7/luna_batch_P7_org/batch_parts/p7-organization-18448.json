@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In the writing prompt, I chose to write a story about a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the account as a patience story, establishing the focus developed through the fishing trip."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am going to talk about the time I skipped school to go fishing with my dad and my uncle @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central fishing-trip episode that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I didn�t get to sleep in very much, I still got up at about the same time I do to go to school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a detail about getting up for the trip without establishing a distinct stage or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to get out of the house before my brother saw me because he wasn�t going with us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator needed to leave discreetly before the trip could proceed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We got in the car, and drove to my uncle @PERSON1�s house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from leaving home to reaching the next preparation location."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When we arrived at his house, my dad started packing everything onto the boat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects arrival at the uncle’s house with preparations for the fishing trip."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Once we did that, we hopped in my uncle @PERSON1�s old, rusty, red truck.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Uses the completed packing as the transition to the next stage, setting out in the truck."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The red paint was chipping all over the truck.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a truck description without changing or connecting the trip’s progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We started to drive, and my uncle @PERSON1 had to keep watching  the boat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the journey after getting into the truck and maintains the movement toward fishing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The boat was very small.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a description that is elaborated by the following details but does not itself create a distinct stage."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It just barely fit all of us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the boat’s size without advancing the episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It was only about a foot and a half wide and about @NUM1 foot long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further describes the boat without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It scared me when we put the boat in the water and started driving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the boat’s launch and movement with the narrator’s reaction, adding a new stage in the trip."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We went through a gorgeous river all the way to the back of the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the journey from launching the boat to traveling along the river toward the fishing location."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The @ORGANIZATION1 were on is called @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a location reference, but its relationship to the surrounding journey is not distinctly developed."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It is in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a location detail without a distinct effect on the episode’s progression."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I was patient right when we got in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the arrival at the fishing place to the account’s central patience theme."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I thought we were going to stand, so I was having second thoughts on fishing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces an expectation and hesitation that set up the clarification in the next sentence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It turns out, we just sat in there while we fished.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the concern about having to stand by clarifying what fishing was actually like."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We fished for a good @NUM2 hours that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the duration of the fishing episode, developing the context for the later account of waiting."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I was so very patient waiting for my bobber to go down so I could set the hook.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the extended fishing episode to the specific anticipated event that required patience."
+    },
+    {
+      "sentence_id": 21,
+      "text": "�@CAPS1� my uncle @PERSON1 said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the uncle’s call, leading into the explanation of the fishing term in the next sentence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It means that the bobber is going under the water like a submarine does.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Explains the uncle’s call and keeps the fishing action intelligible within the episode."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We had @NUM2 rods out at once!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a new detail about how the fishing was underway after the bobber explanation."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@NUM4 pike rods, and @NUM1 bluegill rods!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the breakdown of the rods without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I caught the biggest blue gill of the day that day!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the waiting and fishing activity to a concrete outcome of the trip."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This day was one of the best days of my life!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed fishing episode and gives the outcome an evaluative closing."
+    },
+    {
+      "sentence_id": 27,
+      "text": "That is about the time I had to be patient on the @ORGANIZATION1 for @NUM2 hours straight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the patience and duration established during the fishing episode to close the account."
+    }
+  ]
+}

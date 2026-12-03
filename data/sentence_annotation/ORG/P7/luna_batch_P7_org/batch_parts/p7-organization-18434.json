@@ -1,0 +1,128 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "As I waited at the airport, I gazed at all walking by",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the airport waiting situation developed through the questions about the delayed arrival."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I pondered these thoughts in my head: �when will @CAPS2 be here?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the anticipated arrival that motivates the narrator's continued waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "� @CAPS1 long have I been waiting and what time is it, wasn�t his flight supposed to be here @NUM1 minutes ago?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established wait by showing that the flight is overdue and the narrator is growing impatient.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS1 long have I been waiting and what time is it, wasn�t his flight supposed to be here @NUM1 minutes ago?"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then suddenly I heard a soft female voice �@CAPS2 will be here soon, honey dont worry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "The reassurance responds to the narrator's concerns and advances the waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "� I dont understand @CAPS1 my mother told a @NUM2 year old not to worry it was in our nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This unclear aside does not establish a distinct connection or progression in the episode.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I dont understand @CAPS1 my mother told a @NUM2 year old not to worry it was in our nature."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was about to lose my patience, but then I asked myself �what good does complaining do?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the growing impatience to the narrator's self-questioning and change in response."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It only makes you upset.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Supplies the reasoning behind the narrator's decision not to complain."
+    },
+    {
+      "sentence_id": 7,
+      "text": "� @CAPS3 these things ran through my mind, I gained back my patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows the result of the preceding reflection: the narrator regains patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS3 these things ran through my mind, I gained back my patience."
+    },
+    {
+      "sentence_id": 8,
+      "text": "An hour later, I felt my mom shaking my shoulder and telling me to wake up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode forward from waiting and regaining patience to waking an hour later."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When I opened my eyes, I saw my dad standing in front of me, I ran to him and gave him a hug.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects waking to seeing the awaited person and the resulting reunion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "�I almost lost my patient�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Revisits the earlier risk of losing patience after the reunion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS4 glad I stayed patient because if I wasn�t it would�ve ruined my fathers trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects staying patient to the narrator's reflection on how impatience could have affected the trip."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Patience is a good thing to have, you can gain or lose things from it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Draws a general lesson from the preceding account of staying patient and reuniting with the father."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In this case I think I gained something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns the general reflection to this episode and gives the narrative a concluding judgment."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "the author ketherine paterson is like letting you know like life is going to dont be behain go forword and grab the book from the shelf fot you and for your children because most of the book are gone because other people got them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_introduction",
+      "reason": "The opening invokes Paterson but does not establish a clear, coherent direction for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "i would go to the library and grab the book from the shelf for me and my kids.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "It repeats the opening's idea of grabbing books without developing or clarifying that point."
+    },
+    {
+      "sentence_id": 2,
+      "text": "mom can grad some good books for the kids like a book that have the parts of the body grammer so they can start learning something rite no that they are lilttle and they will ganna star to make sentences.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This gives an example supporting children's learning but has no distinct organizational function beyond developing that reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "in @DATE1 in warsaw school the principal decide to remove everything from the library because people didnt go and check out books,music,movies,megazines, etc he decide to remove them because people didnt check out nathing and most of the people put everything in obserbation but my question is why people didnt check out something for their kids so they can start to read to learn something from their moms school.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "The school anecdote shifts to a new example and repeats the lack-of-checkouts explanation, leaving its relationship to the earlier learning point unclear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "in my  opinion if i would the principal of the school i wouldnt take of the books nathing about the library i would live everything so they can grab the books from the shelf and check them out so the kids start to lear how to read they ganna learn something special from their mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "It states the writer's position on the school example and closes by returning to the children's learning idea."
+    }
+  ]
+}

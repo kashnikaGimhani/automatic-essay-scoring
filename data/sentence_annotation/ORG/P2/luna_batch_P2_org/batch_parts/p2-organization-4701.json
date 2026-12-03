@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@CAPS1 are many prespectives on censorship in our country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the essay's topic of censorship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Thats just how our country is we have different oppinions on everything we do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Introduces differing opinions as a reason relevant to the censorship discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But we have to live with it, @CAPS1 are many different prespectives that come from old, young, parents, and children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the point about differing opinions immediately after sentence 1 without advancing the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In libraries @CAPS1 are some books,music, etc that @MONTH1 be offensive to people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies potentially offensive library materials without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But we all have different oppinions therefore we can never listen to one pupil.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Connects the earlier point about differing opinions to a claim against letting one person's view control access."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Or it would start a fight between people that disagree with him/her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the preceding claim without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think people that go into the library should be mature about what goes on in @CAPS1 otherwise they shouldn't be in @CAPS1 looking at whatever they are wanting to read about.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from opposing one person's control to a maturity requirement without connecting that recommendation to the preceding reasoning."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The library is opened for the public and has lots of knowledge it shares with us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct knowledge-and-public-access reason for the following argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But if we get rid of all the censorship then it denies people knowledge.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the knowledge point into an argument about the consequences of removing censorship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The books that they would get rid of would be because of the children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from the knowledge argument to children's access without clearly establishing how this point relates to retaining censorship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Because parents don't want children to look @NUM1+ material that is not appropriate for them so they try to keep it hidden.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Explains the preceding point about children and why parents seek to limit their access."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I think we should keep censorship around because it would deny knowledge to people if we did not keep it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the position and returns to the knowledge argument as the essay's closing claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "And we should remind parents that some things in the library is not suitable for childrens eyes and let them be responsable for what thier children look at.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "Adds a new parental-responsibility recommendation after the apparent closing claim, leaving its relationship to the central knowledge argument unresolved."
+    }
+  ]
+}

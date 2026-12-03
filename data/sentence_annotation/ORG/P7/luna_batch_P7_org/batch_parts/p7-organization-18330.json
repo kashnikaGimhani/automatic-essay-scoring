@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 is waiting patient when the class is talking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the classroom disruption and waiting situation developed by the clapping and return to teaching."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I the class closet at ping she will clap third time until they stop talking or quiet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops how the teacher responds to the class talking and connects that effort to the class becoming quiet."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When they quiet down she would continue teaching then???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Shows the outcome anticipated in the prior sentence: teaching continues after the class quiets."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 is talking we should be waiting patient and untill she is down talking to us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the teacher's talking to students waiting until she finishes, extending the classroom patience example to the students' turn."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That is how @PERSON1 be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the preceding classroom example as an illustration of the teacher's patience."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, Who ever this concerns",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Provides a recognizable, though incomplete, letter salutation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people are to obssesed with computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Introduces the essay’s concern about excessive computer use."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They usually stay up all night playing games or going on @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the introduced concern."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The people who love computers rarely iteract with people they like to be left alone with no one bothering them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about computer users without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some people that go online to research stuff are probable being lied to maybe someones just messing with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another claim but does not clearly organize the essay’s progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you love computers so much that you stay up all night and don't get any sleep then you miss work and you get tired then you know you have a problem so quit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the sleep-related example within the concern about excessive use."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You dont want to stay up al night.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the sleep point without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Because you could have something important to do and you miss it like your childs party becuse you husband or wife typed to wake you up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a consequence and example related to the preceding sleep discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But you didn't want to go you miss it and your child never trust you again when you stop interacting with other people you really got a problem because you need want to go any were but to get junk food and soda.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_idea_groups",
+      "reason": "Runs together the missed-party consequence, reduced social interaction, and food habits without clearly grouping their relationships."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computers all the time is bad for you sometime you get cranky when someone takes it away that is when you need to realize what you are doing and go get some exercise is what you need you got to get some or you end up unhealthy which is bad for you and you want to stop that habit and get a new one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops a related health consequence and advice within the anti-computer argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When your write a report you tend to go to the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Opens a distinct research-related reason after the discussion of excessive use and health."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It @MONTH1 be agood sorce but it could be lying and you could turn in the worst report ever you @MONTH1 of copy and pasted but you could still the not have to be your reliable sorce use your use a good good book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the internet-reliability point introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The internet is a bad thing it could consume you don't use it all the time the people make computer should shut all the computers world for one week so we know how it is with out internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends with a broad restatement of the anti-computer position and a final appeal."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I'm writeing to you today to show how I feel on how computers have an effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter's purpose."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers have a very strong effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the topic without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can cost people to gain weight, cost problem to there eyes and you couldn't pay bills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons that the body develops in sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We all know that we all gain weight at some point in our life, and we can lose that weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the first reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But if you on a computer for six hours a day you dont have time to cook a real meal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So what do you do, you eat alot of junk food.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Do you really want to be the reason why someone is over weight?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a persuasive question within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Picture yourself looking at bright computer sreen for six hour non-stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins development of the eye-related reason previewed earlier."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Do you think that your eyes are going to be fine",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the eye-related argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I disagree.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a position within the eye-related argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When I really tried I cant even keep my eyes open and I'm pretty sure you cant say that your eyes are going to be fine when you just got looking at a bright sreen in the dark.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies explanation within the eye-related argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Can you see yourself quiting you just because you say your going to work at home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Shifts to the bill and work-related reason previewed earlier."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But you dont do your work, and get fried, now how are you going to pay your bill with no money?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the bill and work-related reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Once your power goes out you have noting to do because you got fired all because of you computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the third reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Now what are you going to do with your life?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the third reason rather than introducing a distinct structural move."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Well that all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Signals the end of the body before the letter's final remarks."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I would like to thank you for your time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional closing to the letter."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And I hope you agree with me for my three reasons you can gain weight, eye problem and how are you going to pay your bill?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Returns to the three previewed reasons and restates them as the final appeal."
+    }
+  ]
+}

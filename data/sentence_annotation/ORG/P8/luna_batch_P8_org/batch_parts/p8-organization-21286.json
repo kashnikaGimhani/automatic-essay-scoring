@@ -1,0 +1,388 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Laughter is a important part of life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General opening claim, without yet establishing a specific narrative structure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is important in my life because it makes me happy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Repeats the opening claim about laughter's importance before the narrative begins."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I am going to tell a true story about why laughter is so important to me and to my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the account as a story and identifies the idea that the subsequent episodes develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "On days that I would be sad because of some stressful and unhappy things that were happening in my life at the moment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the recurring circumstance that explains why the friend visits and tries to cheer the narrator."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My friend @CAPS1 would come to my house to cheer me up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the friend and his role in the situation established immediately before."
+    },
+    {
+      "sentence_id": 5,
+      "text": "He would cheer me up by making me laugh, a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the general response that the following examples illustrate."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The main ways that he could make me laugh, when he would notice that I am sad were, tickling me randomly a lot, saying a funny joke or asking me a silly question and by making me play a video game or two, that I was very embarrassingly bad at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the three categories that organize the ensuing account."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The first way he can get me to laugh is by tickling me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Signals the first of the previously previewed examples and begins its development."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When he would come over we would just sit around and talk about random stuff that popped into our heads.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary scene detail within the first example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He would notice me getting sad at some point and he would say that if I didn't cheer up he would tickle me so that I laughed to get cheered up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's sadness to the friend's stated plan, setting up the tickling episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I wouldn't really cheer up so that he could make me laugh, to cheer me up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate step in the established interaction."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So, he would start to tickle me a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows the response that follows from the narrator not cheering up."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I am ticklish basically everywhere, so I would laugh hysterically and it was so much fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the immediate effect of the tickling within the episode."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After he would finally stop tickling me, I would still be laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first episode's ordinary event sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If I were to get sad again, he would just keep on tickling me until he was sure that I was happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further instance of the same interaction without a distinct structural shift."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I would get happy that day because of laughter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_resolution",
+      "reason": "Closes the first example by stating its outcome, happiness from laughter."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Another day that he was over just hanging out with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Marks a new episode, moving from tickling to the next example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I might not have been having that great of day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary background for the second example."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We would be watching a movie and eating pop corn or watching t.v., and he would notice that I wasn't really that happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes the scene and circumstance within the second episode."
+    },
+    {
+      "sentence_id": 19,
+      "text": "So, he would try and make me laugh to cheer me up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the response that the following details illustrate."
+    },
+    {
+      "sentence_id": 20,
+      "text": "He would get me to laugh by saying some funny silly joke or asking me a weird random question.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example of how he tries to cheer the narrator."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Little funny things like that will always make me laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General reflection on the example, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Through out the day or while watching the movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief fragment of timing detail within the second episode."
+    },
+    {
+      "sentence_id": 23,
+      "text": "He would say something like it is so nice outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary example of the jokes already introduced."
+    },
+    {
+      "sentence_id": 24,
+      "text": "When it really wasn't, he was just making me laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the preceding joke's purpose."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Or, something in the movie would happen and he would say how that would never be possible in real life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same episode."
+    },
+    {
+      "sentence_id": 26,
+      "text": "He would just get me to laugh to cheer me up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the purpose of the examples in the second episode."
+    },
+    {
+      "sentence_id": 27,
+      "text": "In addition to tickling me and saying something funny to make me laugh, he would also make me play a video game to get my mind off things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the new video-game example to the previously described ways of cheering the narrator."
+    },
+    {
+      "sentence_id": 28,
+      "text": "At his house one time he said that we should play some fun video games for something to do, because it would be rainy outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets the circumstances for the third example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "At first he would show me how good he is at one of his favorite video games, likeAssassins @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary initial action in the game episode."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Then he would say that I should try to play it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the local sequence of actions."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I was not very good at it but it was fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the narrator's experience in the game episode."
+    },
+    {
+      "sentence_id": 32,
+      "text": "I am not used to the controls of an @CAPS3 @CAPS4 so I wouldn't know how to do some things, and he would make fun of me for it because it was actually supposed to be easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the difficulty and teasing within the established episode."
+    },
+    {
+      "sentence_id": 33,
+      "text": "When I couldn't do something I would laugh about it and give the controller to him because I couldn't do it and he could.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's difficulty to laughter and handing over the controller, developing the example's outcome."
+    },
+    {
+      "sentence_id": 34,
+      "text": "That would make me laugh because I couldn't do something simple like run up a wall in the game, so, I would have to give it to him to do and that was funny to us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further elaborates on the same game incident and why it was funny."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Being bad a video games is funny to me and it make me laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Generalizes from the game example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 36,
+      "text": "In turn that would make me happy which is important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Connects the final example back to the essay's framing idea that laughter leads to happiness."
+    },
+    {
+      "sentence_id": 37,
+      "text": "In conclusion, by my friend @CAPS1 tickling me a lot, saying something weird and random, that is silly and funny or, by getting me to play video games that I was bad at and had to have him do it for me, would make me laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Recaps the three previously developed examples as the account moves into its conclusion."
+    },
+    {
+      "sentence_id": 38,
+      "text": "By him making me laugh, a lot, it made me very happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the central outcome already summarized in the preceding sentence."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Laughing is very important part of my life and this story.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the importance claim already framed in the opening and restated in the conclusion."
+    },
+    {
+      "sentence_id": 40,
+      "text": "It is important because if I didn't laugh as much as he makes me, I would not be as happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the stated importance by returning to the essay's central happiness connection."
+    },
+    {
+      "sentence_id": 41,
+      "text": "If I am not happy, that isn't a good thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general reflection related to the conclusion's happiness point."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Because, being happy is a very important part of any life and relationship.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Extends the conclusion into a general claim about happiness and relationships, repeating the importance rationale rather than advancing the story's closure."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Most of the ways I can get happy are by laughing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the established laughter-to-happiness connection in the already extended conclusion."
+    },
+    {
+      "sentence_id": 44,
+      "text": "So, this story shows that laughing is very important part of my life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Reasserts the conclusion's importance claim after it has already been repeated."
+    },
+    {
+      "sentence_id": 45,
+      "text": "You could also say that is important in my relationship with @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Adds another broad importance claim after the conclusion has repeatedly stated the same point."
+    },
+    {
+      "sentence_id": 46,
+      "text": "He make me laugh which makes me happy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the central causal relationship already summarized several times in the conclusion."
+    },
+    {
+      "sentence_id": 47,
+      "text": "That is very important to me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Ends by repeating the importance claim without adding further resolution."
+    }
+  ]
+}

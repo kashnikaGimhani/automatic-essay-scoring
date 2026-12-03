@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that we should have computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position at the beginning, giving the letter a basic opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because it help us find pleopl and it help us talk to peopl and it help you srech thing too",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The reason begins as a fragment and runs directly into unrelated examples, leaving the opening argument poorly organized."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I can have a brother that I never knew before",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting computer use without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "then you can find that brother.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then I can talk to my firend online if I go to myspace or @CAPS1 because you can in @MONTH1 be have firend on myspace, and by srech this you can find new thins and you can look up this like weather in a different country or state",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Shifts among talking to friends, searching for things, and weather information in one extended group without clearly organizing their relationships."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I can find out how cold it is in taxes and you can srech an up to see how old it can be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the ongoing search-information discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Or how old it can get.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_closure",
+      "reason": "Ends with an isolated fragment that does not provide a clear or complete conclusion."
+    }
+  ]
+}

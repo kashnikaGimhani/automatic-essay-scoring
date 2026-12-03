@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I think your wrong!!.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "Uses a newspaper-letter salutation and states a position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I totally disagree with this letter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People need computers to do research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a reason, but does not distinctly organize or connect the essay's ideas."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also helps us keep in contact with others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another thing is @CAPS1 can get anything needed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Signals another reason that is later developed as the final major idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First, @CAPS1 need computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Begins an explicitly ordered discussion of the previewed reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 need computer to help us with research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research reason without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Instead of picking up a book you can go online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting comparison within the research idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It's faster and easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the ongoing research argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, You can look up information on any place or any project and it will help you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the research examples without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Thats the graet thing the @CAPS2 @CAPS3 @CAPS4 has any information.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "The sentence's relationship to the research examples and its intended point is unclear, interrupting the idea group's progression."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Next, The @CAPS2 @CAPS3 web is also used for keeping in contact.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_reason",
+      "reason": "Clearly moves from the developed research reason to the previewed contact reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For example, instant messaging.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the contact idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Also you can chat on @CAPS5 or @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another contact example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can even go in chat room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the contact examples."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But just keep in mind know who you're talking to because it might be a stranger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a caution related to online communication within the same idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Anyways you can use the internet @CAPS7 an easy way to talk to people or to \"keep in contact\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the contact examples and closes that reason before the next one."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Lastly, @CAPS7 you know the internet is used for research and talking but also for getting anything you want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_reason",
+      "reason": "Signals the final reason, fulfilling the earlier preview of getting anything needed."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You can go online and get pictures, games, videos, music or even directions to a place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the final reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also the internet is used to just have fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the final reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I use it mostly for ypoutube, @CAPS5, and for googling pictures.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives personal examples within the existing idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "You can look up basicly any thing on line and it will most likely be there for you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples supporting the final reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In conclusion, the web is used for researching.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Marks the beginning of the conclusion and returns to the essay's reasons."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Also for chatting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Continues the brief recap of the reasons developed in the body."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Finally for basicly anything you want it for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Completes the recap by returning to the final body reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "That is why @CAPS1 should have internet because you can still go online but have fun outside to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_position",
+      "reason": "Connects the reasons to a final position, providing essay-level closure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "But maybe people should cutback a little on @CAPS8.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "competing_closure",
+      "reason": "Reopens the issue with a qualification after the conclusion has stated the case for internet access."
+    },
+    {
+      "sentence_id": 27,
+      "text": "V.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This isolated span has no clear organizational function."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Now do you see why I chose this side?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_conclusion",
+      "reason": "After a conclusion and renewed qualification, this asks for agreement as another closing, making the ending repetitive."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Maybe in the future there will be a way to go on the computer but be active to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_ending",
+      "reason": "Introduces a future possibility after the repeated closing, leaving the essay's ending without a clear final resolution."
+    }
+  ]
+}

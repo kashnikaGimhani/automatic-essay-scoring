@@ -1,0 +1,338 @@
+{
+  "review_notes": "",
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 I have found that many experts say that computers do not benifit our society.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "letter_opening",
+        "recognizable_introduction"
+      ],
+      "rubric_component": "basic introduction",
+      "confidence": "high",
+      "reason": "The sentence functions as a conventional salutation and opening statement, providing a clear introductory address typical of a persuasive letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In some cases this is true but in most cases studdies show that computers can help people.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Provides a general claim that continues the introduction but offers no distinct structural cue beyond content."
+    },
+    {
+      "sentence_id": 2,
+      "text": "While nothing beats talking in person computers can get really close such examples are webcams or e-mail.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Adds an example to the argument; does not introduce a new major idea or transition."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERCENT1 of students who get good grades refer to reliable websites for reasearch or to help find good books.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Statistical support for the previous claim; no structural shift."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also online catalouges or advertisments help the economy of stores worldwide.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Continues the body with another supporting point; lacks a clear transition marker."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS2 people were not allowed to use computers most of the modern would not exist.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "recognizable_argument_sequence"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "medium",
+      "reason": "Introduces a new major claim about historical dependence on computers, showing a progression of ideas within the body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON1 said that the best form of modern communication is the computer because of the ability to write, talk, or write back for much cheaper!",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "use_of_authority",
+        "coherent_transition"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "medium",
+      "reason": "Cites an authority to reinforce the preceding claim, providing a logical connective that strengthens organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Almost every single event i go to is planed on a computer by communication such as e-mail \"@CAPS2 a student ever needs homework because lam out sick or needs help studying for a test then contact their teacher through the best form of communication for them always e-mail.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "run_on_sentence",
+        "weak_progression"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "low",
+      "reason": "The sentence merges two distinct ideas without clear punctuation, creating a fragmented flow that undermines the expected self‑contained development of a major point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Even the post office uses computers to get letters and boxes to people.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Simple supporting example; does not affect overall structural organization."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The president of the post office, @PERSON2 said \"@CAPS3 would be imposible to get mail to our coustmers @CAPS2 @CAPS3 were not for computers telling us where a zip code is or how heavy a box is.\"",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "use_of_authority",
+        "quotation_integration"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "medium",
+      "reason": "Adds another authoritative voice, reinforcing the argument and showing a purposeful inclusion of a quote."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS4 that tell people what is happening around the world would not exist @CAPS2 @CAPS3 were not for the moder communication abilities that computer provid us.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "abrupt_topic_shift",
+        "fragmented_idea"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "low",
+      "reason": "The sentence abruptly introduces a new claim with placeholder tags and lacks a clear connective to the prior sentence, breaking the flow."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Because information can be commucated so quick.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "sentence_fragment"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "high",
+      "reason": "A fragment that does not stand as a self‑contained idea, indicating weak organization."
+    },
+    {
+      "sentence_id": 12,
+      "text": "so can reasearch.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "sentence_fragment"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "high",
+      "reason": "Another fragment lacking a subject, further evidencing disjointed structure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When the country of @LOCATION2 took a pole @PERCENT2 of people used computer for any type of reasearch, of those @PERCENT3 were students currently in school and @PERCENT4 of them have good grades.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "statistical_evidence",
+        "clear_complex_sentence"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "medium",
+      "reason": "Provides a complex, data‑driven sentence that develops a distinct point about research usage, showing organized elaboration."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When the same survey was taken in the @LOCATION1 @PERCENT5 of people used computers fore reasons and @PERCENT2 were students who had good grade @CAPS2 @CAPS3 were not posible for me to access documents in the @CAPS5 @CAPS6 online I probably would not have gotten an A+ on my @CAPS7 assignment!",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "overly_long_run_on",
+        "weak_progression"
+      ],
+      "rubric_component": "basic body development",
+      "confidence": "low",
+      "reason": "The sentence packs multiple ideas without clear separators, making it hard to see self‑contained development."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Could you amagine @CAPS2 suddenly your Newspaper reporters couldn't use the internet to work on their reports?",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "rhetorical_question",
+        "effective_conclusion_prep"
+      ],
+      "rubric_component": "basic conclusion preparation",
+      "confidence": "high",
+      "reason": "Uses a rhetorical question to transition toward concluding remarks, showing purposeful progression."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The articles would probably be @NUM1 after the events occur.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Speculative statement that follows the rhetorical question but adds no structural cue."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Most buissness, including the Newspaper, use the internet to advertise, shop, or read.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "General supporting claim; does not affect organization."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The association of @ORGANIZATION1 reported that in @PERCENT1 of @ORGANIZATION1 used a website and of them @PERCENT5 were in good positions.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Another statistical example without structural significance."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The president of @CAPS8 @NUM2 imports said that they use an online catalouge because @CAPS3 is cheaper, but they can also promote that @CAPS3 is to save trees, or for the castomer's convinence.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Continues providing examples; no new organizational move."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Small @ORGANIZATION1 can make websites to promote them selves and explain their star to potential coustomers.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Further example; neutral for organization."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@PERSON3, the owner of @ORGANIZATION2's said that the internet saved her resturant.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Another testimonial; does not alter structure."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS2 @CAPS3 wer not for the internet @NUM3 more people would be jobless in @LOCATION3.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "abrupt_topic_shift",
+        "fragmented_idea"
+      ],
+      "rubric_component": "basic conclusion",
+      "confidence": "low",
+      "reason": "Introduces a new claim without clear linkage to prior sentences, disrupting the flow toward a conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "In conclusion computer help everyday people and without them most convinences would not exist.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "effective_conclusion"
+      ],
+      "rubric_component": "basic conclusion",
+      "confidence": "high",
+      "reason": "Explicitly signals the concluding section, fulfilling the rubric's requirement for a basic conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They help communicate around the world.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Supporting statement within the conclusion; no distinct structural cue."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Computers help people reaserch subjects for school reports, and they make the current economy get better everyday.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Further concluding content; does not add new organizational structure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "In moderation computers are the most useful tool out there.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Final sentence; serves as a closing remark but offers no additional structural evidence."
+    }
+  ]
+}

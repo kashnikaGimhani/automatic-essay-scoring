@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever wondered how libraries pick their books?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens by directing readers to the library-selection issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well, I know I have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief personal response that does not further organize the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are some material out there that no one wants a little kid to get a hold of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a concern but has no distinct structural function beyond its claim."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe censorship should be allowed in libraries, because the censorship of books is vital for the kids of the world to live a life without books about violence, another reason is that it not only affects the lives of the children, but the social lives of everyone, and the overrated music of our generation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States the position and previews the essay's child-safety, social-life, and music topics."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My reasons on this subject can be viewed in two different ways, but I would like to view it in my way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_structural_signal",
+      "reason": "Suggests a two-way framework but does not identify or develop those two ways, leaving the signal unfulfilled."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Look around, are their little children around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Turns from the general position to the first body group about children's access to material."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well, if there is I would be looking at what they are reading or doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the child-focused setup without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The children might be reading books that are too explicit for their age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the concern developed by the following example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Take for example, a child that is six years old, and can do whatever he or she wants.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an illustration within the child-safety idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They have no limits.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So, one day the child decides I am going to check out a book at the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the illustrative scenario but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The child obtains a book that is about violence and sex.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the next detail in the example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "What does the parent do when that child brings that book home?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a question within the example rather than marking a distinct structural shift."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question within the same example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The parents do nothing because they do not care about their own child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's answer without a distinct organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The time is now to step up to the plate, librarians.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation_transition",
+      "reason": "Shifts from the illustrative risk to a direct recommendation for librarians."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Take a stand and censor those books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the recommendation but does not independently shape the idea sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is what could happen to anyones child if there are books out their that could be harmful to anyone that picks them up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_synthesis",
+      "reason": "Connects the preceding scenario to a broader child-safety claim, completing this reason group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Children aren't the only ones that are harmed by this deadly disease called noncensored books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a move from the child-focused reason to a broader social-effects reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Think about the conversations that go on in schools and at the work place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the social-effects group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "What are the conversations mostly about?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A question within the ongoing example, with no distinct structural effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I would take a wild guess that they are mostly about sex and violence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the question with a claim in the same idea group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "How do these conversations come up?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's inquiry without a distinct organizing function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Well, the only reason is uncensored books at the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the proposed explanation within the social-effects argument."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Anyone can check out a book at the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail to the explanation."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It could be the elderly all the way down to toddlers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on who can access the books without a distinct structural role."
+    },
+    {
+      "sentence_id": 26,
+      "text": "When I was little, my parents use to tell to go to the library and learn something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example to the same social-effects discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "What if the library didn't have censored books, what would I be reading?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the personal example to the censorship issue but does not establish a distinct structural shift."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Social lives are very affected by what they learn and how they learn the material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_closure",
+      "reason": "States the social-effects point as a concluding generalization for the preceding examples."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Lastly, why is that everyone time I turn on the radio, there is always a song that is not right for anyone to listen to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Clearly marks the move to the final, music-focused reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I listen to the radio station @NUM1 sometimes and all the music is mostly about violence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example for the music reason."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Guess what the libraries have some of these compact discs of these artists that are played on this radio station.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the radio example to library materials but does not independently shape the progression."
+    },
+    {
+      "sentence_id": 32,
+      "text": "At the library, there is a music section, movie section, and lastly the books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists material types relevant to the current argument without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 33,
+      "text": "All of that material combined can create a social disaster, if the material isn't censored.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim within the music-and-media reason."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I believe that censored music is the best path to go, because our world wouldn't be obsessed with violence if they have never read or learned about it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_conclusion",
+      "reason": "Returns to the music-focused reason and gives it a concluding claim before the essay's final appeal."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Why should we have to suffer anymore with uncensored books at the library?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Begins the closing appeal by returning to the central censorship question."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Take a chance and fight for what you believe in and vote for censored books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "call_to_action",
+      "reason": "Directs newspaper readers toward the essay's proposed action in the conclusion."
+    },
+    {
+      "sentence_id": 37,
+      "text": "A library is a place to sit and enjoy the surroundings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a concluding description but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 38,
+      "text": "It is not a place for violence, so quit with it, go for a safer environment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Reinforces the concluding appeal by linking the library's purpose to the call for a safer environment."
+    },
+    {
+      "sentence_id": 39,
+      "text": "No one deserves to be offered the damaging violence of uncensored books, and music",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by restating the essay's central concern about uncensored materials, providing a final closing claim."
+    }
+  ]
+}

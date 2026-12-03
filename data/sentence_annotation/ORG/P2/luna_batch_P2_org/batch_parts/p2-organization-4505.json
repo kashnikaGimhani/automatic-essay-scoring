@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hey my name is @PERSON1 and I have some things to talk about that people need to hear.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_audience_opening",
+      "reason": "Directly addresses readers and signals a public argument, establishing an opening for the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that libraries are a good thing for people of all ages but, there are some books in the library that are not made for children to read or evan see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Introduces a qualified position that leads into the proposed library arrangement."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They should at least put them in a seprate part of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "States the central recommendation following the concern about children's access."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had an experince like this once.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_introduction",
+      "reason": "Clearly introduces the personal experience that forms the essay's main body section."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was about to leave to go to the library when my little brother asked if he could come with me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the anecdote's events without a distinct organizing effect beyond its ordinary development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I didnt want to take him but I couldnt say no to him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote without distinctly changing or organizing its progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He got his shoes on and he ran to the door, he was so excited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary event detail within the anecdote."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We pulled up to the library and he took off running to the doors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the anecdote's sequence without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I chased after him, when I caught him I told him that he couldnt run away from me like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdotal sequence without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We went inside, it was a giant library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies setting detail within the ongoing anecdote."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He went to find a book to look at and I went to find a good book to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes parallel actions as ordinary development of the anecdote."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I found one that looked very interesting",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail that sets up the next event but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I got it and started to read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote's events without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then @CAPS1 ran to me and said I should go take a look at the book he was looking at, so I went with him to go see the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the anecdote toward the discovery without independently grouping or connecting the essay's ideas."
+    },
+    {
+      "sentence_id": 14,
+      "text": "He handed it to me and I just lost it, the book was not a children book at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the anecdote's key example but does not explicitly integrate it with the recommendation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I was one of the worst book that I have ever seen, we left the library and never came back.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Ends the anecdote with leaving the library but does not connect that outcome to the proposed separate section, leaving the main example's argumentative role implicit."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I think that books that are bad for children should be in there own section in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Returns to the essay's opening recommendation after the anecdote, giving the response a recognizable concluding position."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This section should be for grown ups only and that no children are aloud in there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the final recommendation without a distinct organizing function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This is what I think sould be done to all libraries",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Explicitly closes the response by restating that the preceding recommendation is the writer's conclusion for libraries."
+    }
+  ]
+}

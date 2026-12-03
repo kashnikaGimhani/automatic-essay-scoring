@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I disagree with the affects that computers have on kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and states the writer’s position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers lets kids do what they want and They dont have to travel far to see certin things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Begins the body with the reason of accessing things without traveling."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like if you wanted to see the @LOCATION1's @CAPS1 your not just going to get a plane and fly there when you could get pics and information right on the computer in a couple minutes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the travel-access reason with an example."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its good if you want to see it in person but you wont want to pay money for plane tikets or travel really far when you can just see it from home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same travel-access argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers have a lot of fun stuff on them like myspace, @CAPS2, and games also its got almost everything you can think of.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from avoiding travel to entertainment and broad content without clearly grouping this as a new reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So why travel when you can see all of it on your computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_connection",
+      "reason": "Returns to and reinforces the preceding travel-access argument after the entertainment detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think that computer can sometimes be a little adictive but you got to learn to stay off of it most of the time but it is very easy to learn stuff on a computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "mixed_idea_group",
+      "reason": "Combines a caution about addiction with a shift to learning, leaving the relationship between these ideas unclear."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers are used by billions and they a great way to learn stuff about are whole world and the things that are on it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Introduces learning about the world as a recognizable additional reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It has information web sites like google or bing to look up anything you want to look up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the learning reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computers are almost everywhere in phones, I-pods, and even some are put in car like police cars.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_idea",
+      "reason": "Introduces computers in devices and cars without connecting that prevalence to the learning argument or a distinct reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Computers are very useful to people of the world @DATE1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the broad usefulness claim before the following supporting statements."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I bet that the people who make them will make new ones that can go on almost everything.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_digression",
+      "reason": "Shifts from current usefulness to speculation about future devices, interrupting the surrounding discussion of where computers are used."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They have computers in almost every building like hospitials, fire stations, police stations, and electronic stores like radioshack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of places that have computers."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Your going to learn a lot more on computers than having to travel places and or school.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to learning and travel after the discussion of computer locations, scattering the earlier reasons rather than developing them together."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In my mind we should all have computers because there fun and you can learn about everything you could think of so we should all have them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Moves toward closure by recommending computers and restating entertainment and learning benefits."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So i think that computers are very useful and can teach you a lot about the things that go on in our world to day so I disagree with what scientist or people say about computers and the affects it has on certin people of @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends by restating the position and the learning benefit, providing a recognizable conclusion."
+    }
+  ]
+}

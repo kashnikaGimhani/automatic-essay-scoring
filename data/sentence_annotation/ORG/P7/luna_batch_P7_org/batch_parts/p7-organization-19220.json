@@ -1,0 +1,24 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient is when I was at home watching my baby brother for for my mama so she can go grocery shopping and my brother was crying cuz @CAPS2 was sleepy, hungry so I put him to bed and I had to be patient cuz @CAPS2 was a bady and my mama was gown for a long time and she had to do other stuff like shop for clothes, @CAPS1, shoes, when my brother woke up @CAPS2 was cying and I could�nt stop him from crying and when my mama pulled up @CAPS2 stop crying and @CAPS2 started laugh",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the babysitting situation through the baby's sleep, renewed crying, and the mother's return, which resolves the episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That�s a time when I was patient!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by connecting the preceding babysitting episode back to the claim of being patient.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "That’s a time when I was patient!"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No, because people likes different books, movies, music, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States a position and introduces differing preferences as the initial reason."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If people removes them so people wont come back to that libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_development",
+      "reason": "Develops the initial point with a consequence of removing materials."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They will go some where else to get the movie or what ever there getting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_continuation",
+      "reason": "Continues the consequence introduced in the preceding sentence by explaining where people will go instead."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some peoplpe want them to remove it but some don't want them to be removed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_argument_shift",
+      "reason": "Returns to differing preferences after the removal-consequence sequence, repeating the opening rationale without advancing it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you don't want your kid's to read them , leison to them, or whatch them don't let them get them",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_argument_shift",
+      "reason": "Shifts abruptly to parental control without connecting it to the preceding argument or developing it as a distinct idea."
+    }
+  ]
+}

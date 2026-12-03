@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many libraries contain books, movies, music, and magazines that can be considered offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the issue the newspaper-directed argument will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "All of these libraries, however, have certain reasons to have these books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_justification",
+      "reason": "Moves from the issue to the argument that libraries have reasons to retain the materials."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Whether those reasons are for education or for recreation, the libraries have reasons for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the kinds of reasons without establishing a distinct structural shift."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So, the libraries that do have 'offensive' books, should be allowed to keep them because they are not offensive to everyone, and they could be beneficial to the reader.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position and previews the two body reasons developed afterward."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These books that are considered offensive to some people @MONTH1 not be offensive to others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins development of the first previewed reason: different readers may respond differently."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, @PERSON2, who is from the @CAPS1, comes into a library and finds a book that is all about the @CAPS2 @CAPS3, and she reads that the @CAPS1 is full of a bunch of people who mistreated their slaves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the setup for the example without a separate organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON2 gets a @CAPS5 offended by this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then @CAPS5 @PERSON3, who is an @CAPS6 @CAPS7, picks up the same book and reads all about the @CAPS1 and how they treated their slaves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_example",
+      "reason": "Introduces a second reader of the same book, creating the contrast needed to develop the reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS5 @PERSON3 thinks that the same book that @PERSON2 hated is a great book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the contrasting example with a supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "As shown in the example, @LOCATION2's people are very diverse, but what comes with that diversity is a lot of opposing views in its citizens.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_synthesis",
+      "reason": "Draws the example together into a general point about diverse and opposing views."
+    },
+    {
+      "sentence_id": 10,
+      "text": "A library doesn't want to only appeal to one race, it wants to appeal to all of them, the only way to have that happen is to accidently offend some people in the process.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the diversity point to why libraries may retain books despite offending some readers."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The citizens of the @LOCATION1 need to be more understanding that their race isn't the only one here.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related appeal, but does not distinctly organize or complete the argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If a book offends a person, that person simply should not read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "response_to_objection",
+      "reason": "Offers a practical response to offense, advancing the case for keeping the materials."
+    },
+    {
+      "sentence_id": 13,
+      "text": "However, these books, who many @MONTH1 find offensive, could also be beneficial to its readers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals a shift from differing reactions to the second reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some of these books could be helpful to the people who choose to read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly opens the second body reason concerning the books' benefits."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Going back to the @CAPS2 @CAPS3 reference, @PERSON2 was reading her @LOCATION3 @CAPS11 text book, and she read about the horrible deeds the @CAPS1 had done regarding their slaves and the fact that they lost the @CAPS3 to the @ORGANIZATION1, and she got offended because her side lost.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the earlier example and repeats its offense contrast rather than clearly developing the new benefit reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Then @CAPS5 @PERSON4, who is in the same class as @PERSON2, was reading his history text book and was becoming more and more elated as he read on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example with a supporting detail."
+    },
+    {
+      "sentence_id": 17,
+      "text": "He found out that kids all over the the country were learning about what had happened to his ancestors and that the @ORGANIZATION1 defeated the @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "benefit_development",
+      "reason": "Specifies the educational benefit that develops the second body reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERSON3 was as happy as he could be with this book, whereas @PERSON2 couldn't be any more displeased.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the readers' contrasting reactions without a distinct new structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "If this book was pitched out of the library, how would students all over the nation learn of the @CAPS2 @CAPS3?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_implication",
+      "reason": "Uses the example to draw out the consequence of removing the book, advancing the benefit argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "They wouldn't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Provides a concise answer that completes the preceding consequence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Libraries cannot just throw out books because they offend someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Begins the conclusion by restating the central position."
+    },
+    {
+      "sentence_id": 22,
+      "text": "As Katherine Paterson said, if we all picked a pile of books that offend us and got rid of them, then there wouldn't be any books left for any of us to read because other nations would be offended by the books that appealed to one, and so on and so forth.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_support",
+      "reason": "Connects the cited idea to the essay's closing argument against removing books."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So, libraries need to keep the books that they have and get even more books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recommendation",
+      "reason": "States the essay's concluding recommendation based on the preceding arguments."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This nation needs as many books as it can get because they are all extremely helpful to those that they appeal to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding justification without a distinct new organizational function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "We just need to remember that not all of the books appeal to us and not to get offended by those that don't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Closes by returning to differing reactions, echoing the first body reason and completing the argument."
+    }
+  ]
+}

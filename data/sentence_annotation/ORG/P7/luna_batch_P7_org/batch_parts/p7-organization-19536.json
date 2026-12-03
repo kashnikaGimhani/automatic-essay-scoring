@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient one time, really patient but kinda went like this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the following story explains."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was @CAPS1 and my mom a I went shoping for presents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the occasion and shopping situation leading into the mall and gift-purchase events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So my mom and I went to the mall and walked into target, and I already knew what I was going  to get my brother, the new game @CAPS2 @CAPS3 @NUM1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial shopping situation to the narrator's plan to get a specific gift."
+    },
+    {
+      "sentence_id": 3,
+      "text": "it was perfect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly evaluates the planned gift without adding a distinct organizing connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But my mom wouldn�t let me buy  so I just bought him a target gift card for @MONEY1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mother's refusal to the narrator's alternative choice of a gift card."
+    },
+    {
+      "sentence_id": 5,
+      "text": "i had to hide it for almost a month, but i really wanted to know what my mom got for my brother and I, but she wouldn�t tell me so I  had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting period through hiding the gift and wondering about the mother's undisclosed present, leading to the need for patience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And when @CAPS1 came I was so suprised because my mom bought @CAPS2 @CAPS3 @NUM1 for me and my brother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier anticipation by revealing that the mother bought the game the narrator had planned to get."
+    }
+  ]
+}

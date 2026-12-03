@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is a lot of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the broad topic but does not establish a distinct structure for the ideas that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patience is used every day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general claim without organizing or developing a specific idea."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You can be waiting for a check, you could wait for a letter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of waiting, but neither example develops into a distinct episode or later thread."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Sometimes paitents can be fast or be slow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general statement without a clear structural connection to a developed sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 can be used in school or even a job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces possible settings but does not develop or connect them as episodes."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you wait in patience on standing things could happen to you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The statement does not establish a clear event or connection that structures the examples."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For a test you can use patience by waiting for an answer to a question by waiting a little longer to get the answer instead of going fast and not getting @CAPS2 right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the test example by connecting waiting longer with the possibility of getting the answer right."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Patience can be used in @CAPS1 in experiments",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces experiments as another setting for applying patience, extending the examples beyond the test."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS2 could also be used in math to find an answer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Adds math as a related example of using patience to reach an answer, continuing the sequence of applications."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When you are building a model you have to use patients so @CAPS2 is right",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the model example by connecting the need for patience with doing it right."
+    },
+    {
+      "sentence_id": 10,
+      "text": "not having patients @CAPS2 will be wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes the model example with the contrasting consequence of not having patience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That is what patients means to me and everyone has to use @CAPS2 and @CAPS2 is part of your daily life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the meaning and everyday use of patience after the examples."
+    }
+  ]
+}

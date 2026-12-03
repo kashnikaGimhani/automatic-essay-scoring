@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people believe that magazines, books, movies, music, posters, plus some other kind of bad stuff that parents don't want there @CAPS1 to see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Opens by introducing the issue of materials parents may not want children to see."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some of the stuff they might have in the are books about different colored people, maybe there might also have some terrible things about that colored skin hairitage, @CAPS1 that are to young to be looking at stuff that is in these books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines several unclear ideas about book content and young readers without establishing how they fit together."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A lot of the @CAPS2 Libraries have these things speard around all over the store.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces where the materials are available, but does not connect that point to the preceding ideas or develop it further."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some of these people that get these books might need to have a good heart about what the book is saying about the skin color.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from the availability of materials to readers' attitudes without a clear connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If they don't like what the book and what it has to say then don't get that book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the preceding advice by giving a direct response for readers who dislike a book."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Because you can't change the way the author wrote the story, music, movie, poster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "supporting_explanation",
+      "reason": "Adds a rationale for the preceding recommendation not to get a disliked work."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But most the people that I know that are different colored are pretty hilarious and sometimes make jokes about it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a personal observation that does not clearly connect to or advance the preceding rationale."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Maybe there might also be some pretty terrible things said in the book",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the earlier concern about terrible book content after the intervening advice and observation, without developing or resolving that concern."
+    }
+  ]
+}

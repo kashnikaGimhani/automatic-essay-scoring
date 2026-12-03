@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should there be censorship in libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by directly framing the question the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Many people will answer this question differently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_debate",
+      "reason": "Acknowledges differing views, setting up the writer’s position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I feel there should be absolutely no censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the central position that guides the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Allowing censorship in libaries is an intrusion of our rights.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct rights-based reason for the stated position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It contradicts freedom of the press.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the rights-based reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If someone wants there opinion to be read they should have that right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds explanation to the existing rights argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I also feel censorship in libraries goes against freedom of speach.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Introduces freedom of speech as another reason, substantially repeating the preceding freedom-of-the-press and rights argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What is writing, but written speach?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the speech argument without independently changing the essay’s organization."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If someone wants to say something, they should be able to say it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the existing speech-rights reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If a mute person wants to get a point out, they should be able to do so by writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the speech-and-writing discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "What some people @MONTH1 consider offensive, others @MONTH1 not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Introduces a separate argument about differing judgments of what is offensive."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If someone finds it offensive, they should simply not read it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the new argument with a recommendation and serves as the essay’s final point."
+    }
+  ]
+}

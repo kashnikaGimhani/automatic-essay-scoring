@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience someone was patient with me when I did not understand something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator's difficulty and the patience the following teacher-helping episode illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Someone was a teacher.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the patient person introduced in the opening and developed in the subsequent events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The teacher did not complain about helping me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the teacher's patience to the help that follows."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Along with the students in the room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a fragment of setting without establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When the teacher was helping me they sat and quietly did there work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the classmates' parallel activity during the teacher's help, integrating them into the episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The teacher understand that I did not understand @CAPS1 to do the work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's difficulty with the teacher's understanding and ensuing assistance."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was during math.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the setting but does not create a distinct progression or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We were tarning about positive and negitive  intergers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Specifies the math topic that motivates the narrator's question in the next sentence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My question was, ''@CAPS1 do you order them from last to greatess''.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Presents the question arising from the math lesson before the teacher's response."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She replied , ''I asy would you like me to show you?''",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds to the narrator's question by offering the help that the next exchange accepts."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I said , ''@CAPS2 please''.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Accepts the teacher's offer, leading directly to the help described next."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So for about @NUM1 minutes she helped me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Fulfills the offer to show the narrator how to do the work and develops the central episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In that time my whole class sat and did there work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the classmates' parallel activity and connects it to the period of teacher assistance."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That is one time when people were patient with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening idea of patience and frames the preceding episode as an example."
+    }
+  ]
+}

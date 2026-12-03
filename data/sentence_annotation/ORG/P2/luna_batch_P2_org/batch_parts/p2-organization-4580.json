@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Yes, I do think so because everyone has an opinon to say and its something people like to look at or leason to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States a position and begins the essay's public argument against removing materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Now it would be diffeint if it was a childerins book store like if they have music like christin bible songs or desine movies in the store but not to have grown-up stuff.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts to a children's-store exception without resolving how that qualification relates to the broader position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I really do not see the big deal if they are out because everyone likes reading somthing differint.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct reason against removal—people value reading different material."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think as long as your reading whats it matter what it is or as long as your learning something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reading and learning claim but does not distinctly organize or disrupt the progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I do not think u can get stuff out like movies and magazines because people like to read them to much or leason to music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the general claim that people like the materials, repeating the prior reason rather than clearly advancing it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So it shoukld not really matter what or where they go if you ask me",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Attempts to conclude, but the unclear claim about where materials go leaves the argument's ending unresolved."
+    }
+  ]
+}

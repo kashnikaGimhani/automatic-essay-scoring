@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 sun, I find that computers are very useful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_letter_opening",
+      "reason": "Uses a letter greeting and states the writer's position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They help people in many ways.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They let people learn about what is going on in the world, teach hand eye cordination, and let you meet people online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First, people can learn about what is going on around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the first body reason and begins developing the first item in the preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I can find out what is happening where I live by looking up your newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Other people can find out about places they might go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They can find out what the weather is like so they know how to puck when going places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related example within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also, if one of your employees is going camping they can look up a good place to camp and they can look up what kind of dangers there is when you camp so they can avoid them, because if they get sick they can't work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with a connected camping example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "As you can see computers are important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Closes the first reason before the essay moves to the next one."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Next, computers teach hand eye ncordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals the second body reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Many jobs need you to be able to work well with your hands.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces supporting content within the second reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Lets say one of your printers break down so you call someone to come fix it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example supporting the second reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They must be able to work well with their hands to fix it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the first example within the second reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Now lets say the wiring in your lights get messed up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related second example within the same reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So you call an electrician has to be good with his hands to be able to work with small wires.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the related electrician example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Both of these people are good with their hands and they could of become that way by using computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_synthesis",
+      "reason": "Connects both examples back to the second reason by drawing them together."
+    },
+    {
+      "sentence_id": 16,
+      "text": "As you can see, computers are important in today's life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Closes the second reason before the final body section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Lastly, computers let you meet new people online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals the third and final body reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Lets say you are all alone after a hard day of making newpapers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example within the third reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You could go online and meet new people in chat rooms and online games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the third reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Now lets say that one of your employess just broke up with his girlfriend and he is sad and lonely, so she isn't working as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example related to the third reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "He could go on an online dating site and meet the perfect girl.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the second example within the third reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Now when he comes to work he is happier and making more papers and if he makes more papers you make more money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequences within the second example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "As you can see computers are very important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Provides a closing statement for the final body reason before the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In conclusion, computers are wonderful machines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "explicit_conclusion",
+      "reason": "Clearly signals the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They can let people learn about what is going on in the world, teach people good hand eye cordination and let people neet new people online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Recaps the three previewed reasons, completing the essay's structure."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was @NUM1 years old, I went to my first doctor's appointment",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the doctor's appointment that the following waiting and reactions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it was extremely nerve naking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the nervousness that helps explain the speaker's later reactions during the appointment."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I sat in a chair next to my mom, shaping, wondering, non-stop for @NUM2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting episode with the speaker's actions and thoughts before the later activity and call."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was running around and when I finally sat down I said.\" @CAPS1 @CAPS2 @CAPS3!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from running around to sitting and speaking, developing the appointment episode after the earlier waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I couldn't be patient anyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States impatience but does not establish a distinct new stage or connection in the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So it walked out the door, when the nerve called your next.\"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The unclear subject and relation between walking out and being called next weaken continuity with the preceding impatience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And I was like ,\" well that wasn't long, only about @NUM3 and a � , \" @CAPS4 it's only @NUM4 and we got here at @TIME1 \" @CAPS5 that wasn't long,\" my mom said.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The dialogue appears to revisit how long the wait was, but the speakers' turns and the relationship between the time references are difficult to follow."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Next time when I go to the doctor I will be extra patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the appointment account by connecting the experience to a future intention about patience."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Certain books, magazines, music and movies should not be put on the shelves of a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by stating a position on what materials belong in libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Children can learn rude or nasty things that their parents might not find alright for their child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reason for concern without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are some things that can be offensive in a library like prejudice books or music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples of offensive materials within the opening idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Often music uses swearing language or states certain views on politics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example of potentially offensive library materials."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Libraries need to take control of this issue the right way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_solution",
+      "reason": "Shifts from identifying the concern to proposing how libraries should address it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Getting rid of the material is not what should be done.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_position_shift",
+      "reason": "Rejects removal after the opening endorsed keeping materials off shelves, without reconciling the opposing positions."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Libraries need to keep better watch over certain sections of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_development",
+      "reason": "Introduces monitoring as an alternative response after rejecting removal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They could do this by not letting children leave their parents side.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific detail for the proposed monitoring approach."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That way parents can know and control what their children are seeing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the preceding parental-supervision proposal."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then there is the issue of offending people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Signals a distinct concern and begins a separate idea group about people being offended."
+    },
+    {
+      "sentence_id": 10,
+      "text": "These problems could be resolved simply by putting up signs in different spots of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_introduction",
+      "reason": "Introduces a proposed response to the newly raised concern."
+    },
+    {
+      "sentence_id": 11,
+      "text": "These sign could be in big bold letters stating 'Certain things in this section can be offending', '@CAPS1 control needed past this point'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the proposed signs without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Libraries should be more aware of how people feel about the way they are set up and presented to the public.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern about how library materials are presented."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Libraries should put them selves in the publics shoes, to see how they would like it if some of these things were showed to their children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the perspective libraries should consider within this idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Also, looking at things in a point of view of how some things could be offending, to fix the problems.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Adds another perspective-taking point but leaves its relationship to the proposed signs and solution unfinished."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Once when I was in a library I was offended by a book title that was against my religion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_experience",
+      "reason": "Begins a personal example that develops the preceding concern about offense."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After seeing that I thought if their were a sign or something around to warn me I would not of had to see that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_to_solution_connection",
+      "reason": "Connects the personal experience directly to the earlier proposal for warning signs."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Other things like this have occured in a library like one time my brother rented a movie my parents did not approve of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_illustrative_experience",
+      "reason": "Adds a distinct related example, extending the discussion from offense to parental concerns."
+    },
+    {
+      "sentence_id": 18,
+      "text": "But with the way the libraries are set up and controled my brother was able to rent the movie and sneak it past my parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the problem in the preceding example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Other children like my brother could do the same things only worse like look at an inappropiate magazine or read certain books that parents would not approve.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_generalization",
+      "reason": "Generalizes the brother's example to other children and links it back to the essay's concern about materials."
+    },
+    {
+      "sentence_id": 20,
+      "text": "These types of occurances need to stop before something really bad happens.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding judgment after the examples and concerns."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Libraries need to take control and show they know how to present things to the public in a proper manner.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the need for library action without a distinct new organizing function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Actions that are happening in todays libraries are not alright.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates disapproval without advancing or organizing the conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Putting up signs and requiring @CAPS1 control can reduce if not elliminate these unapproved occurances",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Closes by returning to the proposed measures and connecting them to the problems described."
+    }
+  ]
+}

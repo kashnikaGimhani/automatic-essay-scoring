@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have seen some turely a offensive books on the sheilf of libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_experience_opening",
+      "reason": "Opens with a personal observation that introduces the censorship issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Book that make you worry about what would happen if a child @NUM1, @NUM2, or @NUM3 looked at thes books since that is where their mind absorbs the most knowledge but what if this knowledge was offensive to a race of people or a persons religion.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_introduction",
+      "reason": "Begins as a fragment and runs several concerns together, leaving the opening argument poorly grouped."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This childern are the furter of are species.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_claim",
+      "reason": "Introduces a separate claim about children without connecting it to the preceding concern or developing it."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This should be censored in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's censorship position after the opening discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "     Tried to a imagine if they had looked at books writen @CAPS1 and other nazi members during nazi @CAPS2 rule.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_argument_shift",
+      "reason": "Shifts abruptly to a historical example without clearly linking it to the preceding reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Mabey they looked at a book by @PERSON1 or other famours killers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_example",
+      "reason": "Adds another example to the sequence without establishing how it develops the preceding point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If they saw photo book about the massive jew death camps in europe.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_example_sequence",
+      "reason": "Presents an unfinished conditional thought, further fragmenting the already loosely connected examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Movies that show war torn battle such as @LOCATION1, @LOCATION2, world war @NUM4, or world war @NUM5.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poorly_grouped_examples",
+      "reason": "Shifts from books to movies in another fragment without clarifying the connection or advancing the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The famours movie 'The @CAPS3 @CAPS4' a movie based on the crulty of the @ORGANIZATION1 and the @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_idea_group",
+      "reason": "Adds a further movie reference to the fragmented list without integrating it into a completed reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is my view on censorship to protect childern from the a offensive things in or on books, music, movies, magasines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_position",
+      "reason": "Returns to the central purpose and summarizes the kinds of materials at issue."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Their should be censored in all things childern can get in to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_claim_without_development",
+      "reason": "Restates the censorship position broadly without resolving or summarizing the preceding examples."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Imagine the world where the was no corntal media what they could put on",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with an unfinished new thought rather than completing the essay's argument."
+    }
+  ]
+}

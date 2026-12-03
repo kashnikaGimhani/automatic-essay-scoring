@@ -1,0 +1,380 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1, my name is @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter format."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I've just been informed about how people view computers and the effects of them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Background detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "In my opinion, I find computers to be a very negative influence on yound kids, teens, and adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the position that the body develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Many harmful awarenesses come along with having one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For one thing, people being so hypnotized in this electronical device are finding lesser time to excercise and take care of themselves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the first discernible body reason about exercise and health."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also to, the only nature they're experiencing is pictures online and not enjoying the full beuty of what we have left of out earth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the existing criticism without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another negative outcome is that they start becoming more and more distant from their loved ones.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a distinct next reason, shifting from health and nature to relationships."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What happened to our society?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical content within the argument, without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Why can't we think on our own anymore?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical content without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I truely, strongly hope that what i'm saying will change the minds of some people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses intent but does not clearly organize or complete the essay."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Thank you very much.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals an ending before the essay restarts with extended body arguments."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Exercise is a very key aspect in anyone's life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_body",
+      "reason": "Reopens the argument after the apparent closing, returning to the earlier exercise reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Especially growing kids and teens.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "On the computer what exercise benefits are you getting?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A question developing the exercise argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Stronger fingers?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example within the exercise argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "A higher chance of syndrome @CAPS10.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting detail within the same idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "\"@CAPS2 @PERCENT1 of kids having @CAPS7 problems like obesity have access to the internet\", accoding to @PERSON2 of the, \"@CAPS3 feel right with @CAPS4 @CAPS5 @CAPS6\" in hunington beach, @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evidence offered within the health discussion, without a distinct organizing role."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When basically, your giveing youself to the computers, you @MONTH1 not have any thoughts at all of staying fir.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health-related argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Instead on some chips while typing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail within the health discussion, not a distinct structural anchor."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS4 @CAPS7 BENEFITS @CAPS8 that game help?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the ongoing argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "With global warming by ourside, what you saw yesterday @MONTH1 not be there today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting point within the nature discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Breathing in some fresh, natural air can really calm a stressed child out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature-related point."
+    },
+    {
+      "sentence_id": 22,
+      "text": "What ever happened to playing an endless scoth with side walk chalk and fresh?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example in the discussion of outdoor activities."
+    },
+    {
+      "sentence_id": 23,
+      "text": "or tag or just running around?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the list of outdoor-activity examples."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Is it not cool anymore?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the same idea group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Yah, not cool to take care of yourself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health and activity discussion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Inspire yourself by writing poems about how you feel or draw a screnary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example related to alternatives to computer use."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Now a days, instead of @CAPS10 climing a tree, were climbing our mouse arrow to the next website.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting comparison within the nature and activity discussion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "There's so much that we all take for granted, that one day when you look back on ti all, youre going to really miss those @DATE1 days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same criticism of lost outdoor experiences."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Family time is so critical in anyone's life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens the distinct relationship and family-time idea group."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Without a family, you're nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A claim within the family-time discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "When did game night or family time disapear?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question developing the family-time point."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Just because we're in a society that says computers are completely normal everyday thing in a house, doesn't mean you family and friends aren't a main priority to you anymore.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the family and friends argument."
+    },
+    {
+      "sentence_id": 33,
+      "text": "If you want to hangout a friend's house, dont email about it, walk @CAPS2 there and get the full affect since when does a computer a family?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example and rhetorical question within the family-time idea group."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Never.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief response within the same argument, not an essay-level closure."
+    },
+    {
+      "sentence_id": 35,
+      "text": "If we got out of a fake reality, @CAPS10 there wouldn't be negativity in our life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the criticism of computer use and its effects."
+    },
+    {
+      "sentence_id": 36,
+      "text": "@CAPS10 you can regain a true life back with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A related claim within the same argument."
+    },
+    {
+      "sentence_id": 37,
+      "text": "@CAPS10 you'd think more clearer just @CAPS10.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail within the ongoing argument."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Whats makes a computer any better than life?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question in the concluding argument."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Nothing ask yourself that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A response and prompt within the same argument."
+    },
+    {
+      "sentence_id": 40,
+      "text": "So inconclusive, I strongly believe that with this in you lives we've actually get dumber.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_position",
+      "reason": "Returns to the central position and signals a concluding summary."
+    },
+    {
+      "sentence_id": 41,
+      "text": "There's more negative than positives in having a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_claim",
+      "reason": "Concise restatement of the essay's overall position in the concluding section."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Sure you could quickly send them a message or like @CAPS9, but is it ever bad to do the good old fashion calling?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final contrast between computer communication and personal contact."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Or sendin letter?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An additional example within the same concluding contrast."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I say again, thank you for taking out your time to read this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional, recognizable closing for the newspaper letter."
+    },
+    {
+      "sentence_id": 45,
+      "text": "@CAPS10 i changed you, @CAPS10 not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A final comment without a distinct organizational function."
+    },
+    {
+      "sentence_id": 46,
+      "text": "Whatever you do, think about the next time you're online and see what happends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_call_to_action",
+      "reason": "Ends with a direct final appeal that gives the letter a clear closing."
+    }
+  ]
+}

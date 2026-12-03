@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are many books that are not appropriate for childeren or teenagers, though they can still check the books out in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the library-access problem that the following argument develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They can take them home, read it, and discover some things that shouldn't be discovered at their age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern introduced in the opening without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Childeren check out rated @NUM1 movies and rated @CAPS1 movies and unedited @CAPS2's and they learn a lot of bad things or words that they should not use at the age their age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the opening concern but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The libraries are supposed to make sure your @NUM2 years of age before you check out a rated @CAPS1 movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Shifts from the general concern to age-based library restrictions, beginning a distinct policy argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also you have to be a certain age to buy @CAPS2's and games that are for the elderly teenagers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related age-restriction example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You should have to be a certain age to check out or buy a movie or anything that has vulger language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the age-limit argument but does not independently advance its organization."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Today kids aren't as mature as they used to be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting claim within the age-restriction discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Things today are way different.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Vaguely restates the preceding claim about changes over time without developing it, interrupting the argument's progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My opinion is that teenagers should have to be a certain age to rent or buy things that are bad but I have read some books that were not really all that great for my age either.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the age-limit position after that reason was developed, then shifts to a personal qualification within the same sentence, weakening the grouping of the argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I guess it is just how mature you are and ready to accept vulger things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the maturity qualification introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It should have to be your parents decision to see if your ready or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds parental judgment as a related qualification without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My final conclusion is that it depends on how mature you are and if you think your ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and summarizes the maturity-based qualification."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The stores and libraries should set limits on books and ages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Provides a concrete final policy recommendation connected to the essay's age-limit argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Although some people will not agree.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a concession but leaves it structurally unresolved as a standalone fragment."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There should be boundaries for teenagers and age privelages and they should respect them enough not to do them",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Adds another broad recommendation after the announced conclusion, extending rather than resolving the ending."
+    }
+  ]
+}

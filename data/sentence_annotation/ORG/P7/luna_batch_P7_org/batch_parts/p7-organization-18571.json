@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some stories when I was patient is when I needed teacher�s help, grandma had surgery, wait for turn in sports, and wait for mom at work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces several patience episodes that the later accounts develop, including waiting during the grandmother’s surgery, for teacher help, and at the mother’s work."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When my grandma had surgery we waited for three hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the surgery episode from the opening list by establishing the length of the wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "During that time I played chess with my aunt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Connects an activity to the established three-hour wait, showing how the time was spent."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I talked with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity during the wait but does not establish a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We went to the gift shop there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another activity during the established wait without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also we went to the mall.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related activity but does not meaningfully advance or disrupt the waiting episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The teacher gave us home work (h.w.) and I did not understand a part.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the homework difficulty that motivates the subsequent wait for the teacher’s help."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The teacher was helping a different person so I waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why help was delayed and connects the established difficulty to the student’s waiting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I skipped the part came back by then the teacher could help me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the homework episode from waiting to returning to the part, when the teacher is available to help."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then I understood the homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the homework difficulty introduced earlier by showing the outcome after the teacher could help."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mom took me to her job after school or I would have alone at home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the work setting that the following sentences develop as another waiting episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "While waiting I mopped the floor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Connects an activity to the waiting period at the mother’s job."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I rested my head and put it on the table.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an action during the established wait without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Talked with some of the employees and pasted time by walking back and forth.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Adds activities for passing time in the work setting, continuing the waiting episode established above."
+    },
+    {
+      "sentence_id": 14,
+      "text": "These are the stories about a time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by referring back to the multiple patience stories introduced at the beginning."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Offensive metaerial like that should most definately be removed from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the position on removing offensive materials, establishing the essay’s central argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "What if a child finds it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a concern, but does not independently establish a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They @MONTH1 think its the coolest thing they've every seen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the child-access concern with an example, without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Children shouldnt be able to access this kind of material at all, especially from a place like a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_central_argument",
+      "reason": "Connects the child-access concern to the essay’s position on library access."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Sombody could easily pick it off the shelf not knowing what it is.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the child-access concern as a new scenario without clearly advancing the already stated concern."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They @MONTH1 start reading it and not know what they're getting into, but it would be there fault for picking it off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from concern about children’s access to blaming the reader, leaving the relationship between protection and personal responsibility unsettled."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This kind of material should only be places it is welcome, not in librarys or public places like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces a placement-based reason that develops the argument beyond the earlier child-access scenario."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If the material was at a type of book store that was not meant for people under @NUM1 to go to, then yeah it is meant to be on the shelf because children aern't aloud in that building, therefore they cannot see it unless it was brought out of the store to a household or somthing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Explains the placement argument with a specific contrast between an age-restricted store and a library."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Depending on where you go, if that meterial is on the shelf, say at a place that is not so public, and you pick it up and start reading or watching it, you have yourself to blame for not researching the book or case of the material.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to personal responsibility after the placement discussion, blending the earlier blame argument with a new location qualification."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If people want to get it they can, but it would be at there own risk.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the personal-risk point already made in the preceding sentence without advancing or integrating the argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There for if the consumer takes it off the shelf, its there risk of being offended.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the risk claim from sentence 9, stalling the progression rather than developing a new point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There for they cannot blame the place the material was at.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends by repeating the blame claim without resolving how it relates to the earlier argument for restricting library access."
+    }
+  ]
+}

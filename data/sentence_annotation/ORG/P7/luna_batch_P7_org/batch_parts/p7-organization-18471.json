@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever have to wait in line to get on the biggest roller coaster at a theain park?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a general waiting example, but does not establish a distinct connection to the specific story yet."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever wait until all your chores are done before you can play with your best friend?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another general example of waiting without advancing a specific episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Have you ever had to wait for your little brother or sister to catch up?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the rhetorical examples, but does not develop the specific story."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well, in this story I will tell you about one time that I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Transitions from the general examples to the promised personal patience story."
+    },
+    {
+      "sentence_id": 4,
+      "text": "During @DATE1 I had to go to the doctor to get shots @CAPS2 that I could be safe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor's visit and reason for going, which motivates the waiting that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When I got to the doctor I had to wait in a room for my name to be called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from arriving at the doctor's office to the first waiting stage."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was @CAPS2 boring!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the established wait without changing or connecting the episode's stages."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And I was thinking, �@CAPS1 long does it take for a few people to get shots @CAPS2 that I can leave?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses impatience during the existing wait but does not motivate a later action or change."
+    },
+    {
+      "sentence_id": 8,
+      "text": "� @CAPS2 I had to just sit there for about half- an- hour until my name was called.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds duration to the first wait already established, without creating a distinct new stage.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 I had to just sit there for about half- an- hour until my name was called."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then once I got into a back room I had to wait even longer for my mom to sign papers and what not, and also for the doctor to get the shots ready for what my mom told them to give me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from waiting for the name to be called to a second, later wait in the back room."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But in the end I got to go home and play with my friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the doctor's visit and connects enduring the wait to the anticipated chance to play."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This is once of many times that I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed visit as an example of the broader patience theme."
+    },
+    {
+      "sentence_id": 12,
+      "text": "And at least I still got to play with my friend.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the outcome of going home to play from the preceding resolution without adding a new stage or connection."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I hope you liked it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine final remark without a distinct structural connection to the episode."
+    }
+  ]
+}

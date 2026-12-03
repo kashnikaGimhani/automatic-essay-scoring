@@ -1,0 +1,82 @@
+{
+  "annotation_order": 421,
+  "essay_id": 1778,
+  "gold_score": 1,
+  "prompt_id": 1,
+  "trait": "organization",
+  "essay_set": 1,
+  "overall": 5,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 5}",
+  "essay_text": "Dear Newspaper, I think that computers have a lot of effect on people @CAPS1 their not getting the exercis they need coz there just exercising there fingers. And while there at the computer there not looking at nothing else but the screen and thats not good for anyones health if there just looking at a computer screen the hole time. Another reason why i think at affects people @CAPS1 there not eatin wat they need to eat there just eatin something quick like junck food so they could on the computer. All are this effect stay on the @CAPS1 people either go places or have atheres might not be going out time their effects need to",
+  "genre": "Persuasive letter to a local newspaper",
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative Organization evidence aligned with the gold score; CONTEXT marks sentences without distinct structural evidence and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I think that computers have a lot of effect on people @CAPS1 their not getting the exercis they need coz there just exercising there fingers.",
+      "start_char": 0,
+      "end_char": 157,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_position",
+      "reason": "The salutation and opinion establish a recognizable letter opening and introduce the subject.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "And while there at the computer there not looking at nothing else but the screen and thats not good for anyones health if there just looking at a computer screen the hole time.",
+      "start_char": 158,
+      "end_char": 334,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related detail within the exercise and health idea group without a distinct structural role.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason why i think at affects people @CAPS1 there not eatin wat they need to eat there just eatin something quick like junck food so they could on the computer.",
+      "start_char": 335,
+      "end_char": 503,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from the exercise-related point to a distinct eating-related reason.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "All are this effect stay on the @CAPS1 people either go places or have atheres might not be going out time their effects need to",
+      "start_char": 504,
+      "end_char": 632,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_ending",
+      "reason": "The ending introduces unclear, disconnected ideas and leaves the progression unfinished rather than closing the letter.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

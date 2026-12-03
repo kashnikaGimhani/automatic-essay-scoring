@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My favorite books, now a movie, I have to see it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the desire to see the movie that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Twilight eclips, me and my mom were heading to the movie theature and I wouldent stop talking about the movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip and the narrator’s anticipation, developing the opening desire to see the movie."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We drove into the parking lot and @CAPS1 was no where to park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a parking obstacle to the trip, setting up the mother’s decision in the next sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My mom was about to leave before I said, �@CAPS1�s one mom� �sweet,� she replied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the parking difficulty to the narrator’s suggestion and the mother’s response, continuing the obstacle and its resolution."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Me and my mom were waiting to see the bloodsucking movie for three months, and were steping into the building and we rushed to get the tiketts and the food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the long anticipation to entering the theater and getting ready to watch."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The movie was going to start at @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the start time within the established outing without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was going to start saying something but I calmed myself down and used patience for three hours strate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator managing the waiting period, connecting the stated patience to the activities that follow."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I took pictures of me and my mom being funny.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces an activity during the wait, developing how they passed the time."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We did a bunch of random things to get past the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Broadens the account from taking pictures to other activities used to manage the wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It actually helped",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers generally to the preceding activities but does not establish a distinct structural relationship on its own."
+    },
+    {
+      "sentence_id": 10,
+      "text": "the securety said stand up time for trivia.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces trivia as a new stage during the wait, following the activities used to pass the time."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They asked a bunch of question about the last movie �@CAPS2 @CAPS3�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Sets up the trivia questions that the narrator answers in the next sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I raised my hand and I answered the question right I had a choice of getting a free popcorn or a pin.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the trivia episode from answering correctly to receiving a choice of prize."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I got the pin.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Resolves the choice introduced in the previous sentence by stating which prize the narrator selected."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was so exided, the movie was about to start.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the trivia and prize episode to the anticipated start of the movie."
+    },
+    {
+      "sentence_id": 15,
+      "text": "After the movie was done me and my mom headed home and we fell asleep right when we got @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Moves from the movie’s start to the end of the outing, closing the event sequence."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This was the story when I used patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the central idea of patience after the completed outing, framing the preceding events as its example."
+    }
+  ]
+}

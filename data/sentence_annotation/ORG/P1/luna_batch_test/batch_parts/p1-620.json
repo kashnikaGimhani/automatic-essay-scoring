@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 @CAPS3, @CAPS4 you think computer have a positive or negative affect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct address and opening question to introduce the letter’s topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think it has a Positive affect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Establishes the writer’s position before the reasons are presented."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are a few reasons for this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reasons",
+      "reason": "Signals that the body will be organized around multiple reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First, computers are used for education around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reason",
+      "reason": "Introduces the first reason in the sequence that the body later develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Second, it helps us connect with and meet new friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reason",
+      "reason": "Adds the second distinct reason to the announced sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Lastly, You can use a computer for world news.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reason",
+      "reason": "Completes the previewed sequence with a third reason that the body later develops."
+    },
+    {
+      "sentence_id": 6,
+      "text": "As you can see, those are just a few reasons.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_summary",
+      "reason": "Summarizes the reasons before their body development, interrupting the progression into the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "First, Computers are used for education around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Returns to the previewed first reason and begins its development."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example some people use it to go to college online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the education idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Others use it to find information on things like egypt, where we cant go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the education idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Second, it helps us connect with, and meet new friend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Signals the shift to the second reason previewed earlier."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We can chat with our friends, which is very useful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-connection reason with a related detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If we need to know what a homework assignment was we can just chat with a friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific example within the social-connection idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Lastly, You can use computer to find out about world news.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Signals the final body reason, following the sequence established in the preview."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We can go and find out if something serious happened, like the earthquake in haiti.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the world-news idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "As you can see, those are just a few reasons I think that computers have a positive affect on us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Returns to the reasons and restates the position as a concluding summary."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I hope you agree with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a brief closing appeal to the newspaper’s readers."
+    }
+  ]
+}

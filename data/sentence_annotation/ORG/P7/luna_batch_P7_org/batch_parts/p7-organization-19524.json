@@ -1,0 +1,224 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Everybody uses patience sometimes in their life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_orientation",
+      "reason": "Introduces patience as the essay’s central idea, which the following sentences relate to the writer’s own experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have to use it everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Shifts from the general statement about patience to the writer’s personal need for it, setting up the examples that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I need it for basketball.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies basketball as the context for the patience examples developed in the following reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There could be a lot of different   reasons that some one would need to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general statement about patience without establishing a distinct connection among the essay’s examples."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Well, I have @NUM1 in particular.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the writer’s particular reasons, preparing for the sequence of examples that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My first one is when people don�t pay attention.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins the first example in the announced sequence of reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It frusterates me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the first example but does not establish a distinct structural connection or new stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When the team members   goof off, @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a specific circumstance to the first example of people not paying attention."
+    },
+    {
+      "sentence_id": 8,
+      "text": "gets mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This short span is difficult to connect structurally beyond the surrounding account of the team’s behavior."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She  will  either  tell us to knock  it  off or she will  make us run  a couple  laps  around  the gym.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the team’s behavior into its consequences, extending the first example.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "She  will  either  tell us to knock  it  off or she will  make us run  a couple  laps  around  the  gym."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My first reason leads to my second.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Explicitly links the first example to the next one in the announced sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The  second  thing that urks  me is when people don�t pay attention, they  get lost  and  have  no club  what  is  going  on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the second reason and explains a consequence of the inattention raised in the first example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There is a  lot  of people who  take  a long  time  to  catch  on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Elaborates on the second reason by adding the related difficulty of people taking time to understand."
+    },
+    {
+      "sentence_id": 13,
+      "text": "My second leads to my third.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the second example to the third in the essay’s ordered sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My third is when somebody new joins the team.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the third reason as the next stage in the sequence of examples."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We  just  had  to  new  people  join  the  other  day  and   the  season  is  half  over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the new-joiners example by locating their arrival late in the season."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The newest member of the team can not make a shot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a specific difficulty faced by the newest member, developing the third example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "She doesn�t put all of her effort into it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another circumstance to the difficulty described for the newest member."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There  is  only  like  @NUM2 out  of  @NUM3  or  @NUM4 people  that  is  actually good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Broadens the third example from the newest member to the team’s overall level of ability."
+    },
+    {
+      "sentence_id": 19,
+      "text": "looking  over  my paper, all of  this  I have  to be  patient  about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Gathers the preceding examples as situations the writer has to face with patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "looking  over my paper, all of  this  I have  to be  patient  about."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If  I  wasn�t, I would  be  in trouble  and  it  would  mean  I  would  have  bad  sportsmanship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the need for patience across the examples to the consequences of not being patient."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I deal  with  it  and  put  up  with  all  of   this  though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the preceding examples and explains how the writer responds to them."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Over the years I learned about patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reflective_closure",
+      "reason": "Moves from the basketball examples to a broader reflection on what the writer has learned."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I learned how to be patient too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preceding claim of learning about patience without adding a distinct development, weakening the reflection’s progression."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I�m  glad I  know  how to be now  or  else  where   would  I  be?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reflective_closure",
+      "reason": "Connects the learning reflection to the writer’s present ability to be patient and its importance.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I�m  glad I  know how to be now  or  else  where   would  I  be?"
+    },
+    {
+      "sentence_id": 25,
+      "text": "Probably not on any teams or in any clubs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the preceding rhetorical question by stating the consequence of not knowing how to be patient."
+    }
+  ]
+}

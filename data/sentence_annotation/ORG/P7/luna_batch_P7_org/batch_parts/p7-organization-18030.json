@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am normally always patient, but the time I had to be the most patient was when I baby sat @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the babysitting experience that the following sentences develop as a test of patience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was babysitting with older cousin @PERSON2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies a participant in the established babysitting situation without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were babysitting twin four-months �old baby girls for eight hours!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Specifies the babies and duration, establishing the circumstances behind the later patience challenges."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Let me tell you babies are a lot of work and you need a lot of patience with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general comment but does not distinctly organize or connect the account's events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One time during the day that you needed to be patient with them was when they cried.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces crying as the first specific challenge in the babysitting day."
+    },
+    {
+      "sentence_id": 5,
+      "text": "These babies cries a lot and for a long time so it took a while to calm them down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the crying challenge required patience and sets up the calming example that follows."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Like when I sat one twin down it fell asleep, it would start screaming and I used patience to take time and calm them down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the crying challenge with a specific escalation and the narrator's patient response."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another event during that day that I used patient was to fell them asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a distinct next episode, shifting from calming crying babies to getting them to sleep."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The baby I mainly took care of took a while to fall asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the difficulty within the sleep episode that the following sentence shows the narrator managing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So I was patient while walking around the house and bouncing her up and down it my arms.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the baby's difficulty falling asleep to the narrator's effort to settle her."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Of course, eventually they both fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier sleep challenge by reporting that both babies eventually fell asleep."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A third time I used patience was feeding them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces feeding as another distinct patience episode after the completed sleep episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "See they were very small twins, so they took a long time to eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why feeding took patience, developing the challenge introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Also when I fed the baby I took care of, natalic, I had to use patience to not freak out when she spit up all over my shirt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a specific complication during the feeding episode and shows the narrator's patient response."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON2, my cousin also used her patience when �her baby,� @PERSON3, spit up on her too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the same spit-up complication to the cousin, connecting her experience to the feeding episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That day took a lot of patience, but it was still very fun: and you can see that @LOCATION2 and @PERSON1 were lots of work, but patience definitely got me and @LOCATION1, through it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Looks back on the day's work and patience, closing the sequence of challenges and responses."
+    }
+  ]
+}

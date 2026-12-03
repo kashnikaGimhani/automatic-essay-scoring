@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @ORGANIZATION1, @CAPS1 idea about \"Computers\" is very well thought outside of the box.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_opening",
+      "reason": "Begins in letter form and introduces a view about computers, providing a limited opening anchor."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The isolated word interrupts the opening and does not connect to a developed idea."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We sure need computer to look up information these days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Why do we need them now and it dident existed before?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "Raises a question about why computers are needed now and existed before, then moves on without addressing it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Reseach shows over @PERCENT1 of @CAPS2 says computer is everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting assertion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Let me explain a little bit further to you what I mean.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "explanation_transition",
+      "reason": "Signals a move from the opening claims into further explanation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "First, you can look up places, chat with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a recognizable first reason following the explanation signal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 oppinion about using the local internet would be that it's good only for those who knows and not trying to be mean.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States an opinion without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For little world neve should get to bed at least @NUM1 pm, and never to forget about nature outside of fresh air.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts to bedtime and nature without integrating these ideas with the preceding point about internet use."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In conclusion, internet these days are very good for people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Uses a clear concluding signal to return to the overall position."
+    }
+  ]
+}

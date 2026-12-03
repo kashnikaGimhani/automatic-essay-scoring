@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I am patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the experience of being patient that the following sentence explains."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Is when I want something really bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes the opening thought by identifying wanting something as the situation in which the speaker is patient."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like a phone or to get on the computer or something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of desired things without creating a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But that is not  the only way to @CAPS1 patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Shifts from the initial example to a broader discussion of other situations requiring patience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "you have too @CAPS1 patient in church and in the doctors office so there are many way to @CAPS1 patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Develops the broader point with additional situations and connects them to the concluding claim that patience occurs in many ways."
+    }
+  ]
+}

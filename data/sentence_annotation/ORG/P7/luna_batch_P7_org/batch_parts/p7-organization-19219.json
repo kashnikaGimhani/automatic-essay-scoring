@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day my dad and I decided we would go fishing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the fishing plan that motivates the subsequent waiting and search for his dad."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He kept saying five more minutes, so I just sat there in the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the repeated delay to the narrator's response of waiting in the car."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Finally I got out to find him a sleep with a note saying @NUM1 more min.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the narrator getting out to look for his dad, with the note continuing the delay."
+    }
+  ]
+}

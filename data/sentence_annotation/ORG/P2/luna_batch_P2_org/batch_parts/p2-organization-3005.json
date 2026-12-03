@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think if people find books offensive they should not even read that book to begin with.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Introduces the writer's position on how people should respond to offensive books."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If books are found offensive and taken from shelves then book shelves would be emtpy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a consequence-based reason against removing books, following the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then their would nothing left for people to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the preceding consequence but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some of the greatest authors use offensive words in their books take them off th shelves and you will be getting rid of the greatest material.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_idea_group",
+      "reason": "Shifts to the value of authors' work in a run-on sequence, leaving its relationship to the earlier consequence unclear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 @CAPS1 for example in the book '@CAPS2' its offensive to gays and one gets killed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an example without clearly connecting it to the claim about great authors or resolving its relevance to the preceding argument."
+    }
+  ]
+}

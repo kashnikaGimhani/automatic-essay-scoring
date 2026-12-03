@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time when I showed patient is when I was having to go down a waterslide.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the waterslide experience that the later waiting and attempts develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It all started when I was in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the setting without establishing a distinct connection to the later events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I want to go swimming at a place called @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the destination and activity that frame the waterslide experience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The place was so big, you could fit @NUM1 people in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a description of the place without advancing or connecting the event sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The time I was patient is when I was going up the stairs to the slide when every body rush in front of me just to go down @NUM2 slide�s.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the line and the obstacle that lead to the narrator waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I waited about @NUM3 minutes just to go on fun slide.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the obstacle into the first waiting period before the ride."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The blason it took me so long is because you have to walk up @NUM2 flight or stair�s with in ???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why reaching the slide takes time, clarifying the difficulty behind the wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So the second time  I went up I ran up the stair�s so I could be the first one, so I did and  I still had to wait because it still people there from last time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a second attempt and shows how the remaining people prolong the established wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I waited my turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the narrator's response to the second attempt's obstacle and continues the waiting episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That is the time I showed patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by referring back to the patience demonstrated in the preceding events."
+    }
+  ]
+}

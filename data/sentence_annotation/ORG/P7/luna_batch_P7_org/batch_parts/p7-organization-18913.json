@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Today I had to @CAPS1 Patient @CAPS2 of the meap.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the MEAP situation that the following sentences describe."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The meap is a @NUM1 to @NUM2 day @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the MEAP without establishing a distinct connection or stage."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It has writing, reading, math.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists test contents as background detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is the hardest thing you will have to do in school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the description of the MEAP into the difficulty that the final reflection elaborates."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I think it is the hardest thing in life, but it helps you learn a lot more and it might help with your future jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Extends the difficulty claim into a concluding reflection on the test's benefits."
+    }
+  ]
+}

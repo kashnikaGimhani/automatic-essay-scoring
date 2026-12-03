@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When they had no idea when to get inside and how to protect their food.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abandoned_narrative_thread",
+      "reason": "Introduces an unclear historical situation that is not developed in the later football story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Our time is way easier than in the old days, they had to work hard at everything what everything is given to us.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Continues the old-days comparison without connecting it to the later football waiting episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Our two time periods are a lot different.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abandoned_narrative_thread",
+      "reason": "Closes the historical comparison, which is not integrated into the football story that follows."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There aren�t to many days where I am patient but this day was one of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience and frames the upcoming football game as an occasion when the narrator was patient."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was playing a football game on a great sunny @DATE1 @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the game setting for the patience episode introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was starting quarterback and I scored @NUM1 touchdowns and I passing touchdown just in the first half.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides game details but does not establish a distinct new stage or connection in the waiting episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "At that point we were up @NUM2 and the coaches took out all the starters for the whole second half.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The team's lead and the coaches' decision establish the change that leads to the narrator having to wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was expecting to still play but nope they told me to sit the bench for the rest of the game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the expectation of continuing to play with the benching, advancing the episode into its central challenge."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This was very hard for me because I had to wait until the game was over to get up off the bench.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why being benched created a difficult waiting experience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I�m not a very patient person so this was @CAPS1 hard for me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal reaction to the difficulty without creating a distinct new stage in the episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I hope I�ll never have to do that again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by referring back to the difficult experience of waiting on the bench."
+    }
+  ]
+}

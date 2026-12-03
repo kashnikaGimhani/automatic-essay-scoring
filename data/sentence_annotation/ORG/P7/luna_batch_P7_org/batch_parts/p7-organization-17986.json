@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is very important in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general statement about patience that does not organize the specific story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have been patient many times in days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim that is not developed into a distinct episode or connected to the story's progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I'm going to tell you about a time that I was patient and it paid of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the specific patience story and previews its payoff, framing the events that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was @DATE1, exactly two mounts before my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the timeline before the birthday, which the later waiting and birthday events develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I went to my mom and asked her if I could get a phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the phone request that sets up the obstacle and the later wait for the birthday."
+    },
+    {
+      "sentence_id": 5,
+      "text": "She said I was to young, and that she didn't get a phone till she was in college.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the mother's refusal and reason, developing the challenge behind the narrator's waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I told her that everyone else had a cell phone but me, this was partly true.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the request exchange by adding the narrator's response to the refusal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She told me she would about it, and that if I bugged her about it again she wouldn't get me a phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds a condition that explains why the narrator cannot press the request and connects the exchange to the ensuing wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It was @DATE3 now, just @NUM1 more days till my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the timeline closer to the birthday, advancing the wait established by the earlier request."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I thought about what kind of phone I wanted, I thought about what color case I would get for it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Shows the narrator anticipating the phone during the established wait before the birthday."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I thought about that phone for weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Extends the anticipation over the weeks leading to the birthday, reinforcing the duration of the established wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then the day came, it was @DATE2, my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Signals the arrival of the anticipated birthday, turning the waiting stage toward its fulfillment."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I woke up in the morning to the smell of pancakes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a morning detail within the birthday sequence without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After we ate we went to my grandma's house, because it was also thanksgiving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the birthday day's family visit to the additional Thanksgiving occasion, keeping the day's events linked."
+    },
+    {
+      "sentence_id": 14,
+      "text": "After dinner we went back to my house for my birthday supprise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the birthday events from the family visit back home to the anticipated birthday surprise."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I opened my pressants from aunts, uncles, grandparents, and then the last box.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Builds the gift-opening sequence and singles out the last box immediately before the phone reveal."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I opend it, it was my phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reveals the phone in the last box, fulfilling the earlier request and anticipation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I was so excited, I called all my friends on my new phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the reveal with the narrator's reaction and first use of the phone, developing the outcome."
+    },
+    {
+      "sentence_id": 18,
+      "text": "That was the best birthday ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the birthday episode with an evaluation of the outcome just described."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It is a good thing to be patient, because I was patient I got the phone I wanted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Connects the phone's fulfillment to the narrator's patience, reflecting on the preceding request and wait."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Thats why you should always be patient, and wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the patience lesson already stated in the preceding sentence, adding another closing statement without further developing the story."
+    },
+    {
+      "sentence_id": 21,
+      "text": "By; @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A sign-off that does not contribute a distinct connection or development to the narrative."
+    }
+  ]
+}

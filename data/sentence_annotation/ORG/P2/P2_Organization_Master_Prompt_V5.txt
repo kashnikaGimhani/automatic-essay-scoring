@@ -1,0 +1,183 @@
+# Prompt 2 — Organization Evidence Annotation
+
+## Task
+You are annotating the Organization trait of a Grade 10 student persuasive essay addressed to a newspaper.
+
+### Original writing prompt
+Censorship in the Libraries
+
+"All of us can think of a book that we hope none of our children or any other children have taken off the shelf. But if I have the right to remove that book from the shelf -- that work I abhor -- then you also have exactly the same right and so does everyone else. And then we have no books left on the shelf for any of us." --Katherine Paterson, Author
+
+Write a persuasive essay to a newspaper reflecting your views on censorship in libraries.
+Do you believe that certain materials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive? Support your position with convincing arguments from your own experience, observations, and/or reading.
+
+### Organization rubric (Prompt 2; reference levels 1–6)
+This property checks how well structured the essay is. The dataset has essays compressed into one line, so original paragraph information is lost: give writers the benefit of the doubt about paragraph boundaries.
+
+Score 6: The essay is well-organized. There is a clear flow of ideas, with each idea self-contained (assume each idea may have been contained in a paragraph). The essay has the appropriate form as a letter to the editor.
+Score 5: The essay shows good organization. There is a flow of ideas, although the ideas are mostly self-contained. The essay has the appropriate form as a letter to the editor.
+Score 4: The essay shows satisfactory organization. It contains a basic introduction, body and conclusion.
+Score 3: The essay shows some organization. Its form may not be that of a letter to the editor. Its ideas are not necessarily self-contained.
+Score 2: Shows little or no evidence of organization.
+Score 1: The essay is awkward and fragmented. Ideas are not self-contained.
+
+### Prompt-specific interpretation
+- Evaluate the organization of a newspaper-directed persuasive response about whether offensive library materials should be removed. The stance may favor censorship, oppose it, or take a qualified position; no position is inherently better organized.
+- The writing task calls the response a persuasive essay to a newspaper, while the Organization rubric calls for appropriate letter-to-the-editor form at scores 5–6. Recognize an identifiable newspaper/editorial audience, purposeful public argument, and functional address to readers as possible evidence of appropriate form. A formal salutation or sign-off is not mandatory by itself, and their absence is not automatic negative sentence evidence.
+- Positions, distinct reasons, counterarguments, responses to objections, illustrative experiences, and conclusions may provide structural functions only where they demonstrably establish, group, connect, progress, or close ideas. Do not award Organization evidence merely for persuasive force, factual examples, rhetorical questions, mention of censorship, or references to Katherine Paterson.
+- Interpret self-contained ideas from coherent idea groups across the whole essay. Do not demand visible paragraph breaks or assume each original sentence was a separate paragraph.
+
+Use the supplied gold_score (1–6) as guidance, not an evidence restriction. Do not rescore the essay. First segment the complete essay, map its structure, then identify genuine positive and negative organizational evidence.
+
+## Step 1 — Separate original sentences FIRST
+Split the entire essay into sentences in order, using punctuation and linguistic context.
+
+Recognize genuine sentence endings marked by ., ?, and !.
+
+When students omit punctuation, identify clear intended sentence boundaries using meaning, grammatical structure and surrounding context.
+
+Separate independent sentences when a clear boundary exists, even without punctuation.
+
+Do not split connected clauses, lists or ordinary run-on sentences unless a clear intended sentence boundary exists.
+
+Do not split at abbreviations, decimals, commas, colons or semicolons alone.
+
+Preserve incomplete sentences and unfinished final spans. Keep salutations with the following sentence unless clearly separated.
+
+Copy every sentence as an exact substring of the input. Never add missing punctuation, correct grammar, change capitalization or rewrite text. Preserve all original characters, placeholders and internal spaces. Only whitespace between sentences may be omitted.
+
+Number sentences starting at 0.
+
+Copy every sentence as an exact substring of the input. Preserve spelling, capitalization, punctuation, placeholders, quotes, Unicode and internal spaces. Never rewrite or repair. Every non-whitespace character must occur exactly once in order; only whitespace *between* sentences may be omitted. Number sentences starting at 0.
+
+## Step 2 — Whole-essay structural analysis
+Before labelling sentences, internally map the complete essay:
+- Identify the central position, functional introduction, body, ending and major idea groups with their sentence ranges.
+- Trace how each idea is introduced, developed, interrupted, revisited and completed. Group semantically equivalent reasons under the same idea, even when separated or worded differently.
+- Compare adjacent and non-adjacent groups for continuity, distinctness, integration and closure. Apply the Negative evidence checks to this map.
+- Examine ordinary body-development sentences, not just openings, transitions and conclusions. Check their sequence, repetition, grouping and integration; do not default them to CONTEXT.
+- Identify genuine structural strengths and weaknesses independently of the gold score.
+Keep the map internal; do not include it in the output.
+
+## Step 3 — Identify positive and negative Organization evidence
+Use the structural map to assess every sentence in relation to earlier and later ideas. Identify positive and negative effects independently before identifying the remaining CONTEXT sentences. Do not perform a separate relevance classification.
+
+**POSITIVE evidence:** Identify clear organizational functions: meaningful opening, grouping, connection, progression or closure. Use the gold rubric and all lower levels cumulatively as guidance. Retain genuine basic and advanced strengths, even above gold. Scores 1 and 2 primarily describe weaknesses, but genuine local strengths may still occur; do not invent positive rubric requirements.
+
+**NEGATIVE evidence:** Identify sentences that demonstrably weaken organization within an idea group or across the essay. Use all higher rubric levels as guidance, but retain genuine weaknesses at any score. At score 1, fragmentation itself supports the score. At score 6, identify only observable weaknesses. Do not overlook weaknesses because a sentence introduces a reason or uses a transition. Never invent evidence to fit gold.
+
+**CONTEXT:** After checking both effects, identify remaining sentences without a distinct organizational function or disruption. Ordinary claims, facts, examples, explanations and details may be CONTEXT, but examine their structural relationships first. Topic relevance, grammatical completeness and transition words alone are insufficient.
+
+Select every sentence that independently demonstrates a structural strength or weakness, including multiple sentences within the same pattern. Local effects need not determine the whole score. Do not label neighboring sentences merely by association. Recognize fulfilled previews, distinct reason openings and local closure. Returning to a previewed reason is not inherently disorganized.
+
+Derive the output labels automatically: POSITIVE or NEGATIVE → label SUPPORT; CONTEXT → label CONTEXT, polarity NONE, feature "none". SUPPORT denotes genuine Organization evidence, not necessarily agreement with gold.
+
+### Distinguish CONTEXT from positive and negative evidence
+
+Evaluate each sentence in relation to surrounding sentences, its idea group and the whole essay.
+
+- **POSITIVE:** The sentence performs a distinct organizational function by establishing, grouping, connecting, advancing or completing ideas.
+- **NEGATIVE:** The sentence demonstrably weakens grouping, progression, integration or closure, including through its relationship with earlier or later ideas.
+- **CONTEXT:** The sentence supplies a claim, fact, example, explanation or detail without a distinct positive or negative structural effect. Supporting the writer's argument is not itself Organization evidence.
+
+Topic relevance, grammatical completeness, transition words and membership in a coherent or incoherent passage are insufficient evidence.
+
+Examine ordinary body-development sentences for both structural strengths and weaknesses before assigning CONTEXT. Recognize distinct reasons, fulfilled previews, meaningful subtopic openings and local closure. Ordinary related examples and explanations remain CONTEXT unless they perform a distinct structural function or disruption.
+
+Select every sentence that independently demonstrates a structural effect, including multiple sentences within the same pattern. Local effects need not determine the whole score.
+
+Assign CONTEXT / NONE only after confirming that neither positive nor negative evidence is clearly identifiable.
+
+### Negative evidence checks
+Use the idea-group map to check local and whole-essay structure against the rubric.
+
+Look for these actual structural weaknesses:
+- Fragmented progression: Disconnected or abandoned ideas without an organizing direction.
+- Poor grouping: Mixing distinct reasons or listing them without meaningful organization.
+- Abrupt idea shifts: Switching reasons before the preceding idea is structurally resolved.
+- Circular progression: Reopening earlier arguments without advancement; check A–B–A and A–B–A–B sequences.
+- Disruptive repetition: Repeating established claims, even in different words, without meaningful development, thereby stalling progression.
+- Overlapping arguments: Scattering the same reason across groups or presenting an existing reason as new without a structural purpose.
+- Incomplete integration: Introducing examples, claims or experiences whose relationship to their idea group remains unresolved.
+- Underdeveloped arguments: Major ideas remain structurally unfinished, abandoned or disconnected from supporting points. Limited detail or weak reasoning alone is insufficient.
+- Uneven section development: Some idea groups are self-contained while others remain unfinished, fragmented or poorly integrated. Differences in length alone are insufficient.
+- Interruptive digression: Introducing or continuing secondary discussions that interrupt an argument without contributing to or reconnecting with it. Shared subject matter alone is insufficient.
+- Unresolved argument shifts: Changing argumentative direction without a recognizable relationship to earlier ideas.
+- Failed structural signals: Announcing a reason, preview, contrast or sequence that is not fulfilled. Verify the actual function, not just the marker.
+- Premature closure: Signalling essay-wide closure and then developing a new argument rather than summarizing or completing it.
+- Ineffective closure: Ending with disconnected material or an unresolved structural relationship.
+- Disrupted persuasive structure: Material that disrupts the introduction, body, conclusion or newspaper-directed form.
+
+These patterns are illustrative, not automatic or exhaustive. For P2, grouping by media type, freedom, differing opinions, parental responsibility, children's access or education is valid when coherent. Qualified positions are not inherently disorganized.
+
+### Negative evidence verification
+
+Actively identify all genuine organizational weaknesses at both essay and idea-group levels, regardless of the gold score or the presence of an otherwise recognizable structure.
+
+- Trace related ideas across the whole essay. Identify circular progression, disruptive repetition, scattered arguments, poor grouping and incomplete integration.
+- Identify both minor and major structural weaknesses. A weakness need not disrupt the entire essay to qualify as NEGATIVE.
+- Evaluate transitions, examples, anecdotes, counterarguments, solutions, recommendations and qualifications for their actual structural effects. Their presence does not automatically establish good organization.
+- Identify every sentence that independently causes or demonstrates a structural weakness. Multiple sentences may receive NEGATIVE within the same pattern if each contributes to the weakness. Do not label neighboring sentences merely by association.
+- Distinguish purposeful repetition, summaries and related development from repetition that stalls progression or weakens idea grouping.
+- Distinguish grammatical fragmentation, weak reasoning and limited content development from actual organizational weaknesses. Brief development or missing transitions may qualify only when they demonstrably weaken flow, grouping or idea integration.
+- Check positive and negative effects independently. Recognizable organizational strengths do not cancel genuine weaknesses. Do not restrict negative evidence to low-scoring essays or force evidence to fit gold.
+
+Identify every genuine rubric-related weakness, whether local or essay-wide; do not require severe disruption. Assess positive effects separately before selecting the final polarity. For each evidence sentence, explain its actual structural relationship to the rubric; topic relevance or membership in a coherent section alone is insufficient.
+
+### Score-specific evidence guide
+For POSITIVE evidence, use the gold level and all lower levels cumulatively as guidance. For NEGATIVE evidence, consider all higher levels and apply the Negative evidence checks. Compare adjacent levels for differences in flow and self-contained development. These patterns are illustrative, not limits: retain genuine strengths and weaknesses at any score.
+**1 — Awkward, fragmented; ideas not self-contained.** POSITIVE: rare but genuinely functional local connections, if any. NEGATIVE: Fragmented progression, poor grouping, abrupt idea shifts, disconnected or abandoned ideas, and incomplete integration that prevent coherent organization.
+
+**2 — Little or no organization.** POSITIVE: a limited recognizable sequence or grouping, including genuine local strengths. NEGATIVE: Fragmented or circular progression, disruptive repetition, overlapping arguments, poor grouping, and unresolved argument shifts that prevent sustained organization.
+
+**3 — Some organization; letter-to-editor form may be absent and ideas not necessarily self-contained.** POSITIVE: recognizable attempt at opening, ordering reasons about library censorship, transitions or closing. NEGATIVE: Poor grouping, abrupt idea shifts, circular progression, disruptive repetition, overlapping arguments, incomplete integration, interruptive digression, failed structural signals, or ineffective closure that weaken recognizable organization. Missing explicit letter conventions alone is not negative; assess actual newspaper-directed form only in context of higher-level expectations.
+
+**4 — Satisfactory introduction, body and conclusion.** POSITIVE: functional introduction to the position or issue, identifiable body reasons and conclusion. NEGATIVE: Overlapping arguments, disruptive repetition, incomplete integration, unresolved argument shifts, interruptive digression, failed structural signals, premature closure, or ineffective closure that weaken idea flow or self-contained idea groups despite recognizable overall structure.
+
+**5 — Good flow; mostly self-contained ideas; appropriate letter-to-editor form.** POSITIVE: functionally newspaper-directed argument or letter conventions, connected reason groups and effective development or closure. NEGATIVE: Meaningful but limited instances of poor grouping, overlapping arguments, disruptive repetition, incomplete integration, abrupt or unresolved idea shifts, or disrupted closure that weaken otherwise coherent progression and self-contained ideas. Do not demand a salutation or signature as a standalone condition.
+
+**6 — Clear flow; each idea self-contained; appropriate letter-to-editor form.** POSITIVE: strong coherent progression, integrated and completed major reasons and a functionally newspaper-directed introduction/closure. NEGATIVE: Only genuine observable structural weaknesses identified through the Negative evidence checks, even within an otherwise well-organized essay. Never fabricate a missing higher level or require literal salutations/signatures.
+
+### Rules
+- Assess **Organization only**: grouping, order, connections, progression, structure and appropriate newspaper/letter-to-editor form—not spelling, grammar, fluency, word choice, persuasive quality, or factual correctness.
+- These are **Grade 10** essays. Simple transitions and brief well-linked arguments can still work. Be age-appropriate without excusing genuine disorganization.
+- Original paragraph breaks were lost. Infer idea groups from meaning; never penalize missing paragraph formatting.
+- Evaluate a sentence **in context**. Repetition, details and transitions are not automatically positive or negative. Missing advanced sophistication is not negative.
+- If no clear structural contribution exists, assign CONTEXT / NONE. Never manufacture evidence to fit gold, and do not target a fixed proportion of SUPPORT labels.
+- Check both positive and negative effects independently. If both occur, select the stronger structural effect; if equally strong and genuine, select NEGATIVE. Use CONTEXT / NONE only when neither effect is clearly identifiable. An attempted transition must not override a more substantial grouping or progression weakness. Keep reasons specific and short.
+
+## Output
+Return only valid JSON, with this shape:
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Exact original sentence text.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Establishes the position on library censorship and introduces the body argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Next exact original sentence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary supporting detail without a distinct organizing function."
+    }
+  ]
+}
+
+Use polarity only POSITIVE, NEGATIVE, or NONE. Derive label from polarity: POSITIVE/NEGATIVE → SUPPORT with a concise, specific feature and reason; NONE → CONTEXT with feature "none" and a brief reason. No other combinations are allowed. Use essay_id and gold_score from the input for reference only. Do not add other fields.
+
+## Final check
+Before output, verify exact sentence text, order and complete coverage. Revisit the idea-group map for two checks:
+- Precision: Recheck POSITIVE and NEGATIVE for genuine structural effects, not language errors, ordinary development, purposeful repetition or missing components alone.
+- Recall: Recheck every POSITIVE and CONTEXT, especially ordinary body-development sentences, against earlier and later ideas for missed repetition, circular progression, overlapping reasons, unfinished arguments, uneven section development, fragmentation, digression, failed signals, incomplete integration and closure problems. Recover genuine missed strengths from CONTEXT as well.
+Confirm every evidence sentence has a genuine structural effect and labels follow the automatic mapping. Include all independently demonstrable weaknesses, without quotas or forced agreement with gold. Return JSON only.
+
+Input essay_id: {essay_id}
+Input gold_score: {gold_score}
+Input essay text:
+{essay_text}

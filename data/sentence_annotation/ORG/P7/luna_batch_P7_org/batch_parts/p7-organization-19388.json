@@ -1,0 +1,88 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient my friend @PERSON1 went to the mall around @NUM1 am.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the mall outing and the patience theme that the later waiting episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS2 were supposed to be shopping for new school clothes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing's purpose, which the later arrival at a store and shopping fulfill."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When @CAPS2 got there the sun was really bright up in the sky, the birds were chirpping, and it was as hot as a @DATE1 day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds setting detail but does not create a distinct stage or connection in the waiting episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When @CAPS2 both walked hardly anybody was there but @CAPS2 went to a store called???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the outing from arriving at the mall to entering the store where the crowd and line become important."
+    },
+    {
+      "sentence_id": 4,
+      "text": ", it was so full of people  I thought I was at a concert.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the store's crowd, explaining the long line and ensuing wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "it was so full of people  I thought I was at a concert."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS2 had to wait in the longest line, it was so long people were almost at the doors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the crowded-store problem into the specific obstacle that requires waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So @CAPS2 both waited and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established line episode through the wait before the eventual turn at the front."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Finally @CAPS2 were at the front of the line and the casher said �@CAPS1, you have waited in the long line probably for about @NUM2 hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier wait by bringing them to the front of the line and acknowledging its duration."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I will give you guys a @PERCENT1 discount.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The cashier's discount follows directly from the acknowledged wait, connecting patience with its reward."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS2 went shopping and @CAPS2 got rewarded for being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the shopping outing and explicitly connects its outcome to the patience established at the start."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @CAPS1 has come to my attention that some people have been concerned about using computers too much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and introduces the issue that frames the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well, I disagree with this statement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly establishes the writer’s position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think the computer teaches you hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Begins the first identifiable reason in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The computer also lets you up a leave more a foriegn people and paces.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, computers helps you communicate with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_final_reason",
+      "reason": "Signals the final item in a sequence of reasons previewed for the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "As recently stated, I think computers are useful because they help with your hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_return_to_reason",
+      "reason": "Returns to the first reason after introducing all three, disrupting the progression into the body’s development."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For example, when you write papers for school or a document for work, you're using the coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Connects a concrete example to the hand-eye-coordination reason introduced earlier."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You didn't even notice how once hang of typing, you tend to move faster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the coordination example without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This machine is a beautiful invention please don't take @CAPS1 away!.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupts_idea_group",
+      "reason": "The plea interrupts the coordination discussion before it is completed and the essay moves to another reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The computer is also to everyday life and is very useful for learning new things about far away places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_subtopic",
+      "reason": "Moves to a distinct reason about learning, following the coordination discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Another thing that you dont realizes when using a computer is that the you do from someone in your but from long distance places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the learning-about-distant-places idea without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "How would you get that information without spending a ton on airfare or gas?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting question within the existing learning idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The computer is the quickest way to find out information!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the same idea group without serving as a distinct section transition or closure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Finally, the computer is an important resource because you can chat with your friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_final_reason",
+      "reason": "Signals and introduces the final communication reason in the body."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A @CAPS2 researcher showed that computers You can chat @CAPS3, I think computers has affects on all!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_integration",
+      "reason": "The researcher reference runs into a separate chat claim and then a broad assertion, leaving their relationships unclear."
+    },
+    {
+      "sentence_id": 15,
+      "text": "They teach hand-eye coordination, they teach you about far away places computer lets you chat online with your friends!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recaps_reasons",
+      "reason": "Returns to the three main reasons in a concluding recap."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I @CAPS4 you see the computer the way I do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final appeal that functions as the letter’s closing."
+    }
+  ]
+}

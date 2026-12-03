@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1 weekly, The new millenium brought a new wave of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the broad subject before the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers is the main invention that most likely everyone uses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general context without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The computers teach us great things such as learning about a vacation spot or a far off country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Begins the sequence of benefits that the letter later develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The computer allows us to talk to friends or family while they are away or even home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Adds a distinct benefit to the introductory sequence, later developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also, typing on the computer teaches us hand eye coordination that can help us with other things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the opening sequence of benefits, including a reason developed later."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The computer is surely a great invention.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the overall positive position after the introductory benefits."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Have you ever wanted to go on vacation to somewhere overseas?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the body’s development of the previously introduced learning-about-places benefit."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Well the computer is a great source for learning about these places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit within the established subtopic."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The effects it has could be significant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim that does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One day some one might want to go to the bahamas, but then finds a new location such as @LOCATION1 or even @LOCATION3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning-about-places discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In addition the computer benefits students very well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Extends the same learning benefit from travel information to students’ schoolwork."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Students usually have to do projects on places in the world and the computer is the main source of intelligence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the student-learning point introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "When I have an essay to do I always use the computer first.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the student-learning group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Recently my grandmother moved down to @LOCATION2 and I can only talk to her on the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Begins a distinct family-communication example after completing the learning discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Although on my computer I can actually see her on my screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the grandmother example within the communication group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The webcam allows me to see me grandma.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the established example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The computer allows you to keep in touch with friends and family that you do not see on a regular bases.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_generalization",
+      "reason": "Broadens the personal example into the communication benefit that organizes the following examples."
+    },
+    {
+      "sentence_id": 17,
+      "text": "For example @CAPS1 or twitter keeps you in touch with friends from high school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example of staying in touch within the communication group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The computer can also send emails to friends and family so you can say hello every once in a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related communication example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Sports require a great deal of hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Starts development of the hand-eye-coordination benefit previewed in the introduction."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The computer makes you better at this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the connection within the coordination discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "By looking at the screen while typing, gives you a boost on your hand-eye coordination because you are doing two things at once.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the coordination claim with an explanation."
+    },
+    {
+      "sentence_id": 22,
+      "text": "A sport that requires a lot of this is @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the coordination discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "While the ball is in the air you must focus on it while holding your stick at the correct position.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sport example without changing the essay’s organization."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Although hand-eye coordination is mainly taught through the powers of the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same coordination topic and does not create a distinct structural disruption."
+    },
+    {
+      "sentence_id": 25,
+      "text": "To conclude, all that I would like to say is that the computer is a great source for intellegence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and begins a recap of the letter’s benefits."
+    },
+    {
+      "sentence_id": 26,
+      "text": "It also allows you to keep in touch with high school friends and far away family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the communication reason developed in the body."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Finally, the computer teaches you hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Completes the conclusion’s recap of the previewed benefits."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The computer is a very important piece of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final broad closing statement after the recap."
+    }
+  ]
+}

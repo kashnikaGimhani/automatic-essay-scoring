@@ -1,0 +1,72 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "� @CAPS1 day I was patient at a water park & I was get @CAPS1 a water slide.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the water-park visit and desired slide that the queue and waiting develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": ",but thier were like @NUM1 people in front of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the queue as the obstacle that makes reaching the slide require patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "but thier were like @NUM1 people in front of me."
+    },
+    {
+      "sentence_id": 2,
+      "text": "At the same time, I it hot then I don�t know what, I the ground his hot if you have no flip flops.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds the heat and uncomfortable ground as difficulties accompanying the wait at the water park."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But, I really want to get @CAPS1 this water slide no matter what.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Reasserts the desire for the slide, explaining why the narrator continues despite the queue and discomfort."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I stand thier patiently to get @CAPS1 the water slide.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator's patient response to the established obstacle and moves the experience forward."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then I said to my self this better be wroth if or im going to be ferious.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the narrator's thought during the wait, developing the tension between wanting the ride and possible frustration."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But it� @CAPS2 I gonna be pantient about it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Follows the frustration in the previous thought with a renewed commitment to patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I hope I have fun @CAPS1 this ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends by returning to the anticipated ride, connecting the wait and patience to its hoped-for outcome."
+    }
+  ]
+}

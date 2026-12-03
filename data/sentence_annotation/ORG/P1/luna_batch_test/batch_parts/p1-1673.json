@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Everyone will agree that using computers is also a good choice because you do meet people you don't know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_claim",
+      "reason": "Opens with a recognizable position and introduces a reason for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Also you learn more stuff you don't know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Not only that but, u can also learn more about technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "limited_sequence",
+      "reason": "Adds another reason to the initial list, showing a basic sequence of points."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Most people would say that, meeting people is good because you can have fun talking and getting to know people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Returns to the first reason after introducing learning and technology points, scattering the people-related argument rather than grouping it with its opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also, people would want to learn about other people cultures.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the ongoing point about meeting and learning about people."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some people would want to know some personal, buiseness about peopl.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same idea group with another detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even people want to know where are some people from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related detail within the people-focused discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People like to kno",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An unfinished final span without a distinct organizational function."
+    }
+  ]
+}

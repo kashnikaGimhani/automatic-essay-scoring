@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience topic that the following claim and examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was patient once or twice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews multiple instances, which the essay then organizes into two examples."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One time was when I had to use the phone but my mom was on it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the first waiting situation that the next sentence advances."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So I waited an hour and a half to use the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the consequence of the phone being occupied, developing the first example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another time was when I wanted to go to @ORGANIZATION1 to get some pop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a distinct second example after the phone-waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I was patient while my mom got everybody ready to go to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the second example by connecting the planned trip to the wait for the family to get ready."
+    }
+  ]
+}

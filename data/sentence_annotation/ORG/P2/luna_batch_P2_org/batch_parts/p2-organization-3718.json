@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "If I found a book that offendide me i would have to go and take it off the shealf because if I find that a book is offensive i know that others would think the same.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a position on removing offensive books and gives an initial rationale."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I agre some books can be offensive to some and not to others and its really not fare for thows who think that way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces the opposing idea that offense is subjective but does not reconcile it with the opening rationale for removal."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One reason that i would take it for that shelf would be to keep youn childern form reading it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly signals a distinct child-protection reason for the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Parents dont really want there childern reading about vilence and murdare.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the child-protection reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Most of what I would take off the shelf would have to be about people being racist agents another person or people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of objectionable material within the body discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "people killing others and be doing sexaule things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples to the preceding description of objectionable material."
+    },
+    {
+      "sentence_id": 6,
+      "text": "People really shouldent read things like that because it puts things in there heads and somtimes make the think the same way as the writer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the claimed effect of the materials on readers."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If childern read books about vilence and sexaule actions they could think that its ok to do these things to other people and get in to alot of trouble with the law and there parents.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the same child-exposure concern and repeats the danger already developed without clearly advancing that argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Children really need to be keped way from these kinda of books, tell there older and undersdtande whats right and whats wrong.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the recommendation to shield children after the preceding sentence has already made that case, stalling progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Some books have alot of cursing in them and alot of childern pick up on words and start using them more and more tell it becomes a habbit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a distinct language-related reason, broadening the body beyond violence and sexual content."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Evern thow some books are of real people they should still be taken off the shealfs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts to whether books about real people should be removed without establishing how that issue connects to the preceding language concern."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In some of these books there is alot of vilence and childern should not be exsposed to that kinda of book",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "scattered_argument",
+      "reason": "Returns to the earlier violence-and-children argument after the language and real-people discussion, scattering that reason rather than completing a distinct new point."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Books can sometimes be more bad then good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Begins a broad concluding judgment that leads into the final consequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If everbody had there way and could take a book that offendid them off the shealf whenever they wanted then there would be no books left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a final consequence of unrestricted removal, providing a recognizable essay closure."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that in libraries certain materials should not be removed from the shelves even if it is offensive because if someone does not like that particular item they could always go and get another item.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the position and introduces a reason that gives the essay an initial direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have been to a library and nothing at all was offensive to me or anyone else.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an experience that does not develop or clearly connect to the preceding reason about choosing another item."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you dont like that the library displays all the 'OFFENSIVE' items then you dont have to go it is an personal choice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces a separate choice-based reason for opposing removal, advancing the argument beyond the opening point."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Everyone has their own choice on what they listion to or read it doesnt matter as long as that particular person likes that sort of thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the preceding personal-choice idea by extending it to what people read or listen to."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That is what I believe in",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by reaffirming the essay's position."
+    }
+  ]
+}

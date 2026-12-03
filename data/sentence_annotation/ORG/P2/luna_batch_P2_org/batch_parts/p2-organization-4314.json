@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are a lot of issues concerning offensive material that are used for entertainment purposes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the topic that the response will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sometimes these things should not be on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the response’s initial position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Such as movies, books, magazines, etc., they can be seriously offenseive to other people that are different races or different religions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples and explanation for the position without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Censorship can be used to solve this problem, like in the book @CAPS1 @NUM1, it was used to keep books out of the picture completely.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a book example without clearly connecting it to the initial claim about offensive materials or developing its role in the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "To keep the society from becoming offended, or for that matter, thinking.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Leaves the book example’s explanation as an unfinished fragment, interrupting the development of that idea."
+    },
+    {
+      "sentence_id": 5,
+      "text": "However in this matter it is the complete opposite, having all kinds of negative material and not caring what it can do to other people, or @MONTH1 damage other people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Contrasts with the preceding censorship example but does not clarify how this opposing situation fits the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "However this can also be argued.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Signals a shift to an opposing consideration before presenting the alternative view."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The people that are offended by the material, wether religious or race, really don't have to be around the material in the first place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_reason",
+      "reason": "Introduces a distinct alternative reason that frames the following library example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example if the material is in a library, then the people don't need to go to the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of the preceding reason without a separate structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In conclusion people don't have to be near the offensive stuff if they are offended, but people should not be so cruel also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and returns to the alternative view as a closing statement."
+    }
+  ]
+}

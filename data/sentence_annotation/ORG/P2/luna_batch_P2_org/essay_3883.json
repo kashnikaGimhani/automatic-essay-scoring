@@ -1,0 +1,82 @@
+{
+  "annotation_order": 98,
+  "essay_id": 3883,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "organization",
+  "essay_set": 2,
+  "overall": 1,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "My say would be no. becuse all that was history, say you hade like a kkk thing or anything like that. say you had a wighting aport but need the information for that. you would need information for that and that information would have notes,dates and other thing",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My say would be no.",
+      "start_char": 0,
+      "end_char": 19,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the writer’s position at the outset, providing a basic opening for the argument.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "becuse all that was history, say you hade like a kkk thing or anything like that.",
+      "start_char": 20,
+      "end_char": 101,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_development",
+      "reason": "Introduces a historical example but leaves its connection to the position unclear before moving to another example.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "say you had a wighting aport but need the information for that.",
+      "start_char": 102,
+      "end_char": 165,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts to needing information for a report without clearly resolving or linking the preceding historical example.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "you would need information for that and that information would have notes,dates and other thing",
+      "start_char": 166,
+      "end_char": 261,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the need for information from the previous sentence, with only a brief list added, so the argument’s progression stalls.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

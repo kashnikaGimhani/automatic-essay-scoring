@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper: @CAPS1 I'm @PERSON1, @CAPS2 going to tell you some positeves & negatives: The truth about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and announces the essay's overall subject and positive-and-negative structure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First @CAPS2 going to tell you some positives about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "announced_sequence",
+      "reason": "Signals the first planned section, which introduces the positive discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The internet is a virtual at your finger tips, it provides the smartest questions to the most questiners.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the positive section without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In the internet every thing is more easy, I mean all you have to do to learn how it works is to use a keyboard & mouse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the positive discussion with an explanation."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers have changed over the years, from to have .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces a new idea but leaves its relationship to the surrounding positive discussion unclear and unfinished."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Yes computers have there are popular chatting websites @CAPS3, facebook, twitter, flickr.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples in the positive discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It seems cool yes but the internet has a very darkside too!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_contrasting_idea",
+      "reason": "Clearly pivots from positive points to the essay's negative side."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Second, here are some dark secret of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "announced_sequence",
+      "reason": "Signals the second section and follows the earlier positive-then-negative structure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So far in the news there have been reports of suicide of the teenager life, reports like: girls killing themselves because lack of .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces examples of reports but ends with an unfinished explanation, leaving this part of the negative section unresolved."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Boys killing themselves because .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another example but leaves its explanation unfinished, further fragmenting the development of the reports."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Yes we do live in a world where everyone is judged by how they .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from the suicide reports to a broader judgment claim without establishing how it connects to that discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well there you have it computers are good & bad we just have to be .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Returns to the essay's overall good-and-bad topic in a closing statement."
+    }
+  ]
+}

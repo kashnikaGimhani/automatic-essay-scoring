@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that censorship should be allowed when it comes to certain things but I don't believe censorship belongs in public libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens with a qualified position directly addressing censorship in public libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Books are wrote to stimulate the imagination of a persons mind and if they cannot read books that are the slightest offensive, then they will never know what it is like to open some of the greatest books ever wrote until that person has grown up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces a distinct reason for the position, developing the essay beyond its opening stance."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And there are several studies that show that books stimulate the human mind and taking away these books would be a crushing blow to those statistics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the opening reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example, a student has been assigned a report on a piece of classical literature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_introduction",
+      "reason": "Introduces a hypothetical example that develops the concern about access to books."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So he/she goes to the public library to find a good book, but when that student gets the he/she finds out that all pieces of classical literature have been removed from the library due to being overly offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the hypothetical example without a distinct organizing function of its own."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What would that person do?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the example, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Should he/she just give up because every single piece of classical literature has been taken out of every library in the country, I say no!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_resolution",
+      "reason": "Answers the preceding question and resolves the hypothetical example in line with the position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This is a problem because almost every great book ever wrote has at least a few parts where it is slightly offensive to that certain reader.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Draws a general point from the hypothetical and connects it to the broader case against removal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "From personal experience I can back this statement up with books I have read going through my school career.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Signals a shift from the general claim to personal evidence that follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For example, when I was in the @NUM1 grade  was assigned a book report over @PERSON1, so I went to our library in the school to look for this book and it was nowhere to be found.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_example_opening",
+      "reason": "Introduces a concrete personal example that develops the preceding experience preview."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I asked the librarian where this book was and she said that it had been removed due to being offensive to the black population for having the word negro inprinted on its pages.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the personal example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So I asked her if I could go tot the public library to get the book and she said that it had been removed from its shelves as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the incident's sequence without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I did not know what to do, I was completely clueless and I had no book to write my report over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the consequence within the example without independently advancing its organization."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So eventually the teacher had to change the report topic because not on student was able to find @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the account of the report problem as a detail in the example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "But if the state had not allowed these books to be taken off of the shelves then we would not have had this problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_link",
+      "reason": "Connects the personal incident back to the essay's central argument, giving the example a clear point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Another example was when my friend @PERSON2 wanted to learn about his culture and where his ancestors came from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_example_opening",
+      "reason": "Clearly introduces a second, distinct example after completing the previous one."
+    },
+    {
+      "sentence_id": 16,
+      "text": "But when he got to the library he could not find any books over the arabic world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So he asked the librarian 'where are all the books covering @LOCATION3, @LOCATION2, and @LOCATION1?'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the second example in sequence without a distinct structural function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "And the librarian said that they were all removed because after @NUM2 @CAPS1 saw arabs as very offensive people and that no books were left unchecked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the explanation within the second example without independently shaping the essay's progression."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I'm sure that he found this comment to be very offensive but there was nothing that he could do about it because the white people found arabs to be offensive and unequal to the white race.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence and reaction within the second example without a distinct organizing role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "These are only a few things that have already happened becaue of people finding certain books to be offensive, which is why I believe that the government should leave all the books on the shelves and let the people decide to pick up that book or pass it by.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recommendation",
+      "reason": "Collects the examples and states the resulting policy position, moving the essay toward closure."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Sure people have a freedom of speech but it should not effect what books belong on the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Adds a qualification that distinguishes freedom of speech from the question of which books remain available."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Which is why I believe that censorship should not be allowed to effect libraries of the public.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_restated_position",
+      "reason": "Ends by restating the central position, providing explicit closure."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient is like your waiting for something and you don't complain its taking to long, and your just sitting there waiting quietly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as quiet waiting, the idea illustrated by the following doctor's-office example."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here is an example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift from the general description to the example that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One time I was waiting to go get a check up at the docters and your sitting there quiet reading a magazine and just sitting there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Provides the doctor's-office example announced in the preceding sentence and connects it to the opening idea of patient waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Theres an example on being patient",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the example framing already given before the doctor's-office account, adding no meaningful resolution or reflection."
+    }
+  ]
+}

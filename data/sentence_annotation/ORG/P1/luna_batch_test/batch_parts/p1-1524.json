@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people have been talking about computers in the @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic without establishing a clear organizational structure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Networks like @CAPS1, @ORGANIZATION2, and @CAPS2 have be saying that the computers are turning the people in lazy goodd for notings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim about computers without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But I say different!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_transition",
+      "reason": "Clearly shifts from the opposing view to the writer's position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think the advances in technology is a good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position, giving the letter a recognizable direction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Way?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief question that does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I'll give you @NUM1 reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals that the body will present an ordered set of reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My first reason is they give people the ability to learn about faraway places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Begins the body by identifying the first reason in the announced sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Next reason is makes life better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_transition",
+      "reason": "Introduces another reason with a clear signal of progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And my last reson is it give you hand-eye coordination",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_reason_sequence",
+      "reason": "Announces a final reason, but the following discussion returns to the earlier research reason instead of developing it."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS3't you sick of haveng to go to the book stor and find a book to do a project?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason_development",
+      "reason": "Shifts from the announced hand-eye-coordination reason back to research, interrupting the reason sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "well now with the computers you don't have to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the research example without a separate organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You just go online and look up the info that you need to learn about almost anything form the use to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research example within the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Next reason is computers make life better.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_reason",
+      "reason": "Returns to the previously stated second reason at the end, leaving the announced sequence and discussion unresolved."
+    }
+  ]
+}

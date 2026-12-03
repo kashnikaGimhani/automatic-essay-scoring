@@ -1,0 +1,372 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " School had just gotten out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Opens by establishing the time and setting for the trip narrative."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was the @DATE2 before my senior year.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a time reference to the established opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We had been planning this camping trip for the @DATE1 few weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces the planned trip that the following anticipation and events develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We were so excited about it that that's all we could talk about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the group's excitement without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This would be the first camping trip we had been on without our parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Establishes why the trip is a notable upcoming experience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It would be the best four days of our lives.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses anticipation without independently advancing the event structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sand, the beach, friends, quads, no parents; how could it possibly get any better than that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anticipation through a list of expected trip features."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We invited as many people as we could think of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a planning action within the trip setup."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The more people that were there, the more fun it would be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the invitation but does not establish a distinct later organizing relationship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@ORGANIZATION1 and I did all the shopping the day before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary preparatory action."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We got lots of yummy stuff to make.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a routine detail about the shopping."
+    },
+    {
+      "sentence_id": 11,
+      "text": "After we got home from shopping we had to load all the bikes in the toy hauler.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the preparation forward from shopping to loading the bikes."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We each took two bikes, and we took @ORGANIZATION1's boyfriends bikes over so he could just drive over after work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies logistical detail within the preparations."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We were up almost all night packing, trying to figure out the perfect outfits to wear each day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the trip preparations with an ordinary detail."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It was going to be a nice weekend at the coast, we could already tell.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses optimism about the trip without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It was the middle of @DATE3, the sun was shining and it was beautiful outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides scene-setting detail for the departure."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The next morning we got up and double checked everything to make sure we had the most important things like flags, helmets, clothes, and those sorts of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly shifts from the prior preparations to the next morning's departure routine."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Then it was off to get gas and finally head to the coast!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Transitions from final preparations into the journey to the destination."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Once we got on the road the music was blaring and the windows were down, just like always.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary detail during the drive."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The trip there seemed to take forever because we were so excited to get there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the experience of the journey without a distinct structural effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "When we finally did get there, there was a really cute guy setting up his tent in one of our camp sights.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the person who becomes central to the later encounter."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I asked @ORGANIZATION1 who he was and @CAPS2 told me it was @CAPS1 (her boyfriend) best friend, @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the person introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We parked the toy hauler and got out to unload and he came over to help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the ordinary actions that bring the narrator and @PERSON1 into contact."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The second I layed my eyes on him, I knew he had to be mine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses the narrator's reaction to the new person."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In the next hour or so we got all unloaded and set up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a time-linked account of finishing camp setup."
+    },
+    {
+      "sentence_id": 25,
+      "text": "By then many more people had shown up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a routine development in the campsite."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We helped everyone else get all their things unpacked and set up so we could go on a ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects helping the others with being ready to go for a ride."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Our first trip out on the sand was absolutely perfect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the ride but does not by itself establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 28,
+      "text": "It was warm enough to ride in t-shirts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail about the ride."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We didn't stay out for long though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_transition",
+      "reason": "Signals a change from the ride back to camp, which the following sentence explains."
+    },
+    {
+      "sentence_id": 30,
+      "text": "People started to get hungry so we went back to camp, made dinner and sat around the fire.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the return to camp and moves the narrative into the gathering where the central interaction develops."
+    },
+    {
+      "sentence_id": 31,
+      "text": "There was probably twenty or so of us sitting around the fire, talking about everything from the stars in the sky, to the sand on the ground.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes the gathering's setting through ordinary scene detail."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Every time I would look up I noticed that @PERSON1 was looking at me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an interaction during the gathering."
+    },
+    {
+      "sentence_id": 33,
+      "text": "He would just smile, and look away like it was nothing at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the interaction without a distinct structural effect."
+    },
+    {
+      "sentence_id": 34,
+      "text": "As usual, @ORGANIZATION1 started telling us about a funny incident that had happened to her in the @DATE1 ( @CAPS2 was such a klutz.)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Introduces a humorous group story that leads into shared laughter and the narrator's connection with @PERSON1."
+    },
+    {
+      "sentence_id": 35,
+      "text": "We all started laughing as @CAPS2 was showing us her bruises from falling down the stairs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the anecdote into the shared laughter that links to the next moment between the narrator and @PERSON1."
+    },
+    {
+      "sentence_id": 36,
+      "text": "@PERSON1 and i locked eyes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Connects the shared-laughter scene to the narrator's developing connection with @PERSON1."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Later that night @PERSON1 asked me if I wanted to go on a walk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the campsite interaction to a later, more private encounter."
+    },
+    {
+      "sentence_id": 38,
+      "text": "We walked all the way on the sand trail out to the dunes, and all the way to the top of a giant dune called @CAPS3 @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the walk to the location of the conversation."
+    },
+    {
+      "sentence_id": 39,
+      "text": "When we got to the top we sat there, staring at the stars, talking.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets the scene for the conversation."
+    },
+    {
+      "sentence_id": 40,
+      "text": "We realized we had lots of things in common.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_development",
+      "reason": "Establishes the discovery that explains the growing connection during the walk."
+    },
+    {
+      "sentence_id": 41,
+      "text": "We liked to do all the same things, and we had the ability to make each other laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Specifies the shared interests and laughter that connect the encounter to the essay's central idea."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Laughter really is the shortest distance between two people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Reflects on the shared laughter in the preceding encounter through the essay's central idea."
+    },
+    {
+      "sentence_id": 43,
+      "text": "If you can make someone laugh, it means a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general reflection following the story."
+    },
+    {
+      "sentence_id": 44,
+      "text": "No one has ever been able to make me laugh the way that he does.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by returning to the narrator's specific connection with him and the role of laughter."
+    },
+    {
+      "sentence_id": 45,
+      "text": "I never knew that laughing could bring two people together the way that it did that one night at the dunes..",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Closes by tying the experience at the dunes to the essay's central idea about laughter bringing people together."
+    }
+  ]
+}

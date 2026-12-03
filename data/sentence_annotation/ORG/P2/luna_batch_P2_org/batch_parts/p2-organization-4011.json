@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1,     @CAPS2 the world there are people who censor what their people read and write, these works are oftenly produced by communist and socialist governments.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_opening",
+      "reason": "Uses a newspaper-style address and introduces censorship as the essay’s subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here in @LOCATION1 we have the right to say,read, and write what we want,about anybody or anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contextualizes_issue",
+      "reason": "Moves from censorship elsewhere to the local contrast that frames the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Censoship does exist in the @LOCATION1, and it is in the form of opoion that it exists.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim about censorship without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have read artricles in the paper about how text books have covered up the truth,due to what is politicaly correct.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_group",
+      "reason": "Begins a group of examples about political influence on what is published or available."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I have heard of libaries taking down books that have a very strong political opoion, often these are books written by conservitives.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the political-censorship group without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I have read about books coming out with the only intention of slamming,proabable presidential nomanees.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example group without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Being a conservitive myself,I do not believe that these books should not be in book stores,libaries, or other public venues.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Concludes the examples with the writer’s position on whether the books should remain available."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I believe this because in @LOCATION1 we have freedom of press and,for these books not to reach the public is against that right and,the free-flow of ideas.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Signals and develops the first explicit reason for the position: freedom of the press and ideas."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You @MONTH1 ask way I believe this?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I believe this because I too want others to hear and read about my ideas, on how to obtain life,liberty, and the pursuit of happiness.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Answers the preceding question by extending the argument to the writer’s interest in sharing ideas."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Now that @PERSON1, is why all books should be in our libaries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding claim that returns to the essay’s central position."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I agree with a restricted section where certain books should be stored,so little children will not get a hold of @NUM1",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupts_closure",
+      "reason": "After signaling the conclusion, introduces a qualification that reopens the argument rather than simply completing it."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I would like this paper to put an article out about these thoughts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_request",
+      "reason": "Directly addresses the newspaper with a request, reinforcing the public-facing letter form."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We the @ORGANIZATION1 are a republic,and we for over @NUM2 years have encouraged the free-flow of ideas.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_argument_shift",
+      "reason": "Adds another broad supporting claim after the request to the paper, interrupting the apparent closing sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Why stop now?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "rhetorical_closure",
+      "reason": "Closes the argument with a concise question that refers back to the preceding claim about the free flow of ideas."
+    },
+    {
+      "sentence_id": 15,
+      "text": "thank you @PERSON2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_signoff",
+      "reason": "Provides a sign-off that completes the newspaper-letter form."
+    }
+  ]
+}

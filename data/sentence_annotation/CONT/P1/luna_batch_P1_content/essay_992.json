@@ -1,0 +1,82 @@
+{
+  "annotation_order": 488,
+  "essay_id": 992,
+  "gold_score": 3,
+  "prompt_id": 1,
+  "trait": "content",
+  "essay_set": 1,
+  "overall": 5,
+  "content": 3,
+  "organization": 3,
+  "word_choice": 2,
+  "sentence_fluency": 3,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': 2.0, 'sentence_fluency': 3.0, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 5}",
+  "essay_text": "Computers are good to use because it tells you everything. Like if you need a number to a restaurant you can just get it off the computer and sometimes when you wanna go on a vacation and if you wanna know how much it cost you go onto the computer. And computers are good because if you wanna travel to different places you can go onto the computer and look for a map and print it out. But sometimes computer are bad because when people go on web sites to chat peoples can be grown ups but talking to little kids. ",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computers are good to use because it tells you everything.",
+      "start_char": 0,
+      "end_char": 58,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overly_general_idea",
+      "reason": "Claims computers tell users everything, an overly broad benefit not supported by the essay.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Like if you need a number to a restaurant you can just get it off the computer and sometimes when you wanna go on a vacation and if you wanna know how much it cost you go onto the computer.",
+      "start_char": 59,
+      "end_char": 248,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specific_supporting_detail",
+      "reason": "Gives practical examples of finding a restaurant number and vacation cost online.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "And computers are good because if you wanna travel to different places you can go onto the computer and look for a map and print it out.",
+      "start_char": 249,
+      "end_char": 385,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specific_supporting_detail",
+      "reason": "Explains a concrete travel use: finding and printing a map.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "But sometimes computer are bad because when people go on web sites to chat peoples can be grown ups but talking to little kids.",
+      "start_char": 386,
+      "end_char": 513,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Raises a specific online safety concern about adults chatting with children.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

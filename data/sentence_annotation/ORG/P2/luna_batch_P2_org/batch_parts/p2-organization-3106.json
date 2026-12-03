@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The library is a place of learning, discovery, and knowledge, available to anyone willing to take the time to engross themselves in the rows and rows of information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens by establishing the library as a place of learning, setting up the argument about what belongs there."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Including children's books, novels for young adults, @ORGANIZATION1, @PERSON2, music, and movies, the library gives us a magnitude of opportunities to discover something we didn't know before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples of library materials without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Although, there are other things that can be found in the library as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_issue",
+      "reason": "Signals a shift from the library's educational role to the concerns developed next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Books including racial slurs, sexual content, and offensive religious comments can accidentally be stumbled upon while searching for something else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces examples of objectionable material without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A parent should not have to worry about their child coming across a book or magazine containing inappropriate things such as this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern about children's exposure but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I believe that offensive books, music, movies, and magazines should be removed from the shelves of our libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that organizes the following reason groups."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I would like to being by saying that I have an extreme issue with books that include comments, remarks, or names referring to people of a certain race.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly opens the first distinct body reason, focused on racial material."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Imagine if an @CAPS1 @CAPS2 woman brought her daughter of @NUM1 years into the library to find information about a school project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an illustrative scenario within the racial-material reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Instead of finding the birth date of @PERSON1, she found a book making fun of @CAPS1 @CAPS4 and calling them inappropriate names.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Children should not have to come across a discovery like that in a public facility, where fun and interesting facts should be found; not racial slurs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's significance within the established reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This type of event could cause serious damage on a child emotionally and mentally.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the racial-material argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That is why these types of things should be taken off the shelves immediately!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the first reason to a clear recommendation before moving to another issue."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Another issue I have is with sexual content being found in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct second reason and marks progression from the first."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I do understand that several books contain some sort of sexual content, but I am speaking of a novel describing a sex scene in extreme detail, or images of almost naked women on the cover.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Narrows the sexual-content reason and clarifies the type of material under discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If someone is searching for a book of that kind, they can travel to a sex store somewhere nearby and get their fix of sexual reading pleasure.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a proposed alternative within the sexual-content discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That type of book, however, should not be found in the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position on this reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It makes our society look bad and taints our places of knowledge.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the sexual-content reason with a concluding consequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Lastly, I would like to express how I feel about offensive religious comments being found in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the final distinct body reason and advances the sequence of arguments."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Every human in the @LOCATION1 is entitled to their own choice of religion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a principle relevant to the religious-material reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They @MONTH1 practice it freely, which is sadly not the case for others in different countries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If we have an uncommom right such as freedom of religion, then why would we put books in our libraries that include rude comments towards different religions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the stated principle of religious freedom to the reason for objecting to offensive books."
+    },
+    {
+      "sentence_id": 21,
+      "text": "A @CAPS5 woman should not have to go to a library and come across a book stating her religion is an waste and stupid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an illustrative instance within the religious-material reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "This is not the truth, and it should not be in our libraries!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the religious-material reason with a clear statement of the desired outcome."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Even though I feel this way about inappropriate books, I understand there has to be some sort of limit when it comes to censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Shifts from the three reasons to a qualification of the essay's position."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Many people fear once we start removing certain books from libraries, more and more books will be taken from the public until almost all our libraries are empty.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the counterargument introduced by the preceding qualification."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Yes, if we do not censor within certain limits, this could happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "response_to_counterargument",
+      "reason": "Acknowledges the counterargument's concern while connecting it to the need for limits."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This is not what I want to happen though.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the writer's position without a distinct structural function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I simply want the people of this community to stop and consider what is easily available for our children to obtain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_audience_appeal",
+      "reason": "Directly addresses the community and turns the qualification toward the essay's public recommendation."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The least we can do, as parents, is to take books, movies, magazines, and music containing racial slurs, sexual content, and offensive religious comments out of the libraries",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by restating the proposed action and gathering the three body reasons into a final recommendation."
+    }
+  ]
+}

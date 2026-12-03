@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " My father is a stone cold mean man.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_opening_integration",
+      "reason": "Introduces the father as the focus, but the later account of the will and funeral does not develop this characterization."
+    },
+    {
+      "sentence_id": 1,
+      "text": "About the only time he smiles is when hes has a beer or when hes with friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abandoned_narrative_thread",
+      "reason": "Develops a framing idea about when the father smiles, but the subsequent events do not connect back to it."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Last @DATE1 we where at my grandparent's house for a family barbecue when we got a call from mt @CAPS3 cousin @PERSON1 she told us that my @CAPS1 was in my great aunts will,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family gathering and the unexpected news that initiates the will-related events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "a few days earlier we had gotten a call saying that great aunt @PERSON2 had died.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Provides the earlier event that explains why the family is receiving news about the will."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My grandpa thought he was going to be in the will but he wasn't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Sets up the grandfather's expectation and its reversal, giving the later will proceedings a consequential outcome."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Two weeks latter my @CAPS1, @CAPS2, and me went to @LOCATION2 for my great aunts funeral.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account forward from the news of the death to the family's funeral trip."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When we got to @LOCATION2 we drove to the upper peninsula.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate travel step without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It turns out that we where going to a island on lake @LOCATION3 called @LOCATION1 island.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the destination but does not establish a separate structural relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then when we got to my @CAPS3 cousin @PERSON1's house she toke us through the will.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Brings the trip to the will proceedings, fulfilling the earlier setup about the inheritance."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My @CAPS1 got @NUM1 acres, @NUM2 acres of forest, @NUM3 acres meadow, and @NUM3 acres with a two bedroom house, barn, and smoke shed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Provides the concrete inheritance outcome and completes the account of the will proceedings."
+    }
+  ]
+}

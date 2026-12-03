@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, I took a poll of @NUM1 people and @PERCENT1 of them agree computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_introduction",
+      "reason": "Uses a letter salutation and states the position to establish the essay's opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers can help people talk to someone in a far away place, teach people hand-eye coordination, and give the ability to learn about people or places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons developed in the body, giving the essay a recognizable progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Using computers is a great way to keep in touch with someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_opening",
+      "reason": "Begins development of the first reason from the preview, establishing the topic of the first idea group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example, my grandparents live in @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the established communication idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some of the ways I keep in touch with them are e-mailing, video chating, and instant messaging.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting details within the communication idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some other good things about talking to people online is if you're talking to many people at once or if your parents are on the phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related details to the existing communication idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another good thing about computers is they are good at teaching people hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "next_reason_opening",
+      "reason": "Signals the shift to the second previewed reason and opens a distinct idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The ways of teaching this are typing, and clicking on something, @CAPS1 people, when they type, look at the keyboard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye coordination idea with examples and explanation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But, with pratice, they will advance to looking at the computer screen while typing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the hand-eye coordination idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "To click on something, you need to move the mouse while still looking at the screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the established idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That, believe it or not, is hand-eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the preceding example to the group's main reason but does not serve as a distinct structural anchor."
+    },
+    {
+      "sentence_id": 11,
+      "text": "One last reason computers are good at helping people is it a student needs to look up a place or person for a school report, they can very easily go to google.com and type in who or what they are looking for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_opening",
+      "reason": "Signals the third and final previewed reason, opening a distinct group about finding information online."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Another option is , say someone is going on a vacition to @LOCATION1 and they know nothing about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the online-information idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They can go on the internet and get information on @LOCATION1 with just a couple clicks of the mouse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the established idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finally, say someone wants to learn about @ORGANIZATION2 @ORGANIZATION2 for fun: They type @ORGANIZATION2 in look at all the websites, choose the best one, and start reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of finding information rather than opening a new idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In conclusion, I deffinately think computers have a positive effect on people for the reasons I have stated.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay's conclusion and returns to the stated position."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People can talk to someone online, computers can teach hand-eye coordination, and finially, people can look a person or place up using the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_of_reasons",
+      "reason": "Recaps the three body reasons, fulfilling the earlier preview and consolidating the argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is my opinion on computers, I hope you agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final sign-off that closes the letter to its audience."
+    }
+  ]
+}

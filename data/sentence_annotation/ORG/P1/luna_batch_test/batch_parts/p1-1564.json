@@ -1,0 +1,200 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I disagree what people say about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with the writer’s position on the essay topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Likewise of corse they teach hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without establishing a clear organizational connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But they are not good enough for people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Lets find out what I have to say to these people who think that computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "announced_direction",
+      "reason": "Signals that the letter will develop a case against the positive view."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People are so fat!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Jumps from the announced discussion of computer effects to body weight without introducing the connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Wounder why.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief rhetorical prompt within the obesity discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Because they spend to much time on computers and less time exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the obesity claim to the essay’s argument about computer use and exercise."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Anyways @PERCENT1 of @LOCATION1 is obese.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the obesity point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Concluding that some people die each year of being over weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the same point without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Think of it this way baseball players and so on can get about @NUM1 to @MONEY1 a year, isn't that what you want to be millionaires?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces baseball earnings within the exercise discussion, but its relationship to the preceding obesity and exercise point is unclear."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Isn't nature so great when you exsperiance it?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from the baseball and exercise point to nature without a clear connection."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well I think so because people don't think before choping down trees.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature and tree-cutting point."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Think about the animals don't you think they get enough torrocher evey year.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the environmental point."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Computers are such a bad influiance to people agian because people need to experiance life an not sit behind a desk or a home being lazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_thesis",
+      "reason": "Links the preceding nature discussion back to the central argument about computer use."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Myspace, facebook and all the other crazy site s on the web are not good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct argument about websites, moving the body to another reason against computers."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There are sexturall preteters all over the world that like to rape kids and teenagers like us at batchelder.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the internet-safety argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You should not interacted with friends on the internet for that reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_conclusion",
+      "reason": "Draws a recommendation from the safety concern, completing that local argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You should get some exersise at the park with your firends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_earlier_reason",
+      "reason": "Returns to the earlier exercise theme with a related alternative to computer use."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Aslo its better to talk to new friends in person because you can get to now them better as you grow up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connected_recommendation",
+      "reason": "Extends the preceding recommendation by contrasting online interaction with in-person friendship.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Aslo its better to talk to new friends in person as you can get to now them better as you grow up."
+    },
+    {
+      "sentence_id": 19,
+      "text": "There are many reasons why computers are bad and sometimes even worse.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_transition",
+      "reason": "Signals a move toward the essay’s concluding remarks."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Don't use computers for stupid reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Offers a final recommendation consistent with the writer’s position."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Or might get yourself killed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Adds an unclear, disconnected warning after the recommendation, interrupting the closing progression."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It makes you so felt that you won't be able to walk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Just keep that in mind people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a direct closing reminder to the readers."
+    }
+  ]
+}

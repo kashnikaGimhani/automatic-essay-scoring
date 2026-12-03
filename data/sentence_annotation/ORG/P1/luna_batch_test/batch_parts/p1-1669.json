@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, @CAPS2 has come to my attention that the aspect of computers and their influence on people has been brought up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and establishes the topic for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I personally feel that computers are a marvelous tool to help mankind advance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer’s position after the opening and sets up the body’s reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They provide infinite knowledge, entertainment, and dispite what the opposing side says, allow social interactions for those who don'@CAPS4 like to meet face to face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview",
+      "reason": "Previews the major reasons that the body develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first reason why computers benefit humans rather than hurt them is the knowledge they provide.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly opens the first body reason, following the introduction’s preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers give access to the internet, which has near-infinitr amounte of knowledge stored inside @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the knowledge section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "With a simple click of a button you have thousands of websites dedicated to answering your question.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of the access described in the existing reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They can provide tons of information normally unobtainable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the knowledge argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Take for example two students, one with a conputer are without.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Signals and begins an extended illustrative comparison within the knowledge reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Both are given an assignment to write a report on a famous person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the details of the comparison."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The one with the computer logs any searches for the reason, and in seconds has enough information to write numerous reports.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops one side of the example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He aces the reports, and continues to use this method.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example’s account of the student with a computer."
+    },
+    {
+      "sentence_id": 11,
+      "text": "He graduates top of the class, goes through college and gets a high paying job right out of the gate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the same example to its outcome."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The one without the computer needs to go to the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the contrasting side of the ongoing example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After spending an hour walking there, he learns that all the books on thet person are checkedout.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the contrasting example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "He finds a book with a short bit on that person and writes about thet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same comparison."
+    },
+    {
+      "sentence_id": 15,
+      "text": "He fails the test, fails the grade, drops out of school, and works ot a @ORGANIZATION1 his entire life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the outcome in the example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "See how much of a different a computer can make?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the comparison to a close and links it back to the reason about knowledge."
+    },
+    {
+      "sentence_id": 17,
+      "text": "My second reason is that, even though computers are often thought of as destroying @CAPS2, @CAPS3 can build social lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a new body reason after completing the first."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Millions of people use the internet everytime and there are places on the web built so that they can talk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the social-interaction reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Some people @MONTH1 that this is and leads to , but anyone who has basic knowledge knows not to information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts a supporting point within the same reason; no distinct organizational function is evident."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The internet also has and those still unsure can use specially sites to talk to people they know in life onlt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the social-interaction discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@CAPS2 also allows for people to ask questions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim within the social-interaction section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Having differently finding specific information?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an unclear question that does not connect the discussion of social interaction to the following example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Just post a question on a public site use people with first hand experience will answer @CAPS2 with all the detail you need and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about asking questions online."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Say that somebody wants to be a writter, but needs to know how the writing system works, how to set a job in @CAPS2, what the pay is, etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Signals a specific example that develops the preceding point about asking questions."
+    },
+    {
+      "sentence_id": 25,
+      "text": "He searches the internet, but only finds job applications and college ady so he asks the questions on a public site.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the example introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Someone who has been a write their whole lives checks out the question, and answers @CAPS2 ion great detail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example by describing the response."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Problem solvely and @CAPS2 someone on the internet.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_fragment",
+      "reason": "Leaves the social-reason section on an unclear, disconnected fragment rather than integrating or closing the example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "My final reason is the entertainment computer provide you can play games, watch movies or homemade videos, and even talk to friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final body reason and shifts to the last item in the introduction’s preview."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Computers allow you to access thousands of free services to benefit you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general supporting claim within the entertainment section."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Sitting in your room, bored?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example within the entertainment section."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Why not play a game on your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the example prompted by the preceding question."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Tired of @CAPS4.V movies?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the same section."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Go to the computer and have an infinite wideo library?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie example."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Go to the computer and have an infinite video library at your dipasle.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same entertainment example."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Lonely?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up another example within the entertainment section."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Go to a social website and strike up a conversation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example prompted by the preceding question."
+    },
+    {
+      "sentence_id": 37,
+      "text": "@CAPS2 has infinite entertainment, right at your finger-tips.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the entertainment examples and closes the final body section."
+    },
+    {
+      "sentence_id": 38,
+      "text": "In conclusion, I believe that compkuters is no limit to what you can do with a computer, as long as you have the imagination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the conclusion and returns to the overall position."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Computers were invented to benefit mankind, not hurting and they are doing a great job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final statement that completes the letter’s argument."
+    }
+  ]
+}

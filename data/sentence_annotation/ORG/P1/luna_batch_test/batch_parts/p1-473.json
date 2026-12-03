@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 @CAPS3 i think it it good and bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "basic_opening",
+      "reason": "Opens the letter with the writer’s position and signals both sides of the discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The good is it teaches people about @CAPS1 places and how other people live in there soicty what they do to get food or how they raise there kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Begins a recognizable group of positive effects, developing the favorable side signaled in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It also help people like cops.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another positive claim but does not independently establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Because the have a person there looking for they have the computer to look on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts to explain the preceding claim; its grammatical form is not evidence of an organizational weakness."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It also help cops as in a speeder they can see it her or she have done it befor.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related example within the cops idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It helps teaches to get a lesson or line to teach or they will put you on line to help you with your typeing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_idea_grouping",
+      "reason": "Shifts from the cops example to teaching and typing without clearly grouping or connecting this new positive reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Yes it dose have a positive effect on some people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a claim but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So people think they do a lot better around the computer or they do there best work online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about working online without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Like say a high school paper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of the preceding claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Yes you can talk to other people online get @CAPS1 friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_idea_grouping",
+      "reason": "Introduces online friendship as another positive reason after the work example, continuing the list without clearly organizing the separate ideas."
+    },
+    {
+      "sentence_id": 10,
+      "text": "On the other hand computers can be bad as in you meet people online you don't know who that person is or where they come from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrast_transition",
+      "reason": "Clearly marks the shift from positive effects to the opposing, negative side."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They might have a long crimal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the online-safety concern."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They might be some on want to get you in troble because of his or her family problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same online-safety idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some people spend to much time on the computer because they meet some one they rally like and don't worry about what the family want to do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from online-safety risks to time spent with online acquaintances and family without clearly establishing how this is a new negative reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So people use to work out every day but now they can talk to they friend all night and all day they stop and forget about it and never start agine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the time-spent concern introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Some people just stay in the and stay on the computer got playing baceball or football or going to family reunions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example related to reduced activity and family involvement."
+    }
+  ]
+}

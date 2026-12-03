@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @LOCATION1, I believe that computers benifit the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a letter salutation and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers help use in many ways but the @NUM1 main reasons are they help us store important documents get better at or learn forein language and get information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons that the body develops in sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So without further adue here is more extensive reasonings.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_body",
+      "reason": "Signals a move from the opening preview into the detailed body discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First of all, computers help us store many documents without computers companies that involve autioning and many other thing would have to store everything in filing cabinets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Opens the first body reason, following the previewed order."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That would take forever and there wouldn't be enough room, so a lot of files would @CAPS1 be laying around every where @CAPS1 think about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the document-storage example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You use computers to make store send your newpaper articles and without computers you wouldn't be able to keep everybody up to date.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the document-storage discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Secondly they help use learn on get better at forien languages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly signals the second reason from the preview and begins its discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers help use learn what other people are saying in other countries around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the language-learning reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Like I have grandmother she the learned spanish.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the language-learning group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Now I can talk to her and she can understand me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Finally computers help use get information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_transition",
+      "reason": "Signals the final previewed reason and opens its body section."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They help us get information for a project at school, records direction, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the information section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In the year @DATE1 people din't have computers but when the first router was made the people I went up @NUM2 points.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Introduces a historical claim whose relationship to getting information is not made clear, disrupting the section’s progression."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Farmers became slaves became very rich and I kid even grad collage at age @NUM3.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_detail",
+      "reason": "Shifts to disconnected claims about farmers and a child without clarifying their connection to the information reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So before you say people are spending too much fine on their computers and less time exercising, enjoying nature and interacting with family and friends think about what computers do for us @CAPS1 think.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_conclusion",
+      "reason": "Returns to the prompt’s opposing concern and redirects readers toward the essay’s benefits as it moves toward its ending."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So furher more computers benifit us a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restatement_of_position",
+      "reason": "Restates the main position as part of the conclusion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There's storing deviced helping us get better a lot learning a forign language and getting information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Recaps the three reasons previewed in the opening, supporting closure."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So please make te right chose and think about what computers do for us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_appeal",
+      "reason": "Ends with a direct appeal that completes the letter’s argument."
+    }
+  ]
+}

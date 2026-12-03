@@ -1,0 +1,192 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Who likes being patient",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opens with a general question, but does not establish a developed narrative relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it�s so boring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general opinion without developing or redirecting a narrative thread."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Preaty much all it does is waste your time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the general opinion without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But we all know it�s good to be patient and to have patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general contrasting claim but does not organize the later narrative."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I am not a really patiente person but they�re lots of times where I have had to be patiente.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator’s experience with patience, setting up the specific example that follows.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I am not a really patiente person but they’re lots of times where I have had to be patiente."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When I was @NUM1 years old I lived in @LOCATION1 with a family of six not including me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Places the account in the narrator’s childhood household, which provides the setting for the shared-game conflict."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I really liked video games and I have @NUM2 older brothers and @NUM2 younger sisters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrator’s interest in games with the siblings who later share the single game station."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We only had one video game station.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the scarce resource that explains why taking turns and waiting become difficult."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That was the game cube.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the station but adds no distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also we only had one controller.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds another limit on access, reinforcing the circumstances behind the waiting problem."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It was really hard to be patiente to wait your turn because my older brothers always got to play first and they would never get off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the shared equipment and brothers’ behavior made waiting difficult, leading into the especially hard instance."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But there was this one time that was harder than all the others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Signals a particular, more difficult episode within the broader pattern of waiting."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I got a brand new video game called @PERSON1 bros and couldn�t wait to play it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the anticipated activity and desire that the next obstacle frustrates."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But when I got home my brothers snatched it out of my hands and ran upstairs to play it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the immediate obstacle that turns the anticipation into a concrete waiting episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was really sad and mad, but I didn�t complain",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator’s reaction and restraint in response to the brothers taking the game."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I just sat right behind the door of the room they were in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator’s action after choosing not to complain, developing the waiting episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I sat there with tears in my eyes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an emotional detail to the established waiting without a distinct new structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I felt empty but I was still not complained.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the narrator’s distress and restraint without changing the episode’s progression."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I ended up sitting there for @NUM4 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the duration of the wait before the brother finally opens the door."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Finally my brother opened the door and said I could come in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Resolves the prolonged wait by introducing the moment access becomes possible."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Not in a very nice way but I got to play.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Completes the earlier goal of playing the new game after the door is opened."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I remember to this day how hard it was but after, it was worth it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the difficulty and outcome of the completed waiting episode."
+    },
+    {
+      "sentence_id": 22,
+      "text": "So sometimes when you have to wait to do something you really really want to do and you can�t do it just be patient and it will pay off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a general lesson from the preceding experience of waiting to play and eventually getting the chance."
+    }
+  ]
+}

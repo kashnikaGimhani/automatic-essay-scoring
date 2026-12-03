@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember the time when my there older sister was so patient fo her birthday on the �fourth of @DATE2�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the sister's birthday wait, which the later questions and actions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "man she was patient every time I ask her can you what until your birthday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting situation by showing the narrator repeatedly asking about the birthday."
+    },
+    {
+      "sentence_id": 2,
+      "text": "she said yes I can what until my birthday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the repeated-question episode with the sister's response."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I can�t what untill my birthday because it is in �@DATE1� untill �fourth of @DATE2�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the sister's waiting to the stated time remaining before her birthday."
+    },
+    {
+      "sentence_id": 4,
+      "text": "she was so happy I just can�t believe that she wated for her birthday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the birthday wait by describing the sister's happiness and the narrator's reaction to her patience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "she went to her freinds house did some shoping of her own and fire works was in the air",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds subsequent activities and fireworks after the account of waiting for the birthday."
+    },
+    {
+      "sentence_id": 6,
+      "text": "my sister well that is how my sister was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by explicitly tying the account back to the sister's patience."
+    }
+  ]
+}

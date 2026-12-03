@@ -1,0 +1,2233 @@
+[
+    {
+        "essay_id": 19527,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 3,
+        "essay_text": "@NUM1. Last, year I had to go to the doctor on my birthday. So after I came home from school I left right back out. When we got there we had to wait in the lobby. There were crying babys every where, we still had to go to the movies, and shopping. @NUM2. There were still to many people in front of me. I started to get mad. Finally, they called my            name. I was so happy I didnât know what to do.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "@NUM1.",
+                "start_char": 0,
+                "end_char": 6,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "A stand-alone numbered marker has no clear link to a titled section or organizing scheme.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "19527_p1"
+                ]
+            },
+            {
+                "sentence_id": 1,
+                "text": "Last, year I had to go to the doctor on my birthday.",
+                "start_char": 7,
+                "end_char": 59,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Establishes the doctor visit and birthday as the situation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "So after I came home from school I left right back out.",
+                "start_char": 60,
+                "end_char": 115,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Uses an explicit after-school step to progress from school to the appointment.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "19527_p2"
+                ]
+            },
+            {
+                "sentence_id": 3,
+                "text": "When we got there we had to wait in the lobby.",
+                "start_char": 116,
+                "end_char": 162,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Provides a clear arrival and waiting stage at the doctor’s office.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "19527_p3"
+                ]
+            },
+            {
+                "sentence_id": 4,
+                "text": "There were crying babys every where, we still had to go to the movies, and shopping.",
+                "start_char": 163,
+                "end_char": 247,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Lists distractions and competing plans in the waiting scene.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 5,
+                "text": "@NUM2.",
+                "start_char": 248,
+                "end_char": 254,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "A second stand-alone number interrupts the narrative without a clearly defined section.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "19527_p4"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "There were still to many people in front of me.",
+                "start_char": 255,
+                "end_char": 302,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Returns to the crowded waiting room after the marker.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 7,
+                "text": "I started to get mad.",
+                "start_char": 303,
+                "end_char": 324,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Explains the narrator’s reaction as the wait continues.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 8,
+                "text": "Finally, they called my            name.",
+                "start_char": 325,
+                "end_char": 365,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals the key resolution: the narrator is finally called.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "19527_p5"
+                ]
+            },
+            {
+                "sentence_id": 9,
+                "text": "I was so happy I didnât know what to do.",
+                "start_char": 366,
+                "end_char": 408,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Ends on a reaction to the resolution, offering a limited conclusion.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "19527_p1",
+                "sentence_id": 0,
+                "text": "@NUM1",
+                "start_char": 0,
+                "end_char": 5,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Unexplained enumeration interrupts the narrative.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "19527_p2",
+                "sentence_id": 2,
+                "text": "after I came home from school",
+                "start_char": 63,
+                "end_char": 92,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Connects the doctor appointment to the school day chronologically.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "19527_p3",
+                "sentence_id": 3,
+                "text": "When we got there",
+                "start_char": 116,
+                "end_char": 133,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals arrival before the waiting scene.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "19527_p4",
+                "sentence_id": 5,
+                "text": "@NUM2",
+                "start_char": 248,
+                "end_char": 253,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Unexplained second enumeration without a defined section.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "19527_p5",
+                "sentence_id": 8,
+                "text": "Finally, they called my            name",
+                "start_char": 325,
+                "end_char": 364,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Clearly announces resolution of the wait.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "disruptive_numbered_markers",
+                "description": "The numbered fragments interrupt an otherwise understandable doctor-visit chronology.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            },
+            {
+                "finding_type": "clear_waiting_resolution",
+                "description": "The account moves from school to the clinic to waiting and finally being called, providing a coherent local timeline.",
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": ""
+    },
+    {
+        "essay_id": 18265,
+        "prompt_id": 7,
+        "split": "source_dev",
+        "trait": "organization",
+        "gold_score": 4,
+        "essay_text": "@DATE1 one, day I was at the store with my sister and my mom thair were people coting, runing in each other and yelling âget out of my wayâ. That made me mad and every one else but like every one else I was not yelling at the overwellmed people. It was almost christmas I seen why every one was geting so mad. We were all trying to just mind are own bussnie. But for some reson people dust made everyone else mad so thatâs when patience came in. After all we got out and when home. Thatâs why you should have patience.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "@DATE1 one, day I was at the store with my sister and my mom thair were people coting, runing in each other and yelling âget out of my wayâ.",
+                "start_char": 0,
+                "end_char": 144,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Introduces a crowded shop and others behaving impatiently.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p1"
+                ]
+            },
+            {
+                "sentence_id": 1,
+                "text": "That made me mad and every one else but like every one else I was not yelling at the overwellmed people.",
+                "start_char": 145,
+                "end_char": 249,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Links the crowded behavior directly to the narrator’s contrasting response.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p2"
+                ]
+            },
+            {
+                "sentence_id": 2,
+                "text": "It was almost christmas I seen why every one was geting so mad.",
+                "start_char": 250,
+                "end_char": 313,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Supplies the holiday context for shoppers’ impatience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p3"
+                ]
+            },
+            {
+                "sentence_id": 3,
+                "text": "We were all trying to just mind are own bussnie.",
+                "start_char": 314,
+                "end_char": 362,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Describes how the family tried to handle the situation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 4,
+                "text": "But for some reson people dust made everyone else mad so thatâs when patience came in.",
+                "start_char": 363,
+                "end_char": 451,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Returns to patience as the response to other shoppers’ behavior.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p4"
+                ]
+            },
+            {
+                "sentence_id": 5,
+                "text": "After all we got out and when home.",
+                "start_char": 452,
+                "end_char": 487,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Chronologically closes the shopping incident by reporting that the family left.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p5"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "Thatâs why you should have patience.",
+                "start_char": 488,
+                "end_char": 526,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Offers an explicit concluding lesson that connects back to the opening conflict.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18265_p6"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "18265_p1",
+                "sentence_id": 0,
+                "text": "thair were people coting, runing in each other",
+                "start_char": 61,
+                "end_char": 107,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Establishes the crowd behavior.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18265_p2",
+                "sentence_id": 1,
+                "text": "I was not yelling",
+                "start_char": 205,
+                "end_char": 222,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Connects the challenge to the narrator’s reaction.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18265_p3",
+                "sentence_id": 2,
+                "text": "It was almost christmas",
+                "start_char": 250,
+                "end_char": 273,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Explains the crowd context.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18265_p4",
+                "sentence_id": 4,
+                "text": "so thatâs when patience came in",
+                "start_char": 417,
+                "end_char": 450,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Ties the response to the patience theme.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18265_p5",
+                "sentence_id": 5,
+                "text": "After all we got out and when home",
+                "start_char": 452,
+                "end_char": 486,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals an end to the shopping incident.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18265_p6",
+                "sentence_id": 6,
+                "text": "Thatâs why you should have patience",
+                "start_char": 488,
+                "end_char": 525,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Provides an explicit thematic closure.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "logical_crowd_response_resolution",
+                "description": "The shopping story moves from rude shoppers to the narrator’s restraint, departure and a lesson about patience.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": ""
+    },
+    {
+        "essay_id": 18492,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 4,
+        "essay_text": "I was patient before; I went hunting with my dad before, @DATE1. I was in the blind with him for a long time, waiting for deer to come in. He said they come in at night, or towards late afternoon. We waited forever, when they finally came in, me and did not get one. Some other guys shot one they all run way. We waited maybe, ten more minutes, and then went in we were all there from @TIME1 until @NUM1. I was patient the whole time.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "I was patient before; I went hunting with my dad before, @DATE1.",
+                "start_char": 0,
+                "end_char": 64,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Introduces the hunting trip as a specific episode of patience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p1"
+                ]
+            },
+            {
+                "sentence_id": 1,
+                "text": "I was in the blind with him for a long time, waiting for deer to come in.",
+                "start_char": 65,
+                "end_char": 138,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Clearly identifies waiting in a hunting blind as the central event.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p2"
+                ]
+            },
+            {
+                "sentence_id": 2,
+                "text": "He said they come in at night, or towards late afternoon.",
+                "start_char": 139,
+                "end_char": 196,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Explains the expected time of the deer’s arrival, motivating the wait.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 3,
+                "text": "We waited forever, when they finally came in, me and did not get one.",
+                "start_char": 197,
+                "end_char": 266,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Reports the deer’s eventual appearance but leaves the outcome briefly underexplained.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p3"
+                ]
+            },
+            {
+                "sentence_id": 4,
+                "text": "Some other guys shot one they all run way.",
+                "start_char": 267,
+                "end_char": 309,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Connects the unsuccessful hunt to other hunters firing and the deer fleeing.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p4"
+                ]
+            },
+            {
+                "sentence_id": 5,
+                "text": "We waited maybe, ten more minutes, and then went in we were all there from @TIME1 until @NUM1.",
+                "start_char": 310,
+                "end_char": 404,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Progresses logically from the fleeing deer to a further wait and leaving the blind.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p5"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "I was patient the whole time.",
+                "start_char": 405,
+                "end_char": 434,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Concludes by explicitly tying the hunting episode to patience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18492_p6"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "18492_p1",
+                "sentence_id": 0,
+                "text": "I went hunting with my dad",
+                "start_char": 22,
+                "end_char": 48,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Opens the hunting incident.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18492_p2",
+                "sentence_id": 1,
+                "text": "waiting for deer to come in",
+                "start_char": 110,
+                "end_char": 137,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Establishes the central waiting situation.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18492_p3",
+                "sentence_id": 3,
+                "text": "when they finally came in",
+                "start_char": 216,
+                "end_char": 241,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Links time spent waiting to the eventual appearance.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18492_p4",
+                "sentence_id": 4,
+                "text": "Some other guys shot one",
+                "start_char": 267,
+                "end_char": 291,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Introduces the event that makes the deer flee.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18492_p5",
+                "sentence_id": 5,
+                "text": "We waited maybe, ten more minutes, and then went in",
+                "start_char": 310,
+                "end_char": 361,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Orders the final wait and departure.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18492_p6",
+                "sentence_id": 6,
+                "text": "I was patient the whole time",
+                "start_char": 405,
+                "end_char": 433,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Provides thematic closure.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "coherent_hunt_sequence",
+                "description": "The episode develops logically from waiting in a blind through deer arriving, shots causing them to flee, continued waiting and departure.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": ""
+    },
+    {
+        "essay_id": 18170,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 3,
+        "essay_text": "It was @DATE1 when   my family and I went to cedar point. It was really exciting and fun. The trip was about three or six hours long. I went to sleep but when I wake up we was at burger king.  I ordered we a kids meal and it was good. so  as  we  got  back  in the  car I stayed up the  rest  of  the way there.  Then I start seeing water parks and hotels it was really nice. Then I seen this really tall roller coaster   I got really excited that I ran to the line, bed they were all long. I had a wait for @NUM1 minutes. When it was my tom in like  I was so  happy and  excited   that  when I got  my   stamp  I ran  to the @CAPS1-@CAPS2  in  door  roller  coaster. So I had to  wait  an hour  in line , so I got  really tired, but I kept mouing  forward, when I reached the  stairs  finally I got  on the  ride. I was binda scared at the sometime because it was dark. then  we  took off then it  got  off I was  dissy, but I went  on another  ride  and  got  disser. I got on this ride that rocks side to side. His is the time I was patient.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "It was @DATE1 when   my family and I went to cedar point.",
+                "start_char": 0,
+                "end_char": 57,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Introduces a trip to Cedar Point as the narrative setting.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 1,
+                "text": "It was really exciting and fun.",
+                "start_char": 58,
+                "end_char": 89,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Adds reaction rather than advancing the sequence.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "The trip was about three or six hours long.",
+                "start_char": 90,
+                "end_char": 133,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Establishes journey duration before arrival.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 3,
+                "text": "I went to sleep but when I wake up we was at burger king.",
+                "start_char": 134,
+                "end_char": 191,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Moves the journey forward to an intermediate stop.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p1"
+                ]
+            },
+            {
+                "sentence_id": 4,
+                "text": "I ordered we a kids meal and it was good.",
+                "start_char": 193,
+                "end_char": 234,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Continues the stop at Burger King before resuming travel.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 5,
+                "text": "so  as  we  got  back  in the  car I stayed up the  rest  of  the way there.",
+                "start_char": 235,
+                "end_char": 311,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Connects departure from the food stop to the continuing car journey in clear time order.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p2"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "Then I start seeing water parks and hotels it was really nice.",
+                "start_char": 313,
+                "end_char": 375,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals approach to the destination through what the narrator sees next.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p3"
+                ]
+            },
+            {
+                "sentence_id": 7,
+                "text": "Then I seen this really tall roller coaster   I got really excited that I ran to the line, bed they were all long.",
+                "start_char": 376,
+                "end_char": 490,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Moves from seeing a ride to joining the queue, though the lengthy sentence combines several steps.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p4"
+                ]
+            },
+            {
+                "sentence_id": 8,
+                "text": "I had a wait for @NUM1 minutes.",
+                "start_char": 491,
+                "end_char": 522,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Maintains the waiting episode but is not alone evidence of overall organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 9,
+                "text": "When it was my tom in like  I was so  happy and  excited   that  when I got  my   stamp  I ran  to the @CAPS1-@CAPS2  in  door  roller  coaster.",
+                "start_char": 523,
+                "end_char": 667,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Switches from one queue or admission step to another roller coaster without fully clarifying their relation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p5"
+                ]
+            },
+            {
+                "sentence_id": 10,
+                "text": "So I had to  wait  an hour  in line , so I got  really tired, but I kept mouing  forward, when I reached the  stairs  finally I got  on the  ride.",
+                "start_char": 668,
+                "end_char": 814,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Revisits waiting in a second queue, making the route through the attraction somewhat hard to follow.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p6"
+                ]
+            },
+            {
+                "sentence_id": 11,
+                "text": "I was binda scared at the sometime because it was dark.",
+                "start_char": 815,
+                "end_char": 870,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Adds a feeling during the ride without establishing a new structural stage.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 12,
+                "text": "then  we  took off then it  got  off I was  dissy, but I went  on another  ride  and  got  disser.",
+                "start_char": 871,
+                "end_char": 969,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Compresses starting, finishing, and changing rides into an unclear sequence.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p7"
+                ]
+            },
+            {
+                "sentence_id": 13,
+                "text": "I got on this ride that rocks side to side.",
+                "start_char": 970,
+                "end_char": 1013,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Adds another ride after the previous one, but its relation to the main episode is slight.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 14,
+                "text": "His is the time I was patient.",
+                "start_char": 1014,
+                "end_char": 1044,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Attempts to conclude by naming patience without clearly summarizing which wait demonstrated it.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18170_p8"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "18170_p1",
+                "sentence_id": 3,
+                "text": "when I wake up",
+                "start_char": 154,
+                "end_char": 168,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Marks the next stage of the journey after sleep.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p2",
+                "sentence_id": 5,
+                "text": "we  got  back  in the  car",
+                "start_char": 243,
+                "end_char": 269,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Links the stop to the return to the trip.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p3",
+                "sentence_id": 6,
+                "text": "Then I start seeing water parks and hotels",
+                "start_char": 313,
+                "end_char": 355,
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Indicates the next step toward the destination.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p4",
+                "sentence_id": 7,
+                "text": "I ran to the line",
+                "start_char": 448,
+                "end_char": 465,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Moves from observing a ride to queuing for it.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p5",
+                "sentence_id": 9,
+                "text": "when I got  my   stamp",
+                "start_char": 588,
+                "end_char": 610,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Introduces an admission step not clearly differentiated from the earlier queue.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p6",
+                "sentence_id": 10,
+                "text": "So I had to  wait  an hour  in line",
+                "start_char": 668,
+                "end_char": 703,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Reintroduces a wait whose relation to the previous queue remains unclear.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p7",
+                "sentence_id": 12,
+                "text": "then  we  took off then it  got  off",
+                "start_char": 871,
+                "end_char": 907,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Compresses beginning and ending a ride without a well-delimited account.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18170_p8",
+                "sentence_id": 14,
+                "text": "His is the time I was patient",
+                "start_char": 1014,
+                "end_char": 1043,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Attempts closure without identifying which of the several waits is central.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "uneven_attraction_sequence",
+                "description": "Journey to the park is chronological, but multiple queues, admissions and rides are compressed or revisited without fully clear sequencing.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            },
+            {
+                "finding_type": "coherent_travel_progression",
+                "description": "The food stop, resumption of travel and arrival sights create a local chronological chain.",
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": ""
+    },
+    {
+        "essay_id": 18026,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 5,
+        "essay_text": "A time that someone has been patient with me is when I was younger and my sister taught me now to braid. It took a long time and my small hands didnt always correct things. But my sister always helped me when she had time. I thought I would never do it right. And thats when she told me these words practice makes perfect she let me choose from her best string selection. And she slowly went over how to do it. And before I knew it I was braiding just as well as her. I am so happy that she encouraged me to keep trying and that she was patient with me the whole time. And that is an example of one time someone was patient with me.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "A time that someone has been patient with me is when I was younger and my sister taught me now to braid.",
+                "start_char": 0,
+                "end_char": 104,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Sets out the sister’s patience and the task of learning to braid.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 1,
+                "text": "It took a long time and my small hands didnt always correct things.",
+                "start_char": 105,
+                "end_char": 173,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Introduces the difficulty and duration that required patience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "But my sister always helped me when she had time.",
+                "start_char": 174,
+                "end_char": 223,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Shows recurring help despite the difficulty.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18026_p1"
+                ]
+            },
+            {
+                "sentence_id": 3,
+                "text": "I thought I would never do it right.",
+                "start_char": 224,
+                "end_char": 260,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "States discouragement within the ongoing learning sequence.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 4,
+                "text": "And thats when she told me these words practice makes perfect she let me choose from her best string selection.",
+                "start_char": 261,
+                "end_char": 374,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Follows that discouragement with encouragement and provision of materials.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18026_p2"
+                ]
+            },
+            {
+                "sentence_id": 5,
+                "text": "And she slowly went over how to do it.",
+                "start_char": 375,
+                "end_char": 413,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Describes a specific further teaching step.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18026_p3"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "And before I knew it I was braiding just as well as her.",
+                "start_char": 414,
+                "end_char": 470,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Provides a clear outcome to the teaching sequence.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18026_p4"
+                ]
+            },
+            {
+                "sentence_id": 7,
+                "text": "I am so happy that she encouraged me to keep trying and that she was patient with me the whole time.",
+                "start_char": 471,
+                "end_char": 571,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Reflects on the help and patience in relation to the outcome.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 8,
+                "text": "And that is an example of one time someone was patient with me.",
+                "start_char": 572,
+                "end_char": 635,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Closes by returning to the original example of patience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18026_p5"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "18026_p1",
+                "sentence_id": 2,
+                "text": "But my sister always helped me",
+                "start_char": 174,
+                "end_char": 204,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Shows patient assistance following difficulty.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18026_p2",
+                "sentence_id": 4,
+                "text": "practice makes perfect",
+                "start_char": 301,
+                "end_char": 323,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Advice integrated into the teaching episode.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18026_p3",
+                "sentence_id": 5,
+                "text": "And she slowly went over how to do it",
+                "start_char": 375,
+                "end_char": 412,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Specific step in the teaching sequence.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18026_p4",
+                "sentence_id": 6,
+                "text": "before I knew it I was braiding",
+                "start_char": 418,
+                "end_char": 449,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals the successful outcome.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18026_p5",
+                "sentence_id": 8,
+                "text": "And that is an example",
+                "start_char": 572,
+                "end_char": 594,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Concluding return to the topic.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "clear_learning_sequence",
+                "description": "The account moves from struggling with braiding to a sister’s repeated help, gradual improvement and a concluding reflection on patience.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": "Review local vs document-level organizational judgments; these are AI-proposed evidence labels, not verified annotations."
+    },
+    {
+        "essay_id": 18105,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 5,
+        "essay_text": "Have you ever had tot waiting @NUM1 hour line? this is what it was like for me and @CAPS1. We were at ceder point waiting to ride too thrill dragster. We had just got there the first thing we decided to do was ride the top thrill dragseter but the line was about a three hour wait we went anyway.  We had just fineshed our first hour of waiting but it felt like three. I knew I had to be patient and relaxe but it just felt like forever. after anthor hour my stomach started to growl I checked my watch it was @NUM2 we had got here at @NUM3 I was starving and tiered but I stayed finaly an hour later it was our turn when I got off I knew it had been worth it to be patient. In conclusion I learned that patience is something you half to have for a lot of thing in life.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "Have you ever had tot waiting @NUM1 hour line?",
+                "start_char": 0,
+                "end_char": 46,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Opens with a question about waiting, serving as a narrative hook.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 1,
+                "text": "this is what it was like for me and @CAPS1.",
+                "start_char": 47,
+                "end_char": 90,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Connects the opening question to the narrator’s own experience.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "We were at ceder point waiting to ride too thrill dragster.",
+                "start_char": 91,
+                "end_char": 150,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Establishes Cedar Point and the ride as the central situation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 3,
+                "text": "We had just got there the first thing we decided to do was ride the top thrill dragseter but the line was about a three hour wait we went anyway.",
+                "start_char": 151,
+                "end_char": 296,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Explains the decision to join a long queue at arrival.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 4,
+                "text": "We had just fineshed our first hour of waiting but it felt like three.",
+                "start_char": 298,
+                "end_char": 368,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Moves forward to the first elapsed hour.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18105_p1"
+                ]
+            },
+            {
+                "sentence_id": 5,
+                "text": "I knew I had to be patient and relaxe but it just felt like forever.",
+                "start_char": 369,
+                "end_char": 437,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Describes the narrator’s experience of waiting in the next phase.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 6,
+                "text": "after anthor hour my stomach started to growl I checked my watch it was @NUM2 we had got here at @NUM3 I was starving and tiered but I stayed finaly an hour later it was our turn when I got off I knew it had been worth it to be patient.",
+                "start_char": 438,
+                "end_char": 674,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Compresses the second hour, growing hunger and eventual turn into one event chain; the sequence is discernible but temporally crowded.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18105_p2",
+                    "18105_p3"
+                ]
+            },
+            {
+                "sentence_id": 7,
+                "text": "In conclusion I learned that patience is something you half to have for a lot of thing in life.",
+                "start_char": 675,
+                "end_char": 770,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "high",
+                "reason": "Concludes with a general lesson explicitly related to the ride and waiting.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "18105_p4"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "18105_p1",
+                "sentence_id": 4,
+                "text": "first hour of waiting",
+                "start_char": 323,
+                "end_char": 344,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals measured time progression.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18105_p2",
+                "sentence_id": 6,
+                "text": "after anthor hour",
+                "start_char": 438,
+                "end_char": 455,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Marks the next stage in waiting.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18105_p3",
+                "sentence_id": 6,
+                "text": "finaly an hour later it was our turn",
+                "start_char": 580,
+                "end_char": 616,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Resolves the wait with the ride turn.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "18105_p4",
+                "sentence_id": 7,
+                "text": "In conclusion",
+                "start_char": 675,
+                "end_char": 688,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Signals closure, whose effectiveness depends on the connected lesson.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "organized_waiting_and_resolution",
+                "description": "The opening introduces the wait; later stages show time passing and discomfort before the ride and a closing lesson.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            },
+            {
+                "finding_type": "compressed_time_progression",
+                "description": "The long penultimate event combines elapsed time, hunger and finally reaching the front without clearly separating those moments.",
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": "Review local vs document-level organizational judgments; these are AI-proposed evidence labels, not verified annotations."
+    },
+    {
+        "essay_id": 17963,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 6,
+        "essay_text": "Once upon a time there was a preeteen name lola @CAPS1 lived in a land called wounder land and lola was a single queen @CAPS1 had lots of money and food and @CAPS1 had a big house but there was one thing that lola was missing @CAPS3 was a preteen prince there were lots of boys thowing themselves at her but not one of the cute strong preteen boys was the one for her. So one day @CAPS1 wanted to go to the village and see all her people and they were very happy to see her they yelling her name llola lolal and telling her that is was the best queen they ever had. Then after they stop yelling her name @CAPS1 saw a cute and strong preteen prince and has name was @PERSON2 and @CAPS1 fell in love and went over there and said hello and he said @CAPS4. Then @CAPS1 said do you want to come to my place and have diner and he said yes. Were do you live and @CAPS1 said in the big place he said ok see you at six. He did not know @CAPS1 was a queen so he went to the place and they at carb legs then after diner they played veido games afer that they started to like each other. Then a month later the were boyfriend and girlfriend everything was going good. @CAPS1 wanted him to ask her to marrie her but @CAPS1 had to wait patiently and @CAPS1 did @CAPS1 waited a year and he still did not ask her to marrie him. @CAPS1 new that if @CAPS1 ask him @CAPS3 would not work out so @CAPS1 wait and @CAPS1 waited some more and he tell didnt ask her so the next day @CAPS1 went out with her friends @PERSON1, @LOCATION1, feanne and @CAPS5 and they went to the @CAPS6 and they sat in the mud bath and they were talking about how @LOCATION2 and @PERSON2 were doing and @LOCATION2 said they were doing good. @CAPS3 is just wont ask me to marrie him I dont think he wants to ask me but we liveing together. The next day @CAPS1 @CAPS1 came home and all her friend and family were in her house and in front of everyone he ask her to marrie him and @CAPS1 said yes and everyone was happy for her and he said I was going to ask you I just wanted @CAPS3 be one you will never forget and @CAPS1 ask her friends if they knew and they said yes everyone knew we just couldnt tell you. A year they had a big wedding @CAPS3 was so perty and @CAPS3 was the wedding of the village and everyone was there and they partyed all night. The @CAPS7.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "Once upon a time there was a preeteen name lola @CAPS1 lived in a land called wounder land and lola was a single queen @CAPS1 had lots of money and food and @CAPS1 had a big house but there was one thing that lola was missing @CAPS3 was a preteen prince there were lots of boys thowing themselves at her but not one of the cute strong preteen boys was the one for her.",
+                "start_char": 0,
+                "end_char": 368,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Introduces the patiently awaiting a proposal situation that subsequent events develop; supplies the narrative setup for the gold score 6 expectation of logical progression.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p1"
+                ]
+            },
+            {
+                "sentence_id": 1,
+                "text": "So one day @CAPS1 wanted to go to the village and see all her people and they were very happy to see her they yelling her name llola lolal and telling her that is was the best queen they ever had.",
+                "start_char": 369,
+                "end_char": 565,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "Then after they stop yelling her name @CAPS1 saw a cute and strong preteen prince and has name was @PERSON2 and @CAPS1 fell in love and went over there and said hello and he said @CAPS4.",
+                "start_char": 566,
+                "end_char": 752,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established patiently awaiting a proposal situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p2"
+                ]
+            },
+            {
+                "sentence_id": 3,
+                "text": "Then @CAPS1 said do you want to come to my place and have diner and he said yes.",
+                "start_char": 753,
+                "end_char": 833,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the patiently awaiting a proposal narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p3"
+                ]
+            },
+            {
+                "sentence_id": 4,
+                "text": "Were do you live and @CAPS1 said in the big place he said ok see you at six.",
+                "start_char": 834,
+                "end_char": 910,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the patiently awaiting a proposal narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 5,
+                "text": "He did not know @CAPS1 was a queen so he went to the place and they at carb legs then after diner they played veido games afer that they started to like each other.",
+                "start_char": 911,
+                "end_char": 1075,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the patiently awaiting a proposal narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p4"
+                ]
+            },
+            {
+                "sentence_id": 6,
+                "text": "Then a month later the were boyfriend and girlfriend everything was going good.",
+                "start_char": 1076,
+                "end_char": 1155,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the patiently awaiting a proposal narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p5"
+                ]
+            },
+            {
+                "sentence_id": 7,
+                "text": "@CAPS1 wanted him to ask her to marrie her but @CAPS1 had to wait patiently and @CAPS1 did @CAPS1 waited a year and he still did not ask her to marrie him.",
+                "start_char": 1156,
+                "end_char": 1311,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about patiently awaiting a proposal; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 8,
+                "text": "@CAPS1 new that if @CAPS1 ask him @CAPS3 would not work out so @CAPS1 wait and @CAPS1 waited some more and he tell didnt ask her so the next day @CAPS1 went out with her friends @PERSON1, @LOCATION1, feanne and @CAPS5 and they went to the @CAPS6 and they sat in the mud bath and they were talking about how @LOCATION2 and @PERSON2 were doing and @LOCATION2 said they were doing good.",
+                "start_char": 1312,
+                "end_char": 1696,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established patiently awaiting a proposal situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p6"
+                ]
+            },
+            {
+                "sentence_id": 9,
+                "text": "@CAPS3 is just wont ask me to marrie him I dont think he wants to ask me but we liveing together.",
+                "start_char": 1697,
+                "end_char": 1796,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 10,
+                "text": "The next day @CAPS1 @CAPS1 came home and all her friend and family were in her house and in front of everyone he ask her to marrie him and @CAPS1 said yes and everyone was happy for her and he said I was going to ask you I just wanted @CAPS3 be one you will never forget and @CAPS1 ask her friends if they knew and they said yes everyone knew we just couldnt tell you.",
+                "start_char": 1797,
+                "end_char": 2166,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established patiently awaiting a proposal situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p7"
+                ]
+            },
+            {
+                "sentence_id": 11,
+                "text": "A year they had a big wedding @CAPS3 was so perty and @CAPS3 was the wedding of the village and everyone was there and they partyed all night.",
+                "start_char": 2167,
+                "end_char": 2309,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 12,
+                "text": "The @CAPS7.",
+                "start_char": 2310,
+                "end_char": 2321,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Provides the final outcome or reflection in the patiently awaiting a proposal narrative, allowing the preceding sequence to reach a recognizable endpoint.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17963_p8"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "17963_p1",
+                "sentence_id": 0,
+                "text": "Once upon a time there was a preeteen name lola @CAPS1 lived in a land called wounder land a",
+                "start_char": 0,
+                "end_char": 92,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Opening scene or situation establishes a starting point for subsequent narrative progression.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p2",
+                "sentence_id": 2,
+                "text": "Then after they stop yelling her name @CAPS1 saw a cute",
+                "start_char": 566,
+                "end_char": 621,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p3",
+                "sentence_id": 3,
+                "text": "Then @CAPS1 said do you want to come to my place and ha",
+                "start_char": 753,
+                "end_char": 808,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p4",
+                "sentence_id": 5,
+                "text": "then after diner they played veido games afer that they",
+                "start_char": 992,
+                "end_char": 1047,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p5",
+                "sentence_id": 6,
+                "text": "Then a month later the were boyfriend and girlfriend ev",
+                "start_char": 1076,
+                "end_char": 1131,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p6",
+                "sentence_id": 8,
+                "text": "the next day @CAPS1 went out with her friends @PERSON1,",
+                "start_char": 1445,
+                "end_char": 1500,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p7",
+                "sentence_id": 10,
+                "text": "The next day @CAPS1 @CAPS1 came home and all her friend",
+                "start_char": 1797,
+                "end_char": 1852,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the patiently awaiting a proposal event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17963_p8",
+                "sentence_id": 12,
+                "text": "The @CAPS7.",
+                "start_char": 2310,
+                "end_char": 2321,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Closing action or reflection links the event sequence back to its outcome.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "chronological_fairy_tale",
+                "description": "A fairy-tale setup leads from meeting a prince, to dating, to waiting for a proposal, and finally to the eventual result. Long stretches of description and dialogue leave some smaller transitions compressed.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            },
+            {
+                "finding_type": "local_progression_unevenness",
+                "description": "Although the overall sequence can be followed, repetition, detours or compressed links may occasionally weaken transitions between events. Review against the exact gold rubric.",
+                "proposed_label": "COUNTER",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": "Review whether chronological connections are genuinely clear rather than relying only on time words. Dialogue punctuation and anonymization tokens may complicate sentence segmentation."
+    },
+    {
+        "essay_id": 17991,
+        "prompt_id": 7,
+        "split": "source_train",
+        "trait": "organization",
+        "gold_score": 6,
+        "essay_text": "Patience is something that people don't have sometimes. I know I did once. And I 'm gonna tell you about it. It was a bright sunny day. All my family members were outside. My dad making hot dogs and hamburgers in the grill. My mom setting up the table. And me and my sibling playing catch with a football. All of us knew how to throw and catch a football but not my little brother. Considering the fact that all of us were chose to teach my little brother. We tried once, we tried twice, but he just wouldn't get the hang of it. Finally all my sisters got tired of explaining him the object of the game, so they gave up. Me, on the other side said it over and over until he understood it. I myself got tired of telling him over and what to do. But then I thought 'hey give the kid a chance he might just get it 'so I just kept on helping him. \"@CAPS1 is ready! Come inside\", my mom had called out. \"Time for @CAPS1 lets go inside\" I said to my little brother. \"@CAPS2! Just one last time, I promise I will get it!\" he exclaimed. \"@CAPS3, but just one time\" I responded. Even tho he had been saying that the past few hundred times he'd tried, I thought it wouldn't hurt to do it once more. As I released the ball from hands my brother ran up to it and caught it! After he caught it he shouted \"I did it\" and I looked at him proudly and said \"good job\" he ran inside to tell my parents that he finally caught it. I was really alod that I had token the time to help him. I knew he could do it @CAPS2 matter how many times I tried or he tried. I knew he would get it soon. And he did! And that was the time I was patient.",
+        "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+        "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced.",
+        "rubric_levels": {
+            "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+            "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+            "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+            "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+            "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+            "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+            "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+        },
+        "annotation_granularity": [
+            "sentence",
+            "phrase",
+            "document"
+        ],
+        "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+        "evidence_supervision_mask": 0,
+        "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+        "sentences": [
+            {
+                "sentence_id": 0,
+                "text": "Patience is something that people don't have sometimes.",
+                "start_char": 0,
+                "end_char": 55,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Introduces the teaching a sibling football situation that subsequent events develop; supplies the narrative setup for the gold score 6 expectation of logical progression.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p1"
+                ]
+            },
+            {
+                "sentence_id": 1,
+                "text": "I know I did once.",
+                "start_char": 56,
+                "end_char": 74,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 2,
+                "text": "And I 'm gonna tell you about it.",
+                "start_char": 75,
+                "end_char": 108,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 3,
+                "text": "It was a bright sunny day.",
+                "start_char": 109,
+                "end_char": 135,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 4,
+                "text": "All my family members were outside.",
+                "start_char": 136,
+                "end_char": 171,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 5,
+                "text": "My dad making hot dogs and hamburgers in the grill.",
+                "start_char": 172,
+                "end_char": 223,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 6,
+                "text": "My mom setting up the table.",
+                "start_char": 224,
+                "end_char": 252,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 7,
+                "text": "And me and my sibling playing catch with a football.",
+                "start_char": 253,
+                "end_char": 305,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 8,
+                "text": "All of us knew how to throw and catch a football but not my little brother.",
+                "start_char": 306,
+                "end_char": 381,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 9,
+                "text": "Considering the fact that all of us were chose to teach my little brother.",
+                "start_char": 382,
+                "end_char": 456,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 10,
+                "text": "We tried once, we tried twice, but he just wouldn't get the hang of it.",
+                "start_char": 457,
+                "end_char": 528,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the teaching a sibling football narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p2"
+                ]
+            },
+            {
+                "sentence_id": 11,
+                "text": "Finally all my sisters got tired of explaining him the object of the game, so they gave up.",
+                "start_char": 529,
+                "end_char": 620,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established teaching a sibling football situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p3"
+                ]
+            },
+            {
+                "sentence_id": 12,
+                "text": "Me, on the other side said it over and over until he understood it.",
+                "start_char": 621,
+                "end_char": 688,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the teaching a sibling football narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p4"
+                ]
+            },
+            {
+                "sentence_id": 13,
+                "text": "I myself got tired of telling him over and what to do.",
+                "start_char": 689,
+                "end_char": 743,
+                "proposed_label": "NEUTRAL",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "This local description or dialogue does not independently establish sequencing or connection quality; assess it with neighbouring sentences.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 14,
+                "text": "But then I thought 'hey give the kid a chance he might just get it 'so I just kept on helping him.",
+                "start_char": 744,
+                "end_char": 842,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "The temporal wording places this detail within the teaching a sibling football narrative, but the sentence alone does not establish the quality of an event connection.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p5"
+                ]
+            },
+            {
+                "sentence_id": 15,
+                "text": "\"@CAPS1 is ready!",
+                "start_char": 843,
+                "end_char": 860,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 16,
+                "text": "Come inside\", my mom had called out.",
+                "start_char": 861,
+                "end_char": 897,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 17,
+                "text": "\"Time for @CAPS1 lets go inside\" I said to my little brother.",
+                "start_char": 898,
+                "end_char": 959,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 18,
+                "text": "\"@CAPS2!",
+                "start_char": 960,
+                "end_char": 968,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 19,
+                "text": "Just one last time, I promise I will get it!\" he exclaimed.",
+                "start_char": 969,
+                "end_char": 1028,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 20,
+                "text": "\"@CAPS3, but just one time\" I responded.",
+                "start_char": 1029,
+                "end_char": 1069,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 21,
+                "text": "Even tho he had been saying that the past few hundred times he'd tried, I thought it wouldn't hurt to do it once more.",
+                "start_char": 1070,
+                "end_char": 1188,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established teaching a sibling football situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p6"
+                ]
+            },
+            {
+                "sentence_id": 22,
+                "text": "As I released the ball from hands my brother ran up to it and caught it!",
+                "start_char": 1189,
+                "end_char": 1261,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 23,
+                "text": "After he caught it he shouted \"I did it\" and I looked at him proudly and said \"good job\" he ran inside to tell my parents that he finally caught it.",
+                "start_char": 1262,
+                "end_char": 1410,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "This event or action follows the established teaching a sibling football situation and helps advance its chronology; the cue is assessed together with the surrounding action, not in isolation.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p7"
+                ]
+            },
+            {
+                "sentence_id": 24,
+                "text": "I was really alod that I had token the time to help him.",
+                "start_char": 1411,
+                "end_char": 1467,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 25,
+                "text": "I knew he could do it @CAPS2 matter how many times I tried or he tried.",
+                "start_char": 1468,
+                "end_char": 1539,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Supplies a related situation, reaction or detail about teaching a sibling football; its organizational value depends on how neighbouring events connect.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 26,
+                "text": "I knew he would get it soon.",
+                "start_char": 1540,
+                "end_char": 1568,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 27,
+                "text": "And he did!",
+                "start_char": 1569,
+                "end_char": 1580,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Short dialogue or reaction contributes to scene continuity but is not independently diagnostic of overall narrative organization.",
+                "review_status": "pending_human_review",
+                "phrase_ids": []
+            },
+            {
+                "sentence_id": 28,
+                "text": "And that was the time I was patient.",
+                "start_char": 1581,
+                "end_char": 1617,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Provides the final outcome or reflection in the teaching a sibling football narrative, allowing the preceding sequence to reach a recognizable endpoint.",
+                "review_status": "pending_human_review",
+                "phrase_ids": [
+                    "17991_p8"
+                ]
+            }
+        ],
+        "phrases": [
+            {
+                "phrase_id": "17991_p1",
+                "sentence_id": 0,
+                "text": "Patience is something that",
+                "start_char": 0,
+                "end_char": 26,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Opening scene or situation establishes a starting point for subsequent narrative progression.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p2",
+                "sentence_id": 10,
+                "text": "once, we tried twice, but he just wouldn't get the hang",
+                "start_char": 466,
+                "end_char": 521,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p3",
+                "sentence_id": 11,
+                "text": "Finally all my sisters got tired of explaining him the",
+                "start_char": 529,
+                "end_char": 583,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p4",
+                "sentence_id": 12,
+                "text": "until he understood it.",
+                "start_char": 665,
+                "end_char": 688,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p5",
+                "sentence_id": 14,
+                "text": "then I thought 'hey give the kid a chance he might just",
+                "start_char": 748,
+                "end_char": 803,
+                "proposed_label": "CONTEXT",
+                "verified_label": null,
+                "confidence": "low",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p6",
+                "sentence_id": 21,
+                "text": "once more.",
+                "start_char": 1178,
+                "end_char": 1188,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p7",
+                "sentence_id": 23,
+                "text": "After he caught it he shouted \"I did it\" and I looked a",
+                "start_char": 1262,
+                "end_char": 1317,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Temporal or causal movement within the teaching a sibling football event chain; the surrounding clause provides the meaningful connection.",
+                "review_status": "pending_human_review"
+            },
+            {
+                "phrase_id": "17991_p8",
+                "sentence_id": 28,
+                "text": "And that was the time I was patient.",
+                "start_char": 1581,
+                "end_char": 1617,
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "confidence": "medium",
+                "reason": "Closing action or reflection links the event sequence back to its outcome.",
+                "review_status": "pending_human_review"
+            }
+        ],
+        "document_level_findings": [
+            {
+                "finding_type": "setup_conflict_resolution_reflection",
+                "description": "The narrative establishes the family scene, presents repeated unsuccessful attempts to teach a younger sibling, then reaches a successful catch and a concluding reflection on patience.",
+                "proposed_label": "SUPPORT",
+                "verified_label": null,
+                "review_status": "pending_human_review"
+            }
+        ],
+        "review_notes": "Review whether chronological connections are genuinely clear rather than relying only on time words. Dialogue punctuation and anonymization tokens may complicate sentence segmentation."
+    }
+]

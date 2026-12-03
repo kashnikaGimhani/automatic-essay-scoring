@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Almost every time you need to be patient when you are at the doctors or in the hospital.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the recurring doctor or hospital situation that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "What I do to pass time when I�m at the doctors is play I spy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the specific way of passing time that the following sentences explain and motivate."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I play it with my mom every time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the introduced I spy activity by identifying it as a recurring shared activity."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There is usually a lot of people at the doctors when I go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the setting without establishing a distinct connection to the later activity."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There is magazines but I think they are boring.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts an alternative activity with I spy, helping explain why the writer chooses the game."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Therefore I play I spy to stay patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the preceding account of the waiting situation and boring magazines to the choice of I spy."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Otherwise I would be very very bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives the consequence that motivates the choice of I spy stated in the previous sentence."
+    }
+  ]
+}

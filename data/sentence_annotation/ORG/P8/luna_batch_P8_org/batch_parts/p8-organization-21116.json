@@ -1,0 +1,388 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What is one of the most important parts of a relationship?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "The opening question frames the relationship theme that the next sentence answers and the story illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Laughter would be one of the most important part of a relationship in my mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Answers the opening question and establishes the central idea that the narrative will develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Such as my relationship with @PERSON1, and @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names people connected to the theme without establishing a distinct structural link."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We are always laughing almost every moment we are together someones is always making a joke.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general background about the relationship but does not distinctly organize the narrative."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But when we are all together cheering is the funniest for example when our varsity cheer squad went to @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Narrows the general relationship framing to the cheer-squad outing that the following incidents recount."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We got locked out of our bus then we got kick out of a @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews two incidents, but the sentence mainly reports events rather than supplying a distinct organizing connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Last but not lest we had the funniest @CAPS1 @CAPS2 @CAPS3, that night we will never be forgotten.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the final incident and signals its importance, which the later account develops."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When we first arrived at @LOCATION2 our couch left the keys on the bus after we locked it all up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the specific cause of the bus-lockout episode and prepares the account of their response."
+    },
+    {
+      "sentence_id": 8,
+      "text": "One of the girls noticed when she went out to get her ipod.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an ordinary detail within the lockout episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We all tried to think of some ways out of this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate response without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We first tried to put @PERSON1 through the window.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports one attempted solution within the episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But that unfortunately did not work so well because we could not get any of the windows open.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains why the attempt failed, an ordinary step in the event sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Our couch had to call someone to bring us another set of keys.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the practical response to the lockout without a distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After the game our cheer squad went to @ORGANIZATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly moves the narrative from the bus-lockout episode to the next major incident."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Because before the game she promised we could go to get some cookie dough if we were good and didn't complain about having to sit on the stands and cheer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the promise that motivates the trip to @ORGANIZATION2 and gives the transition its context."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When pulled up to @ORGANIZATION2 @PERSON1 and I ran out of the bus screaming as loud as we could.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the arrival and an ordinary action within the episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "One of the people who worked at @ORGANIZATION2 said that we could not run in the building.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an event detail but does not itself establish a notable organizational relationship."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We followed the rules and started doing cartwheels and round offs down the halls instead.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "The response to the prohibition advances the episode through a consequential change in their behavior."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We got stopped again and they didn't mean do cartwheels or round offs down the halls either.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Escalates the episode by showing that their alternative behavior also violates the rules."
+    },
+    {
+      "sentence_id": 19,
+      "text": "as we were walking around to find the music box we stumbled onto a baby stroller so we took turns pushing each other in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports another action within the episode without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Turns out that's not allowed in @ORGANIZATION2 either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequence of the stroller incident as an intermediate event detail."
+    },
+    {
+      "sentence_id": 21,
+      "text": "We got sent back to our coach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate outcome of the episode."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Unfortunate for us we stumbled on to another interesting thing it was a short little dresses on a clothing rack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the next incident within the same outing."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@PERSON1 and I put them over our cheer uniforms.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an action in the episode without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 24,
+      "text": "As @PERSON1 was about to take a picture a girl who worked there came up behind us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an event detail leading into the episode's outcome."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@PERSON1 the good friend she is ran off with out telling us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an action within the incident without independently shaping the overall organization."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@PERSON1 decides to take the picture instead, after the lady saw what we were doing we got kicked out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Brings the @ORGANIZATION2 episode to its consequence and completes the sequence of escalating incidents there."
+    },
+    {
+      "sentence_id": 27,
+      "text": "The last crazy event of the night was the @CAPS1 @CAPS2 @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift to the final episode, fulfilling the earlier preview of this event."
+    },
+    {
+      "sentence_id": 28,
+      "text": "For thous of you who don't know what that is it is simply when a bus stops at a stop light and everyone besides the driver of course gets out and runs around the bus like crazy people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Defines the featured event before narrating it, enabling the reader to follow the ensuing scene."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We were just about to leave @LOCATION1 when the light turns red.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the immediate circumstance that triggers the final event."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I was standing by the door waiting for a light to turn red.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the red-light setup already given in the preceding sentence without adding a meaningful development."
+    },
+    {
+      "sentence_id": 31,
+      "text": "i had to beg our couch to let us out as soon as she opened the door I ran out as fast as I could.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects the decision to get off the bus with the start of the action."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Sadly the the road was all muddy which caused me to fall straight onto my butt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The muddy road causes a fall, introducing a consequential complication in the final episode."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Two other people were behind me and they helped me up and then we ran around the bus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next actions in the event sequence."
+    },
+    {
+      "sentence_id": 34,
+      "text": "But the light turned green as soon as I rounded the corner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Changes the situation during the run and advances the event toward its interruption."
+    },
+    {
+      "sentence_id": 35,
+      "text": "The people behind us were passing and we were getting honked at and not in the good way either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details about the scene without a distinct structural effect."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Honestly no body cared we were having so much fun to even think about the other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a reaction to the scene but does not distinctly connect or resolve its events."
+    },
+    {
+      "sentence_id": 37,
+      "text": "As @CAPS7 another girl from the squad rounded the corner she fell straight onto her face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another incident within the final episode."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Then when everyone was back on the bus the light turned red again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "The red light returns after everyone boards, extending the established event pattern and allowing another turn."
+    },
+    {
+      "sentence_id": 39,
+      "text": "we waited on the bus for it to turn green.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary action following the red light."
+    },
+    {
+      "sentence_id": 40,
+      "text": "@CAPS7 and I were covered in mud.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the aftermath of the falls."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Everyone one was taking the mud off of @CAPS7 and I then put it on them self's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports what the group did with the mud without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 42,
+      "text": "But since everybody was rubbing the mud it just got really dry and uncomfortable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final consequence within the scene but does not distinctly resolve the narrative."
+    },
+    {
+      "sentence_id": 43,
+      "text": "In conclusion laughter is an important part of a relationship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the central claim but does not add a distinct connection to the narrated events."
+    },
+    {
+      "sentence_id": 44,
+      "text": "With out it our squad wouldn't have half the funny memories we do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the opening claim about laughter to the squad's experiences as meaningful shared memories."
+    },
+    {
+      "sentence_id": 45,
+      "text": "That night was just one of the most funniest all of the things that happened that night were just so humorous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general reflection on the night without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 46,
+      "text": "Including getting locked out of the bus, getting kicked out of @ORGANIZATION2, and the best of all the @CAPS1 @CAPS2 @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Brings the three narrated episodes together in a recap that identifies their shared place in the memorable night."
+    },
+    {
+      "sentence_id": 47,
+      "text": "That night will never be forgotten by me or any of the other people that were there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by returning to the earlier framing of the night as unforgettable."
+    }
+  ]
+}

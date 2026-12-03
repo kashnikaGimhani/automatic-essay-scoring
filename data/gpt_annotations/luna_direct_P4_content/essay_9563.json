@@ -1,0 +1,69 @@
+{
+  "annotation_order": 57,
+  "essay_id": 9563,
+  "gold_score": 1,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 1,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 1,
+  "language": 1,
+  "narrativity": 1,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 1.0, 'language': 1.0, 'narrativity': 1.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "The author concludes the sentence on the end to state when the plants start over growing and the geese come back, she will try again. For example, the plants have to grow their pedals back and the geese have to make their home and find food again. The author is saying she will take the test again when the geese come back and the plants grow again.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author concludes the sentence on the end to state when the plants start over growing and the geese come back, she will try again.",
+      "start_char": 0,
+      "end_char": 133,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the timing and action in the final paragraph without explaining their significance.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "For example, the plants have to grow their pedals back and the geese have to make their home and find food again.",
+      "start_char": 134,
+      "end_char": 247,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds general details about plants and geese but does not meaningfully explain the ending.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "The author is saying she will take the test again when the geese come back and the plants grow again.",
+      "start_char": 248,
+      "end_char": 349,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats that Saeng will retake the test when spring comes without adding a distinct explanation.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

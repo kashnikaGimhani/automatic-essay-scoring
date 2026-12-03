@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Pacience is a talent that is difficult to master.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea that the following statements discuss."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Pacience is a mental game.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates patience as a general claim without developing the initial idea that it is difficult to master."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Pacience comes in everyones life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Adds another broad assertion about patience without advancing the preceding general claims."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If you have no pacience then therefore you have more anger.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects lacking patience to anger, developing the earlier claims with a consequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Pacience for those minors stuck in a mine for two months.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the patience-and-anger relationship to miners without explaining how this example connects."
+    },
+    {
+      "sentence_id": 5,
+      "text": "College takes a seal of years.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces college after the miners example without connecting the two situations or developing the prior point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Pacience is required there also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Links patience back to the college duration in the preceding sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Pacience is among people everywhere whether it�s waiting for a toy or waiting for god  to save",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Broadens the college example into a general claim and gives further situations where patience is needed."
+    },
+    {
+      "sentence_id": 8,
+      "text": "your pacience is something that will stay here forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the broad discussion with a lasting general statement about patience."
+    }
+  ]
+}

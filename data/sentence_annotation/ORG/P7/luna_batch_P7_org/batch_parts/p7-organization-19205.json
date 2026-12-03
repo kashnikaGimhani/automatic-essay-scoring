@@ -1,0 +1,168 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Are you a patient person?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_orientation",
+      "reason": "Introduces patience as the central idea, which the narrator's response and later story develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well I�m not!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Answers the opening question and establishes the narrator's initial stance toward patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well, I can be patient I just won�t like to be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_development",
+      "reason": "Qualifies the narrator's opening stance, setting up the later account of having to be patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "A few years ago my family got a gordon setter puppy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family and dog that provide the setting for the later puppy events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Since they�re kind of rare in @LOCATION1 we had to go all the way out of @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the family had to travel to get the puppy introduced in the preceding sentence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Since they’re kind of rare in @LOCATION1 we had to go all the way out of @LOCATION2."
+    },
+    {
+      "sentence_id": 5,
+      "text": "A couple years later we bred her and ended up with seven outrageously cute puppies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the dog story by showing how the original puppy later had puppies."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The puppies crawled and barked within a matter of weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves the puppy episode forward from their birth to their early development."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My dog had a tough time with them annoying her, but she lasted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the puppies' behavior to the difficulty their mother faced and her endurance."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Two particular puppies were trouble!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_transition",
+      "reason": "Narrows the focus from the litter generally to the two puppies whose behavior drives the patience episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Patience was needed to handle them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the two puppies' trouble to the central need for patience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "it�s hard to handle on puppy jumping in our pond and swimming across the deep end and another climbing chain link fences.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the preceding claim about trouble by specifying the two puppies' distinct challenges."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We kept an eye on them @NUM1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the family's response to the dangerous behavior described in the previous sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They barked if you got them out of the water or off the top of the fence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the puppies' reaction to the efforts to manage the two established problems."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The fence climber left our home first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode by marking the first puppy's departure before the account turns to the two remaining puppies."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was so sad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the first puppy's departure to the narrator's emotional response."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When there was two puppies left (waterdog and his sister) they ran around the house like maniacs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shifts from the first puppy's departure to the behavior of the two remaining puppies."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My brother and I had to be patient with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the remaining puppies' disruptive behavior to the patience required of the narrator and brother."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Then all of a sudden, they transformed into sweet little puppies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change in the remaining puppies' behavior after the patience described in the preceding sentence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I didn�t want to get rid of them, but we had to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the puppies' transformation to the decision to part with them, setting up the concluding reflection."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Our puppies showed me patience always pays off no matter how hard the work is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the puppy episode and connects its difficulties and outcome to the essay's central idea of patience."
+    }
+  ]
+}

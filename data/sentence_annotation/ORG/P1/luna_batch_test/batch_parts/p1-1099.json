@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, @CAPS1 opinion on the effects that computers have on people is that more and more obese people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter salutation and states an initial position to open the essay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People tend to get moody.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "and it seems that computers are addictive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think computers have a huge effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general topic but does not advance the essay's structure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The nubmer one thing is that more people every year are becoming obese because they do not leave the chair they sit inside for most of the day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the first reason and begins the obesity-focused body section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also they get so lazy they don't want to get up so they will just order food and have it delivered right to their hause.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the existing obesity reason with a related detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The next idea is that they do not get enought exersise, because they isn't sit there all day and don't move.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a further reason and continues the ordered body progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But when they do move its to get something to eat or go get their phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is why they should limit kids and adults to only @NUM1 hours or less of computer time each day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a recommendation but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 next reason is because people that are on computers tend to get .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Explicitly introduces the next reason, shifting from physical effects to mood."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Like one second they are happy and once they get off the computer they are sad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the mood reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They get all couped up inside for the whole day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They don't see enough because people don't see they .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces an unclear, unintegrated statement that interrupts the mood-reason discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If they hour each day the moody ness would change.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The conditional claim is not meaningfully connected to the surrounding mood discussion, leaving that idea group disjointed."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People need lot of exersise to maintain weight and muscle.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Returns abruptly to the earlier exercise and weight reason within the mood section, scattering related arguments."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS1 last receson the computers have effects on people is that people will tend to act addicted to the computer .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final reason and advances the essay's sequence of effects."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Like if they are playing a game all day and don't realize it they will get addicted and not stop playing all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction reason with an example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "People need to leave the computer and do something else like ride a bike or play a sport.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a recommendation within the final reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In conclusion what I am trying to tell you taht it is not good that people stay inside all day and play on the computer, because it is hazardous to your health and it is putting you at a hgih risk of obesity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and summarizes the position and major health concern."
+    },
+    {
+      "sentence_id": 19,
+      "text": "So can you please listen to @CAPS1 ideas.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Provides a final appeal that closes the letter to its audience."
+    }
+  ]
+}

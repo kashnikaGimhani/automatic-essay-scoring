@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, I am writing this letter on behalf of all the busy people in our country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and establishes the letter's audience and purpose."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We have come to the conclusion that we need, not want, but need computers in our life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that guides the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First, we need them to communicate to other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first reason in a sequence of three reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Second, we need computers to do research for school and work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Clearly marks the next distinct reason in the announced sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, us kids need computers to type essays, prompts, or papers for each class.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the three-part preview of the essay's main reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Communication is very important in everyday life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins development of the first previewed reason, communication."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For instance, I have a grandma that lives in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the communication discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I only get to see her once or twice a year in person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail for the example without a distinct organizational role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Throughout the entire year, I video chat with her through @CAPS3 computer because it is a whole lot easier than flying there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the same communication idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Without computers to video chat with @CAPS3 grandma, I have no communication with her they one or two times a year.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's explanation rather than introducing a new structural move."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Using a computer for communication is extremly helpful it allows you to do so many things without travelling for, like video chatting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Generalizes from the example to reaffirm the communication reason before the essay moves to research."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another reason why computers are a neccessity in our is because reseach for and easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a move from communication to the second previewed reason, research."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Many kids nowadays have so much homework and spend on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the research discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For I myself, that I.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Fragmentary content, but it does not clearly establish a distinct organizational disruption."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The internet is a quick way to get the reseach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting point within the research idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Plus, the research I have found is just as accurate as a book from a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related supporting detail; the transition does not create a separate structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers are absolutly needed when kids have a load of homework and projects that need to be researched.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Reinforces and closes the research reason before the discussion shifts to typing."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Thinks when the time a to, kids have to type up essays and prompts that its unimaginable.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Shifts to the third previewed reason, typing essays and prompts."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Just in the @DATE1 I had to type on english, essay and a fluently paragraph.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the typing discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Final grade @CAPS2 I did not type it, on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the typing example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Typing things on the computer cames out of school also, whole @CAPS3 dad is frequently typing up and he is also typing up essays for his company.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of typing beyond school."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Many things nowadays in order to be perfect, have to be written up on the computer or you will not get the result you were hoping for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a broad claim within the typing idea group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In conclusion, computers are modern devices and you are going to have to live with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Clearly signals the ending and begins the essay's concluding section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Computers provide great communication with everyone around or even across the country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Returns to the first previewed reason as part of the conclusion's recap."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Also, they make research for school become a lot more efficent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the second previewed reason in the concluding sequence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Finally, computers type papers and essays up faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Completes the concluding recap by returning to the third previewed reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Computers are a neccessity for living.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by restating the essay's central position."
+    }
+  ]
+}

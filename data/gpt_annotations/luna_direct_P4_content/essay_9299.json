@@ -1,0 +1,56 @@
+{
+  "annotation_order": 48,
+  "essay_id": 9299,
+  "gold_score": 0,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 0,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 0,
+  "language": 0,
+  "narrativity": 0,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 0.0, 'language': 0.0, 'narrativity': 0.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "She is say that she will take the test again after the snow melts in the spring. So she can watch the geese the hibiscus bud while she is taking her test and try to pass it.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "She is say that she will take the test again after the snow melts in the spring.",
+      "start_char": 0,
+      "end_char": 80,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "States Saeng’s renewed determination to retake the test after winter, the central point of the ending.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "So she can watch the geese the hibiscus bud while she is taking her test and try to pass it.",
+      "start_char": 81,
+      "end_char": 173,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incorrect_reasoning",
+      "reason": "Misstates the spring imagery as a reason for taking the test so she can watch the geese and hibiscus while testing.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

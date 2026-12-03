@@ -1,0 +1,420 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It all started with a book @DATE1 @DATE1 ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the narrative around the book that anchors the later meeting and its consequences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom had noticed I was struggling to find friends, so she took it upon herself to help me make some.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the problem and the mother's action that set the central encounter in motion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She had a few friends from school who had kids of their own, some my age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary background about the mother's friends."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had been around these girls a few times as a child, but not recently.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background context without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I'm not sure today what my mom saw in @LOCATION1 that made her think we would click, but she was right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Foreshadows that the mother's matchmaking judgment will be vindicated by the story."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What seemed like such a small action would change my life drastically.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the lasting consequence of the setup, which the later friendship account fulfills."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In @DATE2, in my new house I first met @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the account of the meeting with a time and place reference."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That evening before she arrived I couldn't help but be very upset at my mom for doing this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the narrator's ordinary reaction before the meeting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I felt I was fine and fully capable of making friends myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the narrator's resistance to the arranged meeting."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She acted like she knew me, but the few acquaintances I had she didn't believe would be good for me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the narrator's resistance."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I didn't think she could be right this time and I didn't want to waste my time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the narrator's initial skepticism without a separate structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "An abrupt knock on the door interrupted my train of thought, I could her muffled voices and footsteps downstairs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "The knock shifts the narrative from the narrator's apprehension to the arrival that begins the encounter."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Quickly I retreated to my room and onto my bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate action in the arrival sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The bulky front door opened and closed again followed by footsteps coming up to my room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "The footsteps approaching the room build anticipation immediately before the first meeting."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When @PERSON1 first walked into my room my first thought there was no way we would get along.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the mismatch between the narrator's expectation and the friendship that follows."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She was a gorgeous blond girl, obviously popular and very confident.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the person the narrator has just met."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I couldn't stop thinking how she was going to call me freak and poke at my differences like the other girls at school did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands on the narrator's apprehension about the new acquaintance."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"@CAPS1, what are you reading?\" @PERSON1 asked as she sat on my bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue begins the ordinary interaction between the two girls."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Come look for yourself.\" I replied offering her the book in my hands.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The narrator's reply continues the conversation and offers the book."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I knew she would hate this book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the narrator's expectation before the shared reaction."
+    },
+    {
+      "sentence_id": 20,
+      "text": "It was about all the microorganisms that live and feed off your body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains what the book was about."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I was right and as she leaned over cautiously @PERSON1 read the book with a disgusted look on her face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The book's contents produce the reaction that sets up the laughter and breaks the initial tension."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Laughter was boiling up inside me, I couldn't hold it much longer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Builds toward the laughter that changes the mood of the meeting."
+    },
+    {
+      "sentence_id": 23,
+      "text": "My small, dull room buzzed with my laughter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the laughter as it occurs."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@PERSON1 looked over at me with another strange look on her face and began to laugh along with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Her joining the laughter changes the encounter from awkwardness to shared amusement."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Once the laughter had stopped and the ice was broken we began to talk about other interests.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Explicitly connects the laughter to the easing of tension and the next phase of the meeting."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@DATE1 short hours flew by and we were finding plenty of things we had in common.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves the meeting from its initial icebreaker into sustained discovery of common ground."
+    },
+    {
+      "sentence_id": 27,
+      "text": "We shared funny stories, introduced new music to one another, and talked about hobbies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists activities during the conversation without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I couldn't remember the last time I felt so in-tune with someone, especially someone I had just met!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the meaningful change from the narrator's earlier doubt to a sense of connection."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Suddenly our conversation was interrupted by a brisk knock on the door downstairs, we looked at each other and smiled.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "The knock naturally signals a shift from their conversation toward the end of the visit."
+    },
+    {
+      "sentence_id": 30,
+      "text": "In that smile I saw a real person smiling at me with real pleasure showing through.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Interprets the shared smile as evidence of a genuine connection, developing the meeting's emotional payoff."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Very much unlike previous encounters with kids at school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief comparison that elaborates on the preceding reflection."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Downstairs we said our good-bye's to one another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the ordinary move to the departure."
+    },
+    {
+      "sentence_id": 33,
+      "text": "As the new, cool @DATE3 air began to rush through the opened door I reached out to hug her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the departure and the narrator's gesture."
+    },
+    {
+      "sentence_id": 34,
+      "text": "To my surprise she took my gesture and ran back to hug me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Her reciprocated hug confirms the connection that developed during the visit."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Her hair smelled of hair products and powder, a smell very unfamiliar but surprisingly comforting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a sensory detail to the farewell."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Once she was gone for the night I began to think.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Marks a clear transition from the meeting to the narrator's reflection afterward."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I really liked @PERSON1 and I wanted to see her again soon.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the narrator's immediate feeling after the visit."
+    },
+    {
+      "sentence_id": 38,
+      "text": "I felt accomplished in some way and fulfilled to have this bright future opportunity brought to me so easily and perfectly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Reflects on the significance of the meeting in light of the friendship opportunity it created."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Guilt also struck me as I realized how I had felt about @PERSON1 at first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Revisits the narrator's initial judgment as a consequence of the connection formed during the visit."
+    },
+    {
+      "sentence_id": 40,
+      "text": "For someone who had been judged through most of school I had been very hypocritical.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the narrator's earlier expectations to a reflection on having judged the new friend."
+    },
+    {
+      "sentence_id": 41,
+      "text": "That night I stayed up later than usual thinking about the next time I could see her, how she had looked and tried to understand how we could get along so well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the narrator's thoughts after the meeting."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Despite these questions haunting the edge of my every thought I slept happily, thinking of the next time I would get to see her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closes the account of that night with the narrator's anticipation."
+    },
+    {
+      "sentence_id": 43,
+      "text": "All of those @DATE1 questions and concerns have been answered in the @DATE1, and we are the closest friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the earlier uncertainty about how the two would get along by revealing their enduring friendship."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Not long after we started hanging out more often, we began to like one another a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the friendship's development after the first meeting."
+    },
+    {
+      "sentence_id": 45,
+      "text": "One of my favorite parts about our relationship is how people get so confused to see us two different so close to one another.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Introduces the contrast between how others see the pair and the closeness established in the story."
+    },
+    {
+      "sentence_id": 46,
+      "text": "We can take the stares, comments and anything else we struggle with today and find a way to laugh together to reduce the importance of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Connects laughter in their ongoing relationship to the challenges mentioned in the reflection."
+    },
+    {
+      "sentence_id": 47,
+      "text": "I have thanked my mom over these @DATE1 for many things, but mostly for what she has done for my relationship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the mother's initiating role and links it to the lasting friendship."
+    },
+    {
+      "sentence_id": 48,
+      "text": "If it hadn't of been for her my life would probably of been much darker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Emphasizes the lasting consequence of the mother's setup established at the beginning."
+    },
+    {
+      "sentence_id": 49,
+      "text": "No one on that cold night expected this one meeting to evolve into our beautiful relationship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_closure",
+      "reason": "Looks back to the original meeting and summarizes its unexpected development into a lasting relationship."
+    },
+    {
+      "sentence_id": 50,
+      "text": "Laughter is an extremely vital part of a relationship whether it is being built or being kept up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Draws together the initial laughter and the later account of laughter sustaining the friendship."
+    },
+    {
+      "sentence_id": 51,
+      "text": "Thanks to laughter excelling conversation @DATE1 @DATE1 ago, I have had the best experience I could of ever asked for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to laughter in the original meeting and identifying the experience's lasting significance."
+    }
+  ]
+}

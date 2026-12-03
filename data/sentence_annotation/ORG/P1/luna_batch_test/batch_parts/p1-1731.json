@@ -1,0 +1,224 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, \"@CAPS1 people have any viruses in there head?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and opens with a question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\" @CAPS2 they need a maricle to pop up away from the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening thought without a distinct organizational function.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 they need a maricle to pop up away from the computer."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Why I stated that is @CAPS2 its unhealthy for many people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "Explains the opening and introduces the essay's unhealthy-effects argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its not using time wisely.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But most importantly, it can get you into trouble you don't want to be in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals another major reason, broadening the argument from health to trouble."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Stick around if you want the anecdote for the computer virus so people can be cured.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Promises a computer-virus anecdote that the following development does not meaningfully provide."
+    },
+    {
+      "sentence_id": 6,
+      "text": "OMG!!!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An exclamation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My stepfather needs to get of the computer!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins a concrete example developing the unhealthy-effects reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It's unhealthy the amount of time he spends online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within its existing idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He needs to get up and move around.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But instead he just sit there online everyday eating.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct essay-level structural role."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another reason why its unhealthy is, as you get older your bone's get weaker and when your old you can't move lik you use to and want to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a further health-related reason and returns to the unhealthy-effects group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Man just think, if we didn't have a computer, all the time/money people spend on computers can be spent for stuff more useful.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces a time-and-money point after the health discussion without clearly integrating it into that reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example @NUM1 out of @NUM2 people love computers more than life itself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a purported example for the preceding claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERCENT1 of the world spend their time doing somthing active instead of being on the computer.\" @CAPS3 an computer is nice but you got to know that you, can't get controlled by it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Moves from the time-and-money point to a broad warning about control without clearly connecting the ideas."
+    },
+    {
+      "sentence_id": 15,
+      "text": "ALERT!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dramatic wording within the upcoming anecdote, without a distinct organizational role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "ALERT!!!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the anecdote's dramatic call without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Sirence is getting closer and closer to my house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_opening",
+      "reason": "Starts a new anecdote that develops the earlier reason that computers can get people into trouble."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I am getting scared @CAPS2 I am online and i'm wondering if i did anything wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the situation within the anecdote."
+    },
+    {
+      "sentence_id": 19,
+      "text": "But it wasn't me who the cops was coming for, it was my next door neighbor.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote's events."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I guess he was doing illegal stuff online that he had no buisness doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the neighbor's situation within the anecdote."
+    },
+    {
+      "sentence_id": 21,
+      "text": "See computer's can get you into trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_link",
+      "reason": "Explicitly connects the anecdote back to the essay's earlier trouble reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "For example, I remember when i got into trouble with my parents and they look the computer away from me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example under the trouble reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Now, you know why computers effect people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals the closing and prepares a recap of the essay's reasons."
+    },
+    {
+      "sentence_id": 24,
+      "text": "How unhealthy it is, to many people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Recalls the health reason as part of the closing summary."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Why it takes up so much time from people's life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Recalls the time reason in the closing list."
+    },
+    {
+      "sentence_id": 26,
+      "text": "And all the trouble it puts people through.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Completes the closing list by returning to the trouble reason."
+    }
+  ]
+}

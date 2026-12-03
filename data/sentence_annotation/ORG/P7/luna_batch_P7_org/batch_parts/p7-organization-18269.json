@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My dad is a very patient person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the father’s patience, which the following camera-waiting example illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He�s known to be patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the opening claim that the father is patient without advancing the setup."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Here is an example, his camera.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the camera example that the next sentence develops through the long wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He waited a whole @NUM1 years just to get one lense for it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the previewed camera example with the father’s extended wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Because he was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the father’s patience to the preceding wait, connecting the example to the opening claim."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My mom is very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces a second person’s example after the father’s example, creating a clear shift to another episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My mom is patient too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Immediately repeats the preceding claim about the mother without advancing the new episode."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She waited a whole month just for a pair of slippers, because she was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the mother’s example with a specific wait and connects it to her patience."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I�m proud to have such patient parent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Shifts from the two examples to the narrator’s response, providing a concluding reflection on the parents."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Which means that I know they are very responsible and that is what I think patient is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Extends the reflection on the parents into a concluding statement about what patience means to the narrator."
+    }
+  ]
+}

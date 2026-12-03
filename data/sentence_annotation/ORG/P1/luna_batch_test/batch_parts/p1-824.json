@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear editor, I hear you are looking for your citizens opinion in if computers are bad or good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper editor and introduces the issue for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 opinion is computers are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position early in the letter."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think computers are bad in three ways and I want to express them to your and hopefully persuade you into going towards @CAPS1 side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "roadmap",
+      "reason": "Previews an organized set of reasons that the body attempts to develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Smell nice out to day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief content statement without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I can smell flowers, the grass, and many more, @CAPS1 first reason why computers are bad is if you use the computer to much you don't see enough of enjoying nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Connects the nature detail to the first reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Nature is beautiful, it has @CAPS2, green grass, rainbows (sometimes).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the nature idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You can make a walk of in the moons and just be yourself and be by yourself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature examples without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In other words nature is very nice and you should set out and enjoy it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Briefly sums up the nature discussion before the writer continues it."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you don't enjoy nature it might be no late, because soon it become and rainy and then, yes fem has flabberlasting colors, but what comes after fall, winter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature topic with seasonal details."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Winter is not nice, it is cold.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the ongoing seasonal discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You work, because you need to shovel the drive way and your car off and that can get very tire some.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the winter example within the nature discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The goof of is you can get those chorse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief detail within the same discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Oh not that make me to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This disconnected, unfinished thought interrupts the nature discussion without advancing its argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS1 next reason why computers are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a move from the first reason to another body idea."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When was a good smile run.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_idea",
+      "reason": "An unrelated, unexplained sentence interrupts the transition to the next reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS1 next reason why I think computers are bad is spend all working and no time exersing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Identifies the exercise-related reason as a new body idea."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Excersing is a very fun thing to do, you fel to go outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise idea with a supporting detail."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Hang with friends, any many shore.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds brief content related to activities outside."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Exercise is a main way of staying healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim within the exercise discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "don't you can really get unhealthy, and sick and his dies, die i have a friend whom nothing use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts to elaborate on health within the exercise idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The computer his body rest weaker and weaker so exercise ias am main piece of staing healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health-related explanation."
+    },
+    {
+      "sentence_id": 21,
+      "text": "there are many ways to health you can bike, run, walk, rog canate, climb a mountain, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples of exercise within the same reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The posibilitys are endless while exercesing in the park you never knew you can meet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_friendship_idea",
+      "reason": "Introduces meeting people as a link from exercise to the later friend anecdote."
+    },
+    {
+      "sentence_id": 23,
+      "text": "car's fast say your friend, \"yo sup man,\" \"not, you\" \"not much, just fiding around for some exercise\" \"same here, same here\" see you never know who you can meet in the park now that was @CAPS1 friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of meeting someone while exercising."
+    },
+    {
+      "sentence_id": 24,
+      "text": "he is alwasys here, out how as you think, yep in the same park.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the friend anecdote."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I wouldn't have met him if i was insine on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the anecdote back to the argument about computer use."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Like i said be what was @CAPS1 friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers back to the friend example without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "But since I come here every day i can meet a new friend every day maybe.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the friend example and its connection to being outside."
+    },
+    {
+      "sentence_id": 28,
+      "text": "So @CAPS1 last reason why I think the computer is bad is because you don't get enough interacting time with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason",
+      "reason": "Signals the last reason, matching the three-part structure previewed in the introduction."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I love @CAPS1 family but I interact with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins to develop the family part of the final reason."
+    },
+    {
+      "sentence_id": 30,
+      "text": "If they are exercising who if i am here on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "no one can.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly completes the preceding thought."
+    },
+    {
+      "sentence_id": 32,
+      "text": "In conclusion I think the computer are bad because you can not get enought time exercising, enjoying nature, and spending @CAPS3 time with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides an explicit conclusion that recaps the main reasons."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 has come to my attention that people are spending to much time on computers, and I agree because people spend so much time on computers that @CAPS2 gets addicting, people don�t get enough exersize, and eyesite gots worse.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_preview",
+      "reason": "States the letter’s position and previews three reasons that organize the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So please keep reading my letter and I will tell you the side effects of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Signals movement from the opening into the promised discussion of effects."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Most of all @CAPS2 gets really adicting for a lot of people that they dont spend time with thie familys or sibleings and some kid get so adicted that they come from school and start useing the computer all day and dont study for a test or do home work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first previewed reason with examples, without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now people spend so much time on the computer that they dont exersize or play sports with thier friends and just sit all day and get lazy and fat just because of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "progression_to_next_reason",
+      "reason": "Moves from the addiction discussion to the next reason previewed in the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We just need the computer just to chek @CAPS3 and facebook like I do but I just check my facebook and the go play basket ball.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example related to computer use and exercise within the existing discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "One of the biggist problem that I think is when you sit on the computer to long and get a head ache and ruins your ey site.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "progression_to_previewed_reason",
+      "reason": "Introduces the remaining eye-related reason previewed in the opening."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So thank you for reading my letter and hope you agree with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a recognizable closing to the letter and returns to its persuasive purpose."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time my friend was waitin for I stay in there a hole hour",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the friend waiting while the narrator is in the bathroom, establishing the situation developed by the later exit and exchange."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was takin my time",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds the narrator's delay to the established situation of the friend waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "he wait though he couldnt to",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the waiting detail, but the unclear ending does not establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I got out the bathroom",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the narrator's exit from the bathroom."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I said thankz",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Begins the exchange that follows the narrator's exit and leads to the friend's reply."
+    },
+    {
+      "sentence_id": 5,
+      "text": "he said anytime",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Completes the exchange initiated by the narrator's thanks."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was surprised at her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the exchange with the narrator's reaction to the friend's response."
+    }
+  ]
+}

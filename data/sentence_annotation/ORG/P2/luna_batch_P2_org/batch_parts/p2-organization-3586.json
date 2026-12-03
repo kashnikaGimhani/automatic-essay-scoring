@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Everyone person can think of something that we did not like or want to see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens with a general concern that introduces the essay's discussion of offensive material."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If you were offended by that one thing, do you think you should have the right to have it taken away or banned?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "guiding_question",
+      "reason": "Turns the opening concern toward the central question of whether offensive material should be removed."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Or what if you liked the choice of what the place had, but someone else didn't?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_conflict",
+      "reason": "Introduces the competing preferences that frame the essay's argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Should they have the right to take it away just because they don't approve?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the conflict as a question without a distinct additional structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What if @NUM1 people came into a library with  @NUM2 books, magazines, music and movies, and @NUM3 of them did not like any part of the library and wanted every book, magazine, music, and movie taken out?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_scenario",
+      "reason": "Moves from the general conflict to a concrete library scenario that develops the issue."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Even if the @NUM4 others loved what they saw?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the preceding scenario without independently organizing the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Do you think it's fair just because some people do not approve, that they get to pick?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_scenario_to_position",
+      "reason": "Uses the scenario to focus the reader on the fairness question underlying the writer's position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I do not think it would be fair for just one person to be able to have the right to do that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Answers the preceding fairness question with a clear position that guides the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If something is that offensive to that many people, they should be mature enough to ignore what they see and find what they like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_position",
+      "reason": "Develops the stated position by proposing how people should respond to offensive material."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If someone did not like your house and said I don't want to see it should they have to demolish it just like nothing?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_analogy_shift",
+      "reason": "Shifts abruptly from library materials to demolishing a house without connecting the analogy back to the argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The world would have never ending chaos if people had too much power to change things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a broad claim about social chaos without linking it to the preceding house analogy or clearly integrating it with the library argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It could only get worse.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_claim",
+      "reason": "Continues the disconnected chaos point without specifying how it advances or connects to the essay's main argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I have encountered problems between people that do not agree on throwing out or keeping it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_integration",
+      "reason": "Introduces personal experience after the broad chaos claim but does not clarify how this experience connects to that claim or the earlier scenario."
+    },
+    {
+      "sentence_id": 13,
+      "text": "One solution could be just move it to a different area where if certain people would like to look at the item they could, otherwise have  separate parts of a room that are divided into all ranges.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposes_solution",
+      "reason": "Introduces a practical compromise that develops the preceding disagreement about keeping or removing material."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If you read this and think to yourself about how many different options you have to get along and not have to worry about offending people you will realize that no certain person should be able to take that one thing that you would like to keep to enjoy and be happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by returning to the central position and urging readers to consider alternatives to removing material."
+    }
+  ]
+}

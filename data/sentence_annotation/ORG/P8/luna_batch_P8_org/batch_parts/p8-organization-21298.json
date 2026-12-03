@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One stormy winter night my girlfriend and I wanted to go to dinner, so we did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the participants and dinner outing that the ensuing conflict develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When we got there the restaurant was almost full so we got a table fast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary setting detail without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "While waiting for food we started talking about our friends and having a good time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the immediate conversational context for the next event."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I then said something really mean about someone she knew and did not know it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the mistake that causes the conflict in the following sentence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She got really upset and stormed out of the place leaving me alone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the immediate consequence of the speaker’s hurtful remark."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I finally got up and went home after paying to bill for the food I did not eat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action in the same episode without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The next mourning I got up and started cleaning up the house, mowing the yard and doing all my chores.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the shift to the next morning and advances the narrative beyond the dinner conflict."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She came over to my house and apologized for what she did, so I apologized for saying something mean about one of her friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "The reciprocal apologies address the conflict established during dinner."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I told her that I will call her after my chores where done and go out for lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Sets up the planned lunch that the subsequent sentences carry out."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Finally I finished the chores, took a shower, and got dressed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports routine preparation between the lunch plan and the call."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I then called her and told her to meet me at the restaurant of her choice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Carries out the earlier plan to call her and meet for lunch."
+    },
+    {
+      "sentence_id": 11,
+      "text": "About an hour later she shows up finds me waiting for at the table farthest from the door.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Locates the pair at the restaurant as the planned meeting begins."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She then sat down and asked if I was going to be mean again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides dialogue in the lunch scene without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I said that I will be nice and considerate today and not be mean.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the question within the scene without changing its organization."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I then proceeded to tell her about a funny memory.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the shared-memory exchange that develops the account of laughter between them."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She laughed and tell told me one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports her response and continuation of the exchange."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This went on until we left.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the duration of the conversation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Up until she broke up with me for my friend, laughter was to one thing that held us together.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "The breakup is introduced abruptly in the closing reflection without development in the preceding narrative, weakening its integration with the lunch episode."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I recall once a famous madican named @PERSON1 was prefering a stunt that took enourmous amounts of pateints and courage it was named �@CAPS1 In Time�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the stunt and its demands, which the following sentences develop through the ice confinement and wait."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The madichian had to stay in a block of ice for @NUM1 day�s or @NUM2 hours!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Specifies the stunt's extended duration and establishes the waiting challenge developed in the next sentences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The great madichian had only a sweater.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a circumstance of the stunt without establishing a distinct progression or connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He had the consiled  ice open to public as the magnificent madichian said �I could bearly hear anything�.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides public-viewing and dialogue details without a distinct structural effect on the episode's progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He waited hours on and like falling down on abyiss or bottomless pit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established long confinement by describing the experience of waiting before the final seconds."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Until the final seconds ended.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the waiting episode to its final moment, directly preceding the release."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The madichian as finally free.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the confinement established earlier by reporting that the performer is free."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And alive",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the outcome by adding survival to the preceding release, closing the stunt episode."
+    }
+  ]
+}

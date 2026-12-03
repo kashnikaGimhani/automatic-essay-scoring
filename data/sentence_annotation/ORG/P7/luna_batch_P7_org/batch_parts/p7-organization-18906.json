@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My neighbor was very patient when he killed that @NUM1 point buck for the first time!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the neighbor and the buck-hunting experience that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He was??? and proud that he caught this beautiful white tail deer!.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the successful catch and his pride as a concrete development of the opening hunting situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He said he`d never been this proud before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "His statement explains the significance of the pride described in the preceding sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He went out to dinner and I remembered my neighbors� face when he told me,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the hunting account to the later telling of it, connecting the narrator’s memory to the neighbor’s experience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was so happy for him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction to the story without adding a distinct organizing connection or development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If I had the money I would have got something for @NUM1-point buck.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrator’s response to the specific buck established earlier."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When I got to sec the head my jaw dropped",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the narrator’s later viewing of the buck’s head as a new stage in the account."
+    },
+    {
+      "sentence_id": 7,
+      "text": "it was the most beautiful deer I�ve ever seen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the narrator’s reaction to seeing the head and completes that viewing episode."
+    }
+  ]
+}

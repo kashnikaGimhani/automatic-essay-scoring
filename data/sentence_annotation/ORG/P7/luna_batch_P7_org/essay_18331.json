@@ -1,0 +1,69 @@
+{
+  "annotation_order": 770,
+  "essay_id": 18331,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 2,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "PATIENT. One time I had to be very patient over at @CAPS1 barrymores because we went into a line to go on go-karts that yexi had to be at least @NUM1 years old or older to go. I also had to be patient my birthday this year because I knew I was getting cool stuff but I never imagined it would this cool.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "PATIENT.",
+      "start_char": 0,
+      "end_char": 8,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Names the central idea of patience that the following examples develop.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": " One time I had to be very patient over at @CAPS1 barrymores because we went into a line to go on go-karts that yexi had to be at least @NUM1 years old or older to go.",
+      "start_char": 8,
+      "end_char": 175,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the go-kart episode and explains the age-related circumstance behind waiting.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": " I also had to be patient my birthday this year because I knew I was getting cool stuff but I never imagined it would this cool.",
+      "start_char": 175,
+      "end_char": 303,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "“Also” connects a second example of patience to the go-kart episode, grouping the essay's examples under its central idea.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

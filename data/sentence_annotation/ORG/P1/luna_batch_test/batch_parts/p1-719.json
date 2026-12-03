@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I believe that computers have a positive effect on people because it teaches hand-eye coordiantion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_preview",
+      "reason": "Uses a letter salutation, states the position, and previews reasons developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You can also learn about different people and places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a previewed reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But it also allows us to communicate with the people online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another previewed reason but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers have a positive effect on people because it teaches hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Begins the first developed reason, following the opening preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Because it's rely important to have hand-eye.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the hand-eye discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And when your out in the world you rely need to be able to look at something and pick it up or say if you get into a altercation with someone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the hand-eye reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So it's rely important to have hand-eye.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Restates the point to close the first reason before the essay moves on."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another reason why I feel computers have a posative effect on people is because you could learn about diffrent stuff over the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals and introduces the second reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Like learning about far away places and people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the second reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So the internet is giving you a great opportunity to learn more about or earth, other than your back yard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So technacally it's preparing you for life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws the second reason to a brief concluding point before introducing the next reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My final reason why I think the computer has a posotive effect on people is because it allows people to talk to other people who are online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the final reason and establishes the third body section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Like say you dont have a phone but you have a computer and you need to tell something very important to someone; you could do it online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the communication reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And people say it's one of the fastest pieces of technology known to mankind to people who need it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the communication section without a distinct structural function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Those were my three reasons why I believe the computer has a posotive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Explicitly summarizes the three reasons and signals the body’s conclusion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "And if you don't believe me go hop on a computer and see for yourself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final appeal after the summary, serving as the letter’s closing."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You won't be dissapointed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends the letter with a brief concluding assurance."
+    }
+  ]
+}

@@ -5,11 +5,15 @@ __pycache__/
 *.log
 
 # Data (DO NOT COMMIT)
-data/
+#data/
 target_splits/
 target_splits_v2/
 *.tsv
 *.csv
+
+# Allow all files inside the root data folder
+!/data/
+!/data/**
 
 # OS
 .DS_Store

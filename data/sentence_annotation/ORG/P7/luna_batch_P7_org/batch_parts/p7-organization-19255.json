@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was @NUM1 yrs old my mom started making my @DATE1 present.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the present-making situation that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She was going to make a blanket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Specifies the planned present, developing the initial situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Sadly she didn�t find the blanket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces an obstacle to the blanket plan that leads into the need for patience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the difficulty finding the blanket to the narrator's response."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I had  and it wasn�t done, then ???.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My @DATE1 was almost @NUM2 months ago ???.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The incomplete, unclear reference does not reliably connect a new stage to the waiting episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She ??? found a time to ??? that she ??? find ??? in @NUM3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The obscured wording does not establish a clear event or connection in the narrative."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I have been patient and every year on my @DATE1 and on @CAPS1 I ask if it is fiished but I�m not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the ongoing wait through recurring occasions when the narrator asks about the unfinished present."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I s ??? I can be patient for alittle while???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The obscured closing does not clearly resolve or meaningfully revisit the established wait."
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you like what I like?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "engaging_opening",
+      "reason": "Opens by framing the essay around differing personal perspectives."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Maybe and maybe not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening thought without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "What is or not offensive to you compared to other varies on both ends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the essay’s central issue of differing views about what is offensive."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Why?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief rhetorical question without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Everyone has their point of view.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general claim that supports the opening idea."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You @MONTH1 or @MONTH1 not agree and we have others who do not care.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates differences in opinion without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There are many which includes: religious beliefs, having independence, and experimenting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews three topics that are subsequently developed as separate idea groups."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Religious beliefs are important would you not agree?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins the first body section by identifying religious beliefs as its focus."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Certain material in this world maybe offensive to their own kind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the religious-beliefs section without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Such as gay rights.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example for the preceding claim."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This @MONTH1 apply to everyone else that they are not accepting it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of differing acceptance within this idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For the ones who do accept it, you can tell they are open minded.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related contrast within the religious-beliefs section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Unlike the rebels going against it that is their own state of mind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the contrast between perspectives in the same section."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I believe it is important you go along with your religious beliefs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Closes the first reason group with a concluding statement about religious beliefs."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Independence is what we are or what we assume to have or already have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly opens the second body section, corresponding to a previewed topic."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Whether the music, movies, magazines, etc are offensive to others this has no effects to you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the independence point with examples of potentially offensive materials."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Why?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an explanation but has no distinct structural effect by itself."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It is because you know what is right and wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the explanation for the preceding question within the same idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So what if all the non sense things @MONTH1 have caught your attention.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the independence argument without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Should you take control and get rid of it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Poses a question that leads into the response but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 20,
+      "text": "No.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question within the ongoing argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It does not bother you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting explanation within the independence section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "You take it as it is, being independent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Concludes the second reason group by returning to its focus on independence."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Experimenting is self contained.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Opens the third body section, corresponding to the final previewed topic."
+    },
+    {
+      "sentence_id": 24,
+      "text": "As simple as it is you do it or do not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the experimenting point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It is more than likey that people are/were under the influence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related observation within the experimenting section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I, myself, have been in that siutation before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces personal experience relevant to the current idea group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I'm known to be the crazy child in the family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background for the personal anecdote."
+    },
+    {
+      "sentence_id": 28,
+      "text": "My dad would always lecture me about being careful with who I hang with when I'm out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote’s background within the experimenting section."
+    },
+    {
+      "sentence_id": 29,
+      "text": "As a teenager I let those words pass by me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the personal anecdote without a distinct structural effect."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I was always the youngest out of the people I hung out with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context to the anecdote."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Was I ever under the influence?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a question within the anecdote, without a distinct essay-level function."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Yes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question as part of the anecdote."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Did I ever get hurt?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote’s question-and-answer sequence."
+    },
+    {
+      "sentence_id": 34,
+      "text": "No.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question within the anecdote."
+    },
+    {
+      "sentence_id": 35,
+      "text": "I can and will say I experimented with life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_closure",
+      "reason": "Summarizes the personal experience and closes the third body section’s anecdotal development."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Does it hurt to observe or experiment with the bad?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Returns from the body sections to the essay’s broader question, leading into the concluding synthesis."
+    },
+    {
+      "sentence_id": 37,
+      "text": "It usually varies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief response to the concluding question."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Religious beliefs, it @MONTH1 or @MONTH1 not be disrespectful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Begins a concluding recap by returning to the first of the three previewed topics."
+    },
+    {
+      "sentence_id": 39,
+      "text": "To have independence, you are the one in control.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Continues the recap with the second previewed topic."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Experimenting, that is a choice on your own.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Completes the recap by returning to the final previewed topic."
+    },
+    {
+      "sentence_id": 41,
+      "text": "What is offensive to me @MONTH1 not be to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_position",
+      "reason": "Restates the central idea of differing perspectives as the conclusion develops."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I have my own state of mind and so do you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends by reinforcing the essay’s central contrast between individual perspectives."
+    }
+  ]
+}

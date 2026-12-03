@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once upon a time there was a girl named @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the protagonist whose dream and later journey organize the story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She had always dreamed to be a princess.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the goal fulfilled by the later ball and proposal."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Every present she got was either a dress or jewelry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about her interests without advancing or connecting a distinct stage."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She loved to try on dresses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related character detail but no distinct structural connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She had two sisters both @NUM1(one year older than @PERSON2) there name were @CAPS1 and @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces family members who do not connect to the later events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS3 house is an old house located in the woods.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies setting detail without a distinct role in the subsequent sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "One day @PERSON2 went out to get the mail, and a man with a tuxedo on gave her a letter that looked very fancy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the event that leads to the ball invitation and sets the plot in motion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON2 opened the letter and read it aloud, it said �@CAPS2 @PERSON2, your invited to ball at the castle on @DATE1 at @NUM2 pm.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Reveals the invitation that motivates her preparations and journey to the ball."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON2 screamed in exitment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An immediate reaction that does not create a distinct stage or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@PERSON2 decided to go to the mall to look for a ball gown.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the invitation to her concrete preparation for attending the ball."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She found a beatifulgown but it was to much money.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the obstacle that prompts her to find a way to afford the gown."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She asked the lady at the front desk if there was any way they could lower the price was I she helped around the store for a couple of days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops a solution to the price obstacle by connecting the request with work at the store."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She accepted the offer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the proposed arrangement to her carrying it out."
+    },
+    {
+      "sentence_id": 13,
+      "text": "She worked and worked for hours for two days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the effort required to earn the gown before the outcome."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And fonaly her patients paid off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Marks the payoff of her work and connects the waiting period to obtaining the dress."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She could take the dress home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier affordability obstacle and enables her to prepare for the ball."
+    },
+    {
+      "sentence_id": 16,
+      "text": "She drove home and put the dress on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the next preparation stage after she obtains the dress."
+    },
+    {
+      "sentence_id": 17,
+      "text": "She only had an hour so she had to hurry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the time pressure that explains the hurried preparation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "She put her makeup and jewelry on and looked at her self in the mirror and said I did it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes her preparations before she leaves for the castle."
+    },
+    {
+      "sentence_id": 19,
+      "text": "She got in the car and drove to the castle,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from getting ready at home to arriving at the ball."
+    },
+    {
+      "sentence_id": 20,
+      "text": " it was so beautiful the way the moon hit the gold paint.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a visual description of the castle without changing the event progression."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@PERSON2 got out of the car and walked inside the castle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances her arrival into the castle where the ball takes place."
+    },
+    {
+      "sentence_id": 22,
+      "text": "She walked down the stairs and every one stared.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops her entrance and sets up the attention she receives."
+    },
+    {
+      "sentence_id": 23,
+      "text": "It was @CAPS3 best day of her life to have everyone think she was beautiful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the guests' attention to her experience of the ball as a memorable occasion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "She went to the dance floor and danced with some guys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the ball episode before the prince approaches her."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The prince came up to introduce him self and when she turned around he fell in love.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the prince's interest, which leads to the dance and proposal."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@PERSON2 couldn�t believe the prince talked to her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives her reaction to the prince without creating a distinct structural transition."
+    },
+    {
+      "sentence_id": 27,
+      "text": "He asked her to dance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the prince's introduction into their shared dance."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They danced all night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "SUPPORT",
+      "reason": "Develops their encounter before the prince calls her onstage."
+    },
+    {
+      "sentence_id": 29,
+      "text": "When the prince went on stage he called her name and she went on stage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from dancing to the public proposal scene."
+    },
+    {
+      "sentence_id": 30,
+      "text": "He asked her will you marry me,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Presents the proposal that brings her encounter with the prince to its decisive outcome."
+    },
+    {
+      "sentence_id": 31,
+      "text": " she said yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_resolution",
+      "reason": "Answers the proposal and resolves the immediate question of whether she will marry him."
+    },
+    {
+      "sentence_id": 32,
+      "text": "She had become a princess!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills her opening dream of becoming a princess."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Sometimes dreams really do come true.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the fulfilled dream and closes the story by connecting back to her opening goal."
+    }
+  ]
+}

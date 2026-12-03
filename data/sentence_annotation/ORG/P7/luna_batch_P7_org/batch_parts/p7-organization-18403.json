@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am going to write about a time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a patience episode that the next sentence identifies as the wait at Fuzzys."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The time I was patient was when I went to fuzzys and it took a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and long wait that the following sentences describe."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It took @NUM1 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds the wait's duration to the established account of how long it took."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It seemed like took forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the duration to the narrator's perception of the wait as exceptionally long."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was a @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the setting without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think the reason why it seemed forever was probably because I did�t eat nothing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the earlier perception of the wait by connecting it to not having eaten."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There was me my mom and dad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names who was present but does not establish a distinct connection or new stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can also buy ice cream.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail about the place without developing the waiting episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My stomach was hurting and I was hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the hunger mentioned earlier and clarifies why the wait felt so long."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I had tries to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete statement does not establish a clear structural relationship to the episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Some people have patient and other don�t.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general statement about patience without clearly organizing or redirecting the episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I kind of have patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Shifts from the general statement to the narrator's own patience, framing the specific experience that follows."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But this time I had no patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Contrasts the narrator's general self-assessment with how they felt during the established wait."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Now when I get a @ORGANIZATION1 @ORGANIZATION1 it seems not that long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Compares later waits with the earlier one, connecting the episode to a changed perspective."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That is a time I needed patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the specific wait and identifying its connection to patience."
+    }
+  ]
+}

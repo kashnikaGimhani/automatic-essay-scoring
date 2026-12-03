@@ -1,0 +1,100 @@
+{
+  "prompt_id": 1,
+  "total_annotation_objects": 60,
+  "train_selected": 131,
+  "train_annotated": 11,
+  "train_non_annotated": 120,
+  "test_selected": 60,
+  "test_annotated": 6,
+  "test_non_annotated": 54,
+  "annotations_not_in_either_selection_count": 43,
+  "annotations_not_in_either_selection_ids": [
+    "15",
+    "16",
+    "17",
+    "104",
+    "112",
+    "113",
+    "126",
+    "130",
+    "150",
+    "163",
+    "208",
+    "267",
+    "302",
+    "513",
+    "564",
+    "656",
+    "672",
+    "678",
+    "702",
+    "960",
+    "964",
+    "976",
+    "1016",
+    "1037",
+    "1076",
+    "1135",
+    "1170",
+    "1189",
+    "1203",
+    "1218",
+    "1286",
+    "1341",
+    "1368",
+    "1392",
+    "1451",
+    "1529",
+    "1561",
+    "1644",
+    "1689",
+    "1708",
+    "1712",
+    "1763",
+    "1769"
+  ],
+  "annotation_split_field_mismatch_count": 8,
+  "annotation_split_field_mismatches": [
+    {
+      "essay_id": 545,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 1096,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 1759,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 1295,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 1569,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 19,
+      "output": "test",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 529,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 1153,
+      "output": "test",
+      "existing_annotation_split": "source_dev"
+    }
+  ],
+  "note": "Annotation presence is based on JSON essay_id, not human verification status. Existing annotation objects remain unchanged."
+}

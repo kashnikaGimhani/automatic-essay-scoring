@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are many books, music, movies, and magezines in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the subject but does not yet establish a distinct organizing function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some are humorous, historic, or romantic, however some are offensive in some way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general background about the materials under discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People @MONTH1 get offended when they read or listen to certain things, but does that mean that those things should be removed from the shelf?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the central question that the following position addresses."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some people @MONTH1 find something offensive while another person does not, therefore the music, books, movies, or magazines should not be removed from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_reason",
+      "reason": "States the position and introduces the essay's fairness-based argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If a person thinks that a song should be removed from the shelf and it does get removed, what about the person who did not find it offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the opening fairness argument by showing the consequence for other readers."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People are intitled to their own thoughts and feelings, however that doesn't mean that one person's feelings are better than someone else's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "States the principle that connects the example to the essay's fairness argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If everyone tried to make everyone happy then there wouldn't be a lot of options to chose from in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Advances the same argument from individual fairness to the resulting loss of library choices."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If one person finds something offensive in a book, another person might find another book that is offensive, and it goes on until there aren't any books left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Completes this first reason group by extending the consequence to the possible removal of all books."
+    },
+    {
+      "sentence_id": 8,
+      "text": "With entertainment it is hard to please everyone.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the already developed fairness-and-pleasing-everyone argument rather than clearly advancing to a distinct reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "No matter what it is there will always be at least one person who doesn't like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting explanation to the repeated point without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This, however, does not mean that it should be removed from shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_claim",
+      "reason": "Restates the essay's established position within the reopened fairness argument without adding a new organizational step."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If one person does find it offensive then there is most likely someone else who doesn't.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the contrast between offended and unoffended people already developed in the preceding reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The people who don't find something offensive want to be satisfied, too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the earlier fairness point about the interests of people who are not offended."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It is impossible to please everyone, so what should be done?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_solution",
+      "reason": "Closes the repeated concern with a question that leads into the proposed response."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If someone finds something offensive, they shouldn't read or listen to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_introduction",
+      "reason": "Introduces a distinct alternative to removing materials from shelves."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People can chose to quit listening to a song, quit watching a movie, or quit reading a book or magazine that they @MONTH1 find offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates the proposed alternative with examples but does not create a separate structural move."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They have the right and freedom to not pay any attention to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting explanation for the proposed alternative."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This way the person who isn't offened can still enjoy their choices of entertainment at the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_group_closure",
+      "reason": "Connects the proposed choice to the interests of others and completes this solution group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If I find something offensive I try not to pay attention to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_example_introduction",
+      "reason": "Signals and begins a personal example that illustrates the preceding solution."
+    },
+    {
+      "sentence_id": 19,
+      "text": "There are many books or songs that I do find offensive, so I just avoid those.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "By avoiding these books or songs I don't offend anyone else by taking away something that they might enjoy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the example relates to the essay's fairness argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I still am satisfied and so are they.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_closure",
+      "reason": "Briefly concludes the personal example by showing its outcome for both parties."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The library workers know what they are doing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces library workers as a new focus without establishing how their judgment follows from the personal example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If the library takes away a book because some people find it offensive then they might be offending those people who didn't find it offensive by basically saying that their morals are better than yours.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier fairness argument about offending people who do not share the objection, overlapping the first reason group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "A library should take a book or magazine out if it feels necessary, but not to please certain customers becuase then they aren't pleasing the other customers and could offend them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_qualification",
+      "reason": "The new permission to remove materials if the library deems it necessary qualifies the essay's repeated opposition to removal without clarifying how the positions fit together."
+    },
+    {
+      "sentence_id": 25,
+      "text": "People have the right to voice there feelings but that doesn't mean that they are always right and that certain things should be changed because of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Returns to the essay's central distinction between expressing offense and requiring removal as it moves toward a conclusion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "It is impossible to make everyone completely satsified but there are compromises.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Summarizes the recurring concern about satisfying everyone and introduces the final compromise."
+    },
+    {
+      "sentence_id": 27,
+      "text": "The libraries shouldn't remove things off their shelves but should give more options that won't be offensive, and people should avoid the things that they find offensive",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Ends with a concrete compromise that brings together the essay's proposals about library choices and individual avoidance."
+    }
+  ]
+}

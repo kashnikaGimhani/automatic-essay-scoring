@@ -1,0 +1,104 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when I wanted a Do I. for my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the birthday goal that the following obstacle and waiting develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But I couldn�t get it because my moma had to pay the rent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the birthday goal cannot be met yet, motivating the wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I waited and then finally it was my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the obstacle into the waiting period and the anticipated birthday."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I didn�t have it but then @NUM1 months went by and it was @CAPS1 and I got it and I was so happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier goal by showing that the item arrives after the wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 time when I was patient was when I had to babysit my cousin for @NUM2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces a distinct patience example, shifting from the birthday purchase to babysitting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And I waited a few weeks for my uncle to give me my money but he did not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the delayed payment that motivates the next wait and payment events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So I waited and ?? to gave me my money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural effect beyond the waiting already described."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But not only did he give me @NUM2 he gave me a late fee @NUM4 and I was hapy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the delayed-payment episode by giving its outcome and an additional payment."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And that added up to my money, that my mama gave me and it was @NUM5 and I went skating and to the store with my friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the accumulated money to the outing that follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And I spent some of it at @DATE1 ??? and on @DATE1 added held ???.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear details do not demonstrate a distinct effect on the organization of the episodes."
+    },
+    {
+      "sentence_id": 10,
+      "text": "they were then @CAPS2 time when I was patient was when it was @NUM6 days before my birthday and I was leaving a sleepover I ??? went to go buy everything and it was like the next day was my @NUM7 birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces another birthday-related patience episode and links the days-before-birthday situation to the next-day birthday.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "they were then @CAPS2 time when it was @NUM6 days before my birthday and I was leaving a sleepover I ??? went to go buy everything and it was like the next day was my @NUM7 birthday."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I did everything I had so much fun it was like heaven at my house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the birthday episode with the fun outcome following the preceding birthday events."
+    }
+  ]
+}

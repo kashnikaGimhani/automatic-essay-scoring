@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I use patient was when I finished my book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the book-finish situation that leads into the teacher talk and waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We have these thing�s called teacher talk�s where you tell the teacher about your book what you finished.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Explains what teacher talk is, establishing why the finished books and later presentation matter."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I finished @NUM1 books called �The sisterhood of the traveling saint�s�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the books but does not create a distinct connection or stage in the waiting sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I finished the last two book�s.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds information about the books without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I wrote my name on the board for teacher talk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the action that creates the expectation of being called and leads to waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The teacher kept picking other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the obstacle that explains why the narrator has to wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I had to wait untill I got called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "States the waiting that the repeated hopes and unsuccessful attempts develop."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Everyday I would go to @NUM2 and @NUM3 hour hoping I would be called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting over time by showing repeated hopes of being called."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But everyday it wouldn�t happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the repeated hope from the prior sentence going unfulfilled, extending the waiting episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I finish another book so I wrote my name again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects finishing another book to a renewed attempt to get a teacher talk."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But I still didn�t get called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows that the renewed attempt also fails, continuing the established obstacle before its eventual resolution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I put @PERSON1 @NUM4 witch means I finished @NUM5 books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a book-count detail, but its role in advancing or connecting the waiting episode is not distinct."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Eventually @DATE1 my name got called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier expectation of being called after the repeated waiting and unsuccessful attempts."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I ??? to the teacher with all @NUM5 books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from being called to approaching the teacher with the books, advancing toward the presentation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I got to tell her about my books and I was very happy I got my named called.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the teacher-talk episode and connects its outcome to the earlier goal of being called."
+    }
+  ]
+}

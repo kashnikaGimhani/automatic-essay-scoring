@@ -1,0 +1,216 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "RREEE!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An excited exclamation without a distinct structural role in the episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The bus stopped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the arrival that the next sentence confirms and the trip account develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were finally here!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Fulfills the arrival introduced by the bus stopping and marks the transition to the trip setting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "  It took lots of my patience  to stay quiet and not scream to the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the challenge of controlling excitement, which is developed through later examples of staying calm."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I had to be patient through the entire trip, so I had to learn a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the trip as an experience in patience that the subsequent episodes illustrate."
+    },
+    {
+      "sentence_id": 5,
+      "text": "On @DATE1, I was with a bunch of other fellow fifth graders.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides participant and time context without a distinct connection to later events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We were all divided into groups and unpacked and ready to go for our  three day stay at  @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the group trip setting and upcoming stay for the experiences that follow."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was so excited my friends told me to calm down and be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator’s excitement to the friends’ request for patience, setting up the self-control challenge.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " I was so excited my friends told me to calm down and be patient."
+    },
+    {
+      "sentence_id": 8,
+      "text": " I felt a little embarrased  @CAPS4",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief reaction without a distinct structural effect on the episode’s progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I didn�t care.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reaction that does not establish a new stage or connection in the trip account."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I finally snapped to it and kept my cool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator responding to the earlier request to calm down by controlling their excitement.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " I finally snapped to it and kept my cool."
+    },
+    {
+      "sentence_id": 11,
+      "text": "  In @CAPS1 and @CAPS2 I was stuck ahead how to make my ??? of @ORGANIZATION1 & friend  in my group named @PERSON1  told me some ideas, @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a difficulty with a project and a friend’s suggestions, beginning a distinct patience episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": " I wanted to have her @CAPS4 ??? @CAPS4",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear, incomplete span does not establish a reliable structural contribution."
+    },
+    {
+      "sentence_id": 13,
+      "text": " I stayed collected and listened to her ideas and I have to say, they weren�t bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Follows the friend’s suggestions with the narrator’s patient response, completing the project episode’s main sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": " I thought about ??? of the ??? and used it in my pamting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the project episode by showing the narrator considering and applying the ideas."
+    },
+    {
+      "sentence_id": 15,
+      "text": "??? now we�re at the nearly @NUM1 feet high ??? ladder  I  already took my ??? going up and zipping down the awesome get scary @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shifts to a new trip activity and describes the narrator taking a turn on the ladder, advancing the account to the next experience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " ??? now we’re at the nearly @NUM1 feet high ??? ladder  I  already took my ??? going up and zipping down the awesome get scary @CAPS3."
+    },
+    {
+      "sentence_id": 16,
+      "text": " I was now helping keep people up the ladder.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the narrator’s own ladder turn to helping others, establishing the next patience challenge."
+    },
+    {
+      "sentence_id": 17,
+      "text": " I was patient @CAPS4 man, they took forever!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects helping people up the ladder with the delay that tests the narrator’s patience."
+    },
+    {
+      "sentence_id": 18,
+      "text": " I was about to scream at this one dude, @CAPS4 I said to myself �be patient.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the ladder delay into an impulse to yell and the narrator’s self-reminder to remain patient."
+    },
+    {
+      "sentence_id": 19,
+      "text": " @CAPS4 this on kid named @CAPS5, sometimes he  just sat right on one of the big planks of word.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Provides a specific example of the delay described earlier, showing why the narrator was tempted to lose patience."
+    },
+    {
+      "sentence_id": 20,
+      "text": " I asked why he was doing that and I thought their response  was hilarious.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the ladder incident from observing the child to asking about his behavior."
+    },
+    {
+      "sentence_id": 21,
+      "text": " They said he was trying to be like @CAPS6 and fly to the top.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Supplies the response to the narrator’s question, completing the exchange about the child on the plank."
+    },
+    {
+      "sentence_id": 22,
+      "text": " At the end of the three day field trip, my patience grew to the size of a spider monkey.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Marks the end of the trip and returns to the essay’s patience theme after the preceding examples."
+    },
+    {
+      "sentence_id": 23,
+      "text": " And every time my patience would grow to the size of a drop of water, the spider monkey in my head would be trying to find a way out so they could knock the idiot out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the spider-monkey image from the preceding sentence to connect the narrator’s recurring frustration with the trip’s patience challenge."
+    },
+    {
+      "sentence_id": 24,
+      "text": " I learned to have patience with someone, even if they were being a idiot and not moving fast enough, I would stay calm and make sure to not let the spider monkey hit somebody where it hurts most.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by stating the lesson and reconnecting it to the slow-moving people and spider-monkey image developed in the account."
+    }
+  ]
+}

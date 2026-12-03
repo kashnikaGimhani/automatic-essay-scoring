@@ -1,0 +1,356 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "  About @NUM1 years ago, my best friend @LOCATION1 @CAPS6 I were having a sleep over at her house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the time, participants, and setting for the experience that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were in her moms room playing with this huge exercise ball.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary scene detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We had been jumping, standing, flipping, @CAPS6 everything you could think of but trying to do that with out falling off of it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the activity in the established scene."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@LOCATION1 went to go do this flip on to the ball @CAPS6 she said \" @CAPS1 @CAPS2 watch this cool thing I just did!\" @CAPS3 she try's to do the same thing she did, but she messes up, @CAPS6 the giant ball went flying out from under her!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Develops the setup into the first mishap, which initiates the laughter and leads into the next event."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We started laughing @CAPS3 hard!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction without adding a distinct organizational connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was @CAPS3 funny that she almost peed her pants!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the mishap but does not change the narrative structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But then her older sister came in, @CAPS6 that's when it all started...",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks a clear shift from the ball mishap to the main, escalating episode."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON1, (@LOCATION1's older sister) was always much bigger than us @CAPS3 we did @CAPS8 she said no matter @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background about the sister before the game begins."
+    },
+    {
+      "sentence_id": 8,
+      "text": "As soon as she walked in we stopped @CAPS8 we were doing!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an immediate response within the scene."
+    },
+    {
+      "sentence_id": 9,
+      "text": "She said that she wanted to play a game with us, @CAPS3 we decided to play too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Introduces the game that motivates the subsequent episode and establishes the participants' decision to join."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@PERSON1 told us to get on the bed @CAPS6 go under the blankets.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an instruction within the developing game."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS3 we did @CAPS6 right when we did the light shut off!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action in the game without a distinct structural function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS6 the door slammed shut!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an event detail in the scene."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We didn't know if she was still in the room or not @CAPS3 we didn't say a word.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the participants' reaction to the darkened room."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The next thing you know, the door barley creeks open @CAPS6 you can see a little bit of light through the crack.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Slows the reveal of the sister's return and builds anticipation for the next development."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She was back, @CAPS6 with supplies!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Pays off the suspenseful doorway reveal and advances the game into its next stage."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It was silent for about @NUM2 minutes, then @LOCATION1 starts screaming!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Uses a quiet pause followed by a sudden scream to create a clear escalation into the next action."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Right when I look over @LOCATION1 is getting dragged out of the bed by her feet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate action following the scream."
+    },
+    {
+      "sentence_id": 18,
+      "text": "While I'm trying to bring her back up I feel someone grabbing my feet!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator's response within the same sequence of events."
+    },
+    {
+      "sentence_id": 19,
+      "text": "There I go, right where @LOCATION1 is!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the action without establishing a separate organizing relationship."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We kept trying to hide,@CAPS6 get back up on the bed, but we eventually gave up because our plan didn't work that well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects repeated attempts to hide with their outcome, closing this phase of the struggle."
+    },
+    {
+      "sentence_id": 21,
+      "text": "All of a sudden my feet were tied together!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another event in the ongoing game."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Then my hands @CAPS6 mouth!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sequence of being tied without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@PERSON1 kept throwing us around the room @CAPS6 hitting us, she thought it was the funniest thing in the whole world!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes what happened during the struggle."
+    },
+    {
+      "sentence_id": 24,
+      "text": "She was laughing @CAPS3 hard, especially when we kept trying to get back on the bed with tied hands @CAPS6 feet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the ongoing episode without changing its organization."
+    },
+    {
+      "sentence_id": 25,
+      "text": "After an hour of struggling me @CAPS6 @LOCATION1 had an idea!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks a change from enduring the game to attempting a solution."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We thought if we hid in the bathroom she couldn't get us anymore @CAPS6 we would try to un-tie each others bandannas @CAPS6 ropes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the plan and its intended purpose, setting up the next complication."
+    },
+    {
+      "sentence_id": 27,
+      "text": "But before we could do that @PERSON1 beat us to it!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Directly overturns the attempted plan and propels the episode into a new stage."
+    },
+    {
+      "sentence_id": 28,
+      "text": "She had thrown us into the bathroom corner with the lights off!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the situation resulting from the thwarted plan."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It was silent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief pause within the bathroom scene."
+    },
+    {
+      "sentence_id": 30,
+      "text": "\"@LOCATION1 @CAPS8 is that noise? \" I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue within the scene, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 31,
+      "text": "\"@CAPS4 the bath!\" she said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a response in the ongoing exchange."
+    },
+    {
+      "sentence_id": 32,
+      "text": "We tried to get out, but right when we did, @PERSON1 picked us up @CAPS6 threw us in!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the attempted escape to the sister's response, advancing the bathroom episode."
+    },
+    {
+      "sentence_id": 33,
+      "text": "She was laughing the whole time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports laughter during the episode without a separate organizing function."
+    },
+    {
+      "sentence_id": 34,
+      "text": "While we were screaming yelling for each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an intermediate reaction within the action."
+    },
+    {
+      "sentence_id": 35,
+      "text": "@CAPS6 for help!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding thought about calling for help."
+    },
+    {
+      "sentence_id": 36,
+      "text": "When we got out of the bathtub she threw us back up on the bed @CAPS6 finally untied our bandannas @CAPS6 ropes!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Ends the bathroom struggle and resolves the restraint that drove the episode."
+    },
+    {
+      "sentence_id": 37,
+      "text": "After she turned the light back on we looked at our wrists @CAPS6 ankles @CAPS6 there was red marks all over them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence after the struggle has ended."
+    },
+    {
+      "sentence_id": 38,
+      "text": "@LOCATION1 said \"@CAPS5! Your crazy, we told you to stop @CAPS6 you didn't!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue reports a reaction to the sister's behavior."
+    },
+    {
+      "sentence_id": 39,
+      "text": "@CAPS6 right after she screamed that @LOCATION1's @CAPS7 walks in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the next consequential event after the girls' protest."
+    },
+    {
+      "sentence_id": 40,
+      "text": "\"@CAPS8 is all the yelling for girls?\" @CAPS6 then it all came out!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "The question prompts the explanation of what happened, bringing the preceding episode to its consequence."
+    },
+    {
+      "sentence_id": 41,
+      "text": "In the end @ORGANIZATION1 got in trouble @CAPS6 we got out of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "States the outcome of the episode and resolves the question of its consequences."
+    },
+    {
+      "sentence_id": 42,
+      "text": "@LOCATION1 @CAPS6 I learned a huge lesson.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Shifts from the outcome to a reflection tied to the experience."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Never \"play a game\" with your older sister when she has bandannas @CAPS6 ropes!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes with a specific takeaway that refers back to the game and its central events."
+    }
+  ]
+}

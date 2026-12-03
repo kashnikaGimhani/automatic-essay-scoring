@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think spending a lot of time on the computer is not a good idea because @CAPS1 has bad things online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the writer’s position and introduces a reason that the body develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 makes people stupid, and @CAPS1 makes you lazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Adds two reasons to the opening, establishing topics developed later."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Those are the @NUM1 reasons why you shouldn't stay on the computer all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "explicit_preview",
+      "reason": "Signals that the preceding claims form a set of reasons to be developed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One of the reasons is that the computer has bad things online like kidnaps.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_opening",
+      "reason": "Begins the first body reason, following the announced set of reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I seen a lot of video and movies about kidnaps when an older men or women starts taking to some young kids and they go meet some place and the young teen or kid never comes back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the kidnapping example within the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another reason is that the computer makes you stupid for example when I use to be on the computer all day I would get out to get something to eat and some times I would go in the bathroom to get food and then I notice that thats not the kochen @CAPS1 feels like I just woke up when I got off.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The personal anecdote’s sequence and connection to the claim that computers make people stupid remain unclear, disrupting development of this reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My last reson is that computer makes you lazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_opening",
+      "reason": "Clearly introduces the third and final reason, continuing the announced sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The computer makes you lazy because you just stay in the computer all the time sitting on the chair without sun light or exercise @CAPS1 will make you want to stay here more and its not good for you mind and body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the final reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "These are my three reasons why you should not stay on the computer, the more you the more you will want to stay.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Recaps the three-reason structure and signals the essay’s conclusion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So don't stay on the computer because there is bad things in there, @CAPS1 will make you lazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Turns the preceding recap into a final recommendation, reinforcing the essay’s closing."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Please don't stay on the computer for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Provides a brief final plea that completes the letter’s closing."
+    }
+  ]
+}

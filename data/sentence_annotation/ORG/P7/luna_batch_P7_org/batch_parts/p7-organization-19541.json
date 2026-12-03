@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when @DATE1 we drove to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip as the experience of patience that the long ride and later difficulties develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was a long ride.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general detail about the trip without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was long because he had a nagshion that went the long way to six flag and to our hotel.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the long ride introduced earlier by connecting it to the route to Six Flags and the hotel."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I try not to complan and be patient because the ride was a daylong so that means sitting for almost a day!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the daylong ride to the narrator's effort to remain patient, developing the initial situation."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We were lost in @LOCATION1 for almost a hour going up and down looking for our cusion that were coming too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a further difficulty during the trip, extending the established experience beyond the long ride."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had to search but there was no space to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the search episode, but the sentence does not establish a distinct structural connection beyond it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I wanted to go outside and run, jump but I hade to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's desire to move around with the need to remain patient during the ongoing trip."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It was @NUM1 in the morning and I was tird.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds time and tiredness as details, without clearly advancing or connecting a new stage."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We still had to look for our hotel which was taking for ever!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the journey's difficulties by showing that finding the hotel remained unfinished."
+    },
+    {
+      "sentence_id": 9,
+      "text": "At the hotel I was unpacking my stuff and notice I was patient for almost a day which I though I would never be able to do in a car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reaches the hotel, revisits the earlier daylong ride, and reflects on having managed the patience it required."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That was the time I was being patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the preceding sentence's conclusion that this trip was an experience of patience, without further developing the ending."
+    }
+  ]
+}

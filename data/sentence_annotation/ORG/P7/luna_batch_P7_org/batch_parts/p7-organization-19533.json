@@ -1,0 +1,128 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience developed by the account that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was patient on @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies when the patience experience took place, orienting the later waiting and holiday events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I got to open are presents at nine thirtey in the morroning",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the anticipated event and its time, which explains the waiting described next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to wait and wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the delay before the anticipated present-opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So for two hours I wacth telavison.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Shows how the narrator spent the waiting period established in the preceding sentences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I though @CAPS2 would be hard @CAPS4 I made @CAPS2 through.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the anticipated difficulty of waiting with the narrator getting through it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That @CAPS1 I thougt was the funnest @CAPS4 I lied",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Revisits the earlier occasion and sets up the narrator's revised comparison with this year."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I think this year will be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Completes the comparison begun in the previous sentence by naming this year as the expected better occasion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That day I made breaskfest in bed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds another event from the identified day, extending the account beyond waiting for presents."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I actually had a lot of fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the preceding day's events and provides a brief concluding assessment."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I got my mom a couple things of purfoom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a gift detail without a distinct effect on the event sequence or its connections."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS4 of course she doesn�t use them I do",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a humorous detail about the perfume rather than developing or disrupting the narrative progression.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS4 of course she doesn’t use them I do"
+    },
+    {
+      "sentence_id": 12,
+      "text": "I got her some candles",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another gift detail within the same gift-giving material."
+    },
+    {
+      "sentence_id": 13,
+      "text": "we got my dad a bright orange sweat shirt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the list of gifts without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We also got him some @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another item to the gift list without changing the narrative progression."
+    }
+  ]
+}

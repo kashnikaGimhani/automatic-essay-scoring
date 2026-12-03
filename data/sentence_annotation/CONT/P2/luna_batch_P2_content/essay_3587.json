@@ -1,0 +1,69 @@
+{
+  "annotation_order": 391,
+  "essay_id": 3587,
+  "gold_score": 2,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 3,
+  "content": 2,
+  "organization": 2,
+  "word_choice": 2,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': 2.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 3}",
+  "essay_text": "Yes i believe that books should be removed if they have derogatory terms in there such as racial slurs disrespecting the race of ANY human etc. but the music part is up in the air because like kids hearing songs with cussing talking about drugs and all that other bad stuff shouldnt because like the way i see it everybodys gonna learn about it somehow and when you hear songs for multiple songs you tend to begin to know the wordsd and if you repeat the words in front of a parent thats when they can step into the aprent roll and tell them that the drugs and words are nto good. Really though if kids pick the book up and are able to read what it says then i feel like they should know right from wrong by then and clearly if someone is using bad language such as the @CAPS1 word they would know that its wrong and if they continue to listen to it thats on them.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Yes i believe that books should be removed if they have derogatory terms in there such as racial slurs disrespecting the race of ANY human etc.",
+      "start_char": 0,
+      "end_char": 143,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea",
+      "reason": "Clearly states a conditional position supporting removal of books containing derogatory racial slurs.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "but the music part is up in the air because like kids hearing songs with cussing talking about drugs and all that other bad stuff shouldnt because like the way i see it everybodys gonna learn about it somehow and when you hear songs for multiple songs you tend to begin to know the wordsd and if you repeat the words in front of a parent thats when they can step into the aprent roll and tell them that the drugs and words are nto good.",
+      "start_char": 144,
+      "end_char": 580,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea",
+      "reason": "The position on music remains unclear, shifting between saying children should not hear it and accepting that exposure will happen.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Really though if kids pick the book up and are able to read what it says then i feel like they should know right from wrong by then and clearly if someone is using bad language such as the @CAPS1 word they would know that its wrong and if they continue to listen to it thats on them.",
+      "start_char": 581,
+      "end_char": 864,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "superficial_reasoning",
+      "reason": "Assumes that children who can read will know right from wrong, without explaining why reading ability ensures that understanding.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

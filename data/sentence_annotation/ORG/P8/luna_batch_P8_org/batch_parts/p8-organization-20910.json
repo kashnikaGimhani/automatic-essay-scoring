@@ -1,0 +1,184 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " Laughter is a major component in a relationship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Introduces the relationship theme that the story then illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Laughter once saved my best freinds relationship with his girlfreind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the central experience and prepares the reader for the story's development."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They had just goten ito the bigest fight I have ever seen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the conflict that the later laughter and reconciliation resolve."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The fight started over something so small and insignificant that neither of them could remember what it was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the conflict's origin without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The fight had a snowball affect untill neither of them knew what they were fighting over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Shows how the initial disagreement escalated into the situation the later events address."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then one day, while they were taking a break from fighting, we went to see a funny movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves from the ongoing conflict to the incident that begins its resolution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A while into the movie I got up to go to the restroom, and when i got back my freind and his girlfreind were both lauphng histaricly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an event within the movie scene without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I asked them what was so funny, but they wouldn't tell me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A routine exchange within the scene; it does not independently shape the larger sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS4 the movie we went to a @CAPS1 restorant for dinner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Carries the account from the movie scene into the dinner scene where the story's reveal follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "While we were being seated my freind mumbled something i couldn't hear to his girlfreind, and she burst into laughter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an occurrence of laughter in the dinner scene without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I again asked what was so funny, and again they replied that it was nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the exchange from the movie scene, but here it helps set up the later explanation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "During dinner, which was extrordiary for @CAPS1 food, my freinds girlfreind got up to go to the restroom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary scene detail and leads into the private conversation."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS4 she was out of earshot, my freind turned to me and said, \"@CAPS3'll never beleive what just happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "The private aside introduces a coming revelation and shifts from the dinner scene to its explanation."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Me and her aren't fighting any more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Announces the reconciliation, changing the direction of the conflict established earlier."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS4 @CAPS3 left to go to the restroom, I asked her if she could remember what we were fighting over, and she said she had no idea and was just fighting because she diddn't want to loose the arguement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the argument's circular cause and links the earlier conflict to the reconciliation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS4 she said that I fessed up and said i was argueing for the same reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Completes the explanation by showing that both participants shared the same reason for arguing."
+    },
+    {
+      "sentence_id": 16,
+      "text": "this made us laugh so hard because we boh realized that the argument could have been over long befor that night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Connects their shared realization to laughter and fulfills the earlier setup of laughter ending the fight."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\" @CAPS4 this I almost never heard of them fighting again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Reports the lasting consequence of the reconciliation and closes its immediate outcome.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS4 this I almost never heard of them fighting again."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This was untill they got into another arguement when she moved out of state.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Qualifies the earlier resolution by introducing a later, related conflict."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The arguement was over the fact that he wanted to do a long distance relationship, but she didn't want to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the later disagreement's subject without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Since laughter saved their relationship for a little while I strongly believe that Laughter is an important part of a relationship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Draws a concluding reflection from the story's temporary resolution and returns to its opening theme."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It also serves as an excelent ice breaker for a conversation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim at the end without further developing the story's reflection."
+    }
+  ]
+}

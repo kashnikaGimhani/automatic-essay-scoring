@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Books in libraries are available to everyone, so who's job is it to decide which ones are appropriate and which are not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the central question about who should decide what belongs in libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This is a very controversial topic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly comments on the topic without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On one side, parents are worried about what their children have access to at local libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterposition_setup",
+      "reason": "Introduces the parental concern that the essay then contrasts with its own position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They believe libraries shouldn't contain any books that might be found offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the concern just introduced without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "On the other hand, whose job is it to decide what is offensive and what is not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterposition_transition",
+      "reason": "Shifts from the parents' concern to the competing question of who defines offensiveness."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If people are given the right to remove books that they think are not appropriate, eventually libraries will have so few books that it would be worthless to even get a library card.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_consequence",
+      "reason": "Develops the preceding challenge to censorship by showing its projected consequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I believe that it is the job of parents and other adults to teach a child morals and what is right and wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "States the writer's position and introduces parental teaching as a reason against removing books."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If kids have developed morals and values, parents wouldn't have to worry so much about what they're checking out of the local library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-teaching reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Kids are faced with issues of right and wrong everyday, and parents should learn to trust that their child is making the right decision.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support to the same reason without independently changing the organization."
+    },
+    {
+      "sentence_id": 9,
+      "text": "As a teenager, I know that people have access to far worse things on the internet than in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "Opens a new reason group by shifting from parental teaching to comparisons with internet access."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If people begin to censor libraries, surely they will begin to censor the internet, and the idea of freedom of speech will be thrown out the window.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the internet and free-speech concern introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "People have a right to be heard and share their opinions, and who has the right to say that a person's opinion doesn't matter?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same free-speech argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In my opinion, the act of removing books from a library says just that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Applies the free-speech point to book removal without a distinct organizational function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Just a few months ago I had to write a research paper about the @PERSON1, and in order to find information about the topic, I had to check out books from the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_reason_introduction",
+      "reason": "Introduces a personal research experience that begins a separate, concrete argument for keeping books available."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some of the information I read about the topic was horrible and very offensive, but I couldn't have written my paper without it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_development",
+      "reason": "Connects the experience to the censorship question by showing why offensive material was still needed."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Books in libraries have information that is vital, whether the books are offensive or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_generalization",
+      "reason": "Draws a broader point from the research experience, developing the argument for access to library information."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Books can be used to teach people lessons on what is right or wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the educational value argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "By being educated about even the most offensive things, people can learn from them and form their beliefs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the educational argument without independently changing its organization."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Removing offensive books from libraries will not lessen the chance that someone's child will run across the information that they contain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_extension",
+      "reason": "Extends the access argument by addressing whether removal would prevent children's exposure."
+    },
+    {
+      "sentence_id": 19,
+      "text": "There are many sources for information, offensive or not, and a library is just one of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_completion",
+      "reason": "Completes the preceding point by explaining why removing books from libraries would not eliminate access to the information."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People are responsible for their decisions, and it is each individual's choice on what they choose to read, watch, or listen to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "Introduces individual responsibility as a final reason, distinct from the research and access arguments."
+    },
+    {
+      "sentence_id": 21,
+      "text": "We are faced with choices everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_setup",
+      "reason": "Sets up the sequence of everyday choices that illustrates the individual-responsibility argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Should we watch a movie even though we know it's inappropriate?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the choice sequence without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Should we listen to a song even though it gives off a bad message?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples in the choice sequence without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Checking out a book from the library requires the same decision.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_connection",
+      "reason": "Connects the preceding media-choice examples back to the central issue of library books."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Each person must choose what is right, and it is not our job to tell others what they can and can't do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by restating the individual-choice principle as the essay's final position."
+    }
+  ]
+}

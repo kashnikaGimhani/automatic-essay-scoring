@@ -1,0 +1,112 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I @CAPS1'@CAPS2 belive that any kind of material such as books, movies, magazines, ect., should be censored ecept for mature content such as pornography, violent and horrid movies and video games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a position on censorship and establishes the essay’s central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But thats why we have @ORGANIZATION1's made.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "Introduces an unexplained reference to an organization, leaving its connection to the censorship position unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So when asked, we can show our age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_connection",
+      "reason": "Connects the preceding reference to age identification, forming a brief continuation of that point."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some age groups react diffrently to mature contents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Usually @NUM1 and up is a tollerable level for maturity to set in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the age-and-maturity discussion without notably changing its structure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Maturity is maintained at diffrent paces in all age groups.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the maturity-development idea that the following example and explanation elaborate."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For example, perhaps a @NUM2 year old is more mature than an @NUM3 year old.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the maturity discussion without a distinct structural effect.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "For example, perhaps a @NUM2 year old is more mature than a @NUM3 year old."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It is when you as a individual can act like a human being.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the maturity discussion with an explanation, but does not independently alter the organization."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Instead of like a pack of rabid wolves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Leaves the preceding explanation as a disconnected fragment rather than completing the thought within a coherent sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Just because you do not act mature dosen'@CAPS2 mean you dont know how to be civilized.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the maturity discussion without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The best way to prevent a child from discover something inapropriate or vulgure is to, seperate the books by an age grouping system.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_introduction",
+      "reason": "Introduces a practical proposal as a new body point addressing children’s access to inappropriate materials."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Keep adult videos out of site and reach of children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related practical detail to the proposed safeguards."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also put saftey locks on your @CAPS2.V. to prevent kids from sneaking behind your back",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Adds another safeguard but ends without completing the essay’s argument or providing a concluding link to its position."
+    }
+  ]
+}

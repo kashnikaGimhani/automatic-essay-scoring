@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On my way to @STATE1 I was patient because I had to wait for the buses.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the bus-waiting situation that the later mention of tiredness and falling asleep may develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I also ???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete span does not establish a distinct connection or progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On some stops it ??",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The fragment does not establish a clear structural relationship to the waiting situation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "buses @NUM1 it o @CAPS1 hes to got ???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The corrupted fragment does not establish a clear event or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "those haves I was so tired that ??",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear span does not reliably establish a distinct transition or connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "bus got the I fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Falling asleep follows the preceding mention of being tired, providing a possible outcome within the waiting episode."
+    }
+  ]
+}

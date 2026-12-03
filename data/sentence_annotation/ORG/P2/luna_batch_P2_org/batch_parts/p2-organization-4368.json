@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that the book that none of us read.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "The opening begins a position but ends on an incomplete, unresolved idea, so it does not clearly introduce the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It should not be on the shelf of any book store i think if the grow up does read it no child should have the right to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "It moves from the book's availability to an unclear claim about adults and children's rights without completing a coherent idea group."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also some of the music that is on shelf should be remove from all store.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "It shifts to music as a new category without establishing how this reason connects to the preceding book argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Children under the age of @NUM1 shouldnt have any way to get some of this rated r music centrain music shouldnt be on shelfs for little kids to get a hold to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "It repeats the claim that children should not access music and shifts between access and shelf placement without clearly advancing or organizing the reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So now lets get to the movies that are playing in some of these shows.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a move to a distinct media category, giving the essay a recognizable sequence from music to movies."
+    },
+    {
+      "sentence_id": 5,
+      "text": "No child under @NUM1 should be able to see half of the things that are showing  and movies because no child should be expose to such things that grow up are most likely expose to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie-related claim but does not independently establish a distinct organizational function or disruption."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That is another way that young children are doing half of the things that they doing the peoples that make certain movies need to think about the children how they would act toward the ones they make.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point about children's behavior and movie makers without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Most magazines that are being sold today is giving children the wrong idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces magazines as a distinct final category in the essay's progression through types of media."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When magazine are fill with alot of he say she say things the kids in the world do nothing but think its foreal or ok to do that is spent off the wrong message to the young children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting explanation for the magazine claim without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And i know you are thinking to yourself like how is that true well kids these days listen to what ever they think is right and half of these magazines make things sound so real.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "The ending continues the magazine explanation but does not resolve the argument or provide a recognizable conclusion."
+    }
+  ]
+}

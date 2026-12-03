@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@DATE1 @CAPS1 Local Newspaper, I think that computers have a huge affect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and states the writer’s position as an opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My thing about it is that the computer gets kids lazy and unactive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Introduces the main reason that organizes the initial discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Having a computer will give kids the action to sit around and do nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the laziness claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I'm sure you've heard of websites such as myspace, facebook, formsping, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names examples within the discussion rather than establishing a structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These websites can get a person to be willing to be on computer instead of exercising and staying healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the website example within the existing reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I believe kids like me these day want to keep in touch with their friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from inactivity to keeping in touch without connecting this new idea to the preceding reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If the phone's not in the picture then the computer is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the point about keeping in touch."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also getting rid of the computer can stop the homosexuals from getting a hold of kids by acting their age.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces a separate safety argument without integrating it with the preceding point about communication."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I will admit the computer can be useful but to be on all day that's just rediculous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_transition",
+      "reason": "Signals a shift from acknowledging usefulness to arguing against excessive use."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I have a @NUM1 year old brother that stays on the computer from the time he gets til the time he goes to sleep.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the concern about excessive use."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Compared to me he's not fit and healthy at all, that's what countless hours on the computer did to him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the brother example with a consequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In fact he's on myspace so much that he has over @NUM2 friends and he doesn't even half of them he gives them his number and home address.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example about the brother’s online activity."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Do you notice a lot of kids these days want to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "The thought ends without a clear point, disrupting the discussion before the next sentence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "can when you would rather waste the computer other than outside and at least self.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_idea",
+      "reason": "Does not establish a clear connection to the preceding incomplete thought or the argument developed earlier."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I've always had a to football but I could @CAPS2 find the time to play with my brother.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_integration",
+      "reason": "Introduces an unclear personal point that is not integrated with the discussion of excessive computer use."
+    },
+    {
+      "sentence_id": 15,
+      "text": "All they are about is chicks and of course the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_idea",
+      "reason": "Returns to a broad claim about kids without connecting it to the preceding personal point or developing its role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I'm not asking to take away computer's in people's homes but put a stop to the daily number of hours spent on it because time is one thing that money can @CAPS2 buy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recommendation",
+      "reason": "States the requested limitation and brings the argument toward a concluding point."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some kids will look back to these days wondering how much time they wasted on nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence supporting the recommendation without a distinct structural function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "long story short like life, dont spend it all on nothing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final summary-like closing after the recommendation and supporting consequence."
+    }
+  ]
+}

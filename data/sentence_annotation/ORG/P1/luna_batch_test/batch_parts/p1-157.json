@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 much time do you spend on the computer daily, @NUM1 hour, @NUM2 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct address and opening question to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "While computers, are amazing advances in technology they are also very bad for you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Establishes the writer's stance before the body reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People spend hours at at time on the computer causing less time exercing, horrible speaking, and dangerous searches.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Introduces the main areas of concern that the following body discusses."
+    },
+    {
+      "sentence_id": 3,
+      "text": "From @DATE2 to @DATE3 the numbers of obese people increased from @PERCENT2 of @LOCATION2 citizens to @PERCENT1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the health-related argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In a recent study the amount of families with computers is now @NUM3 out of @DATE1 compared to the @NUM4 out of @DATE1 in @DATE4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies study information without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Scientist wonder if they were connected and relized they were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim linking the study details within the existing health discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "People who spent hours on the computer live a sedentary life style.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the health-related reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They are more likly to go on the computer than go exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the ongoing health argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The lack of exercising causes obeseity, and cardovascular problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health-related explanation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Without this valuable exercise more people are .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same health idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "At a visit to the hospitial a surgen said he has seen a huge increase of heart surgreys in the @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the health argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We found that the computer manual booklets says to only go on for an @NUM1 hour at a time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information to the computer-use discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The hottest thing online these days is social networking, whether @CAPS6's twitter, or facebook.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_new_reason",
+      "reason": "Clearly shifts from the health discussion to the social-networking reason previewed earlier."
+    },
+    {
+      "sentence_id": 13,
+      "text": "These social networking allow teens to talk with there friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim within the social-networking idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "But @CAPS6 really isn't talking.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-networking argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For example they write @CAPS3 @CAPS4 going @NUM2 dance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the existing discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Not only is the spelling wrong but also the grammer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the social-networking argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And this language doesnt just stay online, @CAPS6 is now now they talk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same idea group by describing an effect beyond online communication."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERSON1 the grandmother to a social networking said, \"I can't even have conversations with her because she is is talking like she is on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies testimony within the social-networking discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS6's so sad.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quoted testimony and does not establish a separate structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS5 for public speaking and english class, @PERSON2 an english teacher for @NUM7 @DATE1 states @CAPS2 she has seen a drop in teens ability to write gramaticly correct and @CAPS2 when she corrects essay the are written is social networking form.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the social-networking argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "\"@CAPS6's hard to see litiature dissolving because kid are spending so much time on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting testimony in the existing idea group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The average day for children in @LOCATION1 @CAPS7 is to go home and going on the computer for hours at a time until a parent comes home.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_topic_shift",
+      "reason": "Moves from social-networking language to unsupervised computer use without clearly establishing how this new concern connects to the preceding reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS2 would you like your child to be surfing the internent alone without you for hours when you don't know what they are doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the unsupervised-use concern introduced immediately before."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Parent blockers can only do so much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the same safety discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Children can find out the password and net around @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the safety discussion with a related example."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The dangers are always there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_synthesis",
+      "reason": "Briefly sums up the safety concern before the final elaboration."
+    },
+    {
+      "sentence_id": 27,
+      "text": "You can get a lot of good information on the internet but you can also get a lot of bad information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim within the internet-safety discussion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "You dont know what your child is searching or who they are talking to on the computer, @CAPS6 could be \"@CAPS8,\" the who lives four blocks over.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends on a specific example rather than resolving the safety argument or providing a clear letter conclusion."
+    }
+  ]
+}

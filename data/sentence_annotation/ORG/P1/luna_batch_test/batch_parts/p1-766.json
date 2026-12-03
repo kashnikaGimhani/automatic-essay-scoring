@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, Have you ever used a computer to do anything besides buisness?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses a direct question to open the letter and engage the reader."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well if not then when you are not busy you should try it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening appeal without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The effects computers have on people is that it's a lot of fun to go on and play, helpful with mostly anything, and you can find just about anything from websites on clothing to maps to the store location.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_overview",
+      "reason": "Provides an overall claim and previews several benefits as an introduction to the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are three reasons why you should agree with me and these reasons are people have the right to choose what they want to, in this weather it's a little bit to cold to go out and enjoy nature, lastly they can interact with friends and familys online on a website.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Explicitly previews three reasons and establishes an intended order for the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People have the right to choose what they do because the goverment can't choose for you since they're busy with other more important stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first previewed reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also in the constitution it states that the goverment can't choose for us while we have the power to think.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In this weather it's cold to go out, plus nature is so much better in the @DATE1 and the @DATE2 where it's not to hot to cold and thats when the sun is good thats when people should enjoy nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second previewed reason with related detail."
+    },
+    {
+      "sentence_id": 7,
+      "text": "With all the technology in todays world it's better to take advantage of the technology in this world, also the technology we have is helping people like generators because in old times people didn't have generators.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_preview_and_topic_shift",
+      "reason": "Shifts to technology and generators rather than developing the previewed third reason about online interaction, leaving the stated sequence incomplete."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I hope this letter has changed your opinion and thank you for reading it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Signals the end of the letter and provides a closing statement."
+    }
+  ]
+}

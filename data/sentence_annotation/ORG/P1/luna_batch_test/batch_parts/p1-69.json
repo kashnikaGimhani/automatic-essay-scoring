@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some people think it is a good idea and same do not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Opens by framing the disagreement the letter will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My opinion is that, I think that people spend a lot of time for good reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Establishes the writer’s position after the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Here are three reasons why, @NUM1. grownups working, @NUM2. students learning how to type, and @NUM3. communicating with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Previews three reasons that the following body sections take up in sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first reason is that parents do a lot of work on computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Begins the first body idea, following the previewed order."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For example, they do taxes, paperwork, airline tickets, and the bank.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And those are usually all done on the computer so it would be easier if people don't drive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with an explanation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My second reason is students need to learn how to type so they can email or even write on paper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_next_reason",
+      "reason": "Clearly shifts to the second reason in the order previewed."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It helps them build learning ability and also, so they can know how to sing the @ORGANIZATION1's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the second reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Computers are suppose to be fun for people of any age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim that does not clearly organize or connect the reason groups."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My last reason is, communicating with others is a great skill to have so you can talk in person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_final_reason",
+      "reason": "Signals the final body reason, fulfilling the preview’s sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Computers help because if you mess up of what your trying to say then you could just erase what your trying to say.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the communication reason rather than establishing a separate structural relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And in person, you can't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the comparison within the communication idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also you can make plans with one of your friend on something if they live really far or something like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the communication reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In my opinion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief lead-in to the final statement, without a distinct organizational function on its own."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I think people should be able to go on the computers to do work, playgames, no sites, and many more other things to go on, only if you have a computer at home.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_closure_integration",
+      "reason": "The ending restates an opinion but adds a new, loosely connected list of activities rather than closing the previewed reasons."
+    }
+  ]
+}

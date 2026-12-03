@@ -1,0 +1,300 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @DATE1 I am going to write to you about if I think computers are a good idea or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter's subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Yes, I do think computers are @CAPS12 awesome idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly states the writer's position after introducing the subject."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think this because @CAPS1 @CAPS2, you use computers for school projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Introduces a sequence of reasons that the later sections develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Next @CAPS2, it is @CAPS12 easy way to make friends from other towns.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names a previewed reason without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Last @CAPS2, you @CAPS10 @CAPS11 @CAPS12 @CAPS13.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the final previewed reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Yes, the electric bill could be higher, but for a good cause.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting concession without a distinct organizational role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You @CAPS10't just assume computers are bad for us, you might be surprised.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an argument to the reader rather than a structural connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 @CAPS2, I am going to explain to you why we need computers to do projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_section",
+      "reason": "Signals the first body section and returns to the projects reason previewed earlier."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Well, I @CAPS5 from personal experience, my social studies teacher always likes you to type your final draft.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the projects section."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, using a computer makes your projects easier because @CAPS3 @CAPS4 fixes your mistakes, and @ORGANIZATION1 finds everything you need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the projects reason with supporting details."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I find it much more easy to use a computer for projects and I @CAPS5 all of my friends think it is also.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the existing projects section."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you aren't persuaded yet, keep reading because I @CAPS5 you will be eventually!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Directs the reader onward from the first reason to the remaining argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Next @CAPS2, I am going to talk to you about making friends just with a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_section",
+      "reason": "Clearly opens the next body section and fulfills the friends reason in the preview."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I @CAPS5 that parents these days are really happy when you have come home and made new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim within the friends section."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Just by using a computer you could easily go online, search friends you want to @CAPS11 to @CAPS5 better, and chat with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the friends reason with an example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "(to make sure they are who you think!)",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a parenthetical detail to the preceding example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The other day my friend @PERSON1 came up to me and said meet my friend @CAPS6 I met online!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the friends section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I was really happy for her and realized computers are helpful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's relevance within the existing section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Everybody needs friends that are there for them, and computers are the perfect conclusion for that!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Draws the friends section to a clear local conclusion before the next reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Last @CAPS2, I am going to talk to you more about why and how you could @CAPS11 @CAPS12 @CAPS13.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_section",
+      "reason": "Signals the final body reason and fulfills the final item in the earlier preview."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Do you @CAPS5 what @ORGANIZATION1 is?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a detail within the final reason section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "You @CAPS10 search @CAPS7 on @ORGANIZATION1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within that section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If you really wanted to @CAPS5 something and you were really curios you could search on @ORGANIZATION1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the final reason section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This is a great way to @CAPS11 educated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a benefit within the existing section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Also, computers help you with @CAPS12 @CAPS13 because everytime you are on @CAPS3 @CAPS4 typing a random story it will fix your mistakes, and you will learn off of these mistakes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "Returns to the typing-and-correcting projects benefit within the final reason section, scattering related development across separate reason groups."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So, to sum up this paragraph, a computer is @CAPS12 easy way to @CAPS11 @CAPS12 easy @CAPS13, and YOU need to keep computers to see for yourself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Explicitly sums up the final body section and connects its point to the overall position."
+    },
+    {
+      "sentence_id": 26,
+      "text": "In conclusion, I was asked to write a paper to you seeing if I would like to keep computers or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Clearly signals the essay's concluding section and returns to its central question."
+    },
+    {
+      "sentence_id": 27,
+      "text": "By now you @CAPS5 that I would like to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position within the conclusion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "In case you are iffy about my reasons, I will simply restate them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_recap",
+      "reason": "Prepares the reader for a recap of the essay's reasons."
+    },
+    {
+      "sentence_id": 29,
+      "text": "@CAPS1, you need a computer for projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recaps_reason",
+      "reason": "Restates the first reason from the body as part of the announced recap."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Second, you @CAPS10 make friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recaps_reason",
+      "reason": "Restates the second reason in the announced recap and maintains its sequence."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Last, you @CAPS11 @CAPS12 @CAPS13.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recaps_reason",
+      "reason": "Completes the recap by restating the final reason."
+    },
+    {
+      "sentence_id": 32,
+      "text": "All of these things are a huge benefit in laer life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "synthesizes_reasons",
+      "reason": "Groups the recapped reasons together as benefits before the final appeal."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Don't forget YOU @CAPS10 @CAPS11 @CAPS12 @CAPS13!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final appeal without a distinct organizational function."
+    },
+    {
+      "sentence_id": 34,
+      "text": "That is whta everybody would like!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal rather than developing a new structural step."
+    },
+    {
+      "sentence_id": 35,
+      "text": "I @CAPS5 you will come through to yourself and agree.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a final persuasive statement within the conclusion."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Thank you for listening to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a courteous closing appropriate to the letter form."
+    }
+  ]
+}

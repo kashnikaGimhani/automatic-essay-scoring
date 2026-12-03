@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I got bit by a dog I was in @LOCATION1 when it happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the dog-bite incident and location that the next sentence specifies and the later hospital sequence develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The dog jumped up and bit me in my face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Clarifies the attack introduced earlier, establishing the event that prompts the following emergency response."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So my dad and his friend put me in the truck and we went to @ORGANIZATION1 a hospitly in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the dog bite to the decision to take the narrator to a hospital."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They hade me sitting in a hospitle bed for @NUM1 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes an initial period of waiting that continues with the later transfer and wait for surgery."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then I got shiped to hurly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the hospital episode from the initial stay to a subsequent transfer."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And then I satin the hospitl watching  t.v. stil  watting for surgey.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Shows the continued wait for surgery after the transfer, developing the central period of patience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@NUM2 hours later I got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier anticipation of surgery by stating that it occurred after the wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So all to gether I sat for @NUM3 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Summarizes the preceding periods of waiting as one total duration."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And all that time it could of got infectied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the long wait summarized just before to the possible consequence of infection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And I got prossed a @NUM4 so they could keep there @CAPS1�s.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The wording does not establish a clear structural relationship to the waiting or surgery sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But I hade to have patience after all I was a patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the patience required during the preceding hospital wait."
+    }
+  ]
+}

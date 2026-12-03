@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@ORGANIZATION1, @PERCENT1 of people in the world use computers one time in their lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_opening",
+      "reason": "Opens by introducing the essay’s subject of computer use."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Wether it's looking up information, sightseeing, or clothing with friends people are on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples of computer use without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They use their computers for work and games",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the opening discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 children use the computer to learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example of computer use."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some scientists suggest computers improve your hand-eye coordination, while others think it makes people smarter because they are seeing new things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents claims about computer benefits without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You, @LOCATION1 @ORGANIZATION1 Newspaper staff, use a computer to type the news.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a specific example of computer use."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You probally also use it for @CAPS3 of the things stated above.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example about newspaper staff."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Most of the jobs in the world have one part that has to do with computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces employment as a distinct reason, followed by examples of jobs using computers."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Farmers @MONTH1 need to keep reports on their money income.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the employment reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Mechanics @MONTH1 use the computer to create blueprints, @CAPS2 officers use a computer to keep track of all the license plates.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the established employment group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Baby sitters @MONTH1 need to do their homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the employment reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "As you can see @CAPS3 jobs use the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the job examples and closes that reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "How @CAPS3 people do you know that met someone or has a friend on the computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "next_reason_opening",
+      "reason": "Shifts to a distinct reason about meeting and making friends online."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I know I do, @CAPS3 people meet freinds on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-friendship reason with a claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Ever heard of @ORGANIZATION2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the online-friendship discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "they macth people together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There is @CAPS4, @CAPS5, @CAPS6, and @CAPS3 more sites were you can chat with freinds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the online-friendship reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "All of these reasons come together and say the computer does benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "synthesis",
+      "reason": "Explicitly brings the preceding reasons together to support the overall position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They help people in any number of ways.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general claim without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I agree we should spend more time outside but we should also spend some time inside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends with a final balancing statement that provides closure."
+    }
+  ]
+}

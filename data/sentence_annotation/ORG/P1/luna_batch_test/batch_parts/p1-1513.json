@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I am writing to tell you I think that computers are a good thing because they let people communicate, tons of people haves jobs because of computers and People have help with homework because of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening_and_preview",
+      "reason": "States the position and previews three reasons that are developed in the same sequence."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People communicate by email and aim and facebook and everything else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the communication reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People have jobs on computers like cortreporters and tax-retelers and sales people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the jobs reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Lastley kids do homework on the computer and look up stuff \"@CAPS1 related\" on the computer and the other stuff like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfills_previewed_reason",
+      "reason": "Develops the final homework reason from the opening preview, maintaining the announced progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "lastley I think computers are good for people, they help with education, work and comunication with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the position and recaps the essay's main reasons to close the letter."
+    }
+  ]
+}

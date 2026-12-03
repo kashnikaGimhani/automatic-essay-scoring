@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This story a story about when I broke my ankle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ankle injury that the following swim-practice events explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It happened about @NUM1 years ago.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a time reference without adding a distinct connection or stage to the episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was at swim practice and was about to dive off of lane @NUM2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the swim-practice situation immediately preceding the fall."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I lost my balance getting on the block, I realized I was about to fall and tried to catch myself, but, I ended up falling in to the water and twisted my and backwards from the swim black.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the established dive setup through the loss of balance, attempted response, and resulting injury."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was really hard to get out of the water.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the immediate difficulty after the fall, leading into the need for help."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My mom called the doctor and found out that I couldn�t got an ??? for nearly ??? days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the injury to the doctor's information that frames the ensuing wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So she came to the pool to get me and brought her old ???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the response to the injury and moves the account from the pool toward the recovery period."
+    },
+    {
+      "sentence_id": 7,
+      "text": "those @NUM3 days passed of laying in my bed @NUM4 when I come to find out that my ankle was broken.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the recovery period after being brought from the pool and leads to the discovery of the broken ankle."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I ended up spending @NUM5 weeks not going to swim practice, I was so bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the injury and recovery to the consequence of missing practice and feeling bored."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That was the time when I had to be patient for four days until I got an x-ray.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Identifies a four-day wait for an x-ray after the account has already described finding out the ankle was broken, leaving the relationship between these stages unclear."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The first time I baby sat was with @NUM1 little girls.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the babysitting situation that the following events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A toddler named @PERSON1 and a baby named @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the children without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "After their parents left, everything was fine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the calm beginning that contrasts with the baby's later crying."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That is, @CAPS4 @CAPS1 started crying like crazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the problem that prompts the narrator's attempts to understand the baby."
+    },
+    {
+      "sentence_id": 4,
+      "text": "At first, I thought she was saying, �@CAPS3, @CAPS3!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins the narrator's initial interpretation, which is revised in the next sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS4 I realized she was saying, �@CAPS5, @CAPS5!�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects the initial misunderstanding to the narrator's recognition of what the baby wants."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Her @CAPS5 is a blanket and when I handed it to her, she stopped immeadiently!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the requested item and shows how giving it to her resolves the crying."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now I realize how patient I was with her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the patience demonstrated during the preceding episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I�m glad I figured out what she wanted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the successful resolution and connects it to the narrator's closing response."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Hopefully, next time I�ll be just as patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by linking the resolved episode to the narrator's hope for a future one."
+    }
+  ]
+}

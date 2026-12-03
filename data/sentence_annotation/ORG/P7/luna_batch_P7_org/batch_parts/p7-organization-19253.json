@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I had to use patience when we were driving to @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience-related driving experience developed by the later account of the long trip."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was in a minivan with my mom, dad, baby sister (@NUM1 months), and my aunt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the family traveling in the van, including the baby whose crying later contributes to the difficulty."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were in the van for about @NUM2 to @NUM3 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the extended duration of the trip before the account moves to arrival and its outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "By the time we got to the hotel it was @NUM4 ocklock @CAPS2 time and,in @LOCATION1 it was @NUM5 or @NUM6 am.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Advances the established drive to its arrival at the hotel, completing the trip's main event."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was very tired of being patient, I�m not a very patient person so my mom was very proud on how great I did with the baby crying and being stuck in one place for hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficulties of the long ride and crying baby with the narrator's patience and the mother's response."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was very difficult but the outcome was great!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by summarizing the difficulty and giving the trip a positive outcome."
+    }
+  ]
+}

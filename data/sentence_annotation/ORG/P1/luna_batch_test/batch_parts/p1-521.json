@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that people should enjoy nature more than computes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the letter's main position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I say this because computers can sometimes get addicting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces addiction as a reason supporting the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The people who are addicted will only know about stuf on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "people need exersise.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from addiction to exercise without connecting the new reason to the preceding point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They will not get exursise by sitting in front of an computer all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the exercise point."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers are addicting.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the earlier addiction point after the exercise point without advancing or clearly organizing the discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The people who spent most of their time on the computer are the people who are addicted.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the addiction point without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When they get addicted they will probly fail in school because they do not do their homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the addiction discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Don't you hate it when you feel week and tierd?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the discussion, without a distinct organizing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Well that is how the people who sit at computers all day feel like alot!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding point rather than establishing a new structural anchor."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 people whant to stay healthy then they should get some exersise daily insted of sitting in front of a computer all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers further support within the exercise and health discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Alot of people get annoyed when they dont know about stuff when it happens.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces a new point about missing information without linking it to the preceding health and exercise discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Most of the people who do that are the people who are mostly on the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about people missing information."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I say that because the people who are mostly on the computers only know about things when it is on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the same point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That is why I strongly believe that people spend to much time on computers rather than.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_closure",
+      "reason": "Signals a conclusion but leaves the comparison unfinished, so the position is not clearly brought to closure."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This is because firstly computers get addicting, secondly people need exersise @CAPS1 they want to be and stay healthy lastly @CAPS1 people like to know things the only way they will find out is on the computer",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_summary",
+      "reason": "Attempts to recap the reasons, but the list and its connections are unclear and the ending does not complete the conclusion."
+    }
+  ]
+}

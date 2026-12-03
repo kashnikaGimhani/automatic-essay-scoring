@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, I think computers have good effects on people such as letting people talkto family or friends that live faraway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form, states the position, and introduces an argument developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers also let you learn about different places and people around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces another reason that is picked up as the first body reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason is that computers let you learn about different places and people around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Clearly signals the first body reason and begins its discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This helps you if you are going on vacation to foreign country you can learn where the test historical sights are and you can also learn where the best hotels are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you have a project due on a foreign country you can search it up and it will give you all the data you need about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the ongoing first-reason group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My second reason is that computers let you talk to family or friends that live faraway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Signals a second reason and moves the essay from the first reason to a new idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This helps you keep in touch so it doesn't seem like you don't know them any more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the second reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers can also let you talk to your friends that live faraway and if you want to hangout it would let you talk about which days are good for you and them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues with an example within the second-reason group."
+    }
+  ]
+}

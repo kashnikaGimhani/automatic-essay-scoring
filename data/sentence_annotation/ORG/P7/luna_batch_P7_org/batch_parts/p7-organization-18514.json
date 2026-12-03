@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was at the @NUM1 fair with my friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and companions for the fair experience developed next."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There was a ride called the freak-out that we really wanted to go on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ride as the goal that motivates the later decisions about its line."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The line was to long so we decided to go on some other rides.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The long line explains why they postpone the desired ride and try other rides first."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We looked over at the line and all it was doing was getting longer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The growing line changes the situation and helps set up their decision to join it anyway."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We decided to go get in line anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode from watching the line grow to finally joining it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It felt like we were moving an inch every @NUM2 minutes, I had to be very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The slow progress establishes the difficulty that makes patience relevant in this episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "On the inside I was ready to go nuts but I was calm on the outside it was the longest @NUM3 minutes ever!!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the waiting episode by contrasting inner frustration with outward calm and emphasizing its duration."
+    }
+  ]
+}

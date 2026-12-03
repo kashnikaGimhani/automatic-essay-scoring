@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, I am writing this letter to inform you about my opinion on the effects computers have on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the subject of the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don't agree I think the experts are correct that people are spending too much time on their computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conflicting_position",
+      "reason": "The position shifts from disagreeing to agreeing with the experts, leaving the opening's direction unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My following reasons will explain why I don't agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals that reasons supporting the stated position will follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think there is also an issue with computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_progression",
+      "reason": "Introduces an additional issue without clarifying how it relates to the announced reasons or position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Please read on to understand my reasons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Invites the reader to continue but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First of all, my reason on not agreeing with those who support technology is because their is no saftey!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Marks the first reason and begins a discernible safety-related idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think chatting online is great but dangerous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the safety reason with a claim but adds no distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For example, most kids are followed by and its usually online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts to give an example within the safety group; it does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is because the information all to unknown people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an explanation within the safety discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, kids get into dangerous for example they get kidnapped for this informal and the people they talk to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related safety detail within the existing reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Secondly, I don't agree because it also caused addiction to the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly signals a second reason and shifts from online safety to computer addiction."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Most people get addicted for the certain things they do online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "These life of can also become dangerous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail in the addiction discussion but does not distinctly organize the ideas."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example, people play some video games wich people killing and commiting crime.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the addiction group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We cant not do in the \"real' world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the local example but does not establish a distinct structural function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "These kind of game also bring people to dangerous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the video-game discussion without a distinct organizational role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Another example is we've had students bringing because violence is the answer when it !",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incompletely_integrated_example",
+      "reason": "Announces another example but leaves its relationship to the addiction argument unclear and unresolved."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The addiction to computer is so bad that people do have a look of and interacting with things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Returns to the addiction claim after the example without clearly integrating the thought, disrupting the local progression."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Lastly, I dont agree because its also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals a final reason, creating a recognizable sequence of body sections."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Most people who are and again.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_reason_group",
+      "reason": "Begins the final reason's development but provides no clear connection to the preceding transition or the argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "These of into an life because you do enjoying at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the attempted final reason but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 21,
+      "text": "For example, people die of.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_example",
+      "reason": "Introduces an example in the final reason without making its relationship to that reason clear."
+    },
+    {
+      "sentence_id": 22,
+      "text": "This letter will effect others so thanks for reading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Begins a recognizable letter closing by thanking the reader."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Hopefully, people understand why I dont agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_restatement",
+      "reason": "Ends by returning to the writer's position, providing a basic sense of closure."
+    }
+  ]
+}

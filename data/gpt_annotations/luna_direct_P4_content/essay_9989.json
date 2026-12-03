@@ -1,0 +1,56 @@
+{
+  "annotation_order": 24,
+  "essay_id": 9989,
+  "gold_score": 0,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 0,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 0,
+  "language": 1,
+  "narrativity": 0,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 0.0, 'language': 1.0, 'narrativity': 0.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "The author concludes the story with that paragraph because saeng  relatestnct  she needs more time. If she takes a break and does what she needs to then she @MONTH1 be able to pass the test.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author concludes the story with that paragraph because saeng  relatestnct  she needs more time.",
+      "start_char": 0,
+      "end_char": 99,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "Interprets the springtime vow as giving Saeng more time before she retakes the test, a reasonable explanation for the ending.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "If she takes a break and does what she needs to then she @MONTH1 be able to pass the test.",
+      "start_char": 100,
+      "end_char": 190,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Adds the reasonable hope that taking time and preparing could help Saeng pass when she retakes the test.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

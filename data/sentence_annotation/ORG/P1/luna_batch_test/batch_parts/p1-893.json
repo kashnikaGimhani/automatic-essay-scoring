@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I think computers are a good thing, people use computers for buissness.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens in letter form, states a position, and introduces a reason."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers allow you to interact with people far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They also allow you to do research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another reason to the list without a distinct structural role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That is why I think computers are good.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Appears to close the argument before the essay restarts its body development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers can be used for many different things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_body",
+      "reason": "Reopens the essay after an apparent conclusion rather than continuing the established progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They can be used for buissness.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a supporting detail within the uses discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Some people work at home on computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the business-use idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They can also be used to interact with people far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another use within the sequence of examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can interact with someone who you don't see on a daily basis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the interaction example without a separate organizing role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computers can also be used for research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another use in the ongoing discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You can do research on a school project or on other buissnesses you interact with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the research idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers are good.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals a conclusion, but the essay then restarts the reasons instead of ending."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some people use computers for buissness.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_restart",
+      "reason": "Begins another pass through previously developed reasons after the apparent conclusion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You can also interact with people far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats a prior reason as part of the restarted list."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can even do research on a computer that is why computers are good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the research reason and closing claim within the restarted list."
+    }
+  ]
+}

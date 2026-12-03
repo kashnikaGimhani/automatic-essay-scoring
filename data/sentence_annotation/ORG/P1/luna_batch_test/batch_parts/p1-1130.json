@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper I disagree with the hole computer thing I think it's just a wast of money and it's a wast of time for kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Addresses the newspaper and states the writer’s position, giving the letter a recognizable opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That will be the kids will get fat and kids will never want to go out side they will want to play video games, eat junk food.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_progression",
+      "reason": "The relationship between the announced consequences and the sequence of getting fat, staying inside, and eating junk food is difficult to follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you stay on the computer for to long, it can make your eyes week and it sometimes can give you canser and you can die from canser or you can get really sick and not die and you will hike @NUM1 sick year of pain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops a health concern without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Mostly kids stay on the computer for mores playing stupid games and they will never go out side and they will stay in side for days and never go out side and play with there friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the earlier staying-inside idea after the health discussion, repeating it without a clear structural purpose."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When they get sick of there games they will want to try and hang out with there friends but they wont be able to they will be to fat and slow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the point about games and socializing within the existing idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My aunt died from useing a computer to much she had brain cancer and she died she lived for @NUM2 year with the cacer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the health concern."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I felt so bad for my cousin he had to watch his mother die all because she used a computer everyday cause that has her job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Therefor I state that computers should not be used for more than @NUM2 houre a day",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding statement and restates the writer’s position as a final recommendation."
+    }
+  ]
+}

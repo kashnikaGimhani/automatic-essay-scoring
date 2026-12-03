@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience to me is a personal thought that turns into action.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the idea of patience becoming action, which the following personal account illustrates."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I�ve been patience many times before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Bridges the opening idea to the personal example that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I use to go to the store at the corner of my block.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring store visit as the setting for the line-waiting episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to stand in a long line that actually went to the halfway point of my block.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the long wait that motivates the episode's subsequent events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I went in got my stuff and went to the end of the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the store visit from getting items to joining the line."
+    },
+    {
+      "sentence_id": 5,
+      "text": "A half hour past and it was five minutes til� closing time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows time passing during the wait and establishes the approaching closing deadline."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I get to the window and pay for my things @NUM1 minute before closing time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the approaching deadline by moving the episode from waiting to reaching the window just before closing."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was actually standing in line doing nothing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the already established line-waiting without advancing it, and its placement after paying leaves its relation to that event unclear."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The owner of the store let me get a total of @NUM2 things for free.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds a consequence to the completed wait, extending the episode from reaching the window to receiving a reward."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I got half of the stuff I wanted and the other half was house hold things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Clarifies what the free items consisted of, elaborating on the reward introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So being patient really pays off and can unlock many different treasures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the outcome of the store episode to a concluding reflection on patience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So start running with patience and leaving impatience behind.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Adds a second general closing message that largely repeats the preceding reflection rather than further developing the episode."
+    }
+  ]
+}

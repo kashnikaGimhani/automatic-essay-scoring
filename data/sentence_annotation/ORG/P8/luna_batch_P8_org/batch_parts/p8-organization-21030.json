@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " I moved to the @LOCATION4from @LOCATION5 with my family when I was just a child.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family's relocation as background for the later account of family experiences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We moved the small town of @CAPS1, @ORGANIZATION2, where we have lived for @NUM1 years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary location and duration background without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Over the years there have been many difficult times, but we always managed to get through them by laughing together as a family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Frames laughter as the family's response to hardship, preparing for the specific crisis and trip that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This past year has been especially trying, and I don't think we would have survived if we hadn't been able to celebrate the tragic time with laughter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Narrows the general family framing to the difficult year developed by the ensuing story."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My @CAPS2 stayed in @LOCATION5 when we moved to the @LOCATION1 because he was sick and didn't think he could survive the trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains the relative's earlier separation from the family, setting up the significance of his later move and shared time."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Last year we finally convinced him to @CAPS3 up here with the rest of the family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Resolves the earlier separation by bringing him back to the family before the central illness and trip."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He moved in with my family and shared my bedroom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary scene detail about his living arrangement."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It was hard because he snored and made strange noises in his sleep, but I was glad he was with us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the mixed experience of sharing a room without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When I would wake up tired from lack of sleep, I would just think about the funny noises and laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a specific instance of laughter in the background relationship, but does not shape the later trip's sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then, six months ago, my @CAPS2 was dianosed with a tumor in his brain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "The time marker introduces the major change that redirects the account from family background to crisis.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " Then, six months ago, my @CAPS2 was dianosed with a tumor in his brain."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There was nothing the doctors could do for him, and they told us he only had a few weeks to live.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the grave consequence that motivates the family's subsequent response."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We were devastated and I couldn't stop crying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Conveys an ordinary emotional reaction to the established crisis."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We asked @CAPS2 what he wanted to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets up his response, which determines the direction of the narrative after the diagnosis."
+    },
+    {
+      "sentence_id": 13,
+      "text": "He said, \"I want all of you to stop looking like I'm already dead and let's go have some fun!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "His request turns the family's response from grief toward shared activity and laughter."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That was just like @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief characterization but does not independently advance the organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "He said we were going on a trip to @LOCATION2 so he could go to @LOCATION3 before he left this world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Specifies the plan that organizes the central episode and follows from his request to have fun."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I couldn't help laughing at how crazy he could be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an emotional response to the plan without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Sure enough, when I arrived home from school the next @DATE1, @CAPS2 told us we had ten minutes to grab what we needed and get in the van.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Moves from the announced plan to its sudden execution, creating a clear transition into the trip."
+    },
+    {
+      "sentence_id": 18,
+      "text": "He had gone out and rented a @NUM2 passenger van for the trip so everyone in the family could go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Explains how the trip could include the whole family, clarifying the practical setup for the group episode."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We just stared at him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary reaction to the surprise departure plan."
+    },
+    {
+      "sentence_id": 20,
+      "text": "He started laughing and told said, \"@CAPS3 it or you're staying behind!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue continues the departure scene but does not establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I started laughing too, and hurried inside to pack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate response and action leading into the trip."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It was the best trip of my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Summarizes the trip's significance and transitions from its hurried start to the experiences within it."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS2 told us all kinds of crazy stories about when he was a boy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an ordinary activity from the trip."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Mom wrote some of them down so we could always remember them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the stories being preserved, linking the trip's events to the later remembrance of it."
+    },
+    {
+      "sentence_id": 25,
+      "text": "When we got to @LOCATION3 we went on every ride in the park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly advances the trip from travel to the park activities.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " When we got to @LOCATION3 we went on every ride in the park."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@CAPS2's favorite was @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies a ride as ordinary scene detail."
+    },
+    {
+      "sentence_id": 27,
+      "text": "He wasn't supposed to ride it because of his condition, but he just laughed and said, \"I\"m sure it won't kill me.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Brings his illness into the trip scene and shows how his choice sustains the account's central contrast between danger and laughter."
+    },
+    {
+      "sentence_id": 28,
+      "text": "@CAPS4 though it made me sad when he said it, I still laughed because he was so happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrator's sadness about the illness with the happiness and laughter during the ride."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Two months after we went home, @CAPS2 died.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Provides the later outcome that gives context and closure to the trip's place in the story."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS4 though it has been hard and I have cried about it often, I can't help but laugh when I think about that trip and how much fun we had.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Returns to the trip after the death and integrates grief with the enduring memory of shared laughter."
+    },
+    {
+      "sentence_id": 31,
+      "text": "@CAPS2 taught me that laughter can make all the difference in turning any situation around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by drawing a reflection directly from the crisis, trip, and remembered laughter."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day a kid was going to school @CAPS4 was going to turn in a paper for math @CAPS2 @CAPS4 did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the school and paper-turn-in situation that leads to the teacher's question about the overdue story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "During @CAPS1 class @CAPS4 was doing a chapter sketch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an activity during class but does not distinctly connect or advance the paper episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "His teacher called him over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the school scene into the teacher's conversation with the student."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The teacher said do you have, a page of a story that was due a month ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the overdue story assignment that motivates the student's explanations and the repeated deadline."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS4 said �no�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Answers the teacher's question and leads into the explanation for the missing page."
+    },
+    {
+      "sentence_id": 5,
+      "text": "teacher asked �why�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Prompts the explanation that follows the student's answer."
+    },
+    {
+      "sentence_id": 6,
+      "text": "the kid said �because I have been going to a basketball tournament.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives a reason for the missing story page in response to the teacher's question."
+    },
+    {
+      "sentence_id": 7,
+      "text": "teacher said �you have tell tomorrow.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Sets a new deadline that frames the next day's return to class."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS2 the next day the kid is at @CAPS1 class @CAPS4 said �I�m @CAPS2 sorry I don�t have my paper.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Returns to class on the established deadline and shows the paper is still missing, developing the earlier problem."
+    },
+    {
+      "sentence_id": 9,
+      "text": "teacher asked �why�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Prompts the explanation for the paper still being missing."
+    },
+    {
+      "sentence_id": 10,
+      "text": "�because my grampa died.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Supplies the student's reason in response to the teacher's question and explains the continued delay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "teacher said �okay tomorrow.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the deadline after the second explanation, setting up the story's eventual outcome."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2 the kid got his paper done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the established missing-paper problem after the teacher's further extension."
+    }
+  ]
+}

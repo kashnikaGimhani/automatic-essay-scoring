@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I someone I know was patient was when my mom heard that my aunt @PERSON1 was going to get married and @CAPS1 was helping plan it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the wedding-planning experience that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 was patient because during the time of helping plan a wedding, @CAPS1 was going to @ORGANIZATION1 and was two months away from graduting from a @ORGANIZATION1 called @CAPS2�s @ORGANIZATION1, while taking care of a seven month old baby boy with the help of my dad and myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the competing responsibilities that made helping plan the wedding an example of patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also, @CAPS1 was trying to get her parents here from @LOCATION2 , @LOCATION1 with a lot of other staff to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the effort to bring her parents to the wedding-planning demands established in the previous sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "After, two months of planning a wedding, taking excellent care of a new eight month baby boy, studying for a test, helping her parents, came here, and graduting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the period of combined responsibilities to their completion after two months."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 was able to help plan a beautifullwedding on @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reports the wedding-planning outcome, fulfilling the opening situation and following account of her efforts."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This is a time when someone I know was patient",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Restates the opening claim that the account is about someone known being patient after the wedding outcome has already concluded the episode."
+    }
+  ]
+}

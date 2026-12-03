@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I agree that computers have a bad effect on people because they will spend less time exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the letter's position and introduces a reason that is developed first."
+    },
+    {
+      "sentence_id": 1,
+      "text": "To much time on the computer takes away knowledge and takes away time with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews claims but does not itself establish the essay's progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So, please listen up so I @MONTH1 explain why I feel this way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reader-directed aside without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first reason to this situation is people will spend less time exercising which can lead to drowsiness or laziness if you stop exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Explicitly starts the first body reason and develops the opening claim."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another reason is that it can affect your ability to run or even stand up because @PERSON1 says that, \"people who exercise a lot will be able to do work but if you don't you won't be able to do nothing.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_reason_development",
+      "reason": "Adds a related consequence within the exercise argument before moving to another main reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 of all you'll miss out on the fun while you are to be to lazy to come.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail in the exercise discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My second reason to this situation is that it takes away knowledge.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Clearly signals a shift from the developed exercise argument to the next main reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For one you might forget what you learned.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An example supporting the knowledge reason, with no separate organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Seconds toturing @MONTH1 be needed because you couldn't focus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the knowledge discussion with a supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 you @MONTH1 even forget the people you know even where you live if you spend to much time on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the knowledge discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 reason to this situation is that it takes time away from your family and friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_final_reason",
+      "reason": "Introduces another major reason at the end without developing it or providing closure, leaving the progression incomplete."
+    }
+  ]
+}

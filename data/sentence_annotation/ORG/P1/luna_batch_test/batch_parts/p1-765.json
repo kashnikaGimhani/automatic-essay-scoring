@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear editor, I beleve that people should have computers,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the editor and states the writer’s position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The resons are it dosen't take @NUM1 days to email.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews reasons that the body develops in sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You can learn about faraway places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names a previewed reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also you can talk to people around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another previewed reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "After looking at these detail most people are likly to agree.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a claim about agreement but does not clearly advance the essay’s structure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Firstly it dosent take @NUM1 days to email you can email someone and it takes five seconds to get to the other person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_development",
+      "reason": "Returns to the first previewed reason and begins its supporting discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "While regular mail takes @NUM1 day to a week to get to another person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a comparison within the email-speed discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When you email some one and then the email you back it saves the and government money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the same email-related idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Email is much fasters than the mall or I like to call it snail mail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the email-speed discussion without a distinct organizing role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another reson is that you would be able to learn about diffrent contrys faraway and near.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "next_reason_transition",
+      "reason": "Signals the next reason in the sequence and begins its development."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Would you be able to about @LOCATION1 from you living rooms without computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning-about-places idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "No you wouldnt't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question within the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Without computers would you be able to learn about the earth quake in chile.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the learning-about-places discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "No you wouldent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question within the same idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Compters are modern day telivision for kids.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a separate comparison between computers and television without connecting it to the learning reason or the upcoming communication reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Lastly you can talk to people on the computer there is many ways to talk to people like facebook, myspace, aim, and vidio chat you don't have to call some one on the @CAPS1 when you can jus vidio chat with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_development",
+      "reason": "Signals the last previewed reason and develops the communication idea."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In conusion computers are good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly marks the conclusion and restates the overall position."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You can email fast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a body reason within the concluding section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You can learn about foreinge contrys in you living room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a body reason within the concluding section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You can also chat with people online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a body reason within the concluding section."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I think computers are good what about you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends by reaffirming the position and directly addressing the reader."
+    }
+  ]
+}

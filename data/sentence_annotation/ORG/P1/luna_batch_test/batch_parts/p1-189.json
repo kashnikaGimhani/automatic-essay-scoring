@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @CAPS1 you turn there is technology.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "The letter opening is followed by an unclear statement that does not establish a recognizable position or direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It's not going to change.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_progression",
+      "reason": "The referent of “It” is not established, leaving this statement disconnected from the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Try a schedule.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_introduction",
+      "reason": "Introduces scheduling as a recognizable body idea, which later advice returns to."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Encouragment helps a lot of people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Activities keep you mind off things",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another claim but does not itself establish a clear organizational relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "read on to find our more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "This abrupt invitation interrupts the activity claim without developing or connecting the new idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Scheduleing is important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_previewed_reason",
+      "reason": "Returns to the earlier schedule idea before developing it with specific advice."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Limit the time on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides advice within the scheduling idea without a distinct organizational role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For every half hour at least @NUM1 minutes outside or with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a specific scheduling detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "try to memorize the schedule.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the scheduling advice without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Encouragement helps me and alot of people!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the encouragement claim after the scheduling section without a clear transition or development linking the sections."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Try to encourage family and friends,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds advice within the encouragement idea."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The goverment is also trying to fight this.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a new government idea within the encouragement section without establishing its relationship to that argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Encouragement helps.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the encouragement claim after the government statement without advancing or integrating the point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Activities can keep people off the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_introduction",
+      "reason": "Clearly introduces activities as another body idea."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Try neighborhood activities.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the activities idea."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After-school activities for a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "All kinds of stuff is fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general detail within the activities section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Do you think scheduling helps?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_transition",
+      "reason": "Begins a sequence of questions that returns to the essay's previously introduced reasons."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Do you like encouragement?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the closing questions but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Do activities keep you mind off things?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the sequence of questions about the earlier reasons."
+    },
+    {
+      "sentence_id": 21,
+      "text": "then by far this stuff helps.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a final statement that closes the letter after the recap questions."
+    }
+  ]
+}

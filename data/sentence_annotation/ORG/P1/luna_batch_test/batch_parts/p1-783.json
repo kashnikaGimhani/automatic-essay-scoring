@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 of all I would like to say that I love your story and puzzels in your paper and I think I have a story you guys can use.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter's purpose before introducing its topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It's about people that is addicted to computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Introduces the subject that the following reasons develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I guess you guys wondering about what I mean about addicition to computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the introduction without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well im going to give you three reason about this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals a three-reason structure that the subsequent body develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My @CAPS1 reason is people isn't spending a lot of time with there family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Marks the first reason in the announced sequence and begins its idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I say this because most of the time couples get into arguments because the person thats addicted to the internet isn't doing want he/her is suppose to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For example say you have a turkey in the oven and your so in the computer you forget all about it until the fire alarm goes off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason's idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another reason why people can be addicted to the computer is because all the online chat rooms they have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a shift from the family-related reason to the next reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I know people that's addicted to online chat rooms and I sometimes get worried about them because half of the time they don't know who there talking to!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-chat-room reason with a supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It could be anybody even a pedafile.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the preceding point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My final reason is because some people just don't care.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason",
+      "reason": "Marks the last reason in the announced sequence and advances the body to its final group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some people can be on the computer all day and night doing nothing besides online chating when they can be doing a essay or something helpful or caring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the final reason within its established idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You know I use to addicted to the computer myself and because of that I almost failed all my classes and because of that I don't use the computer to talk or anything such as that but now I just read my email or write my essay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal experience related to the final reason rather than introducing a distinct structural turn."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And that concludes my or should I say your next top story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the end of the letter and closes the sequence of reasons."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "annotation_order": 139,
+  "essay_id": 4657,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 1,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "Some children take books off the shelf that some old people can't read now a days. Some people taken books off and taken them and broken, take pages off of them",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some children take books off the shelf that some old people can't read now a days.",
+      "start_char": 0,
+      "end_char": 82,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Mentions children and older readers but does not establish a clear position on censorship or explain how this observation supports one.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people taken books off and taken them and broken, take pages off of them",
+      "start_char": 83,
+      "end_char": 160,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea",
+      "reason": "Describes books being taken and damaged, but the claim’s connection to removing offensive materials or a position on censorship remains unclear.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

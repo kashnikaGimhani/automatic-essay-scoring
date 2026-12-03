@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient was when I went to camp.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the camp experience that the following travel and waiting events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to wait @NUM1 hours till we got to camp.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the experience with the long journey before the arrival at camp."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I mostly slept and ate, we also watched movies on @PERSON1 @CAPS1 player.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds activities during the established journey, developing how the narrator passed the time while traveling to camp."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We finally got their, but I had to wait some  more for registration and I had to wait  till the rain stopped so I could get my stuff in our cabin.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from arrival to registration and then the rain-related delay before the narrator can bring belongings to the cabin."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Next we waited for chapel to start, but there was more to do there like tennis, volleyball, or sit by the lunch room and talk to friend, or last read in your cabin.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Transitions from settling in to the chapel wait and connects the available activities to that waiting period."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When the  bell rang we all went into the program center and waited  for chapel to end.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the chapel episode from waiting for it to start to entering the program center and waiting for it to end."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We had a lot of patients by the end of the week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Summarizes the accumulated waiting experiences across the camp week."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Ohh at lunch we had to wait for seconds because their food was really good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds another camp-related waiting example that supports the preceding summary of patience during the week."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally, I had to wait @NUM1 hours on our way back home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the camp-trip sequence by moving from the camp events to the long journey home."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is a time I had patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening claim and frames the preceding trip as an example of patience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "(A whole lot of it).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the concluding claim but adds no distinct organizational connection."
+    }
+  ]
+}

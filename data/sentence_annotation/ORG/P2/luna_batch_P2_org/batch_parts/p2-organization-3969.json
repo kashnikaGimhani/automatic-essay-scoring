@@ -1,0 +1,248 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "'Can I read this?'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens with a question about access to reading that frames the essay's issue.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Can I read this?"
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 a round the world have asked this or been asked this question.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an observation about the opening question without establishing a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 have their own right to read what they want, but are the childern alound to?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_and_position_setup",
+      "reason": "Moves from the opening question to the essay's central concern about children's reading rights."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are books that children or young adult should read and should not read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general claim about children's reading without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This @MONTH1 vary for it depends on age, and the way the reader will understand the content of the books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "organizing_principle",
+      "reason": "Introduces age and understanding as a framework for the examples that follow."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are cursing, smut and @CAPS4 in books that for children should not read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists kinds of material as supporting detail, without independently organizing the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In highschool there are some books like '@CAPS2 and @CAPS3' that has cursing in it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a specific example group about age-appropriate reading, following the age-and-understanding framework."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For highschoolers of @NUM1 or older will be alright to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the high-school example without a separate organizing function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Highschoolers understand and has heard these words more than once before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding age-specific example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If a teacher gives this book to a @NUM2 grader they would not understand the full potential it hold for the learning of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same book-and-age comparison with a supporting scenario."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Childern in that age range will not understand that the man is handicaped, then the childern would not understand the killing the handicaped man had done or why his friend killed him after it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the younger-reader example within the existing age-based group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Will a parent let a @NUM3 year old read a smut novel?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group_opening",
+      "reason": "Opens a distinct example group about parental judgment and age, shifting from books with cursing to smut."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This depend on the way the parent was raised and how the feel it will effect the childs development.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-judgment idea introduced in the preceding question."
+    },
+    {
+      "sentence_id": 13,
+      "text": "An @PERSON1 book would not be approprent for a child of that age for the child does not, and will not understand the book it self.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific supporting example for the smut-and-age discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The book is more then just that one part of smut.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the example without a distinct structural function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There is a gothic and romanic was of writing to @PERSON1 books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues describing the same book example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "A child of @NUM3 years old would not have developed the mature way of think of the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Returns to the age criterion and completes the smut-book example group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS4!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_signal",
+      "reason": "Signals a shift to a new discussion of the next material category listed earlier."
+    },
+    {
+      "sentence_id": 18,
+      "text": "'@CAPS4 is not the answer.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the new discussion but does not itself establish a clear connection to the preceding example group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Everyone has heard this saying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief observation without advancing the essay's organization."
+    },
+    {
+      "sentence_id": 20,
+      "text": "This say is said but its not followed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the saying but does not clearly connect it to a developed argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Young adults play video games, read books in school related to @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces examples related to the new discussion, without a distinct structural function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "'@ORGANIZATION1's don't @CAPS5' is a book of a colored teenagers going to a white school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific book example within the discussion of material related to @CAPS4."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This is a book giving the kids to see how things were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding book example."
+    },
+    {
+      "sentence_id": 24,
+      "text": "A child in elematenry would think its funny if a cartoon is played for them and someone gets hit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a child-focused example within the discussion of exposure to violence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The children will is it a game and do not have enough background or maturity to under stand what is really happening and that it is wrong to do that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the cartoon example by explaining the child's interpretation."
+    },
+    {
+      "sentence_id": 26,
+      "text": "For just watching a tv show with hit or punch the child will think it is ok to do it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example, but repeats the preceding point without a distinct organizational advance."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Over all there will be @CAPS4, cursing and smut novels out there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Signals the concluding section and gathers the essay's recurring categories of material."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The thing it depends on the parents and maturity level of the person/child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the essay's age-and-parental-judgment theme as part of the conclusion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "There is a wrong and right way to do it but for @CAPS1 it not right to let some underage read a curse, voilents, or smut",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_position",
+      "reason": "Ends by stating a position on underage access to the types of material discussed."
+    }
+  ]
+}

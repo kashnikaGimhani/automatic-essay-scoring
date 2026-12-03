@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Where was a time that I was patient dad getting my first silly hamster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces getting the first hamster as the experience developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And patient is that you are understanding and tolerant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general meaning of patience without clearly advancing or disrupting the hamster episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I very patient and happy to get my first hamster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the narrator’s feelings to the established first-hamster experience before describing getting the hamster."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And I got my first ??? hamster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established experience from wanting the hamster to getting it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And I got two of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the number obtained to the preceding account of getting the first hamster."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And they are silly and they bite.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the hamsters without establishing a distinct new stage or connection in the account."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And my brother was patience to get his ???.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the narrator’s hamsters to the brother’s experience without connecting that separate episode to the preceding events."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And patience is that you relzed want to see bad that you and on fired to get the thing that you want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear closing statement does not establish a distinct connection to or resolution of the preceding episodes."
+    }
+  ]
+}

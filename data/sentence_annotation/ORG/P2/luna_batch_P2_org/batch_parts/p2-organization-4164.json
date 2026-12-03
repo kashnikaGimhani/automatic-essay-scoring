@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I go to the libbrary every @DATE1 of every week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Personal background detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Although I don't really read that much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the writer but does not distinctly structure the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I usualy get movies or music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal background without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If I do get a book to read its usualy a magazine or something for school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the background detail but does not establish a clear structural connection to the later argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I don't think that books should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay's position and begins the central argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you don't read them it doesent mean that other people don't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the distinct reason that other readers may value a book."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you don't like the book just ignore it and go on its simple as that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the response to disliking a book by proposing that readers leave it available."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For instens if I found a book about @CAPS1 or about the @CAPS2 fathe I would not read it for my self but I would not take it down off of the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_development",
+      "reason": "Applies the preceding leave-it-for-others reason to a specific hypothetical example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Other people might want to read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_completion",
+      "reason": "Returns to and completes the example's point that others may want the book."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It's there choice to read it not mine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the preceding point without a distinct additional organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It's like the radio know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "analogy_transition",
+      "reason": "Signals a move from library books to another form of potentially censored material."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The radio plays songs and cuts out the curis words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the radio discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I don't think that they should do that because it messies up the songs lyrics and it is going aginst the artists words.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "States the radio-specific objection and gives its supporting reasons."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The artist sings the song but people chang his or her words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the radio objection without a distinct organizing function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "To me I don't think thats right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the radio objection without advancing or closing the idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It's also like telivtion now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "analogy_transition",
+      "reason": "Signals another related example, extending the discussion from radio to television."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You see the movie in theaters or on @CAPS3 and they have bad language or bad seens in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the television example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When you watch that same movie on telivtion they take out about @NUM1 minuts of the movie because of th bad seen or they cut out the languge.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the television example but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "To me I think every thing should stay.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Broadens the position into a concluding claim after the examples of books, radio, and television."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I think if you don't want your kids to see it just block it but don't cut out parts from the movie it's not fair to the other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_and_reason",
+      "reason": "Develops the concluding position with an alternative to removing material and a fairness rationale."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If people don't like some music then just swich the radio station to another area on the radio.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to radio after the argument has moved to a broad conclusion, scattering the media-specific discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Theres no need to take the words out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier radio objection after the essay has shifted into its concluding argument, interrupting progression."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Kids are going to pick the words up in school or off the streets any way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a separate claim about how children learn words without integrating it into the preceding fairness or censorship argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I also think seence we are having to pay so much taxes I think we should get the privilage to come home and watch movies on telivtion and relax",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_ending",
+      "reason": "Ends with an unfinished, newly introduced tax-and-entitlement argument rather than completing the essay's prior reasons."
+    }
+  ]
+}

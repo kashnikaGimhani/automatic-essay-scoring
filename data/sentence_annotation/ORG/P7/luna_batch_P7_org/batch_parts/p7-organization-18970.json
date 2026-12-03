@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My mom is very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the central idea that the following examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The reason why my mom is patient is because when she goes to the beauty shop she calls @NUM1 hours of waiting not a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the beauty-shop example as support for the opening claim about her patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason she is patient is because if I don't do my chores she dozent get very upset she just ask me to do it again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a distinct second example, extending the development of the opening claim beyond the beauty-shop situation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My mom is also very patient when it comes to work because she does not get frustrated when  she has a lot of work to do like writing  a @NUM2 word paper",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds a work-related example that continues the sequence of reasons supporting the central claim."
+    }
+  ]
+}

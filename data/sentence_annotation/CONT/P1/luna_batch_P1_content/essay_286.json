@@ -1,0 +1,82 @@
+{
+  "annotation_order": 335,
+  "essay_id": 286,
+  "gold_score": 1,
+  "prompt_id": 1,
+  "trait": "content",
+  "essay_set": 1,
+  "overall": 4,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 4}",
+  "essay_text": "Dear computer co., computers have a negative effect. Why would you go outside if you could play life - like games on your @CAPS1? I lthink that the games on th @CAPS1 should be removed so people could enjoy all of the great things in life. If people weren't on @CAPS1's all day, people would pay attention to the way they're destroying nature.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear computer co., computers have a negative effect.",
+      "start_char": 0,
+      "end_char": 52,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea",
+      "reason": "States a clear position that computers have a negative effect.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Why would you go outside if you could play life - like games on your @CAPS1?",
+      "start_char": 53,
+      "end_char": 129,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Raises the concern that life-like computer games can draw people away from going outside.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I lthink that the games on th @CAPS1 should be removed so people could enjoy all of the great things in life.",
+      "start_char": 130,
+      "end_char": 239,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "questionable_support",
+      "reason": "Calls for removing games based on a broad claim that doing so would let people enjoy life's great things, without explaining why removal is warranted.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "If people weren't on @CAPS1's all day, people would pay attention to the way they're destroying nature.",
+      "start_char": 240,
+      "end_char": 343,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "questionable_support",
+      "reason": "Claims that less computer use would make people notice environmental destruction, but does not establish that connection.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

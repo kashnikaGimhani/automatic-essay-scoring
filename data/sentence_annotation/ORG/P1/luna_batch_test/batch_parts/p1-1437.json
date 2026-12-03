@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I am writing to you @DATE1 because of the concern of people that have computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the issue that frames the discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You are concerned about people whom own computers aren't spending time either excircising, enjoying nature, or not interacting with their family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening concern without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I agree with the fact that @CAPS5 people have computers they become lazy and don't spend time interacting in any activities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the writer's position after introducing the issue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was in @CAPS1 one day and made a survay, for how many people agree that not many people because of computers aren't interacting in any activities.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the position within the existing argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERCENT1 of the people I asked said they agree but of corse the others didn't care much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the survey example without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Many people @MONTH1 think it's normal but I checked a web site that specializes is weight and how to get to your feet and loose weight eazily, that web site is @CAPS3.com.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weakly_integrated_evidence",
+      "reason": "Shifts from the survey to a weight-loss website without clearly connecting that source to the preceding evidence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I read an article on the web page and on paragraph @NUM1 sec. @NUM2 it states that the obesity in the @LOCATION1 is caused by either computer and/or lazyness.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail from the website introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Of corse some people might disagree but at the same those people who disagree are big time athleats who do both.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_argument_grouping",
+      "reason": "Introduces a counterpoint about athletes, but the following anecdote does not clearly develop the claim that these disagreeing people do both activities."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I had a chate with @PERSON1, a pro @CAPS4 player he said,\"@CAPS5 I was a kid we didn't have those things we were either doing home work or playing outside with our friends. \"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weakly_integrated_evidence",
+      "reason": "The anecdote shifts to a player's childhood before computers, leaving its connection to the preceding claim about athletes who disagree unclear."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Even big time athleats agree.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the athlete point without resolving how it relates to the preceding anecdote."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Well in conclusion I agree with the fact that because of the fact that people have computers makes them lazy and do not interact with their family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure by restating the writer's position."
+    }
+  ]
+}

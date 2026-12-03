@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should certain materials such as books, magazines, movies, etc., be taken off the shelf in a library if those items @MONTH1 be offensive towards others?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the central question the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are many possible answers to this question, but I believe that if someone does not like a certain book or finds it offensive they should not have the right to take it off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Moves from the opening question to a clear position that guides the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that him/her should not be able to take it off the shelf because if that person finds it offensive, there are others who would not find it offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the first reason supporting the position: different readers may react differently to the same material."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example, @PERSON1 might want to read a book about abortion, but @CAPS1 is against and offended by that book or subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example illustrating the reader disagreement without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If that book is taken off the shelf, it is restricting other people, such as @PERSON1, who would like to learn or read about that specific subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequence within the first reason group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another reason why I think that certain books, magazines, music, or movies should not be taken off the shelf is because if one book is offensive to some people, then another book @MONTH1 be offensive to others as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_transition",
+      "reason": "Clearly signals a second reason and shifts from differing readers to the broader consequence of removing materials."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So, if there are people who find some books offensive, and are then taken away; there will be a little amount of books for the other students to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the consequence associated with the second reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Even though certain books @MONTH1 offend people, I think the book or magazine should not be removed from the library or shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Returns to the central position after the two body reasons, signaling the concluding section."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I believe that if someone does not like a certain book, magazine, movie, music, ect., that person should not have the right for that book or any other material to be taken away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the conclusion's position without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They should not be taken away because other people might want to read that book, and secondly, that would leave a lot less books for other people to read and learn information about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_summary_closure",
+      "reason": "Closes by gathering the two previously developed reasons into a final justification."
+    }
+  ]
+}

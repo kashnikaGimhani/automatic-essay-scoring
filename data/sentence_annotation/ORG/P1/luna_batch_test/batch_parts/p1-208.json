@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper editor, I have recently heard that some people think that computers have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses the newspaper salutation and frames the issue before presenting the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well i think that computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position after introducing the opposing view."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that computers have a positive effect on people because it helps make learning about other countries easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces learning about other countries as a supporting reason for the stated position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also, it helps people talk to people from different countries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the positive-effects discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another reason is that it helps people learn about different cultures, religions, or traditions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals an additional supporting reason, extending the positive-effects discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The reason why some peope think that computers have a negative effect on people is because people are spending more time on the computer than spending time with their family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_group",
+      "reason": "Introduces a distinct negative-effects group after the positive reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, people use the computer more than they use exercise machines, bicycles, or scooters.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the negative-effects group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now that you know about the positive and negative effects of computers, Which side will you choose?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a move from the presented arguments toward the reader’s decision and the ending."
+    },
+    {
+      "sentence_id": 8,
+      "text": "the one against computers or the one for computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding question by naming the alternatives."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I would choose the one for computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_position",
+      "reason": "Ends by reaffirming the writer’s position in response to the preceding question."
+    }
+  ]
+}

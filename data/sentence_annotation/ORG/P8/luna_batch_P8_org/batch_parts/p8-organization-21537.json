@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In the @DATE1 of @NUM1' I spent two weeks at my aunt's house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the visit and its duration as the setting for the experiences that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "At the time my cousins were living with her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary background about who was present."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My cousins and I are very close so we liked to spend time together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the closeness that frames the shared activities and later reflection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "On evening we decided to watch a movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the specific evening episode that the following account develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I remember it was called my bestfriend's girl.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the movie but does not perform a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So we started to watch the movie and it was super funny, we laughed constantly through out it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the movie episode and establishes the laughter that carries into the following activities."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My cousin named @PERSON1 has an awesome laugh, everytime he started to laugh I couldn't help but laugh too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal reaction within the established movie scene without changing its organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We watched the movie and afterwards we went to go get some food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly moves the account from watching the movie to the next activity."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We were all in a very good mood, making jokes and doing crazy things to make each other laugh or be funny.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the mood and behavior during the outing without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My cousins would change their voices, making then higher or lower repeating lines from the movie or just making things up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of their joking but does not establish a separate organizing relationship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That night we ate @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary event in the evening's sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When we got back to my aunt's house none of us were tired so we decided to watch a late night program called @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects returning home and not being tired to the decision to continue the evening with another program."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It was a program composed of a bunch of short cartoons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a description of the program without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They were all very funny.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief description of the cartoons within the current scene."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We would make fun of them and laugh and mimic what the characters did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the group's response to the cartoons without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We stopped watching it at about @NUM2 in the @TIME1, I was very tired but my cousins were not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Marks the late-night endpoint of the viewing and sets up the quieter activity that follows."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For awhile we just sat on the couches and talked, continuing to make jokes and say stupid things that would make us laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Carries the shared joking forward as the evening shifts from watching cartoons to sitting and talking."
+    },
+    {
+      "sentence_id": 17,
+      "text": "About a hour later we all fell asleep and continued to watch movies and just hang out for the two weeks while I was staying there.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "uneven_event_development",
+      "reason": "Compresses falling asleep and the activities of the remaining two-week visit into one sequence, leaving the transition between the specific night and the broader stay unclear."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It was probably the best time of that @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Summarizes the visit as especially enjoyable, connecting the narrated time together to the retrospective ending."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I was very happy and enjoyed my @DATE1 because of my two cousins and the time we spend together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the visit's enjoyment without adding a distinct structural relationship."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I laughed so much that my stomach would hurt all the time, but I didn't care because I was happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal reaction to the laughter within the closing reflection."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I still spend time with my cousins and laugh a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrated visit to the continuing relationship in the present."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I believe that our time spent together and shared laughter has brought us closer and more involed in each others lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Draws a relationship consequence from the shared time and laughter described in the narrative."
+    },
+    {
+      "sentence_id": 23,
+      "text": "A person who can laugh, knows how to have a good time, and is fun to be around.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Shifts from the specific cousins and their relationship to a broad claim about people who laugh, weakening the connection to the narrative's concluding reflection."
+    }
+  ]
+}

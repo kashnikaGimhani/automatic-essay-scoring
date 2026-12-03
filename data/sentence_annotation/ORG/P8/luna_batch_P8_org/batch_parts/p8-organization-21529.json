@@ -1,0 +1,232 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "                                  \"@CAPS1 @DATE1\" @CAPS2 my brother graduated @CAPS1 year it was a great time in our lives .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the brother’s graduation and frames the period as the central experience developed in the story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We all were having fun daily because it was like my brother didn't have rules any more this made him a lot more fun to be around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains why the brother’s graduation changed the family’s shared experience and prepares for the activities that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "At the beginning of the @DATE1 my brother and I were going fishing almost daily with our friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring fishing activity that motivates the later trip."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was a very fun for all of us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general reaction to the fishing without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We all got to hang out and stay connected because there is nothing ells to do in our small town except for go to the lake and fish for bass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Connects the regular fishing outings to the group’s closeness and establishes why fishing matters to them."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS2 he graduated everyone close to the family gave him gifts like money or presents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the established graduation context to the gift-giving that prompts the trip plan.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": "  @CAPS2 he graduated everyone close to the family gave him gifts like money or presents."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My mother however couldn't decide what she wanted to get him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the problem that leads to the mother’s eventual gift idea."
+    },
+    {
+      "sentence_id": 7,
+      "text": " @CAPS2 she saw us always going up to the lake to go bass fishing she had an idea, she would send my brother and a couple of his friends on a fishing trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the family’s established fishing routine to the mother’s solution for the gift problem."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My brother was very excited to here her plan.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the plan without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They spent many hours searching for a place for him and his friends to travel to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an intermediate step in planning the trip."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They decided on going into the deserts of @LOCATION1 to a huge lake to camp at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Completes the planning stage by specifying the destination that becomes the setting for the ensuing events."
+    },
+    {
+      "sentence_id": 11,
+      "text": "  I myself thought this was a very cool plan and i was happy for my brother.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses the narrator’s reaction to the plan without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Little had I known my brother was planing on taking me with him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Changes the narrator’s role from observing the plan to becoming part of the trip."
+    },
+    {
+      "sentence_id": 13,
+      "text": "He told me his plans of who he would be taking a couple weeks before it was time to depart.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the narrative from the trip’s plan to the narrator’s inclusion shortly before departure."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was so excited!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses an emotion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My brother said we would be taking our friend @PERSON1 on the trip with us witch was cool because he is a fun person to be around.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies another traveler and gives a reaction, without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 16,
+      "text": "He was so so happy @CAPS2 we told him he was going because he loves bass fishing more than us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the friend’s response to the invitation as ordinary scene information."
+    },
+    {
+      "sentence_id": 17,
+      "text": "   Immediately @PERSON1 ran out to the garage to get his camping and fishing gear ready for the trip as did we @CAPS2 we got home that night.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Shows the travelers preparing for the already established trip."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Two weeks later we all departed for a two week trip to the deserts of eastern @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly transitions from preparations to the journey itself."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The first day we were in eastern @ORGANIZATION1 before we even found the place we were going to stay at we went to a huge reservoir to go fishing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Begins the trip’s event sequence and establishes that fishing happens before they reach their campsite."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERSON1 almost caught a huge @NUM1 inch bass however his line on his fishing rod broke.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an incident during the first fishing stop without a distinct structural effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "My brother and I laughed at him and he was mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group’s reaction to the fishing incident."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We spent the first night on the side of the road in the near freezing dry @LOCATION1 air because we had accidentally gone a day early and our camp sight was occupied in the campground.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the travelers spend an unexpected night by the road, making the setback understandable."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We were unhappy about it at the time but now we look back on that night with great laughter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Returns to the earlier unexpected night and connects their initial unhappiness to their later amused perspective."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The next few days went by with much fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the narrative forward from the first night to the remainder of the trip."
+    },
+    {
+      "sentence_id": 25,
+      "text": "We met some collage students from @ORGANIZATION1, they were very chill people to hang out with we all joined around the camp fire and told jokes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a new social episode that leads directly to the group’s shared joking and laughter."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We laughed for probably a half an hour @CAPS2 one of the guys told us about some funny collage party things that had happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Develops the campfire episode by identifying the story that sustains the group’s laughter."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@CAPS1 @DATE1 was a very interesting @DATE1 that was full of laughter and joy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the trip as a whole and provides closure by returning to the essay’s opening time frame."
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Many people think that @ORGANIZATION1 is just like any other.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Opens with the ordinary expectation that the following account challenges."
+    },
+    {
+      "sentence_id": 1,
+      "text": "These people are very wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the opening claim but does not add a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@ORGANIZATION1 @ORGANIZATION1 is very different than most.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the contrast already established without advancing the structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For you see, it is filled with humorous people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Identifies the central idea that organizes the examples to follow."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These people make up a lot of the bright side of @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds general thematic description without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Where these people are you might ask?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not independently establish a substantial narrative structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Why, they are every where.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly answers the preceding rhetorical question."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The best place to look is in the hallways, especially @DATE1 @ORGANIZATION1, during lunch, @CAPS2 after @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Locates the examples in a recurring setting and gives the reader a frame for the scenes."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Most of the people I will tell you about are friends of mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the personal cast whose examples make up the account."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are also a lot of people I don't even know the names of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the people in the setting without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There is even a teacher I'll mention something about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the teacher example that the next section develops."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well enough chit chat, lets get to it shall we?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly shifts from introductory framing into the promised examples."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I will first start with the teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Announces the first example, already clearly signaled by the preceding transition."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I forget her name but she likes to talk with a @CAPS1 accent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies and describes the teacher within the first example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "She is also very enthusiastic, @CAPS2 I do mean enthusiastic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the teacher; the emphasis does not create a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She often says, \"@CAPS3 we go!\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of the teacher's enthusiasm."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It's very funny.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief reaction to the quoted phrase."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I have never seen her without enthusiasm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the description of the teacher without a distinct structural effect."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Many of the students are really disturbed by it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a response to the teacher's enthusiasm within the example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It can be annoying at times but at least she's not all gloomy or other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a contrastive opinion about the teacher."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In fact we might even need more like her at this @ORGANIZATION1 @CAPS2 many others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Concludes the teacher example with a judgment that gives the section a clear endpoint."
+    },
+    {
+      "sentence_id": 21,
+      "text": "There is also a student who is also very enthusiastic, not all the time but quite often is he.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves from the teacher to a related student example through their shared trait."
+    },
+    {
+      "sentence_id": 22,
+      "text": "His name is @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the student's name within the introduced example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS4 is quite a jolly kid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the student without a distinct structural effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "He loves to sing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an ordinary detail of the student's behavior."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I do mean he loves to sing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Immediately repeats the established point that he loves to sing without advancing the example."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Even if he doesn't know the words to the song he is singing, he will sing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the student's singing behavior."
+    },
+    {
+      "sentence_id": 27,
+      "text": "People always joke about him around him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces how others respond to the student."
+    },
+    {
+      "sentence_id": 28,
+      "text": "The jokes are usually mean jokes, but he puts up with them @CAPS2 laughs along.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mean jokes to the student's response, developing why his behavior is notable."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I really do have to give him that much credit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the response described in the preceding sentence."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It would be hard for just about anyone to put up with such rude words, let alone laugh with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the student's response without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 31,
+      "text": "But enough of that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift away from the discussion of the mean jokes."
+    },
+    {
+      "sentence_id": 32,
+      "text": "He is very jolly @CAPS2 really makes you laugh, which is really great.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the already established claims that he is jolly and makes people laugh after the jokes discussion, with little new development."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Don't stop being funny @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A direct aside that does not substantially change the organization."
+    },
+    {
+      "sentence_id": 34,
+      "text": "There is a funny pair of boys who can knock your shoes @CAPS3, perhaps even literally with what they do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the next distinct example and hints at the behavior the section will explain."
+    },
+    {
+      "sentence_id": 35,
+      "text": "These two boys, named @PERSON3 @CAPS2 @PERSON1, are very humorous, as well as dangerously humorous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the boys and characterizes them within the new example."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Ever heard of a @CAPS6?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces the toy that the following explanation and account of the boys' behavior depend on."
+    },
+    {
+      "sentence_id": 37,
+      "text": "It is a brand of a toy that is very fun for little kids, as well as big kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Explains the toy before describing the boys' unusual way of playing with it."
+    },
+    {
+      "sentence_id": 38,
+      "text": "This toy is shaped like a bowl.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a descriptive detail in the toy explanation."
+    },
+    {
+      "sentence_id": 39,
+      "text": "You turn it inside out, aim the rim at the ground, @CAPS2 drop it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the toy's ordinary operation as part of the setup."
+    },
+    {
+      "sentence_id": 40,
+      "text": "When it hits the ground, it pops up into the air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the explanation of how the toy works."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Well, @PERSON3 @CAPS2 @PERSON1 love playing with the @CAPS6, so much to the point that they found a new way to play with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Connects the toy's setup to the boys' specific and consequential new way of using it."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Instead of hitting the ground with it, they hit each other with it!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Reveals the unexpected change in how the boys play with the toy."
+    },
+    {
+      "sentence_id": 43,
+      "text": "They love to hurt each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the behavior just described without a separate structural function."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Eventually, though, the @CAPS6 got very worn out @CAPS2 tore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the toy episode toward its consequence after repeated rough use."
+    },
+    {
+      "sentence_id": 45,
+      "text": "It needed to retire from its rough job, but @PERSON3 @CAPS2 @PERSON1 wouldn't let it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the toy's worn condition to the boys' refusal to stop playing with it."
+    },
+    {
+      "sentence_id": 46,
+      "text": "They just couldn't stop playing with it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the boys' continued play without adding a distinct structural step."
+    },
+    {
+      "sentence_id": 47,
+      "text": "@PERSON2, @CAPS9, @CAPS2 I haven't seen them playing with it lately.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Abruptly introduces different people in a comment about the toy, leaving their connection to the boys' episode unclear."
+    },
+    {
+      "sentence_id": 48,
+      "text": "We think it might have broke.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a tentative explanation for the toy's absence from play."
+    },
+    {
+      "sentence_id": 49,
+      "text": "Ha ha!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief reaction that does not alter the event sequence."
+    },
+    {
+      "sentence_id": 50,
+      "text": "Never go wondering throught the hallways with @PERSON2, even if you have a destination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a new hallway anecdote with a clear warning that frames the example."
+    },
+    {
+      "sentence_id": 51,
+      "text": "Trust me on this, you don't want to!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the warning without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 52,
+      "text": "@PERSON2 gets destracted very easily in the hallways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the reason for the warning and prepares the behavior described next."
+    },
+    {
+      "sentence_id": 53,
+      "text": "If she sees someone that she's wants to talk to, she doesn't tell you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a step in the hallway behavior that explains the distraction."
+    },
+    {
+      "sentence_id": 54,
+      "text": "She just twirls around @CAPS2 rushes over to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the behavior introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 55,
+      "text": "For this, always have her take the lead if you do go with her; at least you'd know when she wonders @CAPS3 the trail.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Draws a practical consequence from the described behavior and completes the warning's rationale."
+    },
+    {
+      "sentence_id": 56,
+      "text": "Never the less, @PERSON2 is still very humorous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Turns from the inconvenience of the hallway behavior to the humorous quality that connects this example to the essay's subject."
+    },
+    {
+      "sentence_id": 57,
+      "text": "She makes lots of random sounds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces one humorous behavior within the example."
+    },
+    {
+      "sentence_id": 58,
+      "text": "You get completely @CAPS3 guard @CAPS2 just can't help to laugh at how weird sounding those sounds are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the reaction to the sounds without a distinct structural effect."
+    },
+    {
+      "sentence_id": 59,
+      "text": "@CAPS9 on the other hand, not only does sounds but also does hilarious facial expressions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly shifts to a second person's complementary humorous behaviors."
+    },
+    {
+      "sentence_id": 60,
+      "text": "She always tries to mimic the funny things her goats @CAPS2 pets do when she tells us about them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of the second person's behavior."
+    },
+    {
+      "sentence_id": 61,
+      "text": "Together, @CAPS9 @CAPS2 I are very funny.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the two people as a pair before moving to their shared activities."
+    },
+    {
+      "sentence_id": 62,
+      "text": "In the @DATE1 finals started, we were drawing such goofy pictures of each other @CAPS2 random things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins a specific shared incident that develops the preceding statement about their joint humor."
+    },
+    {
+      "sentence_id": 63,
+      "text": "I drew her as a stick figure going to the moon, but the moon was very far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the drawing within the shared incident."
+    },
+    {
+      "sentence_id": 64,
+      "text": "We cracked up!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the reaction to the drawing without a distinct structural effect."
+    },
+    {
+      "sentence_id": 65,
+      "text": "She once redrew a little comic her brother thought of more than a year or two again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another humorous example without explicitly connecting it to the drawing incident."
+    },
+    {
+      "sentence_id": 66,
+      "text": "In the comic, it was a very ugly man who was telling his friends that they were going to a night club, but the ugly man turned out to be a woman.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the content of the comic introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 67,
+      "text": "During finals, there was also a guy pulling is friend through the hallways by the arm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another humorous observation from the finals setting."
+    },
+    {
+      "sentence_id": 68,
+      "text": "The friend said that it was very comfy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the friend's response within the hallway incident."
+    },
+    {
+      "sentence_id": 69,
+      "text": "Then, they told a teacher about it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the next action in the hallway incident."
+    },
+    {
+      "sentence_id": 70,
+      "text": "Ha ha ha!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief reaction that does not add a separate organizational function."
+    },
+    {
+      "sentence_id": 71,
+      "text": "So you see, @LOCATION1 is much more than an ordinary @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_closure",
+      "reason": "Returns to the opening contrast and summarizes the examples as support for the central idea."
+    },
+    {
+      "sentence_id": 72,
+      "text": "You could probably call it a clown @ORGANIZATION1 if you wanted to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the closing comparison without adding a distinct structural effect."
+    },
+    {
+      "sentence_id": 73,
+      "text": "Ha ha ha ha!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief closing laugh that does not independently develop the conclusion."
+    },
+    {
+      "sentence_id": 74,
+      "text": "You would never truly know just how many ha ha's I say a day until you visit, so come on over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Turns the central idea into an invitation that gives the essay a direct closing gesture."
+    },
+    {
+      "sentence_id": 75,
+      "text": "We will let you join the fun!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Completes the invitation and closes on the welcoming experience established by the essay."
+    }
+  ]
+}

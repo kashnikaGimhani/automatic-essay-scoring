@@ -1,0 +1,69 @@
+{
+  "annotation_order": 5,
+  "essay_id": 8936,
+  "gold_score": 0,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 0,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 0,
+  "language": 0,
+  "narrativity": 0,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 0.0, 'language': 0.0, 'narrativity': 0.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "The author might have concluded this story because it like a downfall. Which mean like right now he�s at the bottom and got to make it to the top. He is going to start over and take the test again, but thes time he is not going to fail.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author might have concluded this story because it like a downfall.",
+      "start_char": 0,
+      "end_char": 70,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the interpretation but adds no distinct explanation beyond the following sentences.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Which mean like right now he�s at the bottom and got to make it to the top.",
+      "start_char": 71,
+      "end_char": 146,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "Interprets Saeng’s situation as a low point she can overcome, explaining the ending as a movement toward recovery.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "He is going to start over and take the test again, but thes time he is not going to fail.",
+      "start_char": 147,
+      "end_char": 236,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specific_supporting_detail",
+      "reason": "Uses Saeng’s vow to retake the test as concrete support for beginning again; the prediction that she will pass is a hopeful inference, not a confirmed outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

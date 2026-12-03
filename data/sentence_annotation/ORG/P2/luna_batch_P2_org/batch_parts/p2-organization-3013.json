@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A book represents a person's beliefs and feelngs about a topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Opens with a general framing idea that leads into the essay's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Therefore censoring books is wrong because it goes against freedom of speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position and gives a guiding reason for the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I do not believe books, or other media should be removed because while it @MONTH1 be offensive, if it is the truth about something then we need to read about it to prevent tragedies from happening again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_preview",
+      "reason": "Broadens the position to other media and previews the argument about learning from past events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "A person who finds a topic offensive isn't forced to read about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If we do not accept other people beliefs, we are just as prejudice as the books we are trying to censor.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the opening position without distinctly advancing or closing an idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Many books that are threatened by censorship are books about historical facts, such as the holocaust.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces a distinct body reason focused on preserving books about historical events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think we have the right to know about important events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the historical-events argument without a separate structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For one reason, if we forget about such things, than they are more likely to be repeated.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the right to know history to the consequence of preventing its repetition."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Do we really want the murder of millions of people to be repeated?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the preceding concern without establishing a distinct structural shift."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Just becaused we are ashamed of something dosen't mean we should sweep it under the carpet where it can lay hidden waiting to stike again like a hungry alligator.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the historical-events argument with an illustration."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Instead books about prejudice events should be kept out to show an example of how we shouldn't act.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Abruptly proposes keeping these books out, contradicting the preceding case for retaining historical books without explaining the change."
+    },
+    {
+      "sentence_id": 11,
+      "text": "While some books are censored because of shame, some are censored because a certain group of people @MONTH1 find it offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Moves from the historical-events discussion to a distinct reason for censorship, setting up the next solution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There is a much easier solution that censoring those books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_preview",
+      "reason": "Signals a response to the newly introduced reason and prepares the proposed alternative."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The offended groups should just ignore the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the proposed alternative without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If it is offensive in the first place then no one should be forced to read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the alternative within the current reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The book shouldn't be forced in any other way like posters, and television broadcast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related qualification to the proposal without a distinct structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It should be kept in a certain section of a library so parties wishing to avoid it can.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_completion",
+      "reason": "Completes the proposed alternative with a practical way to let readers avoid the material."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The main reason for a book to be censored in the first place is because someone finds in offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the offense-based reason already developed in sentences 11–16, delaying the move toward closure without clearly advancing it."
+    },
+    {
+      "sentence_id": 18,
+      "text": "However, isn't keeping someone from saying something just as offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_connection",
+      "reason": "Turns the repeated offense-based claim into a counterpoint about the harm of censorship."
+    },
+    {
+      "sentence_id": 19,
+      "text": "To @CAPS1 A @CAPS2 is a big target for censorship, but it is about treating everyone fairly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific example to the fairness point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If that book like that was censored, it would be like saying some people are better than others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's implication within the current argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Another big target for censorship in some countries is the @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parallel_example",
+      "reason": "Introduces a second example parallel to the preceding censorship example."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Censoring that book would basically tell the @CAPS4 population that they are wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second example without a separate organizational function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Censoring something is wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Begins the conclusion by restating the essay's central position."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Not only could it cause sad events to repeat themselves, offended parties can just simply avoid the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Concisely recalls the historical and reader-choice reasons developed in the body."
+    },
+    {
+      "sentence_id": 25,
+      "text": "While some books offend people, censoring a book can be just as offensive to other parties.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_synthesis",
+      "reason": "Adds the fairness argument to the concluding summary of the essay's reasons."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The simplest thing to do is to leave it up to the reader to decid if they should read it, or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Ends with a clear recommendation that closes the newspaper-directed argument."
+    }
+  ]
+}

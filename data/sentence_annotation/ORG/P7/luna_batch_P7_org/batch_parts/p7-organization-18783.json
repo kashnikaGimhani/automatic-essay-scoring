@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I  am patient  every  even  this  year  for  @CAPS1 so  I can get  some  @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring wait for @CAPS1 and the desired @CAPS2, which the next sentence explains."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was buying  @CAPS2  but  I can�t buy  any more  because   @CAPS1 is  coming up  that  why I half to be  patient because it will seen longer  if  I keen getting excited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the anticipated @CAPS1 requires patience and connects excitement to the experience seeming longer."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Every day  is  patient sometimes I can�t wait to  get  out  of  school so  I can  play.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from waiting for @CAPS1 and @CAPS2 to wanting school to end, without connecting this separate wait to the established episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I�m always trying to be patient because it�s one holiday after another each one gets more exiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns from the school-related wait to the holiday anticipation, linking the repeated holidays to why patience is difficult."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Every kid tries but being patient is one of the most hard thing to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general judgment about patience without distinctly organizing or advancing the events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "How I�m patient is I act like nopthing  exciting  is even comimg up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Provides a strategy for managing anticipation, connecting to the earlier explanation that excitement makes waiting feel longer."
+    }
+  ]
+}

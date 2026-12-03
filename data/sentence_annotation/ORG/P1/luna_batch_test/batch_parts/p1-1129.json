@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, This eara are all about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and opens by introducing the essay's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers @CAPS1 a benefit to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's overall position before the reasons are developed."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It increase the hand-eye coordination, talking skills and easy knolage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists supporting claims without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first paragraph @CAPS1 about hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the first reason and introduces the hand-eye coordination group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This @CAPS1 a important skill because it helps with physical movements, using your hands for example.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an explanation and example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Studys have shown that @NUM1 out of the @NUM2 have improved hand-eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the hand-eye coordination group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also it help kids @CAPS1 that it stimulates the nerves in the hands and brain for kids that have had sergery on there hands.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Last years study has shown that @PERCENT1 of kids have improved hand movement faster than regular therpy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting detail within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Secondly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from the first reason to the communication reason developed next."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The importance of computers have been commucation like email or aim.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the second distinct reason, following the announced sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This @CAPS1 great for penpals because it saves time for responses from mail and money because there @CAPS1 no mailing to places and when you email them there will be a fast responce.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains benefits within the communication reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also this will help people that are shy around people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related communication benefit."
+    },
+    {
+      "sentence_id": 12,
+      "text": "A study has shown that @PERCENT2 of shy kids have increased the talkative skills in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence within the communication group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Also most talkative skills will help kids today with there confidence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication reason with a related benefit."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finaly, the computer @CAPS1 a helpful knolage tool to use.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final reason and opens the knowledge-tool section."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Most book will be more chalanging to find because there @CAPS1 allways extra information that @CAPS1 not needed and will take longer to find.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the knowledge-tool reason with a comparison."
+    },
+    {
+      "sentence_id": 16,
+      "text": "With a computer all you need to do @CAPS1 to type in what info your looking up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how computers address the difficulty described in the preceding sentence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"@CAPS1 an easy sensation\" said time magazine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting quotation within the knowledge-tool section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "That was one great comment from time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "The detached reaction to the quotation interrupts the explanation, which then resumes with another example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In school however there are helpful tips that are making it eager and easyer to find with bookmarks that you can find that are faster because all there @CAPS1 to do @CAPS1 go up to bookmarks and find the websight and click and thats it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of finding information with a computer."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In conclusion the ecra of computers are becomingly more popular by the hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Explicitly signals the ending and begins a concluding statement."
+    },
+    {
+      "sentence_id": 21,
+      "text": "And the benfit of the computer like hand-eye coordination, talkative skills and more and easy knolage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recap",
+      "reason": "Returns to the essay's reasons in a final recap, completing the conclusion."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "annotation_order": 844,
+  "essay_id": 18794,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 7,
+  "content": 1,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 7}",
+  "essay_text": "Patient is like your waiting for something and you don't complain its taking to long, and your just sitting there waiting quietly. Here is an example. One time I was waiting to go get a check up at the docters and your sitting there quiet reading a magazine and just sitting there. Theres an example on being patient",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient is like your waiting for something and you don't complain its taking to long, and your just sitting there waiting quietly.",
+      "start_char": 0,
+      "end_char": 130,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as quiet waiting, the idea illustrated by the following doctor's-office example.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here is an example.",
+      "start_char": 131,
+      "end_char": 150,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift from the general description to the example that follows.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "One time I was waiting to go get a check up at the docters and your sitting there quiet reading a magazine and just sitting there.",
+      "start_char": 151,
+      "end_char": 281,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Provides the doctor's-office example announced in the preceding sentence and connects it to the opening idea of patient waiting.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Theres an example on being patient",
+      "start_char": 282,
+      "end_char": 316,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the example framing already given before the doctor's-office account, adding no meaningful resolution or reflection.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

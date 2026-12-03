@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think @CAPS1's should use computer's so they can help their self's by using a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opinion_opening",
+      "reason": "Opens with the writer’s position, establishing the letter’s central direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First @CAPS1's should use computers because if they wanted to take notes on what their doing they can just go on the computer and write it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces a first reason and begins an ordered progression from the opening opinion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The Computers are faster than just writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "On a computer all you have to do is type.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the existing computer-use argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You can use a computer to look up what ever you want to look for example: the teacher ask to look up a giraffe.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example of computer use within the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The only place you can find a giraffe is if you go on the computer and search a giraffe.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That's a reason how to look up things it is easier to look up things instead of looking it up the most way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the lookup example as a reason before the essay moves to another point."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Lastely, if you have a project you have to and it involves pictures and you dont know how to find it all you just to do is go on the computer find what you searching for and then we are done after you found everything that you see @CAPS2 to let students use computers insde classroom/schools for the they can get easy help.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "The project example runs into a loosely attached final appeal, leaving the last idea and the essay’s closure poorly integrated."
+    }
+  ]
+}

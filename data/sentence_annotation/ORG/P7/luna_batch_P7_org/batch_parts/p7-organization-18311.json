@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is the story of a boy who became a prince, and a girl who needed one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the prince-and-girl premise that the later meeting and waiting develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This is a story of love, of course.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Narrows the opening premise to love, framing the relationship that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Usually those kinds are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general aside without a distinct effect on the story's progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My name is @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the first-person narrator before the account of her circumstances."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Everyone calls me @CAPS1, though I�m empty on the inside, i goess.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds characterization but does not establish a distinct connection between story stages."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There�s gore for a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief aside does not clearly organize or redirect the developed narrative thread."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Mom died when I was just six years old.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the loss that explains the later account of the father's grief and the narrator's patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And in the ten years since then, my @CAPS2 has wasted away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves forward from the mother's death to the father's decline over the following years."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He�s always there, in her old chair.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the father's present condition to the earlier loss by placing him in the mother's chair."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Sometimes I hear him cry @CAPS7 night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the father's grief established by his decline and his presence in the old chair."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He�s useless now, but I�m patient with him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the father's condition to the narrator's patience, establishing a theme developed later."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I spend most of my time away from home reading @CAPS7 the park, doing odd jobs for some extra cash, running along the endless sidewalks of our town.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists the narrator's activities without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I know that it�s not just @CAPS2 who I�m waiting on, love me too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Broadens the waiting thread from the father to the narrator's desire for love, leading into her need for somebody."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I need somebody.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies the desire for connection that motivates the later significance of meeting @CAPS3."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I keep pushing the thought away but the truth is, I spend all of my time waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_development",
+      "reason": "Makes the waiting theme explicit before the boy's arrival gives that waiting a new focus."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Waiting pays off though, sight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Previews a payoff to the established waiting that the following encounter supplies."
+    },
+    {
+      "sentence_id": 16,
+      "text": "One day in the park a boy walked up to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the encounter that fulfills the preceding preview of the waiting paying off."
+    },
+    {
+      "sentence_id": 17,
+      "text": "He was tall and thin, with short brown hair and bright blue eyes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the boy without a distinct structural effect on the event sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "His name was @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides identifying detail within the established encounter."
+    },
+    {
+      "sentence_id": 19,
+      "text": "He told me he�d seen me here before and asked why I read here instead of home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Develops the initial encounter through the boy's recognition and question about the narrator's park routine."
+    },
+    {
+      "sentence_id": 20,
+      "text": "And that day was the first day with @CAPS3, my prince.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks the encounter as the start of the relationship anticipated by the opening prince-and-girl premise."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I wasn�t just @CAPS1 anymore, I was @CAPS1 and @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Shows how meeting @CAPS3 changes the narrator's sense of identity and develops the relationship's significance."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS3, who saved me from myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Continues the narrator's account of how @CAPS3 affected her after the relationship's turning point."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS3, my other half.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief characterization of the relationship without a distinct new structural contribution."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS3 , who dis appeased three weeks after I met him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the disappearance that changes the relationship from the earlier meeting and closeness to renewed waiting."
+    },
+    {
+      "sentence_id": 25,
+      "text": "He�s gone hasn�t showed up since @CAPS7 night I cry, right there with my @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects @CAPS3's absence to the narrator's return to waiting and to the earlier shared grief with her father."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Every day I wait for him in that same park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the aftermath of the disappearance through continued waiting at the setting of their first meeting."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I�m patient with him now, too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Connects the patience shown toward her father earlier to her patience while waiting for @CAPS3."
+    },
+    {
+      "sentence_id": 28,
+      "text": "This is a story about a boy who is a prince, and a girl who waits for him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the opening prince-and-girl framing while reflecting the story's shift from needing a prince to waiting for him."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I never knew there were so many ways to say goodbye.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Introduces a reflection on loss that brings together the mother's death, the father's grief, and the relationship with @CAPS3."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Holding hands, like when mom passed away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the reflection on saying goodbye to the earlier loss of the narrator's mother."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Hearing @CAPS2 cry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the father's grief already developed in the account, as another form of saying goodbye."
+    },
+    {
+      "sentence_id": 32,
+      "text": "A quick kiss with @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Brings the later relationship into the reflection on goodbye alongside the earlier losses."
+    },
+    {
+      "sentence_id": 33,
+      "text": "But I know how to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Returns to the central patience theme after reflecting on the story's different losses."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I�m still waiting for a hello.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the ongoing wait for @CAPS3, linking the ending to the encounter and disappearance."
+    }
+  ]
+}

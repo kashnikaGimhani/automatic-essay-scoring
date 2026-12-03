@@ -1,0 +1,56 @@
+{
+  "annotation_order": 378,
+  "essay_id": 18296,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 8,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 8}",
+  "essay_text": "The time I was patients with my little brothers! I was baby sitting and they wouldn�t lison to me or my other sister and I just relaxed and got on the floor and played with them after that all went well.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I was patients with my little brothers!",
+      "start_char": 0,
+      "end_char": 48,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the babysitting experience that the next sentence develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was baby sitting and they wouldn�t lison to me or my other sister and I just relaxed and got on the floor and played with them after that all went well.",
+      "start_char": 49,
+      "end_char": 203,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the brothers' refusal to listen with the narrator's patient response and the successful outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

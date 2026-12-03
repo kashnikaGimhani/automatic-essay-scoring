@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A wize man once said patience is a is a vertue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience claim that the later story and reflection revisit."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Lets find out if that wize man is right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews a test of the claim, fulfilled when the package arrives and the narrator reflects on patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I�m going back @DATE1 years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift into the past, establishing the time frame for the events that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had just talked to my parents I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the conversation but does not establish a distinct progression or connection beyond the following dialogue."
+    },
+    {
+      "sentence_id": 4,
+      "text": "�@CAPS1, call you by me this lego for @CAPS2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides dialogue within the conversation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "� �@CAPS3�, @CAPS5 said then @CAPS5 asked me to move.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the exchange and advances the interaction toward the narrator moving aside.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "�@CAPS3�, @CAPS5 said then @CAPS5 asked me to move."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I kindly moved out of her way and @CAPS5 ordered it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the request to move with the narrator's response and the ordering of the item."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It was @DATE1 when I asked her �@CAPS1 do you know my lego is coming?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Returns to the anticipated Lego delivery and develops the waiting thread through the narrator's question."
+    },
+    {
+      "sentence_id": 8,
+      "text": "� @CAPS5 said �it should be here before or after @CAPS2.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Provides an expected delivery time that gives context for the subsequent checking and continued wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS5 said �it should be here before or after @CAPS2."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I replied with an @CAPS7.K..",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reply does not establish a distinct structural connection to the later stages."
+    },
+    {
+      "sentence_id": 10,
+      "text": "it was the week before @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the mail check before the expected delivery period, clarifying the timeline."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I had cheaked the mail.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces an early check for the anticipated package, developing the waiting episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "�no package� I thought to my self.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The absent package explains the narrator's continued search at the porch."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So I checked the porch nothing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the search after the mail check and records that the package is still absent."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A week after @CAPS2 the mail man came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the timeline to a later stage when the anticipated delivery can occur."
+    },
+    {
+      "sentence_id": 15,
+      "text": "On top a package I could see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Presents the package after the arrival, fulfilling the earlier expectation that it would come."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It turns out the wize man was right patience is a vertue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the opening claim and connects it to the outcome of the waiting episode."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure and reflection",
+      "reason": "Identifies the preceding delivery story as an instance of patience, closing the episode."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I also learned its better to wait for some things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a lesson from the completed waiting experience, giving the narrative a connected closing reflection."
+    }
+  ]
+}

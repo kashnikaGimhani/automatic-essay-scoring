@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "We've all heard the songs on the radio that are censored by constant beeps because of bad words, and we've all seen  @ORGANIZATION1 shows and movies that are the same way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens with familiar examples to introduce censorship across media."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Books and magazines are censored the same way by either blocking out the offensive language or replacing the letters with astrics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of censorship without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Numerous amounts of people see no harm in this and support it, while others think that it is no big deal because, eventually, people are going to end up seeing the bad things anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_context",
+      "reason": "Introduces differing views that frame the issue before the essay develops its argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If you were an author, musician, or director, wouldn't you want your work to be seen and published as you had originally written it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Shifts from the general debate to a distinct argument about creators' control of their work."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Most of those people would, and get angry when their work is edited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support for the creator-focused argument without a separate organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They want their work to be heard, and sometimes editing out the disrespectful things cause the message not to be understood as clear as it would be with those certain words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the creator-focused reason with an explanation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This can also cause the original message to be completely missed, and the work could end up meaning something totally different then what it was originally supposed to mean.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the consequence of editing within the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "However, another question arises: If you were a parent, would you want your kids to see those inappropriate scenes in movies, or hear harsh words in music?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Clearly introduces a distinct parental concern, changing from creators' interests to children's exposure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Most would not want that at all and strongly encourage editing out things that their children are too young to hear and understand.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-concern idea without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Eventually, though, kids are going to be faced with those things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Responds to the concern just raised by arguing that children will encounter the material eventually."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In conclusion, cenorship should just be ignored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and states the essay's position."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Children are going to end up hearing bad words, seeing inappropriate things, and reading offensive passages in books or magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Returns to the children's-exposure point to support the concluding position."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Censoring things can mess up the original message being brought to attention and anger many authors and musicians.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Brings back the earlier creator-focused reason as a second basis for the conclusion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There are loads of harsh things in the world, its impossible to just edit them all out",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a broad closing claim that reinforces the essay's position."
+    }
+  ]
+}

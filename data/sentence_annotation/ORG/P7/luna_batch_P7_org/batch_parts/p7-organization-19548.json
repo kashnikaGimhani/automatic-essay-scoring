@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On a fine @DATE1 day I was heading toward the @CAPS1 office.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip to the office that the following events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I wasn't pleased.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the situation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I didn't want the son to get there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds reluctance but does not establish a distinct later connection or development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But it did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Contrasts the preceding reluctance with arrival, moving the episode toward the office visit."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When we got inside, my mom went to the checkin lane",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the visit from arrival to the check-in stage."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I just sat down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an ordinary action during check-in without a distinct effect on the episode's progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When my mom got done she sat right next to me and we waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the completed check-in to the ensuing wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And we waited and waited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the established wait but does not add a distinct stage or connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We waited for about @NUM1 minutes until the @CAPS1 came and called us in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Develops the waiting stage and connects its end to being called in."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Right when we get into his office a nurse came in and checked my temperature, heat beat, ex.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the visit from being called in to the examination."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When she was done and left we waited and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the nurse's examination to a new waiting period."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We sat there for @NUM2 minutes before the @CAPS1 came in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the second wait and connects its end to the next stage of the visit."
+    },
+    {
+      "sentence_id": 12,
+      "text": "when he was done we checked out and left and @CAPS2 don't have to go there again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the visit with checking out and leaving, then connects that outcome to not needing to return."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On my way to @LOCATION1 to visit my dad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the destination and purpose of the trip that the following car-ride account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "While in the car there is food and I brought along my @ORGANIZATION1 @CAPS1 to keep me busy, I brought my @CAPS1 along because it would be annoying if I ask are we there yet?� very @NUM1 minutes, and I knew that a @NUM2 hr drive would need some intertament.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the long drive and anticipated annoyance as reasons for bringing entertainment, setting up the activities that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Most of the time I would be playing games so time goes by fast, if I don�t play games then I eat a snack, play with my baby cusihs, @PERSON1, and sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Develops the established need to stay occupied into a sequence of activities for passing the time."
+    },
+    {
+      "sentence_id": 3,
+      "text": "After awhile of that I sit back and relax.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip forward from the activities in the previous sentence to a later, more relaxed stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The whole trip is @NUM2 hrs but by doing all that it seems to be more like @NUM4 or @NUM5 hrs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the episode by connecting the earlier activities to the perception that the trip felt shorter."
+    }
+  ]
+}

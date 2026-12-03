@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think computers are good, because some people dont have phones so @CAPS1 a good way to conect with people you know, also meet new people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_first_reason",
+      "reason": "States the position and begins the first reason, establishing a recognizable starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Second some people are going to collage when there done with high school so you could just look on the computers and find one you like and pricess, also find ways there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Introduces a second reason, continuing the essay's recognizable sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Third reason is ahopping if a holiday is coming up you could check online and find stuff for cheap and nice to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Signals a third reason and continues the sequence of distinct points."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You could also order it to your house online if you dont got alot of time to go shopping.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the shopping reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 some reasons why I think online is good you could chat, find places and pricess, collages and also shop online @CAPS1 why online is good.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_recap_and_closure",
+      "reason": "Attempts to recap the reasons but compresses them into an unclear list and leaves the ending structurally muddled."
+    }
+  ]
+}

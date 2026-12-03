@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once apon a time, in a land for army, there was a girl named @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the story's main character and setting before the movie-going episode begins."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One day @PERSON1 and her mom where going to watch a movie called @CAPS1 from @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the movie outing that the subsequent ticket problem and attempts develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS2 when they got to the theater, the tickets were sold and so they had to watch another movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The sold-out tickets create the obstacle that leads into their changed plan and later attempt."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It must�ve been a bad day because once they got up to the ticket sold and remember to go to!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear sentence does not establish a distinct structural connection beyond the sold-out-ticket event."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 and her mom left and went to go eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the characters from the failed theater visit to the intervening meal before they try again."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They went to a place called @ORGANIZATION1 and got in to order!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a location and routine action within the meal episode without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They ordered their food, sat back down and ate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the meal with ordinary actions that do not create a meaningful new stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Once they were done, the left and went to try again with the movie @CAPS2 when they did the line was as long as a mile!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the meal to a renewed attempt to see the movie and introduces the long line as a new obstacle."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON1�s mum just told her to be patient and wait I told about and listening to go???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's instruction responds to the long line and connects the obstacle to waiting."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When they were there, they finally got the last ticket available.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the waiting-in-line episode to its outcome by showing they obtain a ticket."
+    },
+    {
+      "sentence_id": 10,
+      "text": "After that her mom @CAPS5 �so honey @CAPS3 were patient???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear speech does not provide a reliable distinct connection beyond the preceding ticket outcome."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When they got home???  the couch, got a snack, and waited for @PERSON1�s sister and dad to get home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the story from the theater back home and establishes the family members' anticipated return."
+    },
+    {
+      "sentence_id": 12,
+      "text": "finally, they ???  withe a big surprise  and @PERSON1�s dad was holding tickets to go see the movie @PERSON1 and her mom had just seen!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the homecoming expectation into the father's arrival with tickets, advancing the family episode."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�@CAPS3 were trying to find you all day� @CAPS5 her father.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "The father's explanation connects his search to the preceding expectation that he and the sister would return."
+    },
+    {
+      "sentence_id": 14,
+      "text": "�@CAPS4 @CAPS3 couldn�t find you.� @CAPS5 her sister.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the sister's related comment without a distinct structural contribution beyond the family's explanation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@PERSON1 and her mom looked at each other and explained that they can go see the movie @CAPS3 were patient and waited in line an got the last ticket available!�",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The claim that they can go see the movie conflicts with the earlier account that they already got the last ticket and saw it, leaving the ending's event sequence unclear."
+    },
+    {
+      "sentence_id": 16,
+      "text": "�And @CAPS3 won feifty dollars too!� exclaimed @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces winning money without connecting that event to the movie-ticket episode or the family's search, leaving its place in the ending unclear."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The @CAPS6!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief, unclear final fragment has no reliably identifiable structural effect."
+    }
+  ]
+}

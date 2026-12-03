@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Bang!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "The opening sound introduces the shooting incident that the next sentence describes."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had just shot myself in the foot with a @CAPS1 gun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the injury that motivates the later doctor's visit and waiting episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It all hapened when my sister got a gun for his birth day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the earlier circumstance that leads into the shooting account."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I went up to a target and got ready to shout",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the account from getting the gun to the moment of the shooting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "that was when I got shot",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the target activity to the injury established at the story's opening."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I went to shout, that was when I got shot.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats the same getting-ready and getting-shot event without indicating a distinct occurrence, interrupting the incident's progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I went to my more and told her what happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the shooting to telling the mother, advancing the incident toward the later medical visit."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The next day we went to the doctor's office to have a look at my foot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the injury to a next-day visit, beginning the waiting episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The doctor had about @NUM1 or @NUM2 patients there not in in cluding me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds information about the patients but does not distinctly develop or disrupt the waiting sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My mom said\" @CAPS2 could take a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "The mother's warning that the visit could take a while anticipates and motivates the ensuing wait."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I am a person with barely any patience at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the anticipated wait to the narrator's difficulty with patience, setting up the waiting that follows."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We waited, and waited, and waited for an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the anticipated wait by establishing its duration before the later events in the office."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Today wasnt my kiday day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This reaction does not establish a distinct stage or connection in the waiting sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "She called out a persons name",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the first name being called, leading to the narrator's realization that it was not theirs."
+    },
+    {
+      "sentence_id": 14,
+      "text": "it was hot mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Clarifies that the called name was not the narrator's, extending the established wait."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We waited for a total of @NUM3 hours and then the doctor finally called my name.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier anticipation and not-their-name moment by showing the eventual call after a longer wait."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After the @CAPS1 got removed I went home to sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the doctor's call to the treatment's completion and the narrator going home."
+    },
+    {
+      "sentence_id": 17,
+      "text": "That was a time when I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed waiting episode by identifying it as an occasion requiring patience."
+    }
+  ]
+}

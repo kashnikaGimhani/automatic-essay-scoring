@@ -1,0 +1,192 @@
+{
+  "review_notes": "",
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I think that using computers is a good thing and it does not effect on exercising, enjoying nature, and interacting with family and friends.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "letter_opening",
+        "clear_thesis"
+      ],
+      "rubric_component": "basic introduction",
+      "confidence": "high",
+      "reason": "The opening greeting and statement of position serve as a recognizable introduction, matching the rubric's requirement for a basic intro."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here are three reasons to support my oppinion people learn more on the internet, children at school can go online to find what was for homework, and how the internet does not effect everyday life.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "run_on_listing",
+        "weak_transition"
+      ],
+      "rubric_component": "basic introduction/body",
+      "confidence": "medium",
+      "reason": "The sentence attempts to list reasons but does so in a single run‑on clause, providing a weak transition from the intro to the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason why I think using computers is good because people learn more on the internet, You know what people say, you learn something new everyday.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "multiple_clauses_without_clear_separation",
+        "underdeveloped_first_point"
+      ],
+      "rubric_component": "self‑contained idea",
+      "confidence": "medium",
+      "reason": "The first reason is introduced but the sentence merges several clauses with commas, preventing a self‑contained development of the idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well, if you are wondering about something or if you're think about something, the internet can help you find what you're looking for, @ORGANIZATION1 is a great site to find what you're looking for.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "run_on_example",
+        "weak_progression"
+      ],
+      "rubric_component": "self‑contained idea",
+      "confidence": "medium",
+      "reason": "The sentence continues the first point but strings together two ideas with commas, lacking a clear transition or separation."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It also has its own images if you need a picture for your project you need.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "isolated_detail",
+        "weak_integration"
+      ],
+      "rubric_component": "underdeveloped_argument",
+      "confidence": "medium",
+      "reason": "A supporting detail is presented without a clear link to the preceding sentence, showing poor integration."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My second main reason to why using the internet is good because if your a @CAPS1, you can go online to check what you have for each subject.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "recognizable_argument_sequence",
+        "clear_second_point_introduction"
+      ],
+      "rubric_component": "body organization - introduction of second point",
+      "confidence": "high",
+      "reason": "The sentence clearly signals the start of a second major argument, providing a recognizable structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If your a @CAPS1 and you don't want to do homework at recessthe next day from being sick.",
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "fragment",
+        "underdeveloped_argument"
+      ],
+      "rubric_component": "underdeveloped_argument",
+      "confidence": "medium",
+      "reason": "The sentence is a fragment that introduces a condition without completing the thought, breaking the flow."
+    },
+    {
+      "sentence_id": 7,
+      "text": "No, you can go online to your schools website and click on your teachers names to see what you have for homework.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Provides a concrete example continuing the second point but does not itself illustrate organizational structure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This way you can still have time to go out side, play with friends, and interact with family members.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Further elaboration of the second point; serves as content rather than structural evidence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My third and final reason to why using the internet is good is that it effects everyday life, in a good way.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "clear_third_point_introduction"
+      ],
+      "rubric_component": "body organization - introduction of third point",
+      "confidence": "high",
+      "reason": "Clearly marks the transition to a third major argument, satisfying the rubric's expectation of a basic body structure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If you don't have a t.v. and you have no idea what the weather is like, you can go online to see if it's going to be snowy, or rainy.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Provides an example for the third point without adding new organizational information."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This can tell you if you need a jacket or a rain jack, if you need to use a shovel or hold an umbrella.",
+      "proposed_label": "CONTEXT",
+      "organization_polarity": "NONE",
+      "organization_features": [
+        "none"
+      ],
+      "rubric_component": null,
+      "confidence": "high",
+      "reason": "Continues the example; not a structural cue."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The internet can be useful in everyday life.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "effective_body_closure"
+      ],
+      "rubric_component": "effective conclusion of body",
+      "confidence": "high",
+      "reason": "Summarizes the third point, providing a closing statement for the body section."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In conclusion, I think using the internet is very good and will not effect your exercise, or interacting with family.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "clear_conclusion"
+      ],
+      "rubric_component": "conclusion",
+      "confidence": "high",
+      "reason": "Explicitly signals the conclusion, fulfilling the rubric's requirement for a basic concluding segment."
+    },
+    {
+      "sentence_id": 14,
+      "text": "To support this I stated, people learn more on the internet now, children can access homework if you missed a day, and how the internet effects your everyday life in a good way.",
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "final_summary"
+      ],
+      "rubric_component": "final conclusion",
+      "confidence": "high",
+      "reason": "Restates the three main points in a closing summary, reinforcing the letter's overall organization."
+    }
+  ]
+}

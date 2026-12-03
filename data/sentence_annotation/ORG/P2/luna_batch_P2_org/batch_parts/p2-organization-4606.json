@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that some materials we have in our shelf belongs to basically anybody in the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Opens with a general position about who may access materials on the shelf."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I also think that the materials on that shelf is allowed to be removed as long as those materials get put back in that spot no matter what.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_qualification",
+      "reason": "Follows the opening with a condition that further defines the writer’s position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My experiance with books are not really that great but i do like to read at times when i have the spare time to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Introduces personal reading experience as the first body topic after the general position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When i get a book i look at the book and i observe it so that way when i take it out of the library i know i wanted to read that book and observe the great thing about the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the book example without a distinct additional organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "when i read the book im not a very fast reader but when im reading i like to know how this book is gunna end and how it begans.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reading preference within the book discussion without notably changing its structure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If i was to pick a magazine from the library i wouldn't take it out of the library cause magazines are expensive to get at times and also hard to replace if it was ever needed to be replaced.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Switches from the book discussion to magazines without linking the new topic to the preceding idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But if i was to get one i would look at the important stuff on what it is and how to get it and all that kind of stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the magazine example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "their are times when i think movies shouldn't able the library cause people could take ideas off of movies and/or steal them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Moves to movies from magazines without connecting or resolving the previous discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "movies in libraries would be expensive to pay if it was tooken from the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a cost concern within the movie discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "if i was to watch a movie i would enjoy it as much as possible cause once that day comes to turn it in their is no chance of watching it after i turn it in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Music is passion to most people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces music as another topic without connecting it to the preceding movie discussion or the main position."
+    },
+    {
+      "sentence_id": 11,
+      "text": "most people would just go out and buy some cd's or something to listen to and their are music i would listen to so that i get an idea on what to play if i ever wanted to become an musician or something like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the music discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "their are times when i would write down the lyrics to a song so that way i can understand what the singer is singing about, either that or listen to the song over and over again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another music-related detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "My point is if something comes off the shelf is should return to its rightful spot or otherwise their will be consequences and people will not be trusted much longer",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a conclusion and returns to the opening position with a final claim about removing materials."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 opinion on the effects computers have on people is they help make every day life easyier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form, states the position, and previews the reasons developed in the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First off, you can chat with people from long distances.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Introduces the first reason in the sequence previewed by the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also, it makes home work, and finding information a lot easyier as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting points within the opening overview without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Last but not least when you have nothing else to do, you can play games, and watch videos from online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another previewed benefit to the overview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One of the best things about computers is going online and chatting with @CAPS1 friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins developing the previously introduced communication reason as a distinct body section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Even if the are across the country, you can still chat with them, for free!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the communication section."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, if you can't get in touch with them, you can send them a @CAPS2-mail, and as soon as they log on, they will get your message.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the same communication section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Best of all, when you forget to write your home work down, you can go online, and ask one of your friend what it was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives another example of computer use within the communication discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Besides talking to people, you can do your homework on a computer as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Clearly shifts from the developed communication reason to the next previewed reason, homework."
+    },
+    {
+      "sentence_id": 9,
+      "text": "All you have to do is make a word document, and type with the keys.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the homework point within its section."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Let me just say this is a lot better than having to write with a pencil.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting comparison within the homework section."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Not to mention, typing a paper is a lot neater.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related detail within the homework section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also, if you are doing a report on something, all you have to do is look it up on the internet, and you'll get endless information about it, all on your computer!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related example of computer use within the homework and information section."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Last but not least, you can play games on your computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the final previewed reason after the homework section, maintaining the announced sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Whenever someone is bored doing nothing they can just turn on a computer, and play their favorite game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the games reason with an example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Not only is it fun, but it teaches hand-eye coordination as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting benefit within the games section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Some people say they don't have the money for games, but little do they know, there are millions of free online games, that any age can play.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the games argument with a response to a possible concern."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is great on a boring day when you have nothing else to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the games section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In summary, the effects computers have on people is they help make everyday life easyier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and returns to the essay's central position."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You can chat with people from long distances, and it even makes home work much easyier to complete.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the earlier communication and homework reasons as part of the conclusion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Not to mention it has fun games for people to play when there bored, or have nothing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Completes the conclusion's recap by returning to the games reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I strongly belive that computers have a positive effect on people, because of all the things they offer, and help us on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_position",
+      "reason": "Restates the position after the reason recap, giving the argument a clear final claim."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Thank you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional sign-off to complete the letter form."
+    }
+  ]
+}

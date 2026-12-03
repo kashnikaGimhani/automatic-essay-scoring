@@ -1,0 +1,128 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I was patience was one time we were @CAPS4 the store and I was @CAPS2 excited to go to the toys section.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the shopping trip and the anticipated toys section that the delays and later visit develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "�@CAPS1 we were goin to have go to the grocerys first,� said mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes that groceries must come before the anticipated toys visit, motivating the wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was really mad and mom said �be patice the quicker we do this the faster well get to the toys.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the delay to the narrator's frustration and gives a reason to wait: finishing the errand brings the toys visit closer."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS2 we are @CAPS3 done with the grocery and then we have to go to the clothes section.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the grocery errand to the next required stop, extending the wait before the toys section."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was really really mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the ongoing delay but does not establish a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Mom said �the quicker we do this the fast we get to the toys.�",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier reminder that finishing sooner means reaching the toys sooner, without adding a new development to the waiting sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS3, I had to try on clothes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the clothing task as a new obstacle after the grocery stop, further delaying the anticipated toys visit."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I hate try I on clothes,� I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a complaint about the clothing task but does not distinctly change or connect the sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then I was @CAPS2 excited because we go to go to the toys selection I was @CAPS2 happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shifts from the clothing task to reaching the anticipated toys section, advancing the established sequence toward its expected outcome."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I looked, an look an then mom said �I could pick out a toy.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the toys visit from looking around to being allowed to choose a toy."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS4 was @CAPS2 hard to choose I didn�t what to pick till I saw a cool truck.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficulty choosing a toy to its resolution when the narrator sees the truck.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS4 was @CAPS2 hard to choose I didn’t what to pick till I saw a cool truck."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS4 had big tries @CAPS4 had flames and @CAPS4 was green.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the truck but does not create a distinct structural connection beyond the preceding choice."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I asked and please please?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the narrator's request after finding the truck, advancing the choice episode toward its outcome."
+    },
+    {
+      "sentence_id": 13,
+      "text": "An mom siad �@CAPS5 u can get I was @CAPS2 happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Provides the response to the request and the narrator's happiness, fulfilling the toy-choice episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And that was a time I was paticene.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by identifying the developed shopping-trip experience as an instance of patience."
+    }
+  ]
+}

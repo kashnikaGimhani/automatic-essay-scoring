@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper people, @CAPS1 opinion's on what effect's do computer's have on people is without the computer we couldn't research important people and event's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and states the position, beginning the letter with its central argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Also we couldn't type important paper's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Adds a distinct reason to the opening preview, later developed as the second opinion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Last we can talk to other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Completes the opening preview with a third reason that is later developed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now that @CAPS1 first opinion is without the computer we couldn't research important people and events.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the first body reason and returns to the first item in the opening preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This is one of @CAPS1 reason's because if people didn't know anything about an important person they could look them up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the first reason without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For an example who is harry @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He was the @NUM1 president.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I didn't know who he was or what he did until I looked him up on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 second opinion is we wouldn't be able to type important paper's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly marks the second body reason, following the first developed reason and fulfilling the preview."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I say this because people that have @CAPS3's mostly have to type paper's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "And without the computers everything would have to be hand-writen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the second reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also some people have bad hand writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the second reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS1 last opinion is we can type to people that are online and offline.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Marks the final body reason and completes the progression through the three previewed opinions."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I say this because if you have to tell a family member, or a friend something important but, you phone is dead or broken you can e-mail them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final reason with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Or if you have a facebook you can tell them on that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the final reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Last you can I.M them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the final reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Now that you know three opinion's on what effects computer's have, people can alway's excrise around there house or around there block.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Begins a recap-like ending but shifts to an exercise idea that is not integrated with the three developed reasons, weakening the closure."
+    }
+  ]
+}

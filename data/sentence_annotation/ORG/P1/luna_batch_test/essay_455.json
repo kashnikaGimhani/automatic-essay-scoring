@@ -1,0 +1,69 @@
+{
+  "annotation_order": 226,
+  "essay_id": 455,
+  "gold_score": 1,
+  "prompt_id": 1,
+  "trait": "organization",
+  "essay_set": 1,
+  "overall": 4,
+  "content": 2,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 4}",
+  "essay_text": "People are probly on the computers chating there e-mail or making a websit or they are on youtube. Maybe the person does not like to go outside and enjoy nature or spending time with there family there are probly checking out new websites and playing games or the problay on the comper to book there vactions of seeing what is on sell a welmart. They are probly looking at or buy a new truk or they are looking at the history on all the wars and how they were started.",
+  "genre": "Persuasive letter to a local newspaper",
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative Organization evidence aligned with the gold score; CONTEXT marks sentences without distinct structural evidence and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "People are probly on the computers chating there e-mail or making a websit or they are on youtube.",
+      "start_char": 0,
+      "end_char": 98,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_grouping",
+      "reason": "Groups several related computer activities in one local idea.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Maybe the person does not like to go outside and enjoy nature or spending time with there family there are probly checking out new websites and playing games or the problay on the comper to book there vactions of seeing what is on sell a welmart.",
+      "start_char": 99,
+      "end_char": 345,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Shifts from avoiding outdoor and family time to a loose series of unrelated activities without a clear organizing connection.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "They are probly looking at or buy a new truk or they are looking at the history on all the wars and how they were started.",
+      "start_char": 346,
+      "end_char": 468,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves abruptly from looking for a truck to studying wars, leaving the ideas as a disconnected list.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

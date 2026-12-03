@@ -1,0 +1,396 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " My friend @ORGANIZATION2 received a random phone call in the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the call that initiates the central story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was his friends from high school there were three of them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the callers and their number as background."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The weird thing about that is they haven't talked much since high school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the estrangement that explains why the unexpected call surprises him."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Surprised @ORGANIZATION2 asked what was going on and how they were doing: assuming they were in jail or something in that matter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports his immediate response and assumption within the call."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Instead the friends replied and told him how they was doing and then told @ORGANIZATION2 they wanted to go on a road trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the initiating call from his assumption to the friends' unexpected request."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@ORGANIZATION2 thought to himself \"why the heck are you telling me about this\", and then said cool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives his reaction and brief response in the conversation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "what do you need from me?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the dialogue without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The friend replied saying he needed @ORGANIZATION2 to plan the trip because they did not have computers and they couldn't read maps.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the friends ask him to plan, shaping the next stage of the story."
+    },
+    {
+      "sentence_id": 8,
+      "text": "at the end of the phone call @ORGANIZATION2 finally said he would help and plan the trip out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Resolves the initial request and commits him to the planning that follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then asked the friend were he would want to go for this trip,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary continuation of the planning conversation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The friend replied I don't know i wanna see a professional baseball game and were ever @ORGANIZATION1 land is i would love to go there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the friend's preferences as content of the conversation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A week and a half went by later @ORGANIZATION2 called his friends back to tell them the plans.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly advances from the planning request to the later presentation of the itinerary."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Proudly he said after his hard work of planning for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the itinerary presentation but does not independently organize the events."
+    },
+    {
+      "sentence_id": 13,
+      "text": "its a ten day trip for you guys starting in @LOCATION1 then driving down to @LOCATION2's @ORGANIZATION1 and on the way down and back hit up (watch) a game from all five of the professional baseball teams down in @LOCATION2, then go to six flags another amusement park like @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Details the proposed itinerary within the planning scene."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The friends replied what do you mean you guys?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the surprise that changes the trip from one he plans for others to one he will join."
+    },
+    {
+      "sentence_id": 15,
+      "text": "You are coming with us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Answers the preceding question and reveals the friends' unexpected invitation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@ORGANIZATION2 was super surprised and told them :you guys haven't talked to me in about five years and then you randomly want to go on a road trip with me he said sounding kind of confused.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the invitation back to the earlier estrangement, clarifying why it surprises him."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The friends replied well we need your car and we don't know how to drive and again we don't know how to read maps.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides their explanation in the ongoing exchange."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Thinking hard about the situation @ORGANIZATION2 finally caved in and told them yes but then gave conditions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Moves the invitation discussion into the practical arrangements for his participation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "He split up tasks for his friends so he wouldn't be stuck with all of the work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reason for delegating, establishing arrangements later tested during the trip."
+    },
+    {
+      "sentence_id": 20,
+      "text": "For example he gave one of the guys the task of finding hotels and places to stay, another was finding gas stations, and the other friend had to find all the restaurants they were going to eat at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Specifies the delegated responsibilities, including the lodging task that becomes important later."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The trip had started and for @ORGANIZATION2 the vacation was much needed and unexpectedly fun and relaxing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Transitions from preparations to the trip itself and establishes its initially positive course."
+    },
+    {
+      "sentence_id": 22,
+      "text": "At lest for now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Foreshadows a change from the trip's early ease to the later trouble."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Everything was going through and working according to plan they hit up and joyfully watched four of the five baseball games and had a great time, then @ORGANIZATION1 land went above and beyond expectation, and even six flags was exiting and brought @ORGANIZATION2 and his friends back to feeling like they were in the good old high school days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Summarizes the trip's successful activities before introducing the lodging complication."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The only slight bit of worry for trouble was one of the friends became behind on his task of finding hotels and places to stay for everyone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the lodging problem that later threatens the final overnight plans."
+    },
+    {
+      "sentence_id": 25,
+      "text": "the friend had the nights were they stayed at a relatives or friends lived mostly setup.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies that some lodging was arranged while the hotel details remained outstanding."
+    },
+    {
+      "sentence_id": 26,
+      "text": "but for the hotels they were kind of last minuet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Identifies the unresolved part of the lodging arrangement, preparing for the later check."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Last few days before heading back plans were still going accordingly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a time reference and general status before the final event."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They just had one more event.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Narrows the remaining itinerary to the final event before the trouble unfolds."
+    },
+    {
+      "sentence_id": 29,
+      "text": "the giants baseball game, then stay with there old high school buddy who moved down to @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the remaining event and planned lodging."
+    },
+    {
+      "sentence_id": 30,
+      "text": "making sure they would have a place to stay for sure @ORGANIZATION2 asked the friend in charge of finding places to stay.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The unresolved lodging concern prompts him to check the arrangement."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The friend replayed with a\"no i haven't talked to him yet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Reveals that the planned overnight stay has not actually been confirmed."
+    },
+    {
+      "sentence_id": 32,
+      "text": "i will call him later.\"this made @ORGANIZATION2 a little uneasy, so he told his friend no call him now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "His unease leads directly to insisting on an immediate call rather than waiting."
+    },
+    {
+      "sentence_id": 33,
+      "text": "the friend did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate action following the request."
+    },
+    {
+      "sentence_id": 34,
+      "text": "There other friend picked up to bring bad news he was back in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Confirms the lodging problem foreshadowed by the unmade call and the unfinished hotel arrangements."
+    },
+    {
+      "sentence_id": 35,
+      "text": "@ORGANIZATION2 thought to him self I knew this trip was to good to be true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives his reaction to the newly revealed problem."
+    },
+    {
+      "sentence_id": 36,
+      "text": "On the @TIME1 of the baseball game things felt rushed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Shifts from the lodging setback to the pressured day of the final game."
+    },
+    {
+      "sentence_id": 37,
+      "text": "@ORGANIZATION2 and his friends had to leave really early because the traffic in @LOCATION2 is so random and bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the early departure that sets up the rushed drive and its consequences."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Mean while @ORGANIZATION2 for got to use the restroom and two hours into the trip to the giants game things started to take a bad turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the immediate problem that drives the final sequence."
+    },
+    {
+      "sentence_id": 39,
+      "text": "@ORGANIZATION2 had to go bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the urgent condition within the developing incident."
+    },
+    {
+      "sentence_id": 40,
+      "text": "But his friends kept him going saying the traffic is good we need to keep going.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the friends' response during the incident."
+    },
+    {
+      "sentence_id": 41,
+      "text": "which @ORGANIZATION2 listened and kept going.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the next action in the immediate event sequence."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Then traffic came to a stand still.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Reverses the expectation that they can keep moving and escalates the predicament."
+    },
+    {
+      "sentence_id": 43,
+      "text": "@ORGANIZATION2 was going to go in his pants!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses the urgency of the predicament."
+    },
+    {
+      "sentence_id": 44,
+      "text": "so he pulled off and drove down the side of the high way surprised he didn't get pulled over he miraculously ended up at giants stadium then he saw a portable potty he pulled over and raced to it,it was locked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Carries the urgent search through several linked actions to the obstacle of the locked restroom."
+    },
+    {
+      "sentence_id": 45,
+      "text": "@ORGANIZATION2 looked around and saw another one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports his next observation in the ongoing search."
+    },
+    {
+      "sentence_id": 46,
+      "text": "he takes off as fast as he could for it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the immediate action without a distinct structural effect."
+    },
+    {
+      "sentence_id": 47,
+      "text": "And yes it was open finally @ORGANIZATION2 thought to him self ecstatically!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Sets up an apparent resolution to the urgent search before the final reversal."
+    },
+    {
+      "sentence_id": 48,
+      "text": "he stepped inside but then looking at the urinal he realizes he didn't get there fast enough and embarrassingly he went in his pants.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Completes the central incident by overturning the apparent relief and revealing its outcome."
+    }
+  ]
+}

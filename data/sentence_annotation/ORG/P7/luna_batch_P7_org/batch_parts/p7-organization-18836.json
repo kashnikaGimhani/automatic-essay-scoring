@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is waiting without complaining to do something you want to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as waiting for a desired activity, which the following account develops through waiting to try the iPad."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When I was at an outdoor mail with my mom, two older sisters, younger brother, niece, and dog, I waited patiently to go to the @ORGANIZATION1 store to try out the iPad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing and the anticipated iPad experience that the next sentence fulfills."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When I did, I realized that the iPad is awesome!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier anticipation of trying the iPad and gives the waiting episode an outcome."
+    },
+    {
+      "sentence_id": 3,
+      "text": "After ward, we went to get ice cream.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the outing forward from trying the iPad to the subsequent ice-cream stop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My little brother got a root beer flavored slushie, my niece, dog, and I got vanilla ice cream.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details about what people got during the established ice-cream stop without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After I finished my ice cream I put the container on the ground and let my dog lick the rest from the bottom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an action within the ice-cream stop but does not establish a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We had spent @NUM1 hours there!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the duration of the outing after its events, providing a concluding perspective on the experience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What a surprise!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reacts to the stated duration but does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then we went home!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the outing by marking its final event after the mall activities."
+    }
+  ]
+}

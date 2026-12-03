@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever got annoid because someone kept saying be patient?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The opening question introduces the topic but does not establish a distinct event or structural connection."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have and @CAPS1 gonna tell you about the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews a patience episode that the following account develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One time I was on my way to @LOCATION1, the plane ride wasn�t as bad as what @CAPS1 gonna tell you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Begins the trip that leads into the waiting experience described next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When @CAPS3 got to @PERSON1 @CAPS3 had to pass through @PERSON1@NUM1 border it was hot!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip forward to the border, where the waiting episode begins."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I think tempeture hit @NUM2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a temperature detail without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS3 had to wait in this small room with about @NUM3 people, and they had no A. C.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the uncomfortable waiting situation that the repeated bus attempts develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All of us were waiting for the bus to come, and after @NUM4 hours a bus arrived.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the arrival of the first bus."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS3 were getting on as about @NUM5 people came barging in front, @CAPS2 @CAPS3 miss that bus.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects people cutting in line with the family missing the first bus."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then @CAPS3 waited again for a bus the after @NUM6 hours a bus arrives agains @CAPS2 were trying get on then again @CAPS3 get pushed out of the way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_attempts",
+      "reason": "Shows a second wait and boarding attempt, developing the setback beyond the first missed bus."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS2 @CAPS3 missed that bus",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Completes the second failed boarding attempt established in the preceding sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was @CAPS2 fustrated @CAPS2 did my family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the frustration resulting from the repeated missed buses."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another thing I got frustrated at was there were thousand�s of flys all over the place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another discomfort within the waiting episode but does not distinctly change its progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2 @CAPS3 waited after @NUM4 more hours a bus arrives but my little brother was in the bathroom @CAPS2 @CAPS3 missed that bus",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_attempts",
+      "reason": "Develops a third bus attempt and gives a new reason the family misses it."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS2 my mom was telling me to calm down and be patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Introduces the mother's advice that frames the narrator's continued patience."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS2 I stayed patient until the @NUM8 th bus came,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the narrator enduring the setbacks until another bus arrives."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS3 got on but the bus didn�t go where @CAPS3 were suppose to @CAPS2 @CAPS3 had to go back to the same place @CAPS3 were in, but again my mom says stay patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects boarding the bus to the wrong destination and return, while the repeated advice sustains the established patience thread."
+    },
+    {
+      "sentence_id": 16,
+      "text": "One of the officers over at the place saw how long @CAPS3 were waiting @CAPS2 once the next bus arrived after @NUM9 hours and @NUM10 minutes he held everybody else up let me and my family get on, and tolled the driver �take them by there self,�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "After the extended waits and wrong bus, the officer's intervention changes the family's circumstances and gets them aboard."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS2 @CAPS3 had the bus to our selfs, and you know what it was all worth it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the officer's intervention with the family's ride and reflects on the preceding difficulties."
+    }
+  ]
+}

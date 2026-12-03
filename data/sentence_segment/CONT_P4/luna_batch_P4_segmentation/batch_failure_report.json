@@ -1,0 +1,32 @@
+{
+  "total": 1000,
+  "successful": 997,
+  "failed": 3,
+  "pending": 0,
+  "collection_complete": true,
+  "retry_attempted_count": 0,
+  "failures": {
+    "10204": {
+      "category": "response_validation",
+      "reason": "sentence 6 text differs too much at offset 701; similarity=0.60; model='Also, �The \"winter hibiscus� was in the ground now, and @CAPS1 tamped down the s'; original='Also, �The \"winter hibiscus� was in the ground now, and @CAPS1 tamped down the s'",
+      "attempt": 1,
+      "batch_id": "batch_6b0f91e0d7b48190911c43a29f3f7116",
+      "retry_attempted": false
+    },
+    "10515": {
+      "category": "response_validation",
+      "reason": "sentence 1: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0f91e0d7b48190911c43a29f3f7116",
+      "retry_attempted": false
+    },
+    "9465": {
+      "category": "response_validation",
+      "reason": "sentence 9: ambiguous or missing next-sentence anchor",
+      "attempt": 1,
+      "batch_id": "batch_6b0f91de068c81908968a2546c261517",
+      "retry_attempted": false
+    }
+  },
+  "collection_diagnostics": []
+}

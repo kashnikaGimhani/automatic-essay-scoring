@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you have patients?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a question, but no distinct situation or idea developed later is established."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have very?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An incomplete response that does not establish a clear structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This isolated fragment does not clearly complete the response or connect to the following explanation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I???will for anything for long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Where you have patient you have to wait on what you wait, or need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general idea about patience and waiting, without a distinct connection to a developed event or sequence."
+    }
+  ]
+}

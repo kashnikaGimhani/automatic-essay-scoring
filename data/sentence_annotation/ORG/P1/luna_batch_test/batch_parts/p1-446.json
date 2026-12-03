@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @LOCATION1 @CAPS1, I strongly believe that people should cut down on using the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a letter salutation and establishes the central position that the following reasons develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Just imagine, more people outside and healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an opening appeal but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Less �cyberspace� bullying, and less burning of electricity.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names concerns but does not clearly organize the subsequent discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My first reason why people should spend less time on the computer and more outside is because @PERCENT1 of people that use the computer more than two hours a day are either at risk of being overweight or are overweight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Explicitly announces the first reason and begins the health-related idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also, @PERSON1, from @ORGANIZATION1 says �@CAPS2 people believe that using the computer gives you benefits, but they don�t.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim within the health-related discussion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They increase your chances of either being overweight or getting diseases such as diebeties.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the health claim within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It�s imperative that the community takes action to stop this from happening.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the health argument but does not clearly close or connect an idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "�In addition, my neighbor, @PERSON2 had to do a study to interview overweight adults and teenagers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces additional evidence for the same health reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 told me that @PERCENT2 of the @NUM1 people @CAPS3 interviewed said they don�t go outside and use the computer for about @NUM2 hours a day!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a finding within the health-related evidence group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I implore the citizens of the @LOCATION1 area to cut down on internet time and go outside to enjoy nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Turns back to the first reason and gives that idea group a clear call-to-action ending before the next reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My second reason is the less people on the computer means less cyberspace bullying.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly signals a new, second reason and starts a distinct idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@NUM3 out of @NUM4 people that use the socializing websites have experienced more than @NUM2 encounters of cyberbullying",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence for the bullying reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 12,
+      "text": "also my sisters friend, @PERSON3, overdosed on advil so @CAPS3 ran comitt suicside because of cyber bullying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the bullying discussion with an anecdote; it remains within the established reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Someone had said @CAPS3 was ugly, smelled and should \"go die in a hole.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the bullying anecdote."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS3 didn't tell anyone about this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Luckily her mother brought her to @CITY1 @ORGANIZATION1 fast enough to be put on life support for @NUM6 hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the anecdote's sequence of events within the bullying reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "furthermore, if people cut down on internet socializing website than less people will be in danger of cyberbullying affecting their lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_evidence_to_claim",
+      "reason": "Returns from the anecdote to connect the bullying example to the reason's broader claim."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It's excruciating imperative for people to use the computer for only @NUM7 or @NUM8 hours a day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the bullying reason with a specific recommendation before the next major reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "My final reason is, the less time you use your computer the less money you would be wasting on electricity bills and spending more time on family vacations.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the final reason and opens a new idea group about electricity use and related benefits."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Dr. @DR1, from the peabody museum in @LOCATION2 begs people to use less electricity and power on the internet so the environment can slowly rebuild itself to be what it was before technology and electricity was invented.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the electricity and environment reason with supporting detail."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In addition, @PERCENT3 of power used in todays homes is used on computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence within the established electricity reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Also my grandmother is astounded by what todays technology is doing to the environment and the people behind this madness or electricity.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another detail related to the environment discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS3 believes that the less time on the computer means more time on family vacations and with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit within the final reason group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Lastly, it's extremly imperative that people stop using computers as much to help their health their self estem and environment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Signals a final appeal that gathers the essay's concerns into a closing recommendation."
+    },
+    {
+      "sentence_id": 24,
+      "text": "A case take action to stop using computer @NUM9.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_post_conclusion",
+      "reason": "Introduces an unclear, disconnected statement after the concluding appeal, disrupting the essay's closure."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Thank you for reading my paper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional closing for the letter."
+    }
+  ]
+}

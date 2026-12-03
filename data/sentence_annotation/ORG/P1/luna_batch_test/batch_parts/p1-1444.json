@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A large amount of people use computers daily, but not everyone agrees this technology benefits society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_opening",
+      "reason": "Introduces the debate that the letter's position will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that computers benefit our way of life in many ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position after the opening context."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This very useful technology has a positive effect on people because, it allows people to send, receive, and research a vast variety of information easily.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces the information-access reason developed by the following examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERCENT1 of people use the computer to get information and get it more quickly than reading a book about that specific topic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the information-access reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They say that this powerful technology has been more effective and quicker.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the existing information-access idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My cousin and I were both given the same research paper to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example within the information-access reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He used several books to get information on the topic and I used the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies details for the ongoing comparison."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The project took me @NUM1 days to do, while it took him a whole week to complete.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example by comparing the time taken."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON1, computer programming expert, said, \"Computers have made receiving information so much faster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting quotation to the information-access discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I vehemently believe that everyone should own this device.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted material without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Moreover, computers help with communication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from information access to a second major reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are many ways to keep in touch with people over the world, like email, chat rooms, and websites like @CAPS1 and @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the communication reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "These websites are a great tool to keep in touch with family and friends or even fans.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication idea with a related detail."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERSON2, lead singer of the band @CAPS3 @ORGANIZATION1, said \"@CAPS1 is a way to talk to the fans directly ad post updates about upcoming tours and albums.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the communication reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Not only isit great for bands but it is great for college students.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the examples within the communication idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My older brother is a college student and we communicate through these websites so it seems like he is never that far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example supporting communication."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The computer can also help with business.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_reason_transition",
+      "reason": "Introduces a distinct business benefit after developing the communication reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Meeting can be done through @ORGANIZATION2 or a different webchat service.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a business example within the newly introduced reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Emails are a great way to send information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the business-benefit discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@NUM2 of business meetings are held over the internet has benefited work ethics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the business discussion; its wording alone does not establish an organizational disruption."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Please heed my advice and use the internet and computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Signals a concluding appeal to readers after the body reasons."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It will benefit your way of communication and your way of getting information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Closes by restating two benefits developed in the body."
+    }
+  ]
+}

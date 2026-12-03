@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I disagree that computers are important to people because they have research, online colleges, and online stores.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a letter salutation, states the position, and previews the three body reasons."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Those are my top @NUM1 reasons and I'm going to give more details.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "roadmap",
+      "reason": "Signals that the previewed reasons will be developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first main idea is that computers help students find important information help students find important information on a project.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Opens the first body group by identifying research as the first reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You can do on the wikepedia to help find information about the battle of @LOCATION1 and other important history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the research group without a distinct organizational role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "one example is I went to american history.com to find good information about @CAPS1 alley @CAPS2 and what happened there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the established research group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People also look up a lot of stuff that involves school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the research group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You can get research about the earth and what happens to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another example of online research."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My second main idea is that computers are good for people is when you finish high school, you can go to college.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Marks the move to the second previewed reason, online college."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Some colleges can be found on the internet and you can go to college at home on your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-college reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One example is my cousin.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the online-college group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She goes to college on the internet because she has to take care of her two children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example in the established group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Whenever you watch television you see a commercial about online colleges because they are trying to tell you to go to school online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the online-college discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My third and final reason why computers are good for you people is that some stores have an online store where you can look at what they have in the store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Clearly introduces the third and final previewed reason, online shopping."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Children like to go shopping alot but they can't go to the mall or the stores because you don't want to go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the shopping topic but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can let them see what they want and buy it online than going to the stores.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the online-shopping group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It can be shipped to your door without going anywhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the shopping discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My mom sometimes orders from @CAPS3.C @CAPS4 so she doesn't have to go there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a personal example within the shopping group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It gets shipped to our house in less than a week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There was my @NUM1 main reasons why people should have a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the end of the reason sequence and begins a summary."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They can find research, online schools, and online shopping stores.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the three reasons previewed in the introduction and developed in the body."
+    },
+    {
+      "sentence_id": 20,
+      "text": "This can help people understand computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final statement after the recap, giving the letter a closing."
+    }
+  ]
+}

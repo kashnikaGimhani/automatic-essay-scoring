@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was at the mall one time with @PERSON1 we whent to flee and bought malching hats and skirts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the mall outing with @PERSON1 as the situation for the later food and movie events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Then we went to the chineze stand and there was a bag like ???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the outing from shopping to the food stand, setting up the later wait for food."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We wated for like a half and hour to get other food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains the wait for food that the next sentence resolves."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We wated patiently and we got other food and we sat down at a table and that was the last table.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the food episode from waiting to getting food and finding the last table, which leads to giving it up."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then a family of for was loocking for a seat and @CAPS1 we got up and gave them our table.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the family's need for a seat to the narrator's decision to give up the table."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then we went to the movies and we waited in line and @PERSON1 was being impatient @CAPS1 we had him save our spot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the movie-line episode and connects @PERSON1's impatience to the action of saving the group's spot."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then I took @PERSON1 across the walk way and got @PERSON1 a show thick.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the movie-line episode by having the narrator take @PERSON1 away from the line for an errand."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now @PERSON1 was upto pay @CAPS1 we walked back to the movie theater and we bought @NUM1 bags of  popcorn, and then we paenently wated in line to get our seats.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the movie theater and resumes the line after the earlier trip away, completing the sequence toward getting seats."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That is one of my stories of being pachent with my friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by identifying the preceding outing as a story about being patient with friends."
+    }
+  ]
+}

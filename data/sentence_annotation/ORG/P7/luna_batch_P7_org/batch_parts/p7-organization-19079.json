@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was at the doctors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the doctor's visit as the experience the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The doctor took to long and I was patient and I was patient for the doctor to come back to the room.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats that the narrator was patient within the same sentence, weakening the progression from the long wait to the specific expectation that the doctor return."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was a @DATE1 @TIME1 and my mom and I go to the doctors because I had an apontment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Provides the appointment context and introduces the narrator's mother before the arrival and waiting events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I got their and the doctor call me and took me to a room and like @NUM1 mins later he came back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from arriving at the doctor's office to being taken to a room and waiting for the doctor's return."
+    },
+    {
+      "sentence_id": 4,
+      "text": "All of that time we were waiting me and my mom were talking things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Connects the established wait to an activity the narrator and mother do during that time."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I like what is takeing so long and my mom said I don�t know but just wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator's question about the delay and the mother's response develop why they continue waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then the doctor comes and starts asking me quatons like what I eat, and what I do for exersi and say.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "The doctor's arrival advances the waiting episode into the appointment's questioning stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I don�t know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief answer does not establish a distinct connection or change in the sequence of events."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then after they stepsesling the quatons they say sorry for keeping you patient and give my mom some papers then we go down stairs and I had to go to a lab to take my blood.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Connects the end of the questions to the papers, leaving the office, and the next lab stage."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Their was a lot of people and I was patient then they call me down and take my blood that was a time when I was patient with my mom at the doctors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Continues the lab episode through the blood draw and closes by returning to the essay's opening idea of being patient at the doctor's office."
+    }
+  ]
+}

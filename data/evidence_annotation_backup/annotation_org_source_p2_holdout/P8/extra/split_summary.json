@@ -1,0 +1,105 @@
+{
+  "prompt_id": 8,
+  "total_annotation_objects": 60,
+  "train_selected": 116,
+  "train_annotated": 20,
+  "train_non_annotated": 96,
+  "test_selected": 60,
+  "test_annotated": 7,
+  "test_non_annotated": 53,
+  "annotations_not_in_either_selection_count": 33,
+  "annotations_not_in_either_selection_ids": [
+    "20727",
+    "20772",
+    "20881",
+    "20910",
+    "20929",
+    "20955",
+    "20963",
+    "20964",
+    "21010",
+    "21035",
+    "21039",
+    "21057",
+    "21103",
+    "21141",
+    "21150",
+    "21185",
+    "21284",
+    "21288",
+    "21292",
+    "21308",
+    "21386",
+    "21414",
+    "21436",
+    "21438",
+    "21450",
+    "21482",
+    "21510",
+    "21531",
+    "21553",
+    "21615",
+    "21621",
+    "21628",
+    "21630"
+  ],
+  "annotation_split_field_mismatch_count": 11,
+  "annotation_split_field_mismatches": [
+    {
+      "essay_id": 20871,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 20972,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 20821,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 21476,
+      "output": "train",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 20769,
+      "output": "test",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 20965,
+      "output": "test",
+      "existing_annotation_split": "source_dev"
+    },
+    {
+      "essay_id": 21501,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 20735,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 21140,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 21451,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    },
+    {
+      "essay_id": 21028,
+      "output": "test",
+      "existing_annotation_split": "source_train"
+    }
+  ],
+  "note": "Annotation presence is based on JSON essay_id, not human verification status. Existing annotation objects remain unchanged."
+}

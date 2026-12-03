@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I was patient was the time I was @NUM1 years old on @DATE1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the later car-buying events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it was a snowy night and my mom and dad were buying a new car",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and situation that explain the ensuing wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "it took so long I was so hungry",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the extended car-buying process to the narrator’s hunger, establishing the difficulty behind the patience theme."
+    },
+    {
+      "sentence_id": 3,
+      "text": "mom and dad were talking with the car dealer my brother and sister were playing @CAPS1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds concurrent details about the family during the wait without a distinct effect on the event progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "when my mom and dad were done talking with the car dealer they looked at the car they wanted and one of the worker's brought me and my brother and sister a box of cookies and milk",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the parents’ conversation to inspecting the car and the arrival of food during the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "while my mom and dad were looking at the cookies we got hungry again but I showed patient's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Returns to the hunger established earlier and presents the narrator’s patience during the continued wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My mom and dad found the car they wanted",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation that the parents were looking for a car and advances the episode toward its outcome."
+    },
+    {
+      "sentence_id": 7,
+      "text": "they chose a van with a @CAPS2 inside",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the car-selection stage after the parents find the car they want."
+    },
+    {
+      "sentence_id": 8,
+      "text": "they paid for it and we left",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the purchase and moves the story from choosing the car to leaving."
+    },
+    {
+      "sentence_id": 9,
+      "text": "when we did my father took us to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Adds the family’s destination after leaving, completing the sequence of events."
+    }
+  ]
+}

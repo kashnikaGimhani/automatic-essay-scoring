@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, Have you ever wondered why people spend so much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "The salutation and opening question establish a recognizable beginning for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The effect of people a computer is good and had because the good parts you can communicate with people in far away places, like you can talk to someone you went to @LOCATION1 with in @LOCATION1 and / or @CAPS1 @LOCATION1 with.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States a general position and introduces both good and bad effects as an organizing frame."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The bad part is that if your on the computer all the time then you are neglecting time with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals and develops the negative side previewed in the preceding sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When you are spending all of you time on the computer you are becoming a couch potatoe and its very unhealty of",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related negative-effect detail within the existing idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "also a good reason is a family member moved and you had to communicate by webcam so if you like live in @LOCATION2 and you have all you family here in @STATE1 other by sending letter and by sending pictures but they cant see how you act and by phone you can only hear voices you can see anything.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "After developing negative effects, it returns abruptly to the communication benefit without clearly integrating this example into the progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "A lot people disagree because alot people think computers are a big waste so thats all i have to say on the subject.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Signals an ending with a final remark, providing a recognizable attempt at closure."
+    }
+  ]
+}

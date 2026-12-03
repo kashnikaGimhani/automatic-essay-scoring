@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do not think books should be censored from the shelves of library's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Clearly introduces the essay's position on censorship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Katherine is correct in many ways.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly references the prompt without establishing a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We would not have any books if everyone removed the ones the disliked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting claim for the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The world would lose alot of information on important things in their worlds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting consequence to the opening argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I'm writing this to explain why I don't think books should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "purposeful_newspaper_address",
+      "reason": "Frames the response as a public explanation of its position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I don't think book's should be removed if they are offensive to some people because they, sometimes, help people see the errors in their ways like a book about gloryfiying the way white men and women treated @CAPS1 @CAPS2 men and women.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "Introduces a distinct body reason—that offensive books can help readers recognize wrongdoing—and starts developing it with an example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "now a days people would read that book and if they were racist they wouldn't be after that book,because they see how wrong @CAPS7 is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding book example without a separate structural shift."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Music is freedom of speech, some artist's see themselves as 'liberaters', 'idol's',and even 'love spreading',yes their are some songs that could be 'seem' offensive but you'll never know how high a @CAPS3 will grow if u cut @CAPS7 down",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from the developed argument about books to music without connecting the new media example to the preceding reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In example the song titled '@CAPS4' by @CAPS5 @CAPS6,@CAPS7 has catholic churches furious because they automaticly assume she's disrespecting @CAPS8 when in reality she's speaking a whole different tone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the music discussion, without a distinct additional structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "People learn special, powerful  life leasons from things or situations that are shunned by our society and @CAPS7 will probably always remane that way,we don't know.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the broad claim about learning from shunned material after the music example, but does not connect that claim back to the earlier, more specific book argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But one thing we do know is we can change what we do in the present and better what were going to do in the future.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes with a forward-looking concluding statement."
+    }
+  ]
+}

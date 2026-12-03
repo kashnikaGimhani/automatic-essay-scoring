@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe there should not be censorship in libraries, because if some needs to read a book about somthing and the library does not have it beacuse they do not believe or like what the book as to say it makes the reader not know what actually.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the position on censorship and begins the essay's argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The very first reason in believe there should not be any censorship in librarys is beacuse a lot of student go there to study about papers.So if the library does not have the book that a student is looking for the library is failing its maine purpose.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Introduces the first reason and connects students' research needs to the library's purpose."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The sencond reason is that if the person in chage of the library does not like a book that does not mean he or she has to read the book books are ment for any one and everyone to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Clearly marks a second, distinct reason based on a librarian's personal preference."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then the third  is that a library is ment to have books so people can read them so if the owner takes the book out and some need that one book and the person can not get the information that they neeed out of that one bookthe library is faling its maine purpose.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reopens the first reason about access to needed books and the library's purpose rather than advancing a distinct third idea."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The fourth reason is that alot of people read books to read about something and just beacuse he or she does not like what the book has to say does not give them the right to take the book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the second reason that personal dislike does not justify removing a book, with no clear new development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Those are the three mane reasons i think librays should not have censorship.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Signals a summary of three reasons despite having marked four, and the preceding reasons substantially overlap."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The owner of the library should have any book possibel and should not shose to not put a book in it beacuse he ore she does not like what the book says.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Ends with a recommendation that restates the essay's position and links back to its argument about personal dislike."
+    }
+  ]
+}

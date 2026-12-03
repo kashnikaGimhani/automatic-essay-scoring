@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I asked my mom can I have something to eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the request that leads into the subsequent waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She @CAPS12�t say @CAPS1 so I wait wait then wait wait and wait and then I went up stairs and I waited @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the unanswered request into an extended wait and then a change of location."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was hungry then I was Being patient that whole time @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the waiting episode to the speaker’s hunger and patience during it."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I usually get the @CAPS4 use to @CAPS5 @CAPS6 @CAPS7 @CAPS8, I do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear habitual statement has no reliably established structural connection to the waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another time @CAPS9 thankgiving I was patient @CAPS3",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a distinct later patience episode, shifting from the first wait to the Thanksgiving example."
+    },
+    {
+      "sentence_id": 5,
+      "text": " they were cooking the @CAPS4 and they @CAPS12�t cook the @CAPS4 yet so we waited until the @CAPS4 was @CAPS16 our stomaches were growling for @CAPS4 so I @CAPS13",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the group waited for the food and connects that wait to their growing hunger."
+    },
+    {
+      "sentence_id": 6,
+      "text": " A man of patience @CAPS3 I waited uNtil the @CAPS4 was @CAPS16.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates that the speaker waited until the food was ready, an event already described in the preceding sentence, without indicating a distinct wait or new stage."
+    }
+  ]
+}

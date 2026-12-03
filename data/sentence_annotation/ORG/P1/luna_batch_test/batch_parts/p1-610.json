@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 times, @CAPS2 people think that computers are good for socity but I do not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a letter-style greeting and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computer's riskes out weighs the benighits.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first example is my father.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signal",
+      "reason": "Signals the first example and directs the reader into the next idea group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My father never turned on a computer in his life and his buisness is doing fine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting example within the idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My father and his father has all of their records in a safe.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "One of my fathers friends had everything on his computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the existing discussion of records."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When a virus hit it all of his files were gone and along with his records.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding example rather than establishing a separate structural link."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My father handwrites all of his papers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the father example with a supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He says if i need to type something out i'll buy a type writer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the current idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also on things like facebook someone can see everything that another is doing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from the father’s records and paper habits to online privacy without connecting the new concern to that example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This is were alot of people pose as someone eles and thus @CAPS2 people get kidnapped or killed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the privacy concern introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A very good reason is that when people have alot of personal information when a virus hitls that person knows everything about you that you put on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Reintroduces virus-related danger after shifting to impersonation and kidnapping, scattering related computer risks rather than keeping them in one developed group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For exampel i was watching a show on discovery channel when a man hacked into a myspace acount and used that persons name to people and try to create a cyder to the pentagon, that person almost got caught but never was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example for the preceding online-risk claim."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So you can see why my family does not like computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_conclusion",
+      "reason": "Summarizes the preceding computer-risk examples as a local conclusion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My family is always at the farm or in the barn working on",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure_restart",
+      "reason": "After the preceding summary appears to close the argument, this sentence restarts with a new family-lifestyle point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "we have no time to be on the internet",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the newly introduced family-lifestyle point."
+    },
+    {
+      "sentence_id": 16,
+      "text": "the only thing you need it for is school work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the family’s limited use of the internet."
+    },
+    {
+      "sentence_id": 17,
+      "text": "What ever happened to the old fasion way no computer, no problems.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a rhetorical statement that returns to the writer’s anti-computer position."
+    }
+  ]
+}

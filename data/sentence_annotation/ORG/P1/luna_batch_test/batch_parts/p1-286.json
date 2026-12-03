@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear computer co., computers have a negative effect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Combines a letter greeting with a clear opening statement of the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Why would you go outside if you could play life - like games on your @CAPS1?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a point about outdoor activity and games but does not establish a distinct organizational connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I lthink that the games on th @CAPS1 should be removed so people could enjoy all of the great things in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_connection",
+      "reason": "Develops the preceding question about games into a related proposed solution."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If people weren't on @CAPS1's all day, people would pay attention to the way they're destroying nature.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces nature destruction as a new claim without clearly integrating it with the preceding point about enjoying life."
+    }
+  ]
+}

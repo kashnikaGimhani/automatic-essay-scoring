@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do not think that books, movies, music, magazines, etc., should be removed just because some people do not like them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly establishes the essay’s position on removing offensive materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Maybe some others do like them and like to read them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting thought about differing preferences without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There should be no reason that one person or persons should try taking something off of a shelf at a library just because they find it offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_argument",
+      "reason": "Restates the opening objection about removing material because it offends someone, without advancing the reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Many people like many different things and somethings that you read @MONTH1 affect others, but you dont care about that, you just care about what you want and like and what is offensive to you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to differing preferences and offense while shifting into an unfocused accusation, rather than developing a distinct, well-grouped point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What if something you were watching or reading or listening to was offending someone else, would you care?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the existing point about reciprocal offense but does not create a distinct structural shift or connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Would it bother you if someone told you it was affending them?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding hypothetical question, stalling the argument without adding a new step."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Everyone likes different things, and some others @MONTH1 not always agree with what they are going to be interested in",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_closure",
+      "reason": "Returns to the opening point about differing preferences but ends mid-thought, leaving the argument without a completed conclusion."
+    }
+  ]
+}

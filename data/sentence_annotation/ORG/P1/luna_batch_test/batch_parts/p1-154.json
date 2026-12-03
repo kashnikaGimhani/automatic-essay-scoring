@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I believe that computers are an extremely useful tool in society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and states the position that frames the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It helps people learn new things about different cultures.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a reason but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also, it lets you communicate with friends and family through the internet, for example, using facebook or @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reason and example within the opening overview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally, it provides an accurate research tool for school projects, or interviews.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the overview of reasons but does not develop a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First, learning about different cultures helps the world stay together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Signals the first body reason, returning to the first topic in the opening overview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, here, we learn @CAPS2 and @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the culture-related idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Each class teaches us to respect more and more of this culture.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the culture-related example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "However, some people don't have the chance to get this land of education, so they turn to the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point within the discussion of learning about cultures."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If the computer didn't exist, we might not know about the lifestyle @NUM1 mi away from us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the culture-related explanation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We wouldn't know if their lifestyles are extremely difficult or luxurious.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the same idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also, we wouldn't know if we could help them or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related detail."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example, the earthquake in @LOCATION1 which.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an example but leaves its relationship to the culture discussion unresolved."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It's one step closer to world peace no more war or conflicts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim following the example without a clear distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Secondly, the computer helps you communicate to friends and family for in the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a new body reason, advancing from cultural learning to communication."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I remember one time I was mailing my family friends who was in @LOCATION2, risking his life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the communication reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I knew he couldn't come back to town, so I started to email him, and video chat with him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Whenever I saw his face, I knew that everything was okay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I don't know how I would have without the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the personal example locally."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Other ways lived you could as.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "An unclear, disconnected sentence interrupts the communication idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, just communicating with friends!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Abruptly restarts the communication discussion after the disconnected sentence, without developing the preceding example."
+    },
+    {
+      "sentence_id": 20,
+      "text": "internet sites, like extremely useful.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another unclear, disconnected span that prevents a coherent continuation of the communication group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Finally, you use the computer for educational use.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final major body reason after the communication discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "For example, research projects, study tools and essays.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the education-related reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Whenever that a research is the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts to add a detail within the education discussion but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This extremely reliable and accurate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the research discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "However that some of the websites are fake, which is easy to great research to use for school projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of research websites; the wording alone is not organizational evidence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Also, I know many teachers in my school have a blog or page where they put their @CAPS4 on, study links, and handouts, just in case we lose them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the education-related reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Whenever there is a test coming up, my @CAPS2 teacher, @CAPS5 would have links on her go to help use study.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related study example within the same idea group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Also, is another website that helps us study for vocab.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another educational detail."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It also has many games that and learn our vocab words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the vocabulary-study detail."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As you can see, the computer helps us in our daily use and makes a positive impact on our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and returns to the letter's overall position."
+    },
+    {
+      "sentence_id": 31,
+      "text": "From educational purposes, to learning cultures and socializing with friends it helps us get through life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the three main body topics as part of the concluding section."
+    },
+    {
+      "sentence_id": 32,
+      "text": "As very successful newspaper and people, I assume you will understand how much the computer has made a positive effect in society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Closes by addressing the newspaper's readers and reinforcing the overall position."
+    }
+  ]
+}

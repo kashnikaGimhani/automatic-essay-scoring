@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I went deer hunting with my dad I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the hunting experience and patience that the following sentences explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When me and my dad went deer hunting I had to be patint by waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the initial hunting situation by establishing waiting as the challenge."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The hardest part was being quiet to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Identifies a specific difficulty within the established waiting experience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I also had to stay still.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Adds another requirement alongside being quiet, extending the account of the challenge."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Being patint is waiting for some thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general definition without distinctly advancing or disrupting the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had to be patint because I was waiting for a deer all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the need for patience to the specific anticipated outcome of seeing a deer."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even now I did not get a deer, I was quiet, still and patint.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the deer and the quiet, still behavior, completing the waiting episode with its outcome."
+    }
+  ]
+}

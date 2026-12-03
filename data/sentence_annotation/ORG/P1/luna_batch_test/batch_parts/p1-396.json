@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I think it's okay for people all over the world to use computers: The reason why I @CAPS1 this is because a lot of people us computers for a lot of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Uses a letter salutation and states the writer’s position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People all over the world use computers for something important, in case of emergency and much more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a broad supporting claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Us kids/students in @ORGANIZATION1 use computers to go on myspace, facebook, and the chat lie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the computer-use discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "to talk to our friends or even to talk to other people in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding example rather than establishing a separate structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We also talk to our family that lives somewhre far away from the @LOCATION1 of lives here in the @LOCATION1 but in a different state.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail about communicating with family."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Lots of us kids go to myspace to talk to friends, family, people who we don't even know, people from all over the world and people that we havn't seen in years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further example within the existing communication idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well then agian people also use computers to sell drugs which is very bad for our enviorment.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from communication benefits to drug selling without establishing how this separate concern fits the argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This is one good reason why people are so effective and addictive to their Computers because bad people and drug dealers sell drugs over the enternet and other bad people and drug dealers buy the drugs over the enternet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the drug-selling point, despite unclear wording."
+    },
+    {
+      "sentence_id": 8,
+      "text": "As far as i know a lot people over the enternet",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An incomplete thought, but its organizational effect is not distinct from the surrounding development."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I alson know that the people outside the enternet wouldn't do those things and even the people inside the enternet wouldn't do those bad things and sell drugs over the enternet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the online and drug-selling discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The reason why I know this is because they're my friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the existing point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They're smart and they just wouldn't do no such thing over the enternet or even at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further detail supporting the preceding explanation."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I tell you agian to my local newspaper it is okay for the people around the entire world to use any computer, @CAPS2, @NUM1 or anthing as long as they have connection but as for the drug dealers and bad people is up to than if they want to keep doing want they keep doing because eventually they will end up getting cought and getting brought to jail.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Returns to the stated position and addresses the drug-dealer concern in an attempted concluding statement.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I tell you agian to my local newspaper it is okay for the people around the entire world to use any computer, @CAPS2, or anthing as long as they have connection but as for the drug dealers and bad people is up to than if they want to keep doing want they keep doing because eventually they will end up getting cought and getting brought to jail."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I tell you that computers are meant to have fun but not meant to drugs over the enternet but anyway",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_closure",
+      "reason": "After the concluding statement, it restarts the argument with another unfinished concluding thought."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "annotation_order": 435,
+  "essay_id": 18844,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "There was a day when I was patient and I was so nice and this girls was so in aher she was getting on my nrvise because she push me and hitting me. So I just let her in front of me and we where in @CAPS1 and lot of people be ready for @CAPS1 lady said stop push her. Then we where in class and so I rise my hand and she said be patient I said I am patient so shut up so shut up please so she don�t shut up so I my had a other time and the teacher call on me so she got mad at me.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a day when I was patient and I was so nice and this girls was so in aher she was getting on my nrvise because she push me and hitting me.",
+      "start_char": 0,
+      "end_char": 147,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience claim and the conflict with the girl that the following actions address.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "So I just let her in front of me and we where in @CAPS1 and lot of people be ready for @CAPS1 lady said stop push her.",
+      "start_char": 148,
+      "end_char": 266,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the conflict through the narrator letting the girl go ahead and a bystander's intervention.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then we where in class and so I rise my hand and she said be patient",
+      "start_char": 267,
+      "end_char": 335,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the earlier setting into class and introduces the hand-raising and another comment about patience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Then we where in class and so I rise my hand and she said be patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I said I am patient so shut up so shut up please so she don�t shut up",
+      "start_char": 336,
+      "end_char": 405,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeated requests to shut up extend the same exchange without a distinct development or change in circumstances.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I said I am patient so shut up so shut up please so she don�t shut up."
+    },
+    {
+      "sentence_id": 4,
+      "text": "so I my had a other time and the teacher call on me so she got mad at me.",
+      "start_char": 406,
+      "end_char": 479,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Returns to the hand-raising action and advances the episode to the teacher calling on the narrator and the girl's reaction.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following events explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was so patient that the doctor gave me a sucker.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Mentions a reward without establishing how it relates to the later events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was being patient because the doctor was looking for a needle to stick in my arm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator had to wait in the situation introduced at the start."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He told me to wait a second, but I wasn�t waiting a second I was waiting for hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Develops the needle-search situation by establishing that the wait was much longer than expected."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom couldn�t wait any longer she was about to take me home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the possibility of leaving, which motivates the narrator’s next request."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I told her to be patient and it would fill like time is going faster .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mother’s intention to leave with the narrator’s effort to persuade her to keep waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She said, she is going to try, but if it didn�t work were leaving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the mother’s response and establishes that leaving remains a possibility before the wait continues."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She waited patiently and next thing you know the doctor came back in the room and said thanks for being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode from the mother agreeing to wait to the doctor returning."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He was still looking for the needle then he came back in the room and said I found it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the needle-search thread by showing the doctor’s eventual discovery."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was in the other doctor  room above the sink on the dresser, after  I got my shot the doctor thanked me and my mom for being patient and not leaving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Identifies where the needle was and connects the search to the shot and thanks for waiting."
+    },
+    {
+      "sentence_id": 10,
+      "text": "after he thanked me he gave me he gave me a sucker and shook my hand.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats that the doctor gave the narrator a sucker without indicating a separate reward, interrupting the otherwise advancing account."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Me and my mom left out and went to the store and got something to eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the doctor’s-office episode by moving the narrator and mother on after the shot and reward."
+    }
+  ]
+}

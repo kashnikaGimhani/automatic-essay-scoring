@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am going to write a story about patience.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_narrative_preview",
+      "reason": "Announces a story, but the following sentences develop definitions and examples rather than the promised story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patience is when you wait for somebody to do something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central idea of waiting that the subsequent examples elaborate."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One example of this might be if someone else is fixing something for you and you really waited them to be finished so you can move on with your life, but it is the type of thing that takes time, maybe a lot of time, but if you want it done right, you will have to wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the definition with a specific situation and explains why that situation requires waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Sometimes it will not be a person you wait for, but an inamate object, like a television show, which can not be rushed, even though sometimes you want to ruch it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Broadens the preceding example from waiting for a person to waiting for an object while staying on the central idea."
+    },
+    {
+      "sentence_id": 4,
+      "text": "With a human however, if you rush them to do something, (which can happen it @MONTH1 end up being not as good and even breaking in about ten seconds after them doing it, it @MONTH1 end up happening faster though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains consequences of rushing a person, adding a reason to the earlier point that waiting for people matters."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You might also waight for nature too, such as a sunny day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Adds nature as another category of waiting, extending the sequence of examples."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When it @MONTH1 have been raining for over a week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a circumstance related to waiting for a sunny day, but its connection does not create a distinct structural step."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You also might be waiting for the power to come back on during storm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces another concrete waiting situation after the weather example, continuing the sequence of examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It, for me, have really wanted the power to come back on during a storm because there is nothing to do!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the power outage example to a personal desire for the power to return and explains the reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Patience is also about waiting for your ??? like when you are bored.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Ends with an incomplete, unclear example that does not clearly connect to or resolve the preceding power-outage example."
+    }
+  ]
+}

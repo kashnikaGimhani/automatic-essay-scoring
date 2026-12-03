@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient when I had a doctors ipointment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the doctor's appointment as the situation developed through the waiting and call that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Me and my mom had ben waiting almost an hr for them to call me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the wait for the call, which the next sentence advances with the nurse calling."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Twenty minitues later the nures calls me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Fulfills the earlier expectation of a call after the stated wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She says sorry for your wait.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The apology is dialogue within the established call sequence, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Thank you for being patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief dialogue does not establish a new stage or meaningfully connect events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then after that my mom took me to get something to eat so we were waiting @NUM1 minitus later the gives us are food from the drive through.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "“Then after that” connects a subsequent food stop to the appointment episode, and the sentence carries that second wait through to receiving the food."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sorry thanks for being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "The closing apology and thanks complete the food-stop wait by echoing the earlier acknowledgment of patience."
+    }
+  ]
+}

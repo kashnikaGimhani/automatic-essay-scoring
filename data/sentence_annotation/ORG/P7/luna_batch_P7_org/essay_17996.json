@@ -1,0 +1,56 @@
+{
+  "annotation_order": 124,
+  "essay_id": 17996,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 11,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 3,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 3.0, 'voice': nan, 'overall': 11}",
+  "essay_text": "The time  I was patience was when I snowbling with my family .Because my dad and I h ave to get them wormed and get them  off the trailar and start them  and he has to ride one around and get us a track and  I ride be hind him on the other sled and I muc to get the snow geon on and that is not ,we go to my aunt and house in @LOCATION1 ,I�ve been to a lot of places on the sleds .",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time  I was patience was when I snowbling with my family .",
+      "start_char": 0,
+      "end_char": 62,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the snowmobiling experience that the following sentence develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because my dad and I h ave to get them wormed and get them  off the trailar and start them  and he has to ride one around and get us a track and  I ride be hind him on the other sled and I muc to get the snow geon on and that is not ,we go to my aunt and house in @LOCATION1 ,I�ve been to a lot of places on the sleds .",
+      "start_char": 62,
+      "end_char": 381,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the outing through preparations and riding, extending the initial snowmobiling situation into events and related places.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

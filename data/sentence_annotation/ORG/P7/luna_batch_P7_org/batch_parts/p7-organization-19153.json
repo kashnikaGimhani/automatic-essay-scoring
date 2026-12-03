@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am always patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the broad claim about patience that the following sentences narrow to a specific situation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But  do you know when and were I am really patient?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Turns the broad opening claim toward the specific example answered in the next sentence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It is when I am getting my hair cut.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Answers the preceding question by establishing the hair-cutting situation developed afterward."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Every time I go to get my hair cut it is a lot of people in the @CAPS1 shop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the crowded condition that explains the waiting and patience in the next stages."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So day people say they have to go some were for a party or for church and need there hair cut pronto.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why others need their haircuts promptly, motivating the speaker's decision to let them go first."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I let them cut and I have to wait and be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the speaker's response to others' urgency and develops the established waiting situation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It makes me kind of happy to be patient because I am helping others and if I need someone to be very patient with me then I will want them to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the outcome of waiting and connects helping others to the preceding act of letting them go first."
+    }
+  ]
+}

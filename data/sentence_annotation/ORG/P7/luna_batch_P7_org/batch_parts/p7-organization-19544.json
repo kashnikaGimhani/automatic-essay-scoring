@@ -1,0 +1,96 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "At the @CAPS1�s office.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the office setting for the appointment and waiting episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had an @CAPS2 appointment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the appointment that explains why the narrator is at the office."
+    },
+    {
+      "sentence_id": 2,
+      "text": "At the @CAPS2 office I was waiting in the room for her to come back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the central waiting situation that the following events develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then the @CAPS1 asked me questions and my foster mom question.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the appointment from waiting to the office interaction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then she left out she went an found the othere @CAPS1 and talked to him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the interaction by explaining the staff member's departure before the later return."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then they came back and said @CAPS4 you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns the staff to the established scene after their departure, leading into the papers and next steps."
+    },
+    {
+      "sentence_id": 6,
+      "text": "here goes the papers you need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the return into the concrete outcome of providing the needed papers."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The foster mom said ok @CAPS4 you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief response within the exchange that does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then the @CAPS1 said to me, �@CAPS4 you for being patient @PERSON1. I apprisiate that so much,�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the episode's outcome back to the narrator's patience and gives the waiting experience a meaningful close."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�@CAPS5 to I�ll see you guys next time ok.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the closing exchange by indicating the appointment is ending."
+    },
+    {
+      "sentence_id": 10,
+      "text": "� @CAPS5 we said �bye.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the closing exchange and ends the office episode.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS5 we said �bye.�"
+    }
+  ]
+}

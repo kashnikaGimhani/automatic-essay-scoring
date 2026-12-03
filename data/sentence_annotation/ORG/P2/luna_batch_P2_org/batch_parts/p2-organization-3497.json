@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "'All of us can think of a book that we hope none of our children or any other children have taken off the shelf.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens with the prompt's concern about removing books, establishing the issue the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 does that mean well I guess it means if their is a book on the shelf then they probly dont want their children to get a hold of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_interpretation",
+      "reason": "Connects the opening quotation to the concern about children's access to books."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Maybe there parents should look at the books first or maybe they should have taken it off the shelf.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers possible responses to the concern without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think all books that have offensive stuff in them should be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's initial position, giving the argument a recognizable direction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If I was going to take books off the shelf it would only be the offensive science fiction books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Narrows the stated position to offensive science fiction books, creating an unexplained conflict with the claim that all books with offensive material should be removed."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If @CAPS3 based on a true story and @CAPS3 offensive it should be heard anywise because @CAPS3 part of history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Introduces an exception to the removal position and gives a recognizable reason for that qualification."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Everyone needs to hear it because @CAPS3 true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the historical-material exception without a distinct organizing function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If I was going to take music off the shelf it would only be the ones with a lot of bad language.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Shifts from books to music and specifies the criterion for that category, continuing the discussion of media by type."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For movies children should only whach @CAPS2 rated movies and nothing else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Introduces movies as another distinct media category in the sequence of proposed restrictions."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For magazines children should not read magazines they should be taken off the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Completes the sequence of restrictions organized by media type."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The experiences I had with all these things when I was a child was my parents never let me whach anything or listen with anything with bad language.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_development",
+      "reason": "Moves from category-by-category proposals to a personal experience that develops the argument about parental restrictions."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But I could read any book I wanted to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrast",
+      "reason": "Adds a contrasting part of the childhood experience, distinguishing the parents' restrictions on media from their approach to books."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It was in a book @CAPS3 not like I could onder stand @CAPS1 that bad ward ment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the personal experience without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I think @PERSON1 saying is that she wants to keep all books on the shelf because she said 'you also have exactly the same right and so does everyone else. And then we have no books left on the shelf for any of us.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_introduction",
+      "reason": "Returns to the prompt's quotation and introduces its argument as a counterpoint to the essay's position."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I think the point can go ether way because she says everyone has the same rights.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_development",
+      "reason": "Develops the preceding interpretation by explaining the rights-based point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "And then she states that their wont be any books left for us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail from the quotation without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I think that means every book is bad if shes saying @CAPS1 i think shes saying.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Revisits the meaning of the quotation without resolving or advancing the interpretation, leaving the counterargument's connection to the essay's position unclear."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Their is a way to leave the books, music, movies, magazines, etc.,  on the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_transition",
+      "reason": "Signals a proposed way forward after the discussion of the quotation and returns to the essay's media categories."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Like I sayed in the first pargraph there parents need to pay more attention to their children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the earlier suggestion that parents should inspect or manage children's access, without integrating it with the preceding claim about leaving materials on shelves."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And no @CAPS1 their reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail to the parental-supervision proposal without a distinct organizational function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "To sum it all up I say take them off the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "Provides a clear closing signal but returns to a blanket removal position without resolving the earlier exceptions and category-specific proposals."
+    }
+  ]
+}

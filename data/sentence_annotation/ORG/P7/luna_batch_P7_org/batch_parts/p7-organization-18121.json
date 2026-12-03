@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am never paitent, but which I am it is only once and a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the speaker’s difficulty with patience, which the later examples explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sitting down and not doing a thing drives me to be insane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Identifies inactivity as the difficulty behind the later descriptions of waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When I�m doing nothing and it is really quiet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the quiet, inactive circumstance that leads into the headache consequence in the next sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I get really bad headaches.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives a consequence of the quiet inactivity introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In school for example and I�m waiting I get rigily like I tap my foot at tap my pencil and my desk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the general difficulty with waiting through a concrete school example and its restless behavior."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Tap ???everything things like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Appears to continue the tapping example, but its uncertain wording establishes no distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I must do something or I go insane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the restless behavior in the school example to the speaker’s need to stay active."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Waiting in a doctors office, or flying on a plane for a while can get real boring.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the waiting difficulty to two additional settings, broadening the situations discussed."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When I wait to long I feel lazy and tired because I�m not moving at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how prolonged waiting and inactivity produce feelings that develop the earlier account of boredom."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I get buggy when I�m paitent, and waiting for something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general difficulty with waiting without adding a distinct connection or stage."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is usually no longer than @NUM1 min (half an hour) before I get real bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a time threshold to the account of becoming distressed while waiting."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I can�t be paitent very long or I get buggy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the short tolerance and becoming buggy already stated in sentences 9–10 without advancing the account."
+    },
+    {
+      "sentence_id": 12,
+      "text": "One way I help myself is playing sports and doing things constantive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Introduces an active way of managing the impatience established throughout the essay."
+    }
+  ]
+}

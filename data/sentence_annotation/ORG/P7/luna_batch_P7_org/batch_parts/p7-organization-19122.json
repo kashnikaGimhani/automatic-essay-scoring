@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time i was pacent",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following sentences explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "it was the time I wanted a I-pod tuch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the desired item, giving context for the bidding and waiting that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My grandma was bidding on a I-pod tuch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the effort to obtain the item introduced in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It took a long  time to get it but we won.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the lengthy wait for the item with the outcome of winning it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It took a long time for them to ship it but we got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops a later stage after winning: shipping takes time, then the item arrives."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In the end it all paid off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the sequence by reflecting that the waiting and effort led to a worthwhile outcome."
+    }
+  ]
+}

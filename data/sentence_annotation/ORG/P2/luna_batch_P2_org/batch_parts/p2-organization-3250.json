@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some books in libraries offended some people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by introducing the issue of offensive books in libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But other people want to read this book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrast_introduction",
+      "reason": "Introduces the competing interest in reading the book, setting up the essay's argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "None persone have right to say this book offended me so should the libraries removed it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_argument_progression",
+      "reason": "Moves from the competing viewpoints to a claim about removal without clearly connecting or resolving the relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If some book offend soome person that dosn't me all the people will offend by this book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Revisits the offense/removal point without clearly advancing it, leaving the argument's progression difficult to follow."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My opinion is they should not removed this book, because some people like to read that book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the essay's position and gives a reason that connects to the earlier point about readers wanting the book."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If some one don't like this book and this book offended them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a conditional idea but leaves it unfinished, making its relationship to the following recommendation structurally incomplete."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They shold don't read this book and read what they like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conditional_response",
+      "reason": "Continues the preceding conditional with a recommendation, forming a recognizable local response."
+    },
+    {
+      "sentence_id": 7,
+      "text": "but son't say should be removed this book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the recommendation by restating that dislike should not lead to removal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I think evey one like different books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_reason",
+      "reason": "Introduces a broad new point after the recommendation without connecting it clearly to the preceding argument or developing it."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So should the libraries but every thing the people like read it..",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Attempts a concluding recommendation but leaves its relationship to the previous point unclear, so the essay does not achieve a clear closure."
+    }
+  ]
+}

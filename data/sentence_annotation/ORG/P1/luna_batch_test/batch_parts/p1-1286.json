@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, Have you ever grabbed a nice cold cake and sat at your computer desk?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and an opening question to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I @CAPS1 I have computers do benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Attempts to state the writer’s position before giving reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One way computers benefit society is it doesn't make people stand arcuna a book store or libray hours at a time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces the first reason in a recognizable sequence of supporting points."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another way computers benefit society is by letting people chat with people all over the over world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals a distinct second reason following the first."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The last way that computers benefit society is it teaches people handeye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals a third and final reason in the announced sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you have ever been to a bookstore or library you @CAPS1 how hard it is to find the book your looking for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_first_reason",
+      "reason": "Develops the bookstore/library reason introduced as the first point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Instead of spending hours on your feet @CAPS2 go sit on your computer for ten minuets or less.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Continues the comparison between finding books in person and using a computer."
+    },
+    {
+      "sentence_id": 7,
+      "text": "On the computer you can get any information about any information about anywhere or anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about computer use without a distinct organizing role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "one book about @LOCATION1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An unclear detail that does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Going to the library",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces an unfinished, disconnected fragment before the essay shifts to another point."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Have Experts say the it helps people has done many tests and the people that use computers have better hand eye coordination than people that dont use computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "The abrupt, unclear material does not clearly connect the library fragment to the coordination reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Dr a health magazine that the people that dont use computers arent very.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The statement is left unresolved, interrupting development of the preceding coordination point."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Being able to @CAPS2 a skill it helps your mind to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Returns to the coordination/skill idea and continues that reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "As you can see computer benefit society helps peoples hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a closing signal and returns to a previously stated reason."
+    }
+  ]
+}

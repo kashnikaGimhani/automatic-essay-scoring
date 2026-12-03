@@ -1,0 +1,452 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " Everybody knows that long car rides can be both physically, and mentally exhausting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Frames the difficulty of long drives, which the later family trip develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Picture a family of four : a mother, a father, and two daughters in @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family and car-trip situation used to frame the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The father is behind the wheel, the mother is in the passenger seat, the older sister is on the left side of the back seat, and the younger sister on the right side.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides scene detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The sun is rising, and you're still on the road.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds setting detail to the opening scene."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The father is tired, after driving all night.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the family's condition during the drive."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The mother just woke up, yawning, and is wondering how much further until the destination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary character and setting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The sisters are looking out of their windows with extremely bored expressions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes the family's mood but does not independently organize the narrative."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Even with cups of coffee, and loud music the atmosphere is still lifeless, extremely dull.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the opening scene's boredom."
+    },
+    {
+      "sentence_id": 8,
+      "text": "What could possibly bring up this lifeless atmosphere?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Poses the question that the following answer and story about entertainment develop."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My guess, a form of entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Names the anticipated source of relief that the later singing and laughter fulfill."
+    },
+    {
+      "sentence_id": 10,
+      "text": "As a young child, I was always on the road.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Shifts from the general framing to the narrator's personal background as a frequent traveler."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Moving from place to place, because of my father's work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the background about why the narrator traveled."
+    },
+    {
+      "sentence_id": 12,
+      "text": "At the time, we were living in a state known for it's snow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the setting for the family's move."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the state without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Wonderful wildlife, breathtaking views, and beautiful landscapes, untouched by man.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Begins an extended scenic description that delays the move and road-trip narrative."
+    },
+    {
+      "sentence_id": 15,
+      "text": "During the long winter months, the snow covered the ground, like a blanket on a bed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "Continues the extended landscape description rather than advancing the central moving story."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You could wake up in the morning with two new feet of snow.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "Adds another landscape detail that prolongs the interruption before the move is introduced."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Although, despite living in a cold, isolated state, the summers were extremely hot.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "Extends the weather aside, delaying the narrative's return to the family's experience."
+    },
+    {
+      "sentence_id": 18,
+      "text": "A total twist to someone unfamiliar with @ORGANIZATION1's weather.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "Adds further explanatory commentary to the extended state description."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This was around a decade ago, so the enviroment might've changed, but nevertheless, it is still a breathtaking, beautiful state.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Continues and closes the scenic aside without connecting it to the move or trip's development."
+    },
+    {
+      "sentence_id": 20,
+      "text": "After coming home from school on a cool @DATE1 day, my mother told me to start packing my room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Returns from background to the specific move and initiates the central sequence of events."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I knew we were due to leave that @DATE1, but I was still hesitant on leaving my friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the narrator's reaction to the move."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Every time that we moved, I had to say a heart breaking goodbye to the friends I knew for the few years I lived there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background to the narrator's reluctance to leave."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I went to my room and started to pack for a long, long trip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next ordinary action in the move."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My father came to me and told me we are moving by car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes that the move will be made by car, setting up the later road-trip account."
+    },
+    {
+      "sentence_id": 25,
+      "text": "He asked my sister and I to go with him so he could pick up the uHaul.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a practical step in preparing for the move."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We went to check out the sizes, and the condition it was in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an intermediate preparation detail."
+    },
+    {
+      "sentence_id": 27,
+      "text": "As usual, the trucks weren't in the best of condition for moving over a long distance, but it's better than nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a practical detail about the truck."
+    },
+    {
+      "sentence_id": 28,
+      "text": "My father drove it back home, with my sister and I, and my father started to put the packed boxes in the truck.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports routine packing and transport actions."
+    },
+    {
+      "sentence_id": 29,
+      "text": "My mother, my sister and I finished packing the rest of the boxes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the move preparation."
+    },
+    {
+      "sentence_id": 30,
+      "text": "The boxes with valuable, and mandatory items were stuffed in my mom's @CAPS1, along with our cats in their cages.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a practical packing detail without a distinct organizing role."
+    },
+    {
+      "sentence_id": 31,
+      "text": "After getting everything packed, and loaded, the hired uHaul employees drove the uHaul away to our new destination, @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the packing stage and advances the sequence to departure for the new destination."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Everyone had mixed emotions about leaving.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the family's feelings about departure."
+    },
+    {
+      "sentence_id": 33,
+      "text": "My mother loved her neighbours, my father had some amazing coworkers, my sister and I made some spectaular friends, but we had to say our goodbyes to our friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the family's mixed feelings with examples."
+    },
+    {
+      "sentence_id": 34,
+      "text": "It's not the first time, and it's not the last time, but every time it still hurts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the recurring difficulty of moving."
+    },
+    {
+      "sentence_id": 35,
+      "text": "The times we spent together, will always being in our memories!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reflection on the friends being left behind."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Off we go!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly marks the shift from saying goodbye and preparing to the journey itself."
+    },
+    {
+      "sentence_id": 37,
+      "text": "To our new temporary home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the destination of the trip."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Driving from @LOCATION1 to @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the route without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 39,
+      "text": "The only thing that I didn't like, was that we had to be in @LOCATION2 in less than a week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Establishes the time constraint that explains the rushed, tiring drive."
+    },
+    {
+      "sentence_id": 40,
+      "text": "A week to drive that long way?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the previously stated deadline."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Less stops, more driving, and no fun, or sight seeing... a total drag!!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the consequences of the deadline."
+    },
+    {
+      "sentence_id": 42,
+      "text": "It was really chatty and energetic in the beginning, but everyone soon got sick of being on the road.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Establishes the change from initial energy to fatigue that leads into the story's central problem."
+    },
+    {
+      "sentence_id": 43,
+      "text": "My sister's body didn't handle it well in the beginning, and neither did mine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the family's discomfort on the trip."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Half way to @LOCATION2, all conversations stopped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the midpoint change to silence that sets up the narrator's effort to revive the mood."
+    },
+    {
+      "sentence_id": 45,
+      "text": "The atmosphere started to fade, and so did the excitement.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the loss of energy already established."
+    },
+    {
+      "sentence_id": 46,
+      "text": "There was absolutely nothing to do in such a small area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the boredom during the drive."
+    },
+    {
+      "sentence_id": 47,
+      "text": "I wanted to try to make the rest of the drive fun, so I started to sing in my tone deaf way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the family's fading mood to the narrator's action that initiates the turnaround."
+    },
+    {
+      "sentence_id": 48,
+      "text": "Since I was so young, my voice cracked midway through the song we were listening to, which caused in uproar of laughter!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Presents the comic event that produces the laughter and fulfills the opening anticipation."
+    },
+    {
+      "sentence_id": 49,
+      "text": "My mother started to say that I was simply adorable, and my father started to mock me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the family's immediate reactions to the singing."
+    },
+    {
+      "sentence_id": 50,
+      "text": "My sister started to sing, too, and before you knew it, everyone was singing along!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the laughter turning into shared participation, developing the mood change beyond the initial joke."
+    },
+    {
+      "sentence_id": 51,
+      "text": "Spirits were high, and everyone was having fun singing, and laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the improved mood following the shared singing."
+    },
+    {
+      "sentence_id": 52,
+      "text": "We started being more active after that, too!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a subsequent consequence of the improved mood."
+    },
+    {
+      "sentence_id": 53,
+      "text": "The rest of the trip down south was full of energy, and both time and distance passed quickly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Shows the sustained outcome of the mood change and brings the journey's central problem to a close."
+    },
+    {
+      "sentence_id": 54,
+      "text": "It's always fun to spend time with family, but it'll be even better if you spend the time in a fun, exciting way!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Draws a general reflection from the family's shared experience."
+    },
+    {
+      "sentence_id": 55,
+      "text": "Make things fun, keep a positive, enjoyable outlook on everything!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final general exhortation that repeats the preceding advice without further developing the narrative."
+    }
+  ]
+}

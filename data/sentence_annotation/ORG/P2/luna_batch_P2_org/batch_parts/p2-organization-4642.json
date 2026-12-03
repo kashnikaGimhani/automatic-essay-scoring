@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper,     I would like to start off by sayin that books, music, movies, magazines, etc. are great for kids in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_introduction",
+      "reason": "Addresses a newspaper audience and opens with a general view of library materials before narrowing to the concern."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It's great that kids have a place to go in there free time when they have nothing else to do or need a place to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reason libraries are valuable without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But some things are not suitable for young kids and young adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_transition",
+      "reason": "Turns from the positive introduction to the essay’s qualified position, setting up the concerns developed next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "In high school just walking down the hall you will find out more things than you would probably like to know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an illustrative observation but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Many of them @MONTH1 not be appropriate but whenever you walk into the library its almost as if they are promoting drugs, alcohol, and sex.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_setup",
+      "reason": "Connects the school observation to the library concern and previews the specific subjects discussed in the following sections."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books about drugs are okay to a certain extent, like if they are medicinal drugs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_reason_opening",
+      "reason": "Begins the drugs discussion with a clear qualification that frames the examples that follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But whenever they are talking about how drugs take the pain away and make everything better, thats when its taken to far.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the qualification with a specific example, without a separate organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Our kids and future kids do not need to be learning about these sort of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the reason’s conclusion but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Alcohol is the same way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connected_subtopic_opening",
+      "reason": "Signals a related but distinct alcohol discussion, following the preview of drugs, alcohol, and sex."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You see alcohol everywhere and kids are doing it at a young age because movies, music, books, etc. are promoting it basically.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides development for the alcohol point without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Our kids do not need to be learning about these sorts of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the general concern after the alcohol example; the repetition functions as a local summary rather than a clear disruption."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We need them to learn about the dangers of alcohol, not how to get drunk and what you do when your drunk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Advances the alcohol section from the general concern to a clear contrast between appropriate and inappropriate learning."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Advertsements are the worst things that kids could be seeing especially when they are on billbords, fronts of magazines, etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces a distinct advertisements-and-placement reason after completing the alcohol discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Kids do not need to be learning these things at such a young age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the concern within the advertisements section without a distinct structural function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Kids should be persuaded to play outside and be in sports and have fun with the family or ride there bike.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples of alternative activities but does not distinctly connect or close the argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I feel that these things should be taken out of libraries if they are offensive to some people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the central position in the essay’s concluding section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Because maybe its for the best that these things are taken off shelves beacuse maybe our kids will be healthier and live longer without being influenced or under pressure about doing drugs and alcohol, etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_rationale",
+      "reason": "Completes the closing position by giving a final rationale tied to the drugs and alcohol concerns raised earlier."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Sincerely,                                                           @PERSON1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional sign-off that reinforces the newspaper-directed letter form."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "annotation_order": 823,
+  "essay_id": 18841,
+  "gold_score": 4,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 15,
+  "content": 3,
+  "organization": 4,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 4.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 15}",
+  "essay_text": "About three or four times I was patience; it was when I was five and it was my birthday and my grandmother when shopping for me I had to be patience and wait for her to come back with my presents. The other time was when I was @NUM1 and it was @CAPS1 day and I was up super early and ready to be to patience, once again and wait for my dad to wake up so I can open my presents. Then the  other time was when my friend had to do something so I had to be patince again so ,I waited till he got back. This will conclude my being patince paper .",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "About three or four times I was patience; it was when I was five and it was my birthday and my grandmother when shopping for me I had to be patience and wait for her to come back with my presents.",
+      "start_char": 0,
+      "end_char": 196,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces multiple occasions and develops the first birthday waiting episode, establishing the pattern the later examples continue.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "The other time was when I was @NUM1 and it was @CAPS1 day and I was up super early and ready to be to patience, once again and wait for my dad to wake up so I can open my presents.",
+      "start_char": 197,
+      "end_char": 377,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a distinct later waiting episode, continuing the sequence of occasions introduced in the opening.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then the  other time was when my friend had to do something so I had to be patince again so ,I waited till he got back.",
+      "start_char": 378,
+      "end_char": 497,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces another distinct example and explains the reason for waiting, extending the essay’s sequence of patience episodes.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "This will conclude my being patince paper .",
+      "start_char": 498,
+      "end_char": 541,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Explicitly signals the ending after the series of examples, providing closure to the account.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @ORGANIZATION1, @CAPS1 name is @CAPS2 @CAPS3 and I am a students in @ORGANIZATION1 middle school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the writer before the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I want to state a opinion on how computer effects people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "States the essay's topic and signals the purpose of the letter."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are many thing like games, chatrooms, socile thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists topics without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also information for homework or for work and jobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another topic detail without clearly organizing the discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Well let get started @CAPS1 opinion on people using ocmputer is good, only fools don't use computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_body_transition",
+      "reason": "Signals the start of the argument and states the writer's position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They help you a lot like, let say I am a coole and I forgot how to do something, I'll just go on the computer and fine it and it that easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an example but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I use a computer all @CAPS1 life and I am smart, I even help @CAPS1 mom use the comptuer sometimes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal details within the computer-benefits discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Chat room are good to you can make new friends and you can talk to family members, like your mom dad or causen if they live in a different part of the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a distinct social-benefit reason after the discussion of computer help."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I talk to @CAPS1 cansen all the time not reuily a little and he live in colombia.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the chat-room reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I also talk to @CAPS1 friends on facebook to ask what was the homework sometimes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same social-benefit discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Games, games are fun when you get bored or do not have nothing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Signals a shift to a distinct games reason after the social-benefit examples."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You can play all different kind of games like action or if you want a chenllens you can play hard games i think games like chess or sodotea.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the games discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "To help your brain thnk to exercise your brian.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief point related to games without a distinct organizing role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Games can help you knew the computer more like they bored, many people don't even knew how to type with out looking at the borad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the games discussion with another claimed benefit and example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I have to look at it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail to the typing example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Well thus where same opinion I had about the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_conclusion",
+      "reason": "Signals a return to the writer's overall opinion near the end."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Even though people think it take time from exercising and interacting with people it not really time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conclusion_then_new_argument",
+      "reason": "Introduces a new counterargument and response after the preceding sentence signals a conclusion, interrupting the essay's closing progression."
+    },
+    {
+      "sentence_id": 17,
+      "text": "There exercising there brian and they can interacte with people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the counterargument response within the idea introduced immediately before."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So till next time",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final sign-off after the argument."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day I was at home and I was getting ready to go and to eat and there was a very long  line",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing and long line that motivate the subsequent waiting experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "so I was on the phone with @LOCATION1 and @PERSON1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a circumstance during the wait without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "we were talking about the @CAPS1 test",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a conversation topic that does not meaningfully develop or redirect the waiting episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "so then I said @CAPS2 why is this taking forever",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The complaint responds to the established long wait and prompts the advice that follows."
+    },
+    {
+      "sentence_id": 4,
+      "text": "so they told me to be patient and until it�s time to order,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The response directly addresses the complaint and introduces patience as the way to handle the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "so I said what does patient means",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The question develops the advice into a conversation about what patience means."
+    },
+    {
+      "sentence_id": 6,
+      "text": "they said it means to understand and be tolerant and do not complain",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The explanation answers the question and clarifies the advice that shapes the narrator's response."
+    },
+    {
+      "sentence_id": 7,
+      "text": "so I said I might try that",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The narrator's decision follows the explanation and leads into the eventual outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "and then before I knew it I was sitting at a table eating and on the phone at red hobster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the episode from waiting in line to the meal, completing the anticipated outing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So now I know whenever I go somewhere with long lines all I have to do is be a lot more patient and dont complaine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the experience by connecting the completed wait to a future approach to long lines."
+    }
+  ]
+}

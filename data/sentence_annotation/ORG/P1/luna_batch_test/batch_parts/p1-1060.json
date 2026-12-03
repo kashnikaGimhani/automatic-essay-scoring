@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 a place where they are all on computers all day long, everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation to establish the letter format, though the opening's relationship to the following argument is unclear."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don�t think computers are a benefit to society because you get less time exercising, less time enjoying nature, and you spend less time with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews the three reasons that organize the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are not a benefit to society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the claim without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "To begin, computers are not a benefit to society because it gives you less and less time exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Signals and begins development of the first reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And wouldn�t you want to go exercise and lose weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the exercise argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Other than just sitting around on your new computer and having your brain being wrecked out by it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise argument with a related detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON1 said that @PERCENT1 of people that get a new computer spend @NUM1 minutes more than what time they usually spend on it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting information within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Next, is that you could be outside enjoying nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a move from the exercise reason to the second previewed reason, enjoying nature."
+    },
+    {
+      "sentence_id": 8,
+      "text": "New @CAPS2 @CAPS3 Newspaper said that they are worried that it too many people got a good computer that no body would be outside enjoying what left of nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature reason with supporting information."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Because sooner or later there wont be any trees left in the world and humans would became extinct for eternity.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the nature argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Lastly, is that you wont be spending any time with your family or friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the third reason previewed in the thesis and continues the recognizable sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Like when I got x-box live, I couldn�t get off of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal example within the family-and-friends reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was addicted to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And when my family got our new computer, my older sister couldn�t get off of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the same reason group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "She would spend all day and all night on it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sister example without a distinct structural role."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Now, if parents take the computer away from kids they will have more time to exercises more time to enjoy nature, and more time with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_synthesis",
+      "reason": "Returns to all three previewed reasons and brings them together as a concluding recommendation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers are not good toward society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_restated_position",
+      "reason": "Ends by restating the central position, providing a clear final closure."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In the world, there are just some things that our children should not be exposed to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens with the general concern about children's exposure that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that the media such as music, magazines, and movies set a high bar for the individuals in our society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I highly disagree with what the media feeds to our minds as to the way our looks and lifestyle should be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position and develops the introduction's concern about media influence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The library is a place where most children go to feed their imaginations with colorful books with morals; but the library is also where adults go to free their minds of work and to escape many of life's responsibilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Shifts from the general media concern to the library setting, establishing a relevant subtopic for the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Most children from ages @NUM1 to @NUM2 draw a curious mind to the very adult world and seek to find answers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail about children's curiosity without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Now the library is not a place where a child can recieve adult information right?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_transition",
+      "reason": "Raises the question that sets up the following contrast about children's access to adult information in libraries."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Wrong!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrastive_connection",
+      "reason": "Directly answers the preceding question and advances the library-access argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "the library shelves are open to any and everyones advantage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the answer with a supporting claim but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "A child can just as easily come across the wrong track to take ones innocence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern about library access with a supporting consequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Some parents in sociey believe that their neighborhood is a perfect harm free enviornment to raise children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of parents' beliefs within the discussion of children's exposure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Little do parents know, it is a very uncensored world and at anytime a child can learn of it's exsistance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding point about parents and children's exposure without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The media draws it's attention to captivate our children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the broad media claim after the library-access discussion without connecting that claim to the library argument, shifting the focus of the body."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We have to watch what we let our kids watch, listen to, and read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Introduces a sequence of examples about children's exposure to different media."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example, the girl in the magazine who just recently got a nose job because her nose was too big is feeding the idea to your eight year old daughter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the first example in the announced sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "She believes that she can recieve surgery to fix her big nose that the kids at school tease her about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequence of the magazine example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Maybe your son listens to rap or rock music that condones the use of violence, drug, and alcohol use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another media example within the sequence."
+    },
+    {
+      "sentence_id": 16,
+      "text": "He will think its ok to pick fights at school with other children or curse the teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the consequence of the music example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Or the movie with the sex scene in it could give your child the idea to go out and practice what was taught.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the sequence with a movie example and its possible consequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In our society, there should not be an image that our children should try and sustain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the concluding section and draws the preceding examples together as a broader concern about children's influences."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We should teach our children that life is better explored through @PERSON1's '@ORGANIZATION1' or through the wonderful adventures of 'The @CAPS1 of @ORGANIZATION2'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers illustrations supporting the concluding recommendation."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Parents should feed kids 'imagination' and not feed their 'image'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Condenses the conclusion's recommendation into a clear contrast."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Life for our children should be about fun, knowledge, and life experience; but not everything that is on the shelves of our local library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends by returning to library shelves and completes the essay's argument with a closing qualification."
+    }
+  ]
+}

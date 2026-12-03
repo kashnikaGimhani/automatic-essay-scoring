@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the story’s topic, which the following exchange develops around waiting for food."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Hay, when is are food going to be her (said @PERSON1) you half to be patient, said @PERSON2, wall in so @CAPS1, said @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the food-waiting situation and introduces a character’s call for patience, setting up the ensuing exchange."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well you will have to unit ok; @CAPS2 hears your food (yes @PERSON1 shouts patience is all ways the??? @PERSON2 I�m done ending lets go said hides hold on how do finish my food hurry patience, fine) I�m done.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The fragmented dialogue and actions make it difficult to follow how the food-waiting exchange progresses to the claimed ending."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Wow that???  ??? ???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear reaction does not establish a distinct connection or progression in the episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS3 patience is the  ???.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete statement does not clearly connect to or develop an event in the waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "you ready yup, off we go,???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The brief exchange does not establish a distinct new stage or clear link to the earlier waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Success lala- whait you poist it and  @PERSON1 all right btd  an, @CAPS3 hurry patience, @CAPS3 said @PERSON1, fine I�ll just go slower and @PERSON2, @CAPS4 I�ll have patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The decision to go slower and have patience offers a possible behavioral response to the earlier hurry, extending that thread.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Success lala- whait you poist it and  @PERSON1 all right btd  an, @CAPS3 hurry patience, @CAPS3 said @PERSON1, fine I�ll just go slower and @PERSON2, @CAPS4 I’ll have patience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Where here  ???�@NUM1 min.???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear time reference does not reliably establish how the waiting episode progresses."
+    },
+    {
+      "sentence_id": 8,
+      "text": "this is a good new that was a good right ??? I @CAPS3 right I�m dad you have @CAPS3 ??? now and soo thanks.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear remarks do not demonstrate a distinct structural connection to the preceding or following material."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Hay @PERSON2 look at that dymp talking down  strands us, where @PERSON2 replied the @NUM2 story building @CAPS4 wach out said @PERSON2, patience @PERSON1 said, you don�t need patience yes I do just i.k I tol�splat @CAPS3 if only I wasn�t a patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "The move to a building and a new exchange is not clearly connected to the earlier food-waiting thread, and the closing remark does not resolve that shift.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Hay @PERSON2 look at that dymp talking down  strands us, where @PERSON2 replied the @NUM2 story building @CAPS4 wach out said @PERSON2, patience @PERSON1 said, you don’t need patience yes I do just i.k I tol�splat @CAPS3 if only I wasn’t a patient."
+    }
+  ]
+}

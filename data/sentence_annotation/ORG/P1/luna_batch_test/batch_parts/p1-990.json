@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I believe the computer does have positive perks, but it also has negative perks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a letter salutation and establishes the overall position that frames the reasons that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Reason one you loose interaction with people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Introduces the first reason, which the following section develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Reason two you then forget to excersize.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Introduces the second reason, later developed in its own section."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Reason three, your health is in jeopardy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Completes the preview of three reasons, which are then addressed in sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Firstly, you loose interaction with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the start of the first previewed reason and begins its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Because you would spend so much time on the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It ruins your marriage if you are married.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the ongoing discussion of relationships."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If you have kids you risk your relationship with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another relationship example within the same idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I am not saying to stop using computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the writer’s claim without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Because I use them myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail to the clarification."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I am saying don't make your life the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the writer’s point within the first reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It's not good for you!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the claim within the ongoing reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Secondly, you need excersize.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals a move from the relationship argument to the second previewed reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Stastics show @PERCENT1 of the people who live on their computers gain weight faster would know because as @NUM1 yr old I have gained a little weight because of computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies evidence and a personal example within the exercise-and-weight discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Most people when on the computer tend to eat more @CAPS1 are all well-known facts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details within the second reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That have been proven.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding claim rather than establishing a separate organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Since, you can't walk with a computer in hand, you stop moving.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the exercise-related claim within the same section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Meaning you stop excersizing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the preceding explanation within the second reason group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You have to limit your time and then there is where I believe they (computers) benfit you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Closes the exercise discussion with a practical response before the essay moves to its final previewed reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Lastly, your health is very much at stake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the third previewed reason and begins its development."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If you are at the computer for @NUM2 hours at a time your eye-site will pay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the health section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "My eyes stink when I am on the computer for half an hour.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example within the same section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Doesn't your head hurt when you are the computer for so long?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the health discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Yes, the computer is fun and it gives you things to do, I am the first one to admit that",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Acknowledges a benefit within the ongoing argument about computer use."
+    },
+    {
+      "sentence_id": 24,
+      "text": "But, it also hurts your heath.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the health argument after the concession; this is a related contrast, not a structural disruption."
+    },
+    {
+      "sentence_id": 25,
+      "text": "For being on the computer for so long you are at risk for carpal tunal syndrome.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another health-related detail within the third reason group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Which is very painful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the preceding health detail."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Computers are so much fun and make life easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_transition",
+      "reason": "Shifts from the developed reasons toward the final balanced summary."
+    },
+    {
+      "sentence_id": 28,
+      "text": "But, they have disadvantages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_setup",
+      "reason": "Reasserts the essay’s central position before recapping the reasons."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Reason one you loose interaction with people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Begins a closing recap of the three reasons established in the introduction and developed in the body."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Reason two you stop excersizing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Continues the conclusion’s recap of the previewed and developed reasons."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Reason three your health is at risk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Completes the recap of the three main reasons."
+    },
+    {
+      "sentence_id": 32,
+      "text": "If you limit time, everythig will be alright!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a final recommendation that provides closure to the letter’s argument."
+    }
+  ]
+}

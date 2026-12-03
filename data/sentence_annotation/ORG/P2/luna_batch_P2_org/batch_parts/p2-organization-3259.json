@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I dont see any reason why to take books off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a clear position on removing books, establishing the essay’s central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If someone doesnt like a book, then they dont have to read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Books are ment to entertain or inform people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim but does not distinctly organize or advance the essay’s structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are books that talk about black people in a bad manner, but they still need to be out there so that people will know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example and rationale within the censorship argument without a separate structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Libraries are out to make money thats all.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_argument_shift",
+      "reason": "Abruptly shifts from defending access to books to libraries’ profit motive, without establishing how this advances the preceding argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Let them make money, they can sell whatever they want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the profit-related point, though it does not resolve its connection to the essay’s central argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If I had a library I would sell just about anything i could.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Recasts the preceding claim about selling whatever libraries want as a hypothetical, repeating the profit thread without reconnecting it to the censorship position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "people will: watch, listen, read anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general supporting assertion within the hypothetical discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So why not sell it or rent it out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same discussion with a rhetorical question but does not provide a distinct organizational function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It's a honest way of making money.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the profit discussion with a summarizing judgment, providing local closure to that idea group."
+    }
+  ]
+}

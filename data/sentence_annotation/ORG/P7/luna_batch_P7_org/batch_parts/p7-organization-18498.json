@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day during the @DATE1 my phone rang.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the phone call that prompts the search and begins the episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Not many people call my cell phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the phone without changing the event progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I dashed to my room, but my phone was no where in sight!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the call into a search and establishes the problem that is resolved next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Oh where is it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses the searcher's reaction without adding a distinct structural stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I swear, I was about to completely tear down every thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the search escalating from the missing phone toward a frantic reaction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I stopped",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief action does not independently establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I felt my back pocket and there it was.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Resolves the search by revealing where the phone was."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I felt like such an idiot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to finding the phone without advancing the episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was freaking out over my phone because I couldn't find it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the already established search and does not create a new stage."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When it turned out to be in my back pocket.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the phone's location from the preceding resolution without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Any way, it was still ringing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns from finding the phone to the call that is still awaiting an answer."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I looked at the contact.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the still-ringing call toward the discovery of who is calling."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was stuned to see who it was.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Prepares the reveal of the caller in the next sentence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It was my friend @CAPS1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the preceding anticipation by identifying the caller."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I answered the phone and @CAPS1 starts to speak.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the caller reveal into their conversation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She wanted to know if we can have a sleepover in her back yard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the sleepover goal that motivates the later waiting and fair episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I was so excited, but that same day my family and I were going to a fair.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets the sleepover expectation against the competing fair plan that delays it."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When I asked my dad and he hasitated to say yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the uncertainty about the sleepover permission introduced by the competing plan."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I packed my bags, hoped in the car and ready to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows preparation and movement toward the fair after the permission discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I really didn't want to go to this peach fair thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses reluctance without adding a distinct stage to the sequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I just wanted to hang with @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the established preference for the sleepover without changing the progression."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Here we are at the fair.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the narrative from traveling toward the fair to being there."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I got out the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the arrival at the fair into the family's activities there."
+    },
+    {
+      "sentence_id": 23,
+      "text": "My brother and I just wandered off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces what the narrator and brother do during the fair visit."
+    },
+    {
+      "sentence_id": 24,
+      "text": "We whent on a few rides, played a few games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the fair episode with activities before the narrator returns to thinking about the sleepover."
+    },
+    {
+      "sentence_id": 25,
+      "text": "All I was thinking about was how much fun I was going to have at @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Reconnects the fair activities to the anticipated sleepover."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I was waiting and wating and waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the prolonged wait for the anticipated sleepover."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Finally!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Signals a change after the established waiting."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Yes we can go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier uncertainty about whether the narrator can go."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Off to @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from permission to setting out for the anticipated destination."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I couldn't wait any longer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses excitement at this point in the sequence without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I was so excited: @CAPS6 I 'm at @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Shows arrival at the destination anticipated throughout the waiting episode."
+    },
+    {
+      "sentence_id": 32,
+      "text": "It's about time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief reaction to the arrival without changing the sequence."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I had no choice but to wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces another wait after the narrator has said they arrived, leaving unclear what still requires waiting."
+    },
+    {
+      "sentence_id": 34,
+      "text": "In conclusion, that was one of the times I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by connecting the episode back to the stated theme of patience."
+    }
+  ]
+}

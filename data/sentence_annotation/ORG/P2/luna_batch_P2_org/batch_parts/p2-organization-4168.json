@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is a very difficult topic to argue with.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the subject as a difficult issue before stating a position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In my opinion I believe that there should be certian types of censorship in the libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the qualified position that organizes the essay's discussion of censorship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Eventually everyone is going to be exposed to the type of material in some of these books and etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting assertion but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This material should be allowed in public libraries and highschool libraries, but of course you wouldn' want to see a highschool level of maturity in an elementary library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Develops the qualified position by distinguishing access in public and high-school libraries from elementary libraries."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Highschool students are more than likely to be exposed to inapropriate music and magazines than younger children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct age-and-media reason that the following sentences develop."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If they would like to listen to music that has inapropriate language then they should be allowed to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music example within the age-based reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If there are young kids doing this it is obviously a bad thing because it is teaching them wrong things early in there life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the existing age-and-music discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It is even best if they arn't exposed to this at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same point about younger children's exposure without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There are also certian books in this world that are inapropriate to even highschool students and they need to stay out of all libraries so that there is no exposure.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from age-based access to excluding some books from every library, leaving its relationship to the preceding qualified position unclear."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Once they are old enough to make their own choices then that is their decision on wether or not they want to look at those books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the book discussion but does not clearly resolve the preceding all-libraries exclusion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There are some things that can and can't be put out into liraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general censorship position without distinctly advancing or grouping the reasons."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Even you should know what belongs or doesn't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief appeal to the reader that does not establish a clear structural connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So as I come to my conclusion, there should be things like music, books, and magazines but leave out the graphic material, children don't need to see that kind of stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay's qualified position across types of material."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It is all your own choice of things you want to read.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_conclusion",
+      "reason": "After the conclusion's position on excluding graphic material, shifts to individual choice without explaining how that fits the proposed limits."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Just make it the right choice, and understand what your reading, watchin, listening to, or being around.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Continues the shift toward individual responsibility rather than completing the essay's argument about library censorship."
+    }
+  ]
+}

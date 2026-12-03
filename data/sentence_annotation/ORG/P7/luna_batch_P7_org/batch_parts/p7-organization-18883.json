@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One stormy day, me and my brother were playing soccer in our house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and activity that lead to the accident."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My brother kicked the ball in the air and did a scissors kick.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the soccer activity toward the ball striking the lamp."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The ball hit my mom�s lamp and broke the bulb.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the accident that prompts the following exchange and repair task."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She asked me and I said that it was my brother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Connects the broken lamp to the conversation that precedes the repair instruction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom said that I should fix the lamp.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the repair task developed through the difficulty and resolution that follow."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was hard and the pieces kept falling off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the difficulty of the repair task before the sentence identifying patience as necessary."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It took mere patience to fix it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the repair difficulty to the patience needed before the outcome is reported."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Finnaly, no managed to fix it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the repair task established by the mother's instruction and developed through the difficulty."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Patience is always good to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with a reflection on patience, connecting the lesson to the repair experience."
+    }
+  ]
+}

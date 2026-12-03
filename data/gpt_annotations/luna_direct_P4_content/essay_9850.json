@@ -1,0 +1,82 @@
+{
+  "annotation_order": 1,
+  "essay_id": 9850,
+  "gold_score": 2,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 2,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 2,
+  "language": 1,
+  "narrativity": 2,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 2.0, 'language': 1.0, 'narrativity': 2.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "The author of this story concludes the story with a paragraph basically stating that the winters coming things are going to die off then come back next spring. Shes refering to the plant. I think she is basically keeping track of the memories it left her and the thoughts that came to mind when she used her senses to connect with the flower. Saeng is ancious to see how the flower buds next spring and what other new things she @MONTH1 experience.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author of this story concludes the story with a paragraph basically stating that the winters coming things are going to die off then come back next spring.",
+      "start_char": 0,
+      "end_char": 159,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misinterpretation",
+      "reason": "Mischaracterizes the ending as saying the plant will die and return, whereas the hibiscus survives the cold and buds in spring.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Shes refering to the plant.",
+      "start_char": 160,
+      "end_char": 187,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the plant as the reference but adds no distinct explanation or supporting evidence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think she is basically keeping track of the memories it left her and the thoughts that came to mind when she used her senses to connect with the flower.",
+      "start_char": 188,
+      "end_char": 342,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "source_understanding",
+      "reason": "Connects the flower to the memories Saeng recalls through her senses, offering a meaningful interpretation of its significance.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Saeng is ancious to see how the flower buds next spring and what other new things she @MONTH1 experience.",
+      "start_char": 343,
+      "end_char": 448,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Presents Saeng as looking ahead to spring and new experiences, a reasonable interpretation of the ending’s hopeful anticipation.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

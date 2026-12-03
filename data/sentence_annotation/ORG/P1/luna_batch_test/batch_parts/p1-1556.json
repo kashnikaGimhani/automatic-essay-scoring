@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, Computers play a huge role in society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Opens the letter by establishing the topic before the writer presents an opinion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Many adults and children spend a lot of time on a computer every day and I think that is bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position and gives the essay a central direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Instead of being on computers, I think it would be best to spend time with your family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces family time as a specific alternative reason for the writer's position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Exercising and enjoying the outdoors is also a good time consuming activity to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another alternative activity without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Studying, school work, and jobs are also important things people should be doing instead of being on the computer so much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Extends the alternatives into another recognizable group of activities."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Family is very important in life and some people take advantage of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a claim within the already introduced family-time reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Instead of being on the computer all day, spending home with family and doing activities with them could be more fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family-time reason without establishing a new structural relationship."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For example, most teenagers come home from school and go on this computer to talk to friends or play games instead of talking with this parents about this day or anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the family-time idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "By spending time with family you not only learn more about them but you can become closer and be able to talk with them about anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_development",
+      "reason": "Extends the family-time group by explaining its benefits, giving that reason further development."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Nature is a beautiful thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens the next idea group, shifting from family time to nature."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Sure you can see pictures of nature on the internet, but!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a contrast that is continued in the following sentence; it does not independently establish a structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "is is not the same as the actual thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding contrast within the nature idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "By outside, and enjoying nature, taking walks, runs, or even hikes, you can get your exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related examples and explanation within the nature and exercise discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Exercising is a very important thing in a persons life, because you need to be fit to be healthy, and by being on a computer all the would happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise discussion with an explanation; its language issues are not organizational evidence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Adults, and even some teenagers have jobs in.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_integration",
+      "reason": "Introduces a jobs point but leaves its relationship and thought unfinished before the discussion moves on."
+    },
+    {
+      "sentence_id": 15,
+      "text": "While some jobs involve computers, most do not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the jobs point introduced immediately before it."
+    },
+    {
+      "sentence_id": 16,
+      "text": "No one can get in job by spending all day on the computer playing games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim within the jobs discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I talking to people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Abruptly introduces an unclear idea after the jobs discussion, breaking the essay's progression."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Teenagers well and do while playing game talking to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "An unclear, disconnected span interrupts the progression and does not integrate with the preceding point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Computer are all the time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another unclear, unintegrated statement after the disrupted progression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There are plenty of important activities, such as, spending time with family, enjoying nature, and school work and jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the essay's main alternative activities, providing a recognizable move toward closure."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Computer are not necisity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_claim",
+      "reason": "Restates the position as a concluding claim after the summary."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We lives, so I think use should using them",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "The final span starts another thought but leaves the ending unresolved after the apparent closing claims."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Opinion",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A heading, without a distinct structural function in the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don't think they should be removed because in books tell you what it is about in the back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the position against removal and begins the argument with a reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Movies tell you what it is rated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail about how audiences can assess material."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is mom's or dad's fault.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces parental responsibility as a separate reason supporting the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They are the one how allow us to read it, watch it, listen to it, or even play it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the parental-responsibility reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "if they don't want us learn it then they should't even get for us and the reason they get it for us is because kids are spollied.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Combines parental responsibility with a new claim about children being spoiled, blurring the grouping of reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "they want every little thing in the world and the parants are buying it for them to make them happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about spoiled children and parental purchases."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The parants are not the only ones to blame.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from parental responsibility to a distinct argument about children's responsibility."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The kids are to blame to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the blame claim introduced by the preceding sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They are the ones how want to go the rated @CAPS1 movies or get a rated @CAPS2 video games that have offensive language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the children's-responsibility idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "kids also say offensive language to each other and suspect them to know what it means.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves from children's choices of media to their use of language with peers, without clearly connecting that example to the prior reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The kids that heard the bad word will go to there parants and say 'what those that word mean'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example of children encountering and asking about offensive language."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It happen to me and I said those words to my parants.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_example_transition",
+      "reason": "Connects the general example to the writer's own experience, setting up the anecdotal section."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When I fist read, heard, and watched it and told my parants what it means I got hit for saying that word.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal anecdote introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I thought to my self that they want to hear that from me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the anecdote."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I was mad that i ever said that word I wished I can go back in time and never say that to my parants that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdotal account of the writer's reaction."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I don't know why I kept on saying it over and over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the same anecdote."
+    },
+    {
+      "sentence_id": 17,
+      "text": "i just couldn't get it out of my head.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the word's effect in the anecdote."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I got in trouble by saying it just because I heard that stupid word that i wished never heard.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reiterates the trouble and regret already established in the anecdote without advancing the argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I heard it so many times I couldn't get out of my head it is like they knew what it ment but I knew they didn't know because they just said it randomly and I was preaty sure they didn't tell there parants because the one how told there parants got hit still woundering what it ment still having the red mark in there face thinking what they did wrong to deserve it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the same anecdote and blends the writer's experience with a separate account of other children, leaving the relationship between them unclear."
+    },
+    {
+      "sentence_id": 20,
+      "text": "when I found out what it ment i never said it for a long time till someone got me so mad i started to say it again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote with a later development."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Now the two opinions still stands how should we blame the parants or the kids, should we take down the stuff that is offensive to us so the kids will learn the bad words?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Frames blame and censorship as competing questions after the essay has developed them as related issues, without resolving their relationship."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The choose is yours not mine beacuse it was mine i would blame the kids and no we shouldn't take it down stuff that has offensive language because for a lot of us we don't find it offensive to us or others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_position",
+      "reason": "Returns to the anti-removal position and offers a concluding reason directed to readers."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Just consider this 'what you decide people will be against it no matter what'",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a generalized statement about disagreement that is not clearly integrated with the stated conclusion."
+    }
+  ]
+}

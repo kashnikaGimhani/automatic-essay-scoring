@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 was a hamster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the character but does not establish a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One day @PERSON1 was out of his cage playing with his owners’ sister hamster @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the situation with the other hamster whose toy becomes the focus of the story."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@PERSON1 had just got a brand new hamster toy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the other hamster’s new toy, which prompts the protagonist’s wish for one."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS5 had a bunch of tubes to climb in and a slide and running wheel.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the toy without creating a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1 wished he had one,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the protagonist’s wish that motivates the waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 his owner didn’t have enough money yet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the wish cannot be fulfilled immediately and gives a reason for waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even when @PERSON1 play in his, he still wanted one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows that having access to another toy does not resolve the established wish."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS5 was very hard for @PERSON1 to wait, especially when @PERSON1 saw @PERSON1 playing in his.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Makes the waiting challenge explicit and connects it to seeing the other hamster use the toy."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is the story of when @PERSON1 was talking ta @PERSON1, I really wish I had one of those hamster toys” said @PERSON1.”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves from the setup into a conversation that develops the protagonist’s established wish."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 my owner doesn’t have enough money!”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The dialogue restates the money obstacle as the protagonist’s reason for not yet having the toy."
+    },
+    {
+      "sentence_id": 10,
+      "text": "“@CAPS2’t worry “said @PERSON1.”",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reassurance introduces the reply, but its organizing effect is developed by the following offer."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You can play in mine until he does.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Offers a way to manage the waiting period until the owner can buy the toy."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I hear he’s almost got enough.”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Connects the temporary offer to the expectation that the money obstacle will soon be resolved."
+    },
+    {
+      "sentence_id": 13,
+      "text": "“@CAPS3, I guess, that’s close enough.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the protagonist accepting the near-term expectation, advancing the conversation toward waiting."
+    },
+    {
+      "sentence_id": 14,
+      "text": "“A few days later, @PERSON1 got the brand new toy, never than @CAPS4, “I guess @CAPS5 was worth waiting!”",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The later acquisition fulfills the earlier expectation that the owner would soon have enough money."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS5 was twice as big than @PERSON1’s, so they could shore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the acquired toy’s size to the hamsters’ ability to share it, extending the outcome."
+    },
+    {
+      "sentence_id": 16,
+      "text": "And they both lived happily ever after.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode after the toy is obtained and the hamsters can share."
+    }
+  ]
+}

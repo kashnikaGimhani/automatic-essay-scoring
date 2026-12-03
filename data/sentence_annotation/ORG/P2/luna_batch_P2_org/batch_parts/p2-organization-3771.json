@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libaries everywhere might have a book or two that @MONTH1 be offensive to a reader.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the issue of potentially offensive library materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I haven't found a book offensive to my readings just yet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal context without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some people might think that some music, movies, magazines, etc., should be removed from the shelves of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_setup",
+      "reason": "Broadens the opening from books to the range of library materials addressed by the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But some people are against it, like me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's opposition and establishes the essay's central position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its going to take more than one person to remove the music, magazines,etc., from the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a claim about removal without clearly organizing or advancing the main reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Music in the library is good because you can't find old music like in the @DATE1's in a music store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Opens a distinct music-focused reason after the general position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If someone finds music offensive in the libary it might be because they don't know the history from where the music came from or what the artist has been through.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music discussion with an explanation but does not distinctly alter its organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Say for instance the person is offended by hip hop music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the ongoing music discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I'm sure there's a book for that and the person can look up where the music came from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example with a proposed response, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Maybe then they wouldn't be so offeneded.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the music example by stating its anticipated outcome."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Magaizines in the library are really for people who love the media.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Clearly shifts from music to a separate magazine-focused idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are so many magaizines that have interesting facts about what happen or what's going to happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine reason with a general supporting claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For example @ORGANIZATION1 has all the newest event or something big that happend, just in that one @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the magazine discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then there's advertisments, how would people get money if they didn't put there adverstisment in a @ORGANIZATION1 so people could buy there product.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Shifts from magazines' information to advertising and product sales without clearly connecting that new point to the reason just developed."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If not nobody would buy the products.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the advertising point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Movies in the library are for teachers to show students.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Opens a separate movie-focused idea group, continuing the essay's organization by type of material."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Half the stuff in the libary, you can find at blockbuster or walmart.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about library movies without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It's because the library has old movies and current events that happened years ago.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie discussion with an explanation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They might even have a movie to go with the book the reader has read, but some people are more visual with the movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related movie-and-book detail, though it does not clearly complete or reorganize the reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "So they read books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "The conclusion about reading books does not resolve the preceding point about visual learners and leaves the movie discussion structurally unclear."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Overall I hope the music, magazines, and movies stay on the shelves of the libraries and don't change they way the library is doing things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "overall_conclusion",
+      "reason": "Signals the conclusion and restates the position across the media types discussed."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Some books might already be off the shelves that people have complained about or got offeneded by already.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conclusion_digression",
+      "reason": "After signaling overall closure, shifts to the separate issue of books already removed without integrating it into the preceding summary."
+    },
+    {
+      "sentence_id": 22,
+      "text": "So its already too late for that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the point about books already removed without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 23,
+      "text": "But its going to take more than one person to be aganist it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the earlier claim that removal requires more than one person, reopening it late without advancing the argument."
+    },
+    {
+      "sentence_id": 24,
+      "text": "So that's my view on taking out music, magazines, and movies out of the library",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by identifying the response as the writer's view and returning to the materials discussed."
+    }
+  ]
+}

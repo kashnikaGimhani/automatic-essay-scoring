@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, @CAPS1 people think that computers are a waste of time and that they are dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and opens with the issue the letter will respond to."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Yes computers can be dangerous but they can also help you in @CAPS1 diffrent ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States the writer's position and previews multiple benefits developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Such as paying bills on line or planin vacation and even attending collage classes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reasons",
+      "reason": "Names the three benefit areas that organize the following discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For @CAPS1 people bills are a strugle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the first previewed benefit area, paying bills."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They are an incovenienc and there are way to @CAPS1 of them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail within the bill-paying idea without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you think about it @CAPS1 people work all day on some time all night, wouldn't it be nice to come home and have all your bills payed?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same bill-paying point with an example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well one way you can do that is from a computers, computers have @CAPS1 programs that can help you pay your bills faster so that when you come home you can relax and enjy you free time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_idea_development",
+      "reason": "Connects the bill-paying problem to a computer-based solution, developing the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers are also good for planing vactions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Clearly moves from the developed bill-paying reason to the next previewed benefit."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 people each year use on line programs to plan there vacations and trips, for example my family and I planed a trip to @LOCATION1 in the @DATE1 of @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the vacation-planning idea."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When we get to the airport we had first class tikets and a ride wateing when we got of the plain that @DATE1 was the best so far.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the vacation example without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Going into a new generation @CAPS1 people are starting to take on line colleg classes do to the fact that they work or have a kid at home these @CAPS2 are good for people with jobs because they are short and you learn alot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the third previewed benefit, online classes, after the vacation section."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A computer is very helpful for taking these classes because if you did not have one it would incible you from taking the class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the computer's usefulness within the online-classes idea."
+    },
+    {
+      "sentence_id": 12,
+      "text": "A computer is a great thing to have for all these things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_summary",
+      "reason": "Summarizes the preceding benefit areas and provides a transition toward the ending."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So if your a mother of a worker and you would like to go back to school you should consider taking on line colleg classes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Begins a closing appeal by returning to the online-classes benefit."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And if your family wants a vacation you should try out one of the @CAPS1 programs the enternet has for travling.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Continues the closing appeal by revisiting another developed benefit."
+    }
+  ]
+}

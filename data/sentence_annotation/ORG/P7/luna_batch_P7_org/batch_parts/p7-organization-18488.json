@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I had to be very pationt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the following sentences explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had two wait five hours before my grandma to get to my house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the long wait for Grandma, which motivates the repeated checking and later outcome."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Every hour I would go look outside to see if she was there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the waiting period through repeated checks before Grandma arrives."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Eventually she did and I was very happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier anticipation by reporting Grandma's arrival and the resulting happiness."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some examples too shels stay patient are� @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces examples of staying patient, shifting from the completed wait to a related list of strategies."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Focus on something else @NUM2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Begins the list of ways to stay patient introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@NUM3 too someones house for a while.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Continues the preceding list of patience examples, though the specific action is unclear."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@NUM4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The isolated placeholder does not establish a distinct connection or progression in the list."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Or even tack a nap @CAPS1 are examples of staying patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds another example to the list of strategies for staying patient."
+    }
+  ]
+}

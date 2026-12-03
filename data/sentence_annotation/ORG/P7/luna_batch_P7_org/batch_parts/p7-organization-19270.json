@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I�m constantly patient moioly because of my younger sister.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience with the younger sister as the central idea, then frames the following example around it."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sometimes its easier than others to be patient with her, but most of the time I�m able to manage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Develops the opening claim by establishing the general pattern of managing patience with her."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think this is a great example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals that the upcoming make-up episode will illustrate the patience introduced in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One chilly @DATE1 @TIME1 I was in my mothers room and I saw her doing her make-up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the initial make-up episode that leads to the later decision to practice."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I asked �@CAPS1 did you get @CAPS5 good at putting make-up?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "The question prompts the mother's explanation of how she learned, setting up the later practice plan."
+    },
+    {
+      "sentence_id": 5,
+      "text": "� @CAPS2 responded �with patience and years of practice.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's answer links patience and practice to learning make-up, motivating the narrator's later attempt.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 responded �with patience and years of practice.�"
+    },
+    {
+      "sentence_id": 6,
+      "text": "The next day when I had gotten an allowance, I asked my mom �@CAPS3 mom, can we go to @ORGANIZATION1, later?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the prior conversation to the next day's request, advancing toward the stated practice plan."
+    },
+    {
+      "sentence_id": 7,
+      "text": "� @CAPS2 replies �@CAPS4, @CAPS9?�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reply is part of the exchange but does not establish a distinct structural connection beyond the dialogue.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 replies �@CAPS4, @CAPS9?"
+    },
+    {
+      "sentence_id": 8,
+      "text": "I answered �@CAPS5 I can get some make-up to practice with�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "States the purpose of the request, connecting the allowance and outing to the earlier idea of practicing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�@CAPS6.� @CAPS2 says.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief response continues the exchange without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When we get there, there�re @CAPS5 many choices to chose from!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the planned outing to the store and establishes the choices before the narrator selects items."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I asked my mom to help me select the best ones!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the store episode from seeing the choices to selecting make-up for practice."
+    },
+    {
+      "sentence_id": 12,
+      "text": "After we check out; its time to go home and practice!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from the selection at the store to the planned practice at home."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Sadly my first lesson in make-up didn�t go to great, but I did ask my mom for some help and @CAPS2 said �@CAPS8, I know you�ll catch on soon!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the practice episode through an unsuccessful first attempt, a request for help, and the mother's encouragement."
+    },
+    {
+      "sentence_id": 14,
+      "text": "and I wondered out loud �@CAPS9?,� @CAPS2 almost said as a whisper �because any can pay someone else to do their make-up and hair, but almost no one can or will take the time and patients to learn it their self.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "The mother's concluding reflection returns to the effort required to learn make-up, connecting patience to the practice episode."
+    }
+  ]
+}

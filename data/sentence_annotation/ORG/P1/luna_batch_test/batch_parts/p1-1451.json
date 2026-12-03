@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I think that computers have a positive effect on people because it helps them learn about foreign places, it allows them to connect with family and friends that live far away, and it helps them with their jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_preview",
+      "reason": "States the position in letter form and previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers help people learn about foreign places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_opening",
+      "reason": "Begins the first body section by returning to the first reason in the opening preview."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Before my uncle went to @LOCATION4, he wanted to learn about their culture.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He went on the computer and researched @CAPS1 culture, so that he can be prepared.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the existing idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "How would you feel if you went another country and knew nothing about it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a rhetorical example within the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What if you were to go to that country and do something that was disrespectful to their culture, but you didn't know because you didn't do research on it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without changing the essay's organization."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I know I would feel bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding rhetorical questions within the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now some people might say that you can read a book on that country, but not everyone has time to sit and read a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a counterpoint and response within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Computers make the world a little smaller and helps us learn about each other.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_synthesis",
+      "reason": "Summarizes the first reason by connecting the example and counterpoint to a broader takeaway."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I think that's pretty positive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the writer's evaluation without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Don't you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief rhetorical question that does not establish a new structural relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "People connect with each other through the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_opening",
+      "reason": "Starts the next body section, developing the second reason previewed in the opening."
+    },
+    {
+      "sentence_id": 12,
+      "text": "More than @PERCENT1 of people who move away from their family and friends reconnect with them through computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting information within the communication section."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Nowadays there are social networking sites, like @CAPS2, @CAPS3, and @CAPS4, that gives people the chance to contact a family or friend that lives far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples within the existing communication idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When I moved to @LOCATION1 from @LOCATION2, I thought that I was never going to see my best friend again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal example supporting the communication reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But then, I got a @CAPS3 and found her on there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct essay-level organizational role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I was very estatic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the personal example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We swapped numbers and addresses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same personal example."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Now everyday I talk to her on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example within the communication section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, the only way I talk to my aunty, who lives in @LOCATION3, is by the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the same communication idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I can't talk to her on the phone because that would run my phone bill up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example without changing the organization."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Another reason that computers are positive is that is helps people find their biological parents or siblings.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_subtopic_transition",
+      "reason": "Signals a related extension of the family-connection reason before the essay moves to its next major reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It brings them together and helps them reconnect with each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the related family-connection point."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Computers help people with their job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_opening",
+      "reason": "Clearly begins the third body section, fulfilling the final reason previewed in the opening."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Anybody who is a @CAPS6 of a company has a laptop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the job-related section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It helps them store data, files, and important information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding detail within the same idea group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Computers are essential to these people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the job-related claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Also, it helps them keep track of their company if they go on a vacation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related detail within the job section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "How would you feel if you owned a company and went on a vacation, but you couldn't keep track of it because you didn't have a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a rhetorical example within the job-related idea group."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Computers have a positive effect on people because it helps learn about places, talk to their family, and keep track of their job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Closes by restating the position and summarizing the three body reasons."
+    }
+  ]
+}

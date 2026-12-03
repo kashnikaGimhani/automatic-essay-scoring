@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@ORGANIZATION1, @DATE1, people have been doing less exercise and not enjoying the great outdoors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the concern that frames the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They're some people that are having less family and friends times.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related concern without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I say its computers!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Attempts to state the writer's position after introducing the concern."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This machine is a great resource, but people are starting to get adicted to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the position with a claim about computers."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We need to reach a messgae to those people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_structural_signal",
+      "reason": "Announces a message to people, but the following discussion shifts to an anecdote rather than clearly delivering that message."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Yesterday, I went to my local library and found @NUM1 computers in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_setup",
+      "reason": "Begins a recognizable library anecdote that supplies the next sequence of observations."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All of the computers were filled with people and, a line with @NUM2 people ready to go on next.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an observation within the library anecdote."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I ask those @NUM2 people \"why were they there?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_development",
+      "reason": "Moves the library anecdote into a sequence of questions and responses."
+    },
+    {
+      "sentence_id": 8,
+      "text": "\"for homework\" said a teenager.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides one response within the established exchange."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another, \"just to come and paly\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another response within the same exchange."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I also ask, \"how do they stay fit?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_progression",
+      "reason": "Extends the exchange from why people use the computers to their fitness."
+    },
+    {
+      "sentence_id": 11,
+      "text": "\"I don't like @CAPS1 fit\" said beautiful lady.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a response within the fitness exchange."
+    },
+    {
+      "sentence_id": 12,
+      "text": "\"@CAPS1 fit isn't esay if your always on the computer\" said the teenager.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another response within the fitness exchange."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The response I got from those people, were unbelievable.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_closure",
+      "reason": "Closes the exchange by reflecting on the responses before moving to their implications."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If we don't stay fit how are we going to survivie from all these dieases and cancer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the fitness concern with a supporting claim."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This reason has pently to do witj not @CAPS1 fit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Summarizes the fitness point as a reason before the discussion shifts to family."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I don't know about you but I care about my family, I would never spend the rest of my life infront of a computer instead of my love ones.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces family as a new concern without connecting it to the preceding fitness argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "In the of , I was surprise to find out that projects, homework and research can take up half of your time, with your family.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces a new point about time and family in a garbled transition, interrupting the argument's progression."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Do the computer, you can find some resort for you and your friends and fanily, you can't be doing for more than minutes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Introduces a recommendation about computer use whose relationship to the preceding point is unclear."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The great out doors should be one of the best places to be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens a new idea group focused on the outdoors."
+    },
+    {
+      "sentence_id": 20,
+      "text": "because it quit, its amazing and its a large area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives supporting reasons within the outdoors idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "If you looking up the out doors on a computer, now thats a of time, that you could have been with a family member in the or where ever.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Returns to family and computer use in a difficult-to-follow connection that does not clearly integrate with the outdoors point."
+    },
+    {
+      "sentence_id": 22,
+      "text": "My father says its great to buit its to live it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_idea",
+      "reason": "Introduces a father's statement at the end without establishing how it connects to the developed argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The days are getting shorter lets live it like.\"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Attempts a final appeal but leaves its connection to the preceding point unclear."
+    }
+  ]
+}

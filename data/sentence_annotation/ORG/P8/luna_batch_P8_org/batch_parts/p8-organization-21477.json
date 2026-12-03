@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a cold @DATE1 @TIME1 when I decided to go to @CAPS1 @CAPS2 with my friends @CAPS3, @CAPS4, @PERSON1, @CAPS5 and @CAPS6.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes when the outing begins and who is involved, orienting the reader to the experience that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We had a ride to @LOCATION1 and back so we rode along with @CAPS4's dad, on the way we listened to some A @CAPS8 @CAPS9 and @CAPS10 @CAPS11 (which i recommend to any @CAPS12 fans) once we got there i told a joke and we all laughed so hard they all pooped themselves and died.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the ride and journey to arrival and the joke, giving the brief account a discernible sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The @CAPS13",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "The unfinished final fragment leaves the account without a complete ending or resolution."
+    }
+  ]
+}

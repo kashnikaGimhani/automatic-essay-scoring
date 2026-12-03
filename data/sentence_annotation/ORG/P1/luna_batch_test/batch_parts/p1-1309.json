@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper editor, @CAPS1 you have a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper editor and opens by engaging the intended audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 your kids spend all of their time on it talking in people or going on facebook or myspace?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening question without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well that�s fun and all for a few hours but some people spend a lot of time on there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_position",
+      "reason": "Moves from the opening questions to the essay's concern about excessive computer use."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They don't go out and get exercise or interact with their family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the concern without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also they @MONTH1 end up getting in trouble in school or at home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "adds_reason",
+      "reason": "Signals an additional consequence, extending the discussion beyond exercise and interaction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you spend all of your time on the computer doing whatever your doing you won't have time to go out and exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise point with an explanation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Not only will it be in appeling but it could be dangerous for your health after a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the exercise-related argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "All your time gets sucked into the computer and when your on it you feel like your not on for a long time and it ends up being like a few hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how computer use can consume time within the existing argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It even happens to adults, my mom was on the computer for about an hour and she felt like it was only a few mins.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of the preceding point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When your on your computer for several hours you tend to got sucked in and not interact with anyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of extended use and reduced interaction."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I know this from experience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_example",
+      "reason": "Signals a personal example that the following sentences develop."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A few months ago I spent about a whole month just coming home from school and being on the computer for several hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the personal example introduced by the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This effected my life a lot, I stopped going out on weekends with my friends, I always wanted to stay home when my family wont out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal example with its effects."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then my mom confronted me about it and I realized all of my time on the computer wasn't good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Resolves the personal example by describing the realization that follows its consequences."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was missing out on a lot of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail to the personal example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Kids @MONTH1 also get at home or at school if they are on the computer for a long time they @MONTH1 not @CAPS1 their homework and end up failing a class and then stay back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_additional_reason",
+      "reason": "Returns to the earlier school-and-home consequence and develops it with an academic example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Statistics show that @PERCENT1 of the kids that stay on the computer for a long time end up either failing a class or staying rack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the academic-consequences point."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They @MONTH1 also get in trouble at home because they dont @CAPS1 their chores because their busy on the computer and neither the child or the children like getting in fights with one another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the school-and-home consequences group with a home example."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Now I know in a way it's good to have computers and be able to use them so we can look up information and its nice to sometimes talk to people on the computer for a little while but being on the computer for a little while but being on the computer for to long of an amount ran really mess you and your social life up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "The repeated, contradictory turn from limited use to excessive use blurs the concession and disrupts the progression toward the conclusion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "So all im trying to prove is that computers are an amazing invention but we should just use them a little less and get out and excersise, and have fun with our family and friend and @CAPS1 good in school and at home so we @CAPS1 get to spend some time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Summarizes the position and gathers the essay's earlier concerns into a closing recommendation."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I hope you see it my way now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a direct closing appeal to the newspaper's readers."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, @CAPS3 life without computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and opens by framing the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There would be no quick access to information, no way to socialize, and no way to keep your health records or other personal information safe.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples supporting the opening without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Without this technology where would we be?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the opening, not a distinct organizational anchor."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe that the world is benefiting from the advances in technology today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that frames the reasons developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "As a student, computers are a crucial element to allow me to get my work done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a recognizable school and learning reason for the thesis."
+    },
+    {
+      "sentence_id": 5,
+      "text": "without the guidance from @ORGANIZATION2 @CAPS7, @CAPS4 @CAPS5, or other applications, @CAPS6 woudn't be possible for me to reach my full potential a assignments.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the school-related reason with a supporting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "How could a student be so certain their grammar is perfect on their homework without asking a teacher?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting question within the school-related idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There is a way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly introduces the next detail but does not establish a distinct essay-level structure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It is called @ORGANIZATION2 tools.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the tool supporting the existing school-related reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "However, the only way to access this is through a computer or @ORGANIZATION2 @CAPS7",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_sentence_progression",
+      "reason": "The thought breaks off before the next sentence resumes with the tools, interrupting the local explanation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@ORGANIZATION2 tools allows you to check your spelling, grammar, and punctuation with just a click of your mouse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the school-related tool."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers are an essential learning tool for school system today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the school argument before the essay moves to another reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Not only are computers used to educate, but they are helpful in the real world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_new_reason",
+      "reason": "Signals a shift from education to usefulness in the wider world."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Many business rely on the work of Computers entirely.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces business reliance as a distinct real-world reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In facts, @CAPS8 to @PERSON1 @CAPS9 @ORGANIZATION1, a local business \"@LOCATION1,\"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a business example whose relationship to the surrounding argument remains unclear."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In our job, we continuously we work with.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_example",
+      "reason": "Leaves the local business example structurally unresolved before moving to its typist."
+    },
+    {
+      "sentence_id": 16,
+      "text": "this wouldn't be possible without the effort of our typist on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the business example, though its wording is difficult to follow."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\"@CAPS6 business and companies around the nation are relying on the advances in technology, why change anything?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Combines a broad claim with a rhetorical question after the local example, leaving the business argument's progression unclear."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We should continue to progress in this groth @PERCENT1 of business in @LOCATION1 say they would have to close dawn @CAPS6 not for computers with so many business doing this, our economy would drop.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Merges a call to progress, a business statistic, and an economic consequence into an unclear sequence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This would not help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reinforces the preceding point without a distinct structural role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We all know computers and other technology are great sources of entertainments.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens a new topic group about entertainment and knowledge."
+    },
+    {
+      "sentence_id": 21,
+      "text": "What you @MONTH1 not now, however, is that they supply a great amount of knowledge to the average person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_of_reason",
+      "reason": "Connects the entertainment topic to the essay's knowledge benefit, establishing the focus of this section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "For example, lets say you finished watching a special on the discovery channel about @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an illustrative example within the knowledge section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You want to know more, so you pull out your iPod touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's sequence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "All you have to do is log on to the internet and search \"@CAPS11 of @LOCATION3, @LOCATION2\" @CAPS12 seconds, you would have your information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example of using technology to find information."
+    },
+    {
+      "sentence_id": 25,
+      "text": "People @MONTH1 not believe so, but it is true that you canlearn a great deal of information from various forms of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_synthesis",
+      "reason": "Generalizes from the example and reinforces the knowledge benefit developed in this section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "You can have all the resources you'll ever reed right at your fingertips.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the knowledge argument."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Computer supply so much more then just entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the entertainment-and-knowledge section before the final appeal."
+    },
+    {
+      "sentence_id": 28,
+      "text": "All reasonable people would agree advances in technology are extremely helpul to the public.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a broad concluding appeal that reiterates the essay's position."
+    },
+    {
+      "sentence_id": 29,
+      "text": "there is so much guidance for our daily lines through computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends by restating a general benefit of computers, providing final closure."
+    }
+  ]
+}

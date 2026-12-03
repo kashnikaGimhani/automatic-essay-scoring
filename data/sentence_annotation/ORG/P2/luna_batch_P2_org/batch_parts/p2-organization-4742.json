@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1     @CAPS2 my name is @PERSON1 and I am a student that attends @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address",
+      "reason": "Addresses a newspaper audience and identifies the writer, establishing the public-argument form."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I go to libraries quit often, and things that I see in there I feel souldnt be in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_experience_introduction",
+      "reason": "Introduces the library issue through the writer’s experience and signals the position developed in the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like the movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces movies as the first specific category in the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Theyre okay, but theyre all sitting together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the movies without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So that means me bein a young lady.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The sentence does not clearly connect the movies being grouped together to the writer’s being a young lady, interrupting the opening example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I see things that I know my mother wouldnt approve of me even looking at.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of the writer’s concern without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They have censored movies just sitting there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie example without establishing a distinct new structural relationship."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I even go through the shelfves sometimes and see the type of books that my mother wouldnt even look at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the movie example to books, extending the argument through a distinct media category."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They have censored books in the libraries just sitting there like its a book about @CAPS3 or something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the books example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I have conversations with some of the workers sometimes, and they dont see anything wrong with little kids or teenagers looking at censored things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an observation related to the books discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Not all of them think that way though.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding observation but does not distinctly advance or reorganize the argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I dont think or feel that it should be censored books in the library and children aare able to look at them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position within the books discussion, making the argument’s direction explicit."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Thats not right at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the books discussion with a clear evaluative statement."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Far as the music i agree with music at libraries, because many people listen to different type of music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Opens a distinct music-related idea group and signals a qualified position about music in libraries."
+    },
+    {
+      "sentence_id": 14,
+      "text": "As long as the music is something positive, but there are all kinds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the music position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "You just have to be careful what music you listen to at a library because there are young people everywhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music concern without a distinct organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There are children around the age of @NUM1 in there, and younger too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail to the music discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They wouldnt know how to respond to a song thats talking about killing people or shooting them somewhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the music concern without a distinct structural role."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Then you never know what there parents wanted them to know at a young age like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concern about young listeners without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I dont feel that real nasty and bad music should be played at @CAPS4 Libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "States the music group’s specific conclusion after its supporting concerns."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I dont believe censored magazines should be in there either.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces magazines as another distinct category and extends the position to that category."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I really believe that magazines are one the main censored things in the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about magazines without a distinct organizational function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "There are many of them books also.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Abruptly brings books back into the magazine discussion without clarifying how this reopens or develops the earlier books group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They shouldnt be there at all just for the sake of the children and parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reason for the position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They dont need to grow up fast they need to enjoy there life while they are young.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern for children without a distinct organizational function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "And by looking at the censored things thats not helping at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the preceding child-focused points together into a concluding claim for this section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Inconclusion, I really think something needs to be done about all of these censored things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay’s conclusion and restates the central call for action."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Many people complain to the @CAPS1 when they come in the @CAPS4 Libraries.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "After announcing the conclusion, it introduces a new supporting claim rather than immediately completing or summarizing the argument."
+    },
+    {
+      "sentence_id": 28,
+      "text": "What im just askin you for is that you please help our @CAPS4 Libraries get those nasty things out of there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "public_appeal",
+      "reason": "Directly appeals to the newspaper audience for the action proposed in the essay."
+    },
+    {
+      "sentence_id": 29,
+      "text": "They can even make there own side of the Libraries with just censored things for adults only.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "Offers a specific alternative that develops the call for action."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I know that this is the right thing and i kno many people agree with me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reaffirms the position without a distinct organizational function."
+    },
+    {
+      "sentence_id": 31,
+      "text": "People only want the best for their children and a library with alot of censored things in there doesnt sound like the best.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_rationale",
+      "reason": "Provides a final rationale connecting the concern for children to the essay’s position."
+    },
+    {
+      "sentence_id": 32,
+      "text": "That just mean they are startin off wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_emphasis",
+      "reason": "Ends the argument with a concluding emphasis on the perceived consequences for children."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Sincerly: A student who believes in changes",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_signoff",
+      "reason": "Closes with a sign-off, reinforcing the letter-to-the-editor form."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspapper I don't think that computers benefit our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Opens in letter form and states the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don�t believe that computers can be dangerous they make people lazy and you can be easily scammed on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main reasons developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One reason why I don�t think that computers benefit society is because it is very dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_opening",
+      "reason": "Begins the first reason group, corresponding to the danger identified in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers are dangerous because people can get kidnapped or herrassed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the danger reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The town of @LOCATION1 police @CAPS1 says that over @PERCENT1 of kidnappings are from people that were met on social networks such as myspace and facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the danger reason group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The police cheif also says that their are many cusses about people being herrassed by stalkers or people trying to harm them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the existing danger reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another reason why I dont think computers benifit us is because you can be scammed very easily on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a shift from the danger reason to the next reason previewed in the opening."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERCENT2 of people say that they have lost large ammounts of money due to credit card scam's on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the scam reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "On computers their are sites that will act as if they are selling you something and take your credit card number and all of the other information that you give them and they will take your card and buy thing with it and you will have to pay for it",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the scam reason; its length does not itself establish an organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "credit card companies say that most credit card scams and frauds happen over the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim to the scam reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The final reason why I don't believe that computers benifit us is because they make people lazy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the final body reason and completes the sequence of reasons previewed in the opening."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers make people lazy because they are packed with a bunch of fun things like video games and you can watch videos and you could shop and you could see just about anything on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the laziness reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I did some research and found that @PERCENT3 of people that are over weight have account's on multiple sites on computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the laziness reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "These are the reasons why I dont think computers benifit us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Summarizes the preceding reasons and returns to the writer’s position to close the argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I hope you too heed to my advice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a direct closing to the letter."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient was when me and my family, went on a fishing trip to @LOCATION1, @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the fishing trip as the experience developed through the waiting and catches that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Once we got on the boat it took @NUM1 minutes to go through the river.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the trip from departure onto the river toward the later waiting and fishing."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then at @NUM2 we just waited, trolling through the water.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Establishes the waiting stage that precedes the first fish hit."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Rocking side to side like a baby in its crib.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a description of the boat ride without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Setting up all the poles and tures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the fishing preparation between the wait on the water and the later catches."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then around @NUM3 we got our first hit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the first catch opportunity after the waiting and preparation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My dad rushed over to get the pole and started reaching as fast as he could.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows the response to the first hit before the fish is brought in."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Eventually he got it in it was a, @ORGANIZATION1 at @MONEY1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_fulfillment",
+      "reason": "Fulfills the first-hit episode by reporting that the fish was brought in."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then around @NUM4, another pole got a hit I rushed over grabbed the pole and started realing it in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a distinct second hit and the narrator's response, extending the fishing episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "With some help my fish turned out to be a king @ORGANIZATION1 that came in at @NUM5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_fulfillment",
+      "reason": "Completes the second-hit sequence by identifying the fish caught after the narrator's effort."
+    },
+    {
+      "sentence_id": 10,
+      "text": "and @NUM6 inches tall.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a size detail to the preceding catch without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That is why it always helps to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the successful catches to the lesson about patience, closing the episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You never know  what�s  going to happen if you are patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Broadens the preceding lesson into a final reflection that reinforces the episode's outcome."
+    }
+  ]
+}

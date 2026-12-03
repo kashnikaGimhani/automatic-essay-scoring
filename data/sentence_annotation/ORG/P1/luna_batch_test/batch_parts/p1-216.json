@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I'm writing you today so you can see why advanced technology is a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the essay's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My reasons for wrint this is because computers allow people to talk online to others people learn about faraway places, and finally it teacher hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_preview",
+      "reason": "Previews learning about faraway places as a reason, but the body instead develops library access, leaving the announced reason unfulfilled."
+    },
+    {
+      "sentence_id": 2,
+      "text": "As you read my letter I hope you fell the same way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general appeal to the reader without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First of all computers allow you to talk to other people online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly opens the first reason group, matching the first item in the preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The reason I feel this way is what if you can't fond your fone in your hose or even your cell phone, you could see if they were online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-communication reason with an example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also its the same thing as texting, but with a bigger keyboard/screen I can relate to this because I was texting someone and went online to find whtm on too, so we sent aims to each other instead.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I hope you can see why computers can be good for people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general appeal rather than a distinct transition or closure."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Secondly not a lot of people will go to the library to look up information for a paper for a school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a new reason and establishes the library-and-information group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The reason I feel this way is a computer has google to make finding things easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the library-and-information reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another reason is going to the library @MONTH1 cause you send more money to fill up your gas tanks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "grouped_supporting_reason",
+      "reason": "Adds a related practical drawback of library trips within the same reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I can relate this because everytim my family goes to the library we have to fill the car up after we go.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example for the preceding point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This is another reasons why computers a good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the library-related points and closes that reason group before the next reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finally the computers can teach hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the final body reason, corresponding to the last item in the preview."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The reason for this is because if your writing an email then you should know the keys that your fingers touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye-coordination reason with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Another reasons why computers are hand-eye coordination is because if your kid take karayta then might have learned to move there hands that fast from somewhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim within the current reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I can relate ti this because when I was in the first grade there was a guy that you told me and my friends that be need us to get in the truck to help him find his lost puppy, and he tried grabbing me but I pulled my hard away before I became pinned.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_digression",
+      "reason": "The extended story about an attempted abduction shifts away from the hand-eye-coordination argument without establishing a clear connection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I hope you can see why we need computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Provides a brief concluding appeal after the final reason group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I would like to that the I for sitting and reading my essay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reader-facing courtesy without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Once again my reasons for writing where people can talk to other people online, learn about faraway places, and finally hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "inconsistent_recap",
+      "reason": "The recap repeats the preview's faraway-places reason rather than the library reason developed in the body, weakening the alignment between the essay's announced and developed reasons."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I hpoe you will rethink why we should have computers in school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends with a final appeal to the reader, providing essay and letter closure."
+    }
+  ]
+}

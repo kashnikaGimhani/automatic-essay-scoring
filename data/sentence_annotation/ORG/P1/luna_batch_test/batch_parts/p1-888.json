@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear residents of @LOCATION1, @CAPS1 has come to my attention that there has been some controversy about whether or not computers are a good thing and/or helpful to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper audience and introduces the issue as the letter's opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I strongly believe that computers are a very helpful resource that make day to day life easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the letter's position before presenting its supporting reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can help us in so many ways including making learning easier, helps students do better in @CAPS4, nad serves as a great teaching tool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three reasons developed in the body, giving the argument a recognizable plan."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One reason that I support computers is because they make learning easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the first reason from the preview and begins a distinct idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You might ask hao a screen and a keyboard can make learning easier, @CAPS1 sounds crazy, but its true!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands on the learning-easier reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Let's say you're a middle @CAPS4 student that has been assigned to write a paper on a designated topic; @CAPS2 instead of spending hours upon hours looking for the right information in a library, you could just google search what your topic in and @CAPS3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You have exactly what you need to know in front of you within seconds, prettty cool right?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without introducing a distinct organizational move."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Still don't believe computers are helpful?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question, but it does not itself establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "What if I told you @CAPS1 allowed students to do better in @CAPS4?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the next reason conversationally; the following sentence states that reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That's right, computers allow students to do better in @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly begins the second reason previewed earlier, shifting to student performance."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Websites such as edline allow teachers to post their students grades very quickly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the student-performance idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "How is this helpful?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the existing idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "When you take a quiz your treacher has to grade over @NUM1 quizzes!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an explanation within the student-performance argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And with things like absentees, weekends and vacations, the day you get your quiz back gets delayed further.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of delayed quiz results."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Sometimes kids don't get their quizzes back for two weeks after they took them!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the same argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "By the time you get @CAPS1 back @CAPS1's time for a chapter test with @PERCENT1 of your grade and you just found out you didn't do @CAPS2 on one of the sections!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example about late quiz feedback and test preparation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This lowers your ability to do @CAPS2 on the test.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a consequence within the current reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But if your grade was posted on the internet days before , you will have more time to study and know what to study and you will do @CAPS2 on the test.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example's contrast within the student-performance idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "As you can see, computers are very helpful for students, but are they good for teachers too?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_between_reasons",
+      "reason": "Summarizes the student-focused section and signals the shift to a teacher-focused reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The answer is yes, computers are a good teaching tool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the third reason previewed in the opening."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Has this ever happened to you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical lead-in to an example, without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 21,
+      "text": "No matter how much your teacher explains to you, @CAPS1 just seems like there are speaking another language?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents the situation used to develop the teaching-tool reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@CAPS2 what if they showed you a cool video on youtube explaining @CAPS1?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the teaching-tool idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Would you learn better with a visual in front of you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that remains part of the same example."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I sure would.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Brief response within the teaching-tool example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Computers are also great for teachers because @CAPS1 gives them the ability to email other teachers if there is a problem and get the latest information about the @CAPS4 and what's going on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related teacher benefit within the third reason group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Do you understand why computers are useful, now?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question preceding the conclusion, without a distinct structural role."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I hope you realize how useful computers are because they make learning easier, allow students to do better in @CAPS4, and are a great learning tool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Returns to the three previewed reasons to recap the argument in the conclusion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "These are only some of the many reasons computers are useful and I hope you keep using them in our community.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final audience-directed closing after the recap."
+    }
+  ]
+}

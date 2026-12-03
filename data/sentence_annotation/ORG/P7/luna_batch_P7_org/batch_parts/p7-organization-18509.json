@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever heard your mom or dad say patience is a virtue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the saying about patience that the next sentence connects to the speaker's experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well I�ve heard it many times in my house actually too many times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Answers the opening question and links the saying to the explanation of patience that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Patience is a something that means you have to wait like when you wanna go see a new movie on opening night, you might have to wait in a big line cause it�s a new movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Explains patience through a specific movie-line situation, developing the idea before the final application."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So your gonna have wait with patience!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws the practical conclusion from the preceding example of waiting in line for a movie."
+    }
+  ]
+}

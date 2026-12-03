@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hello, my name is @CAPS1,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A personal greeting, but it does not establish a distinct organizational function for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I feel that there should be any genre of media in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay’s central position and gives the following discussion a clear starting point."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If they call it a 'media center,' then why censor any media.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_development",
+      "reason": "Connects the broad position to a reason about the purpose of a media center."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People know to read the back of a book to see if they want it, so if they see something they don't like they are able to put it back on the shelf.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding point with an example but does not create a distinct structural shift or closure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People say The @CAPS2 and the @CAPS3 inspired @CAPS4 @PERSON2 to kill @PERSON1, that is completly speculated it's all a matter of 'he said she said.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example related to censorship without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I feel there should be sections for different sections for different age groups, but to censor literature is just un-@CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Introduces a distinct qualification—age-based sections—while reaffirming the essay’s opposition to censorship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There should be a parent supervising children @NUM1 and younger, because where it really comes to are the children and them not being exposed to something there not ready for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the age-based qualification into a related parental-supervision point."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are some magazines and movies I feel shouldn't be in librarys, and those are as follows: pornography, non-educational movies, @CAPS6 @CAPS7, and social networks.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_position_shift",
+      "reason": "Reverses the opening claim that any genre of media should be available, introducing broad exclusions without reconciling them with the stated anti-censorship position."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I'm not saying to let kids listen to murderous music and jump off of the terrace but, shouldn't some leeway on books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts from the preceding exclusions to a qualified claim about books without clearly explaining how that qualification fits the essay’s broader position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is an approved message thank you for your time, goodbye.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a recognizable final sign-off that closes the response."
+    }
+  ]
+}

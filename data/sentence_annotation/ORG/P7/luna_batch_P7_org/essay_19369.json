@@ -1,0 +1,82 @@
+{
+  "annotation_order": 924,
+  "essay_id": 19369,
+  "gold_score": 4,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 15,
+  "content": 4,
+  "organization": 4,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 3,
+  "voice": null,
+  "target": "{'content': 4.0, 'organization': 4.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 3.0, 'voice': nan, 'overall': 15}",
+  "essay_text": "Once I went to @CAPS1 world and we were waiting for about @NUM1 hours to get on this stupid rude. I was they because I had my @ORGANIZATION1 so I played that but on to an hour I got bored. I picked on my sisters and it was on watching them get mad. Then I got bored with that so I just sat down on the road.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once I went to @CAPS1 world and we were waiting for about @NUM1 hours to get on this stupid rude.",
+      "start_char": 0,
+      "end_char": 97,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing and long wait that the following activities take place during.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was they because I had my @ORGANIZATION1 so I played that but on to an hour I got bored.",
+      "start_char": 98,
+      "end_char": 188,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces an activity during the established wait and then moves the account forward to boredom.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I picked on my sisters and it was on watching them get mad.",
+      "start_char": 189,
+      "end_char": 248,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a new response to being bored, developing the sequence of activities during the wait.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then I got bored with that so I just sat down on the road.",
+      "start_char": 249,
+      "end_char": 307,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects becoming bored with the previous activity to a changed action, continuing the episode.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

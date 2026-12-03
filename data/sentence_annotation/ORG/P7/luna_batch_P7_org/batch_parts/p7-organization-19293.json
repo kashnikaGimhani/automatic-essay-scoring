@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember the time when I had to be so patient, it wasn�t even funny.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the following phone-waiting story develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to be patient to get my new cell phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the goal that motivates the subsequent waiting and delays."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My mom told me I was going to get one when the school year started.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Sets the expected time for receiving the phone, which the next events postpone."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I waited and waited until the school year started but my mom told I would have to wait another week because she didn�t have the money from all the school supply shopping she had done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the initial deadline to a new delay and explains the reason for it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I waited another week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator following through on the first postponement before another circumstance extends the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was so excited when I remembered that my parents plan a trip to @LOCATION1 that weeket, so I had to wait another week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the trip as a further circumstance that extends the established wait for the phone."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was on the following @DATE1 when I was at my cousin�s house and my mom came in and surprised me with my new phone and I was so happy that I finally got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the phone goal established at the start after the successive delays."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So I guess you can get cool things when you are patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the patience lesson in light of the phone finally arriving."
+    }
+  ]
+}

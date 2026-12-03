@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local newspaper, @CAPS1 to this article more and more people use computers, and the people who support advances in technology believe computers have a posotive effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not clearly establish an organizational relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I disagree on you part.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Directly states the writer's opposing position after the opening context."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that computers can ruin your life, and make you go blind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Introduces the two main reasons that the following body sections develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Firstly, computers can ruind your life if.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_first_reason",
+      "reason": "Marks the start of the first reason group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "you stay on them for too long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the first reason's claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers is a little device that can almost let you do anything on it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The computer can let you look ups where your friends live, you can play tons of games ect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the first reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I remember this one time when I was watching channel @NUM1 news and a @NUM2 years kid fainted from playing a computer game for too long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an anecdote relevant to the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "See, I told you that they can ruin your life",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Restates the first reason after its supporting details, completing that idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "all it takes is a couple of hours to like the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the first reason rather than establishing a new structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Secondly, computers can make you go blind because the screen of the computer is too close.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_second_reason",
+      "reason": "Clearly shifts to and states the second reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The computer is built so you can do things on it, but unfortunatly the screen was screwed in too close so when you have to see something on your computer you literly have to stick your face on top of the screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason within its established idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I remember one time when my dad bought a @ORGANIZATION1, my dad was on that computer all day and when he got off it his eyes were blood shot, the mont after that he got glasses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an anecdote related to the second reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "See, I told you stickig you face too close to a computer screen can hurt your eyes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Restates the second reason after its supporting material, completing that idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In conclusion, the computer can ruin your life and can make you go blind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_conclusion",
+      "reason": "Signals the conclusion and recaps the two main reasons."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The computer is bad for you, so you should stop and think about what I wrote in this persuasive letter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final recommendation that closes the letter."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hi, I'm @PERSON1 And this is A time of when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the later trip and waiting develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom and my step dad were going to take me And my step sister to @LOCATION1 @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned trip that leads to the stated restriction and wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "BUT!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a turn from the trip plan toward the complication developed in the next sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There was A twist we couldn't ask \"Are we there yet\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the restriction that explains why the trip requires waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So we had to wait A really long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the restriction on asking about arrival to the resulting wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But when got there we got there it so worth the wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the anticipated arrival and gives the wait a concluding outcome."
+    }
+  ]
+}

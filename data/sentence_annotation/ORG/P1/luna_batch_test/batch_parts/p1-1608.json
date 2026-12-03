@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that computers are because you can have arthridis in your finger, loss of vision, and you also should go out side to get fresh air.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with an opinion and previews health-related reasons for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is not good to sit on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Restates the position as a lead-in to the first health-related argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Because you can get arthrits in your fingers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the health-effects argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There is also a deises called carpel tunnel that when you can really grasp anything anymore.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the same health-effects argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My grandma has arthrites in her fingers but it is not from the computer it from doing dishes all the time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a counterexample that does not support the computer-related claim, leaving its role in the argument unclear."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But when she does somthing she complains that her fingers hert.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So I think @CAPS2 she is doing dishes I think the key bored will do much more damge and will effect you for the rest of your life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_connection",
+      "reason": "Uses the anecdote as a bridge back to the claim about computer-related harm."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My mon always tolled me that @CAPS2 I sir in front of the @CAPS1 to long I will go blind.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the health-effects discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Well in a magesen it said that \"@CAPS2 you sit in front of a @CAPS1-computer for to long it will parshel blind you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail about the vision claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "so @CAPS2 you sit in front of a computer doing face book or somthing whats the differents that will parshel blind you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the vision-related point without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is good to go out side somtimes to get fresh air or go for a walk those are someways to stay in shape because @CAPS2 you get obeses then you will die @CAPS2 all you do is sit in front of the computer you need to get exercise every day to stay fit and health that is the way to be in stead of eat junk food and drinking soda.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from vision and finger problems to exercise and fitness, developing another reason previewed in the opening."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In sure it's ok to go on the computer @CAPS2 you look up other health stuff to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification within the health discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "What im geting at is it is good to go on the computer somtimes but it can be very unhealthy to sit infront of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the argument's position before the final appeal."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@NUM1 you need to be healthe to stay alive and @CAPS2 you sit infront of it all day then the results wouldn't be good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Those are the resons why I think the computer is bad to sit infront of all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by referring back to the reasons and restating the position."
+    }
+  ]
+}

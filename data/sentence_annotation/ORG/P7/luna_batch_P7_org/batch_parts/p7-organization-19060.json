@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It takes patience when you are out hunting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces hunting as a situation requiring patience, which the later deer-hunting events illustrate."
+    },
+    {
+      "sentence_id": 1,
+      "text": "After about @NUM1 deer seasons my patience paryed off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long wait for success that the subsequent encounter with the deer develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was using a bow and ran @NUM2 point walked out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details of the hunting situation, but no distinct structural connection is clear."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He was about @NUM3 yards from my stand and I called him closer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the encounter by establishing the deer’s distance and the attempt to bring it closer."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then he was @NUM4 yards from my stand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the deer’s changed position after the call, advancing the encounter toward the shot."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I took the shot and he buckled and the @NUM5 minutes I waited to find him felt like in life time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the shot to the deer buckling and to the ensuing wait to find him."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then I got out of my stand he ran about @NUM6 yards and droped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the search after the shot and wait, ending with the deer dropping."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When I got to him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the arrival at the deer before the following sentence gives the narrator’s reaction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was so excited because he wasn't won @NUM2 point he was a @NUM8 point back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_resolution",
+      "reason": "Resolves the hunt by explaining the surprise that accompanies finding the deer."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Do remember use the regin blood head and be patient you could shoot the deer of a lifetime.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with advice about patience that connects back to the hunt’s opening and outcome."
+    }
+  ]
+}

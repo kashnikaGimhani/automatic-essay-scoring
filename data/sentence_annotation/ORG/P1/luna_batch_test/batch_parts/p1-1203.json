@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 people at my school sit on there computers after school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "The salutation and opening statement establish the letter’s subject and introduce its concern."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They don't go outside and enjoy nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Visit with family and friends or even exercise.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This fragment interrupts the opening claim with a loosely attached list of alternatives before the argument develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS2 people are affected by this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim without establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Going outside can enchance your knowledge, you can go on a walk in the woods.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces the first developed body idea about the benefits of going outside."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When you are on your walk you @CAPS2 find interesting new species.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the outdoor-activity idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also when you are outside you can play with your friends or siblings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the existing outdoor-activity group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS2 times in neighborhoods there are a lot of kids, you can start a pick of game of baseball.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a further example of an outdoor activity."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can also build new things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related activity within the outdoor-activity group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You could find a big tree and build a treehouse or tireswing with your family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding activity with a specific example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Going outside leaves you with a lot of fun activites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the outdoor-activity examples and closes that idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When kids sit on the computer they don't interact with there family or friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_transition",
+      "reason": "Introduces a distinct concern about lost social interaction, advancing the argument beyond outdoor activities."
+    },
+    {
+      "sentence_id": 12,
+      "text": "During the @DATE1 you can go to the beach with your friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the social-activity idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It will cool you down without having to pay money for an air conditioner.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the beach example without a distinct organizational role."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You @MONTH1 also find the oportunety to go to a different state for the day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another outing example within the same broad idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Or you could go acros the country to see your sick grandma or your newly named cousin.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the related examples of visiting people."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Going on a picnic will give you time to get to know new people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related social activity."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You could invite friends and have them bring a new friend for the whole group to met.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the picnic example with a related detail."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You will also have a lot of tasty food and who wouldn't want that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the picnic example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Going places with your family and friends can pad to a worth wild experinse.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Generalizes the preceding outing examples and closes the social-activity idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERCENT1 of kids chose to go on the computer than to exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces the next distinct body concern, lack of exercise."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Kids will become overweight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise concern without a distinct structural function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "When on the computer @CAPS2 kids will eat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the computer-use and health idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Eating for hours each day to not a good idea.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health-related point without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 24,
+      "text": "You can go out for your schools basketball team or run distances in cross country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of ways to exercise within the current idea group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Once you are on the team you will make new friends, and get your exercise for the day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the team example with related benefits."
+    },
+    {
+      "sentence_id": 26,
+      "text": "When you are on a team and exercising you will learn @CAPS2 life skills.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit to the exercise discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "You will learn the benifits of working as a team and by yourself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the life-skills point within the same idea group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "So getting your exersise is a very important role in your life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws together the exercise discussion before the essay’s final appeal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Why would you choose the computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the concluding appeal after the body’s reasons."
+    },
+    {
+      "sentence_id": 30,
+      "text": "You wouldn't be able to enjoy the outdoors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recalls an earlier argument as part of the conclusion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Or spend time with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concluding list of consequences."
+    },
+    {
+      "sentence_id": 32,
+      "text": "You would become over weight and unhappy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another consequence to the concluding list."
+    },
+    {
+      "sentence_id": 33,
+      "text": "So, don't choose the computer, choose another activity!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a clear final recommendation that closes the letter."
+    }
+  ]
+}

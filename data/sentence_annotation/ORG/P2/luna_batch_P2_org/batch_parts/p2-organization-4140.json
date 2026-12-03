@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that certain materials such as books, music, movies, magazines and other thing can be removed from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a direct position on removing materials, establishing the essay's central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that when we are cleaning off the shelf that @CAPS1 should be removed from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Restates the opening position as a shelf-cleaning condition without clarifying how it relates to the broader claim."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Other times I don't belive they should be removed form the shelf unless you're cleaning up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Reverses the prior claims about removal, leaving the position on when materials should be removed unclear."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I'm a @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces an identity statement without an established connection to the removal argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I'm always trying to do the right thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And everyday my parents have chores for me to do around the house and I believe that those should be done first insted of doing other things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Shifts to household chores without connecting that priority to the question of removing library materials."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And I think it's crazy to remove books and other things from a shelf unless a shelf a full of books and other things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to shelf removal after the chore digression, repeating the earlier cleaning condition without developing its relationship to the position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And its something that would have to be done.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The reference to something that must be done is unclear, leaving its connection to the preceding condition unresolved."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Removing anything from the shelf is not bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Begins a concluding idea group that returns to the essay's central subject."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But it is not something that had to be done all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Qualifies the preceding claim by distinguishing occasional removal from removal all the time."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is something that some people might do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It is not my thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the brief statement of the writer's personal view about removing materials."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I'm always trying to be obedient and have good behavior around others",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_ending",
+      "reason": "Returns to personal behavior after the argument's local closure, ending on a disconnected point rather than completing the position."
+    }
+  ]
+}

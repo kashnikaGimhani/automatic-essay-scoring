@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear (Newspaper), This is a very controversial topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens the letter with its topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am discussing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Leaves the opening thought unresolved and interrupts the progression to the writer’s position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But on this one, I must say I agree with the experts when they say computers have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Establishes the letter’s central position after the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It ruins their social lives, and other bad things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds broad supporting claims without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you spend all your time on the computer, you get no exercise, no fresh air, and you will not get to experience the rest of the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_idea_group",
+      "reason": "Introduces a connected group of consequences that the following discussion develops."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Not recieving your daily exercise is a big problem.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise point within the existing idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Obesity has already been an issue for millions people in the @LOCATION1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And it is mostly because they eat unhealthy snacks while sitting at the computer the whole day!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the preceding supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "you want to live a long and healthy life, don't spend all your time having your eyes give to a screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds advice related to the health point without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In adition everyone needs fresh air, right?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift from the exercise point to the fresh-air point within the same group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Going on the computer inside a room is not going to help at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the fresh-air point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You need your daily intake of oxygen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the fresh-air point."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Lastly, if you are on long enough, enough, it will become an obsession.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_transition",
+      "reason": "Signals a final consequence in the discussion of harms from extended computer use."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Computers already have a bad effect on people all around, and just think about what has just been mentioned.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Recaps the preceding harms and closes that idea group before the next reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Another problem computers have is that they keep you away from your family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Clearly introduces a separate family-and-friends reason for the central position."
+    },
+    {
+      "sentence_id": 15,
+      "text": "As mentioned before, the social life you had will be gone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_prior_claim",
+      "reason": "Connects the new reason back to the earlier mention of social lives."
+    },
+    {
+      "sentence_id": 16,
+      "text": "With that in mind, people will always see you on the computer, and eventually get sick of you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-life reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Computers bring no adventures, just pictures of them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related supporting claim."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Going out into the real world might be hard, but it is something that should be done.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the related real-world activity point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "a real life cannot be lived in a dark room with no people or no nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the real-world activity discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Haven't you always wanted to travel around the world, see different types of cultures, lifesyles, etc?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the real-world activity discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It gets to the point where computer use should be limite, and living your life should be in place of your free time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the argument about limiting computer use."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Using a computer all day will not let you meet new people, and see new places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related supporting claim within the social and real-world discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You will sbe getting nowhere with a computer screen in your face, so put it away!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the preceding warning and urges action, closing the body discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In conclusion, using computers all the time restrict you from exercising, getting fresh air.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay’s conclusion and returns to the first major reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Meeting new people, and seeing different places all over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds further concluding points but does not independently establish a structural function."
+    },
+    {
+      "sentence_id": 26,
+      "text": "At the end up the day, life is short, so you can't aford to waste it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final broad appeal that advances the essay toward closure."
+    },
+    {
+      "sentence_id": 27,
+      "text": "computers have a negative effect on everbody, and hopefully someday these problems will be changed!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restate_position",
+      "reason": "Restates the central position and ends the letter with a concluding statement."
+    }
+  ]
+}

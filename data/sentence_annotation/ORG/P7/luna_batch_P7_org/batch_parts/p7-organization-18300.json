@@ -1,0 +1,64 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have to be very patient for a while because my sister is going to have her sweet @NUM1 in @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the upcoming birthday and the need to wait, which the later planning and trip develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So it kinda hard for me to be patient about that beacuse my mom and my sister are planning so much at one time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficulty being patient to the family’s preparations for the birthday."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It gets hard for me to relax while they go out and get stuffs for party and on top of that we are taking a trip to @LOCATION1 before her birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established planning challenge with preparations and a trip before the birthday."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So we have a lot of planning to do in a month in a half.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Summarizes the time pressure created by the preparations and trip described just before."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It�s very hard, she has to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the difficulty and patience theme without establishing a distinct new connection or stage."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Watch my mom?? ?? plan a party and still be able to ?? on the trip to @LOCATION1 with my family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the party and trip preparations from earlier, though the damaged wording makes the specific relationship unclear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All my life, I have lived ?? being patient but it  ?? ?? ?? ?? try to be patient ?? ?? ?/ ?? ?? ?? ?????????",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The corrupted closing text refers to patience but does not establish a clear connection to the birthday episode or a recoverable conclusion.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "All my life, I have lived ?? being patient but it  ?? ?? ?? ?? try to be patient ?? ?? ?/ ?? ?? ????????"
+    }
+  ]
+}

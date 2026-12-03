@@ -1,0 +1,296 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day my mom came home from work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the shopping trip that begins the patience episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": " She came in and said �@CAPS1, do you want to go shopping for your clothes @CAPS2 or later?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the choice about when to shop, which motivates the narrator's decision and the trip."
+    },
+    {
+      "sentence_id": 2,
+      "text": "� I chose @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Resolves the earlier choice and leads into getting ready to leave.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " I chose @CAPS2."
+    },
+    {
+      "sentence_id": 3,
+      "text": " So my mom changed her clothes and we were off to the store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the decision to the shopping trip where the waiting challenge occurs."
+    },
+    {
+      "sentence_id": 4,
+      "text": " It was around @NUM1 so it was rush hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the trip was slow and sets up the narrator's difficulty waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": " It seemed like it was taking forever and I was getting mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the narrator's growing frustration during the traffic delay."
+    },
+    {
+      "sentence_id": 6,
+      "text": " Then my mom said be patient and it will be over soon.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds to the frustration and introduces the advice that frames the patience experience."
+    },
+    {
+      "sentence_id": 7,
+      "text": " This is a time when I was patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the topic without adding a distinct connection or development at this point."
+    },
+    {
+      "sentence_id": 8,
+      "text": " After ten minutes, things started to clear up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the traffic episode from a delay toward improvement."
+    },
+    {
+      "sentence_id": 9,
+      "text": " It still took a while but it was getting better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the delay continuing while circumstances improve, bridging the earlier traffic frustration to arrival."
+    },
+    {
+      "sentence_id": 10,
+      "text": " In less than twenty minutes we were pulling up in the @LOCATION1 parking lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the traffic delay by bringing the trip to the store."
+    },
+    {
+      "sentence_id": 11,
+      "text": " There was a few cars in the lot but it didn�t seem like much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the seemingly light parking-lot traffic with the much longer wait that follows inside."
+    },
+    {
+      "sentence_id": 12,
+      "text": " When we got into the store that�s when I really was mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a new stage of the experience as the narrator's frustration intensifies inside the store."
+    },
+    {
+      "sentence_id": 13,
+      "text": " The lines for you to purchase your items lead all the way to the back of the store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the cause of the narrator's renewed frustration and the coming wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": " Then my mom said �@CAPS2 look.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces the mother's response to the long lines and leads into her question about enduring them."
+    },
+    {
+      "sentence_id": 15,
+      "text": " The lines are long as you can see.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the already established long lines without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": " Are you sure you can handle this and have patients?�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the visible long lines to the challenge of waiting that the narrator is about to face."
+    },
+    {
+      "sentence_id": 17,
+      "text": " �I�ll try�. I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Responds to the challenge and establishes the narrator's intention to endure the wait."
+    },
+    {
+      "sentence_id": 18,
+      "text": " After we got in the store we were looking for my clothes, we were looking at the long lines also, to see if they went down some.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the store episode by showing the search for clothes alongside monitoring whether the lines improve."
+    },
+    {
+      "sentence_id": 19,
+      "text": " We got my clothes, then got in line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from shopping for clothes to the anticipated wait at checkout."
+    },
+    {
+      "sentence_id": 20,
+      "text": " We spent about an hour worth of time in the line and it made me mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Fulfills the earlier expectation of a long wait and shows its effect on the narrator."
+    },
+    {
+      "sentence_id": 21,
+      "text": " Not only did it make me mad, it made me hurgy because I skipped lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds hunger as a consequence of the extended wait and explains the narrator's discomfort."
+    },
+    {
+      "sentence_id": 22,
+      "text": " When we got out of the store, we were happy and hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Closes the store-wait episode with the narrator's state upon leaving."
+    },
+    {
+      "sentence_id": 23,
+      "text": " We left the store and went to @CAPS3.Donalds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the hunger established after shopping to the next stop for food."
+    },
+    {
+      "sentence_id": 24,
+      "text": " When we were down the street from @ORGANIZATION1, there was this traphic line",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes a new traffic delay on the way to food, creating another patience challenge."
+    },
+    {
+      "sentence_id": 25,
+      "text": " we got closer and closer to @ORGANIZATION1 and then realized that line was the @ORGANIZATION1 line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clarifies the traffic line's destination as they approach, developing the new delay into a drive-through wait."
+    },
+    {
+      "sentence_id": 26,
+      "text": " We got in the lot and I knew for sure that I was going to have more patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Links the new line to the earlier patience challenge and signals the narrator's renewed effort."
+    },
+    {
+      "sentence_id": 27,
+      "text": " So we waited and the line went really fast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the second wait and contrasts it with the lengthy store line."
+    },
+    {
+      "sentence_id": 28,
+      "text": " We got up to the spoorker and my mom ordered a fish sandwich for her and a chicken sandwich for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the drive-through episode to the ordering stage."
+    },
+    {
+      "sentence_id": 29,
+      "text": " We got to the next window and they gave us our food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the drive-through sequence from ordering to receiving the food."
+    },
+    {
+      "sentence_id": 30,
+      "text": " When we got our food, the lady said �@CAPS4 you for your patients�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Connects the narrator's waiting to recognition of patience at the end of the drive-through episode."
+    },
+    {
+      "sentence_id": 31,
+      "text": " Then she asked us would we like a free frie of any size for our wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a consequence of the wait, extending the episode beyond receiving the food."
+    },
+    {
+      "sentence_id": 32,
+      "text": " We told her yes and we will take a large frie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the routine response to the offer without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 33,
+      "text": " My mom turn to me and said �Do you see what happens if you be patient?�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Connects the earlier waiting experiences and the free food to the mother's reflection on patience."
+    },
+    {
+      "sentence_id": 34,
+      "text": " I said yeah and patients is a good thing to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Provides the narrator's response and lesson, concluding the reflection prompted by the event."
+    },
+    {
+      "sentence_id": 35,
+      "text": " That was a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the essay's stated patience experience and closes the narrative."
+    }
+  ]
+}

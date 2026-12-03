@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is when someone is understanding and tolerant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Defines patience but does not establish a distinct organizational relationship to the later example."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well I�m going to tell you about someone who is patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the account about a patient person, which the following sentences identify and illustrate."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My friend @PERSON1 is very patience person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the friend as the subject of the announced account, preparing for the supporting example."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 is understanding because when someone asks her wait she listens and waits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the friend’s patience to her response when asked to wait, beginning the development of the claim."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When her parents were talking, and when she was trying to tell them something they told her to wait because it is rude when you interrupt adults when there talking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting example by showing the situation and the reason her parents asked her to wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERSON1 is a very patience person.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the earlier claim that the friend is patient without revisiting or advancing the specific example, so the ending adds little to the progression."
+    }
+  ]
+}

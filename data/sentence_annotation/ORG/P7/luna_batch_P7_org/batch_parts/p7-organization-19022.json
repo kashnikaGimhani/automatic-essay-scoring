@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I at the @ORGANIZATION1 thru.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the location and experience that the following food-waiting events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We had already got our food and we were waiting to get it so we could eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the goal of getting food to eat, which motivates the ensuing wait and events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We waited for about ten minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established wait before the food arrives."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then finally our food came!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the waiting episode to the anticipated arrival of the food."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We looked at the food they gave us and we got all the wrong food and no drinks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the problem that explains why the family must return the food and wait again."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So my mom had to give it all back to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the response to receiving the wrong food, leading into the second wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We had to wait about fifteen minutes this time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the second, longer wait after the food is returned."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So we waited and waited and waited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the already established second wait without introducing a distinct stage or connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally they gave us our food and this time we got the store we ordered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the wrong-order problem by providing the food the family had ordered."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We finally left @ORGANIZATION2 and we got to eat our food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the correct order with leaving and eating, completing the central food-waiting episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also we got ice cream after we ate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a subsequent event in the outing after the family eats."
+    },
+    {
+      "sentence_id": 11,
+      "text": "\"@CAPS1 the good thing is you guys were so patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the mother's later comment but does not by itself establish a distinct connection to the preceding events."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Thank you guys for being good!\" is what my mom said to us wen we got home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the praise as the mother's comment at home, linking the waiting experience to the essay's patience theme."
+    },
+    {
+      "sentence_id": 13,
+      "text": "that is how I was patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by connecting the described experience back to the claim of being patient."
+    }
+  ]
+}

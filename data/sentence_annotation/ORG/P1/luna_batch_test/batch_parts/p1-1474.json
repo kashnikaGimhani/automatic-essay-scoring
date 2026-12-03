@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The reason why I think computers are good is because people like to do their work, or children likes the games on the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_reason",
+      "reason": "Opens the argument by stating the writer’s position and beginning a reason."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The second reasons is that adults likes to do their jobs online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequenced_reason",
+      "reason": "Signals a second reason, giving the body a recognizable, if limited, sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Finally people who have computers are probably happy because computers is a good thing to have because you can do everything on it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "The announced final reason overlaps with the broad claim that computers let people do everything, rather than clearly advancing a distinct reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My opinion is that computers are good for people because you can do everything like play game, go on myspace, facebook, twiter and alot of other websites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Restates the writer’s position at the end, providing a basic sense of closure."
+    }
+  ]
+}

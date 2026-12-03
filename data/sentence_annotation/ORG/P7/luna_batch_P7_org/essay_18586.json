@@ -1,0 +1,82 @@
+{
+  "annotation_order": 819,
+  "essay_id": 18586,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 11,
+  "content": 0,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 5,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 5.0, 'voice': nan, 'overall': 11}",
+  "essay_text": "Patience is a kind thing , people being patient, but still complaining about it thats not patience at all. Patience is waiting and being kind while your doing it. People that loose their patience easily really is not cool, its nice when someone waits for you if say your on the phone talking to someone else, or even on the internet or something. Its very poliete if you have patience, I don�t know the definition of it but am just gonna guess, I think its a person waiting patiencently and quietly on the other person even if they need to get somewhere.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is a kind thing , people being patient, but still complaining about it thats not patience at all.",
+      "start_char": 0,
+      "end_char": 106,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the essay's central contrast between patience and complaining, which the later definitions and examples develop.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patience is waiting and being kind while your doing it.",
+      "start_char": 107,
+      "end_char": 162,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the opening contrast into a definition centered on waiting and kindness.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "People that loose their patience easily really is not cool, its nice when someone waits for you if say your on the phone talking to someone else, or even on the internet or something.",
+      "start_char": 163,
+      "end_char": 346,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Moves from the general definition to concrete situations where someone waits, extending the essay's central idea.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its very poliete if you have patience, I don�t know the definition of it but am just gonna guess, I think its a person waiting patiencently and quietly on the other person even if they need to get somewhere.",
+      "start_char": 347,
+      "end_char": 554,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the earlier idea of waiting and kindness, then closes with a fuller description of patiently waiting despite needing to go somewhere.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

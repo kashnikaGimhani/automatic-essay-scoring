@@ -1,0 +1,43 @@
+{
+  "annotation_order": 786,
+  "essay_id": 18537,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 10,
+  "content": 2,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 10}",
+  "essay_text": "One day when I was patient was when we all had to go on the same ride at @LOCATION1 @CAPS1�s out we where going to go on this one ride and there where tons� of people in line for it and I had to wait patient in line because I was in the back of the line and we where there for about an half hour waiting for to go on the ride and then we wait there patient and the ride was dumb and it is not even going up @NUM1 sets of stairs and then we went on a whole bunch of water park rides and then went home.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day when I was patient was when we all had to go on the same ride at @LOCATION1 @CAPS1�s out we where going to go on this one ride and there where tons� of people in line for it and I had to wait patient in line because I was in the back of the line and we where there for about an half hour waiting for to go on the ride and then we wait there patient and the ride was dumb and it is not even going up @NUM1 sets of stairs and then we went on a whole bunch of water park rides and then went home.",
+      "start_char": 0,
+      "end_char": 501,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the ride and the wait in line to riding and going home, giving the episode a recoverable chronological sequence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

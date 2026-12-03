@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I went to cetar point and I was rideing in the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip that the following travel and arrival events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And we were about @NUM1 hour away from the cetar point park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the journey's distance from the park before the account moves to arrival."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And I was talking with my sister @DATE1 and @ORGANIZATION1 and I fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the travel episode forward through falling asleep before the arrival."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And the we were there I was so excited and that I couldn�t wait to go on the @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes arrival and the anticipated ride that the later line and ride events fulfill."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And I was walking in the park with sisters mom& dad into the park",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief detail of walking in the park without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "and all I could hear was people scream on the rollercoaster",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a setting detail but does not distinctly advance or connect the episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "and the we were in line for the @CAPS1 and I was in the back of the line",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from walking in the park to waiting in line for the anticipated ride."
+    },
+    {
+      "sentence_id": 7,
+      "text": "and I was to unpatience and I was like in my mind com�on com�on",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the line-waiting stage through impatience and the thought of wanting it to proceed."
+    },
+    {
+      "sentence_id": 8,
+      "text": "and I was in like feeling like I didn�t want to on it anymore",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows a change from eager impatience to reluctance during the wait, developing the conflict before the ride."
+    },
+    {
+      "sentence_id": 9,
+      "text": "and I was time to ride the @CAPS1 and I went on it and I was off the ride in matters of @NUM2 sec.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier anticipation by moving from the ride beginning to its quick completion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "and that was my story of patiences.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by identifying the preceding waiting and ride events as the story."
+    }
+  ]
+}

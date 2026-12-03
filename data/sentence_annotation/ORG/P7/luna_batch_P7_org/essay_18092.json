@@ -1,0 +1,82 @@
+{
+  "annotation_order": 2,
+  "essay_id": 18092,
+  "gold_score": 5,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 16,
+  "content": 3,
+  "organization": 5,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 5.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 16}",
+  "essay_text": "One of my storys of being patient is this one time was at my uncles nonse and I wanted to play the tboy @NUM1. Well the was like five other kids to and I asked him if I could play and he said I had to be patient. So I sat there and waited like for a hour or two atleast it felt like it and I didn�t say a word about it the whole time, then I finally got to play. That�s my story about being patient.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One of my storys of being patient is this one time was at my uncles nonse and I wanted to play the tboy @NUM1.",
+      "start_char": 0,
+      "end_char": 110,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the occasion and desire to play, which the following request and waiting develop.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well the was like five other kids to and I asked him if I could play and he said I had to be patient.",
+      "start_char": 111,
+      "end_char": 212,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The other children and the response to the request establish why playing must wait.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I sat there and waited like for a hour or two atleast it felt like it and I didn�t say a word about it the whole time, then I finally got to play.",
+      "start_char": 213,
+      "end_char": 362,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Develops the waiting prompted by the previous sentence and resolves the desire to play.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "That�s my story about being patient.",
+      "start_char": 363,
+      "end_char": 399,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Briefly closes the narrated episode by identifying it as the patience story.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time that I was patient was when I was saving up to buy a game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the goal of saving for a game, which the following sentences develop as a waiting experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The name of the was halo reach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the game but does not establish a distinct connection or stage in the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had to wait @NUM1 weeks unit I could get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains why the game could not be obtained immediately, developing the waiting required by the saving goal."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But I was patient by waiting the whole time and not asking over and over agian.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the waiting period and states how the narrator handled it, completing the episode introduced earlier."
+    }
+  ]
+}

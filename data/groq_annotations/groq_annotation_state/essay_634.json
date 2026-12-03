@@ -1,0 +1,97 @@
+{
+  "essay_id": 634,
+  "essay_set": 1,
+  "essay": "Hi do you think that if you use the computers too much then you will not exercis and you will not enjoy the outside nature with talking and playing with your friends and family will do not because computers are need for over needs and one click can help lot of people and can save live and the more advances over technology become. We will all so advances like or help a person look for a need jod and you can still talk or chat with best friends or just your grand mom. The computer can help with your home work or someone to lern to talk in english and to jump start than new jod or store and so they can but that ther her will like and buy so if they like it they will come back for more to higher more people and to make it into lot of store and all so and good reson the computer is good to cook food and to make new resifes all in one clik of the mose.",
+  "overall": 5,
+  "content": 2,
+  "organization": 2,
+  "word_choice": 2,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': 2.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 5}",
+  "essay_text": "Hi do you think that if you use the computers too much then you will not exercis and you will not enjoy the outside nature with talking and playing with your friends and family will do not because computers are need for over needs and one click can help lot of people and can save live and the more advances over technology become. We will all so advances like or help a person look for a need jod and you can still talk or chat with best friends or just your grand mom. The computer can help with your home work or someone to lern to talk in english and to jump start than new jod or store and so they can but that ther her will like and buy so if they like it they will come back for more to higher more people and to make it into lot of store and all so and good reson the computer is good to cook food and to make new resifes all in one clik of the mose.",
+  "gold_score": 2,
+  "prompt_id": 1,
+  "trait": "organization",
+  "genre": "Persuasive letter to a local newspaper",
+  "gold_rubric_text": "Prompt 1; genre=Persuasive letter; trait=organization; score=2; direction=Little or no evidence of organization.",
+  "rubric_levels": {
+    "1": "Prompt 1; genre=Persuasive letter; trait=organization; score=1; direction=Awkward, fragmented organization; ideas are not self-contained.",
+    "2": "Prompt 1; genre=Persuasive letter; trait=organization; score=2; direction=Little or no evidence of organization.",
+    "3": "Prompt 1; genre=Persuasive letter; trait=organization; score=3; direction=Some organization. Letter form may be imperfect or absent; ideas may not be self-contained.",
+    "4": "Prompt 1; genre=Persuasive letter; trait=organization; score=4; direction=Satisfactory organization with a basic introduction, body, and conclusion.",
+    "5": "Prompt 1; genre=Persuasive letter; trait=organization; score=5; direction=Good organization and idea flow. Ideas are mostly self-contained. Appropriate letter-to-editor form.",
+    "6": "Prompt 1; genre=Persuasive letter; trait=organization; score=6; direction=Well organized with clear idea flow. Each major idea is self-contained. Appropriate letter-to-editor form."
+  },
+  "annotation_semantics": "Organization polarity independently identifies structural strength, weakness, mixed evidence or none. SUPPORT and COUNTER indicate diagnostic alignment or contradiction with the unchanged gold Organization rubric; CONTEXT and NEUTRAL are not binary supervision targets.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "review_notes": "The essay consists of three long run‑on sentences with no clear introduction, body, or conclusion. Ideas are jumbled and lack self‑contained development, matching the gold score of 2 (little or no evidence of organization). No organizational strengths were observed.",
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hi do you think that if you use the computers too much then you will not exercis and you will not enjoy the outside nature with talking and playing with your friends and family will do not because computers are need for over needs and one click can help lot of people and can save live and the more advances over technology become.",
+      "start_char": 0,
+      "end_char": 331,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "NEGATIVE",
+      "organization_feature": [
+        "abrupt_topic_shift",
+        "lack_of_structure",
+        "run_on_sentence"
+      ],
+      "rubric_component": "Little or no evidence of organization",
+      "confidence": "high",
+      "reason": "The first sentence strings together many unrelated ideas without any clear opening, transition, or self‑contained argument, demonstrating fragmented organization consistent with the gold rubric for score 2.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "We will all so advances like or help a person look for a need jod and you can still talk or chat with best friends or just your grand mom.",
+      "start_char": 332,
+      "end_char": 470,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "NEGATIVE",
+      "organization_feature": [
+        "abrupt_topic_shift",
+        "lack_of_structure",
+        "run_on_sentence"
+      ],
+      "rubric_component": "Little or no evidence of organization",
+      "confidence": "high",
+      "reason": "The second sentence continues the run‑on style, introducing new points without linking to the previous sentence, further evidencing the absence of coherent idea flow.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "The computer can help with your home work or someone to lern to talk in english and to jump start than new jod or store and so they can but that ther her will like and buy so if they like it they will come back for more to higher more people and to make it into lot of store and all so and good reson the computer is good to cook food and to make new resifes all in one clik of the mose.",
+      "start_char": 471,
+      "end_char": 858,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "NEGATIVE",
+      "organization_feature": [
+        "abrupt_topic_shift",
+        "lack_of_structure",
+        "run_on_sentence"
+      ],
+      "rubric_component": "Little or no evidence of organization",
+      "confidence": "high",
+      "reason": "The final sentence adds more disconnected claims in a single run‑on, lacking any concluding structure or self‑contained development, reinforcing the low‑organization assessment.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

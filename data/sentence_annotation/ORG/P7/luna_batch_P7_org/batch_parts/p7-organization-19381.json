@@ -1,0 +1,256 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient help you got through life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea developed through the uncle's experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If You aren't patient then you won't know where to go next in the future.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the general opening claim without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS4 uncle had to be patient face month.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the uncle's month-long waiting experience that the following events develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He was running a muck just @CAPS5 for a phone call.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established waiting situation by showing his effort to get a phone call."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Finally someone yelled just be patient they will call.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode with a reminder that a call is expected."
+    },
+    {
+      "sentence_id": 5,
+      "text": "He bid  us being patient is the hardest thing he was to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a distinct structural relationship to the surrounding events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He was dined why they couldn't call the next day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the expected call with his questioning why it could not happen the next day."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He said ended up forgetting about  here and there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This uncertain detail does not clearly advance or disrupt the waiting episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He said he was trying to be as patient as he could be.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Returns to the central challenge of waiting and shows his effort to manage it."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS4 under was waiting for a patient ??? America's next  @CAPS1 @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear sentence does not establish a reliable structural connection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They add him they would call if he got in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the condition for receiving a call, setting up the subsequent news that they did call."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They soon did  because the phone mug.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation that they would call, moving the episode toward its outcome."
+    },
+    {
+      "sentence_id": 12,
+      "text": "A woman nicely said \"@MONTH1 I speak with @CAPS3 sanders please\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the phone exchange that leads into the uncle's response and the result."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS4 uncle replied \"yes this is him!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the established phone exchange with the uncle answering the caller."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I  @CAPS5 for a month!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the call to the month-long waiting introduced earlier."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS4 family kept telling me to be patient!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Reconnects the phone conversation with the family's earlier role in his patience."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So now I don't have up anymore!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural effect beyond continuing the dialogue."
+    },
+    {
+      "sentence_id": 17,
+      "text": "\" You are in!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Announces the outcome of the waiting and changes the direction of the phone exchange."
+    },
+    {
+      "sentence_id": 18,
+      "text": "so keep on practicing!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the dialogue without a distinct effect on the episode's organization."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Someone else will call you with the details!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "forward_progression",
+      "reason": "Extends the outcome by introducing a later follow-up call."
+    },
+    {
+      "sentence_id": 20,
+      "text": "\" \" @CAPS6 you so much!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The expression of thanks continues the exchange but does not create a distinct structural connection.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "\" @CAPS6 you so much!\""
+    },
+    {
+      "sentence_id": 21,
+      "text": "then he hung upon the phone \"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Closes the phone exchange before the following sentence reports his reaction."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I'm in!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Reports the uncle's reaction to the acceptance announced in the preceding dialogue."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@CAPS7 was the happiest days of our lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the significance of the acceptance as the episode's emotional outcome."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS4 uncle with through a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Looks back on the difficulties that preceded the successful outcome."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Really all that kept him on the ground was him being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Connects the patience emphasized throughout the episode to how he endured its difficulties."
+    },
+    {
+      "sentence_id": 26,
+      "text": "He told us @CAPS7 was hard but @CAPS7 worked out great and the ending.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the difficulty and successful resolution of the preceding experience."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Here's future advice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift from the uncle's story to a concluding lesson about patience."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Always and I mean always be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "States the lesson that follows from the patience-focused story."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Your not going to get anywhere in your life if you aren't .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Develops the concluding advice by explaining why patience matters."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Patient is an important @CAPS8 of your life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends by restating the essay's central idea in a final general reflection."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day there was a little boy named @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the boy whose experience of waiting for dinner is developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He was really hungry and his mom was a slow cooker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes his hunger and the slow cooking that create the waiting situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "She would take forever to get done cooking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains why dinner will take time, developing the waiting problem introduced through his hunger."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 was starving and he was getting real unpatient with his mother @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the delayed cooking to his growing impatience before he goes outside."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 went outside to play with has friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to an activity before he returns home."
+    },
+    {
+      "sentence_id": 5,
+      "text": "He came back home and was wishing dinner was ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns him from playing to the unresolved dinner wait and leads into his checking on it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He went in the kitchen and said �mom is dinner ready�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops his return home into a direct inquiry about the anticipated dinner."
+    },
+    {
+      "sentence_id": 7,
+      "text": "�@CAPS3 right now� said mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the mother's response to his question, continuing the dinner-checking exchange."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It won�t be ready until another hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Clarifies that dinner is still an hour away, setting up his decision about how to wait.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "It won’t be ready until another hour."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 was thinking what can he do until dinner is ready @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the announced delay to his search for an activity to fill the waiting time."
+    },
+    {
+      "sentence_id": 10,
+      "text": "he went to go to play his video game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Answers his preceding question by showing the activity he chooses while waiting."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It was a space ship game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the game but does not distinctly advance or connect the waiting sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The space ship was shooting other space ships to survive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds game action detail without changing the progression of the dinner wait."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS1 got bored @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces a change in his experience of playing that leads him to check on dinner again."
+    },
+    {
+      "sentence_id": 14,
+      "text": "he went in the kitchen to see was dinner ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows his next response to boredom and reconnects the game episode to the dinner wait."
+    },
+    {
+      "sentence_id": 15,
+      "text": "His mom wasn�t finish @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Reports that dinner is still unfinished, setting up the final change in the waiting episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS1 was patient and his mom was finish less than five minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the waiting episode by connecting his patience to dinner being finished shortly afterward."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I had @NUM1 be patient was when I was at my first foot ball game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the first football game as the experience the following waiting and game events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I wanted to get in but I had to wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the goal of getting in and the obstacle of waiting, which the next sentence develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I waited an hour to get in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting situation to the point of getting in, leading into the game events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The team was tied in the @NUM2 to @NUM2 and it was the @DATE1 and we were still winning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides game circumstances but does not establish a distinct connection or stage in the later sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The coach had an injured player so he put me in I ran so fast I tackled the guy with the ball he tumlied and I ran for the touchdown.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the injured player to the coach putting the narrator in, then develops the resulting play through the tackle to the touchdown."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If I wouldn't have been patient I wouldn't have won the game cause the coach wouldn't have put me ind that was the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on how waiting relates to being put in and winning, then closes by identifying this as the patience episode."
+    }
+  ]
+}

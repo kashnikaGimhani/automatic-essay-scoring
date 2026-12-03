@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think we should not take it off the shelf beacus what @MONTH1 be offensive to you @MONTH1 not be offensive to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States opposition to removing materials and introduces differing perceptions of offense as its rationale."
+    },
+    {
+      "sentence_id": 1,
+      "text": "or some thing that fun or i think or beneficial to me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Adds an unfinished, loosely connected thought that does not clearly develop the preceding reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "and what @MONTH1 be offensive to me @MONTH1 not be offensive to you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the same difference in offense perceptions without advancing the argument, stalling its progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And i think if some thing are offensive to some one thay should just walk off, or just dont mind i",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a response to offensive material but ends unfinished, leaving this recommendation structurally unresolved."
+    }
+  ]
+}

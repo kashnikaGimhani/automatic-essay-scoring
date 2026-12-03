@@ -1,0 +1,372 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Good?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_hook",
+      "reason": "Begins with a question that introduces the essay’s evaluative focus."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Bad?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without a distinct structural function of its own."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Offensive or not?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the opening questions but adds no separate organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "These are just a few of the questions asked when referring to content in any given book, magazine, or even a song.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Connects the opening questions to the essay’s subject of potentially offensive materials."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Who are we to judge what's good, what's offensive, or even what is appropriate for any being?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening issue but does not establish a distinct structural step."
+    },
+    {
+      "sentence_id": 5,
+      "text": "From things such as books, music, movies, magazines, etc. the author(s) @MONTH1 express what they feel on a given topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces the first body idea: creators express views through different media."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Though their opinion might not please others, there's nothing that can be done about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about authors’ opinions without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In society people are going to talk, to write, to sing, to listen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the existing discussion of expression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Whether everyone agrees with that is a different story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding claim but does not distinctly advance or organize the argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In society, no matter what the topic is, there will always be at least one person that has a problem with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Begins a related idea group about disagreement and offense."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The world will never be perfect!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the disagreement point without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The only thing that can be done to assuage the chaos is for people to self censor what they @MONTH1 ingest from reading or listening to these different books and lyrics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_response",
+      "reason": "Advances the disagreement discussion by proposing self-censorship as a response."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If one shows so much emnity towards a given topic, then they are able to do as they please, and choose not to listen/read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the proposed response without a distinct structural function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "At the bottom of numerous cd's, both explicit and non, there is a label, an advisory that warns a person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_example_group",
+      "reason": "Introduces a concrete example of a warning-based alternative to removing material."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It will briefly tell you that there is some content they @MONTH1 not be appropriate, that @MONTH1 hurt feelings, and simply offend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains what the advisory communicates within the example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It is then that one can choose to listen to the cd or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the advisory example by stating the choice it enables."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Every human is entitled to freedom of speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Opens a new body idea centered on freedom of speech."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This doesn't necessarily mean that everything said by a being is okay; but everyone is entitled to his own opinion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies and develops the freedom-of-speech claim."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There are words spoken that will offend many!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim about offense without a distinct structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "From @PERSON1 using racial slurs in speeches, to @LOCATION1 calling females derrogatory words, all the way back to a white male calling his colored friend a nigger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of offensive speech within the existing idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People will always be offended.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the preceding point about offense without meaningfully advancing the structure."
+    },
+    {
+      "sentence_id": 21,
+      "text": "There are many different ways of looking at life, and many different opinions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Shifts from examples of offensive speech to the broader reason that people hold differing views."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Not everyone agrees with one another, because everyone is unique in his own way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about differing perspectives."
+    },
+    {
+      "sentence_id": 23,
+      "text": "From ethnicity to personalites, from talented athletes to intelligent students, and even from ancestors to religion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists dimensions of difference within the same idea group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Everyone has something that defines them and makes them who they are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of individual differences."
+    },
+    {
+      "sentence_id": 25,
+      "text": "We are all special; and we all think differently.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the idea of individual differences without a distinct structural function."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We find certain slurs and lyrics offensive, while others @MONTH1 not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects differing perspectives back to offense but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@NUM1 years ago when i was in @NUM2 grade, my @CAPS1 class was reading a story about the '@CAPS2 @CAPS3 @CAPS4'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_example_introduction",
+      "reason": "Signals a personal example that develops the essay’s discussion of offensive material."
+    },
+    {
+      "sentence_id": 28,
+      "text": "There were @CAPS4 young black children striving to get a respected education in a white school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background for the personal example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Times were tough then, and there was still alot of racism in @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds historical context to the anecdote."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As my teacher read us this book everyday, we all sat and listened taciturnly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the events of the anecdote."
+    },
+    {
+      "sentence_id": 31,
+      "text": "After the third day of reading this book, we all sat down like usual ready to finish the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote’s chronology."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Five minutes into class as the teacher was reading the book, she read and enunciated every word in the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the anecdote’s events."
+    },
+    {
+      "sentence_id": 33,
+      "text": "In the middle of the sentence, it read 'nigger-lover', and the teacher didn't hesitate a bit as she said it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the specific incident within the anecdote."
+    },
+    {
+      "sentence_id": 34,
+      "text": "In less than @MONEY1, @NUM3 blacks children walked out of the room yelling curse words at the top of their lungs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the consequence in the anecdote."
+    },
+    {
+      "sentence_id": 35,
+      "text": "This teacher didn't realize that she had offended these children by what she took as simply reading to her class.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_interpretation",
+      "reason": "Interprets the incident by explicitly connecting the reading to the children’s offense."
+    },
+    {
+      "sentence_id": 36,
+      "text": "The book '@CAPS2 @CAPS3 @CAPS4' wasn't censored in any way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_connection",
+      "reason": "Connects the anecdote directly to the censorship question."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Though many children looked at it and felt some of the terms were harsh, no one ever thought there would ever be a riot caused at school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification and consequence to the anecdote."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Because the teacher was white, and the children didn't want her to say that word, everyone attacked her vocally.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the reaction described in the anecdote."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I've began to realize that everyone cannot be pleased.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "synthesis_transition",
+      "reason": "Draws a lesson from the example and transitions toward the concluding position."
+    },
+    {
+      "sentence_id": 40,
+      "text": "There will always be at least @NUM4 person that stands up and retaliates against something they dislike.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the general lesson without a distinct organizational function."
+    },
+    {
+      "sentence_id": 41,
+      "text": "In '@CAPS2 @CAPS3 @CAPS4', the book wasn't censored, but I still believe that it should stay on library shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_example_link",
+      "reason": "Uses the earlier example to state the essay’s position on keeping the book available."
+    },
+    {
+      "sentence_id": 42,
+      "text": "That book allowed children to better understand how hard life was in the past.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting reason for the position."
+    },
+    {
+      "sentence_id": 43,
+      "text": "By keeping the harsh language, I feel as if people realize how much harder times were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the reason about understanding the past."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Books, music, movies, and magazines will always contain a statement that someone doesn't agree with, and by removing that I feel like one can not fully understand the message the author is trying to get across.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_generalization",
+      "reason": "Broadens the position beyond the example and supplies a concluding reason against removal."
+    },
+    {
+      "sentence_id": 45,
+      "text": "For all of these reasons, I proudly say that I believe that these different books, movies, lyrics, and magazines should be kept on the shelves",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure and restates the essay’s central position."
+    }
+  ]
+}

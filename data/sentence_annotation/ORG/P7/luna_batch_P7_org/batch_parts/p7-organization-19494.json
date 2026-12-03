@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hi, I�m @CAPS1 @CAPS2",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The greeting and identifying detail do not establish a structural connection to the later appointment episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have green eyes, blonde hair, I have a good personality.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "These personal details do not organize or develop the later account."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Okay, so am going to tell you about a time when I was focused.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews a personal episode that the following account supplies, though its focus on being focused is only loosely connected to the later patience claim."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Okay so it was @NUM1 last year yar @DATE1 I think.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Provides a time frame for the upcoming account of the appointment."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom and I were left for a doctor�s appointment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the appointment situation that motivates the subsequent waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So we left around @NUM2 after school started.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from its initial appointment situation to the departure that precedes their arrival."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So when we got there I was just waiting for like @NUM3 hours bored out of my mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the appointment episode into the central prolonged wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I didn�t know what to do so I saw the fish @CAPS3",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the difficulty of waiting to the activity chosen to occupy the time."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was watching them for about @NUM4, doing nothing then finally the women of the counter desk said , �@PERSON1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the waiting period and brings it to the announcement that marks a change in the situation.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I was watching them for about @NUM4, doing nothing then finally the women of the counter desk said , “@PERSON1"
+    },
+    {
+      "sentence_id": 9,
+      "text": "then I knew it was our turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the counter worker’s announcement to the recognition that the wait is over."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So we went in the room",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from being called to the next stage of the appointment."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I layed on the bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an ordinary action in the room without a distinct structural connection beyond the established sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I went to sleep on accident, but while I was sleeping they gave me a painful shot it hurt so bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the examination stage through the unexpected shot and its consequence while the narrator is asleep."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then I woke up and that was the time �when I was paitient.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by connecting waking after the shot to the stated moment of patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Then I woke up and that was the time “when I was paitient.”"
+    }
+  ]
+}

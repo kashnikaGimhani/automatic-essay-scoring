@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are certain books , games , and music that you and I know that shouldn't be in the library or stores on the shelfs .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_issue",
+      "reason": "Opens by stating a position on removing materials from shelves."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One word that we should study , children .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Abruptly shifts to a fragment about children without clearly connecting it to the opening claim."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Children  are the future , everything that happens in the future will be because of them .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the children-focused point but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now , with that done and said ; I would like to explain , and point out why we as people of @ORGANIZATION1 should overcome together and take books , music , movies off the shelfs .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Says the introductory matter is done before the main argument, despite the preceding fragment and limited setup."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Drugs , crime , violance, movies , and etc .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces a disconnected list between the broad thesis and the ensuing discussion of music."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Rappers most of the time rap about female ,killing people , and etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the music discussion without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Its doesn't mean that they do it , but it reflects on majority of our children .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example without independently changing the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Music is heard everyday @NUM1 hours throughout televison , radio , and i pods .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the music argument but does not establish a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Its take it to even an  different level with to male gender .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the music discussion without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Calling female out of there name treating them how they were tought through music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the music discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If they not listening to it , they  for sure watching it .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Connects the music discussion to the following argument about what children watch."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Alot of the  problems come from letting children watching the wrong rating movies .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces a distinct movie-related reason after the transition from listening to watching."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Rated @CAPS1 is want they our now letting children watch ,and buy .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie-related point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So now its giving then a greater chance of failling life .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie argument with a supporting claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So now we at two stikes with this stuff that we allowing our children to pick up off a shelf .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "progression_signal",
+      "reason": "Summarizes the preceding media concerns as a cumulative problem and signals another category."
+    },
+    {
+      "sentence_id": 15,
+      "text": "#@NUM2 thing we let them pick up and grab  is video games .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Fulfills the signal of another category by introducing video games as a distinct reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@PERCENT1 of our children play video games .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the video-game discussion without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "While the same time as we cant stop them making them , I strongly belive we can prevent from letting children buy them at the age level .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the proposed restriction within the video-game section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Most of the games based on sex , drugs , violances , and languages.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the video-game argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "At this point children our taking it very  serious , and strongly believing they can do the same .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the video-game argument with a supporting claim."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Which leading to death or jail .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Drug use , school dropouts , and crime rates our highly because of these same video games children our getting off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to effects already raised in the opening list without clearly integrating the new list as a distinct development."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Strongly influncing  them to  grown up fast , skip over the childhood life .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another consequence to the video-game discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So why can't we do it ?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_recommendation",
+      "reason": "Turns from the examples of harm toward the essay's proposed action."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I don't understand why we can't do it , when we have the power to .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supports the proposed action without a distinct organizational function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It will help us out so much for everybody future .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the recommendation's justification."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Crime rate will go down , test scores will aprove , and our future will be brighter .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Gathers prospective benefits into a concluding statement."
+    },
+    {
+      "sentence_id": 27,
+      "text": "For our sake , and our children .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Provides a final appeal that closes the argument, though briefly."
+    }
+  ]
+}

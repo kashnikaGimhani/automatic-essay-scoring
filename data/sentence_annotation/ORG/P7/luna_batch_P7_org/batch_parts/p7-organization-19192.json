@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A momma bird was laying eggs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the mother bird and egg-laying situation that the later wait develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She layed @NUM1 butiful, blue, perfect eggs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the eggs without creating a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Days went by, and the eggs did not hatch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the delayed hatching that prompts the mother bird's reactions and continued waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The momma bird got upset.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows her reaction to the eggs not hatching, motivating the conversation that follows."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She talked to papa bird, and he said, \"@CAPS1 be patient\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the father's advice in response to her upset, establishing patience as a thread in the waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Weeks more went by, and the momma bird got agrevated.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait from days to weeks and shows her frustration worsening."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Again, the papa bird said to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the father's earlier advice in response to the continuing wait and renewed frustration."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In her spare time, the momma bird would keep herself busy by twiddeling her wing a, shopping, cooking, cleaning but nothing could get her mind off of the eggs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops how she tries to cope during the established wait and connects those activities to her continued focus on the eggs."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Months went by.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the waiting period beyond the weeks already described, leading into its further escalation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Years went by.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Escalates the elapsed time from months to years as the eggs remain unhatched."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Decades, centurys, and milleniums went by!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Further intensifies the long wait, setting up the contrast with her continued patience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But the momma bird was still patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Contrasts her enduring patience with the enormous passage of time just described."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finally one day, the eggs cracked, and she was so very happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier expectation that the eggs would hatch and gives the waiting episode an outcome."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Almost immediately, the @NUM2 oldest birds took off in flight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode forward from hatching to the young birds' next major stage."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The third asked, \"@CAPS2 can't I fly yet\" and momma said,\" @CAPS1 be patient.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the third bird's new wait to the mother's earlier experience and reprises the father's advice as the closing event."
+    }
+  ]
+}

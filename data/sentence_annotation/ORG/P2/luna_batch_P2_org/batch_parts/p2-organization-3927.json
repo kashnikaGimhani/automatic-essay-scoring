@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper editor,      @CAPS1 I am writing to tell you about the censorship in the libraries of @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_introduction",
+      "reason": "Addresses a newspaper editor and introduces the issue as a public argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This doesn't seem like a big problem to some, but a very major problem for others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Frames differing views but does not establish a distinct structural function beyond the introduction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Censorship has removed books, music, magazines, movies, and other things, from the shelf of local stores and libraries for being offensive to the seller or workers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background on what is censored without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its not what some store owners or library owners like in some cases, but its not about what they like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct argument about owners' preferences and sets up the following appeal to the public's interests."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its about the people in general that have a certian intrest towards that subject.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Completes the preceding contrast by identifying whose interests should guide decisions."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some people have even removed the @CAPS2 from local library systems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Does it even matter what the owner wants to sell?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_transition",
+      "reason": "Shifts from owners' preferences to the consequences of censorship, opening the next argument group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In most cases, no.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_response",
+      "reason": "Directly answers the preceding question and advances the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The belief in a religon or even a book, magazine, or movie that had one small comment about; sex, drugs or alchol is removed for just that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of material removed without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If we remove everything about any of that, the only thing left @CAPS3 be childrens books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_progression",
+      "reason": "Develops the censorship argument by moving from individual removals to their broader consequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Some people @CAPS3 find ways to get those censored as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the example but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We @CAPS3 become illiterate without books, magazines and other things of that nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_development",
+      "reason": "Advances the consequence sequence from restricted materials to the broader impact on literacy."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Theres even an account of a person being fired from there job for reading a magazine on there break at work!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Introduces a workplace anecdote that shifts away from the library-materials consequence chain without connecting it back."
+    },
+    {
+      "sentence_id": 13,
+      "text": "What happens if we all listen to another person that wishes to remove a book off the shelf?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_reopening",
+      "reason": "Returns to the central removal issue and introduces a further consequence of allowing censorship to continue."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then another and another, we @CAPS3 have no books in our libraries or stores.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_completion",
+      "reason": "Completes the preceding hypothetical by showing how successive removals could empty shelves."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This censorship is a major problem, very few people really care about this subject.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_claim_shift",
+      "reason": "Pairs the claim that censorship is a major problem with the contrasting claim that few care, without resolving their relationship."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Most think it should be done to most items, some think we dont need to censor anything, as we are a free country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds contrasting positions but does not distinctly organize or resolve them."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So newspaper editor, please question yourself, ask yourself, '@CAPS3 I like to have all of my favorite magazines, books, and movies gone forever, never to be seen again?'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Addresses the newspaper editor again and uses a final question to bring the argument toward closure."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Then everyone will know the answer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final closing statement following the concluding question."
+    }
+  ]
+}

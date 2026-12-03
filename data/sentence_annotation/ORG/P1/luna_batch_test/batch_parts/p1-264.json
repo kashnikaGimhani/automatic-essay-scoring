@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear editor, @CAPS1 do you do all day?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the editor and opens with a question that introduces the computer-use topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The answer to that would probably be sit down in front @ORGANIZATION1 a computer all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_development",
+      "reason": "Answers the opening question and develops its focus on spending time at a computer."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My friends say that this is very unhealthy, research as proven it and my mom has had experience with the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_preview",
+      "reason": "Introduces the friends, research, and mother as sources for the essay's following idea groups."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This just isn't healthy for our envierment and people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERCENT1 @ORGANIZATION1 my friends say that computers are a waste @ORGANIZATION1 time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Returns to the previewed friends and opens that supporting idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Most people who interact on the computer all day don't have a stable diet or even a good excersice ruinte.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the friends' argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They say that all the junk kids and grown-ups acumulate in their daily life is unhealthy and will never go away unless they get up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the existing argument with an explanation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They also say that without excersice our country will be filled with over weight people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the same idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Dr. @ORGANIZATION1 has done extensive research and has proven that computers are bad for you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the friends' argument to the research source previewed earlier."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@PERSON1 has gone all over the country to talk to people, and he specifically stresses that more people should get out and enjoy the nature but, no their sitting in front @ORGANIZATION1 a computer which is not good for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies details of the research-related argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He's taught people that @PERCENT2 @ORGANIZATION1 the time if you get out and have fresh air your life will be so much better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the existing research-related idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My mom has had experience with computers and asures me that when she was younger you couldn't just sit there and not get out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves to the mother's experience, the third source introduced in the preview."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She says that it's important to interact with your family and friends so you keep a stable relationship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the mother's argument with a supporting claim."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Talking to your family will keep them intact with @CAPS1's going on in your life and hanging out with your friends will help with having more @ORGANIZATION1 a life without your household.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the mother's idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "She says any kid who does sit in front @ORGANIZATION1 a computer all day should be disappointed @ORGANIZATION1 themsleves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the mother's argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Editor you've done a wonderful job since you've taken the job!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Inserts unrelated praise between the mother's argument and the essay's conclusion, briefly interrupting the progression."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So, I feel that if you stress the point in your next newspaper about not having computers all the time you should always excersice like my friends say, the research as taught to enjoy your nature and my mother says to interact with your family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Signals a conclusion and brings the three previewed supporting sources together in a recap."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I'm sure your next article will be a wonderful dream to people stating facts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends by addressing the editor's next article, providing a closing to the letter."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear people from the newspaper, I am concerned that people take too much time on the computer because it could cause trouble, voilence, & illegal crimes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_preview",
+      "reason": "Addresses the newspaper, states a position, and previews the three concerns developed in the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First, I am concerned that people spend too much time on the computer because it couses trouble, in @DATE2, @PERCENT1 @DATE1 people in the @LOCATION1, do bad stuff like starting rumors, & saying bad stuff about people they dispise, in the @DATE1, @PERCENT2 @DATE1 teens form ages @NUM1 were envolven with the rumor spreading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Opens the first previewed reason and keeps the examples focused on trouble from online rumors."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This would be bad for all children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief claim within the existing trouble idea group, without a distinct structural role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "All these reasons will lead to the @NUM2 below.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Promises material below without a clear connection to the ensuing shift to the second reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Secondly, I am concerned that people spend too much time on the computer because it couses voilence, because @DATE1 the reasons started in the @NUM3 paragraph, if all this continues, then it @MONTH1 & lead to voilence, in @DATE1 @NUM4 people died from all the crimes online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Signals the next distinct reason, violence, following the first trouble group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@NUM5 threats were found online from big websites like @CAPS1, @CAPS2 & @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the violence group without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Lastly, I am concerned that people spend too much time on the computer because it could lead to illegal crimes,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_group",
+      "reason": "Signals the third distinct reason, continuing the sequence introduced by “First” and “Secondly.”"
+    },
+    {
+      "sentence_id": 7,
+      "text": "In @DATE3 a girl was talking to a boy online then when they decided to meet, he shot & killed her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the illegal-crimes group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It turned out he was just a person who lied about who he was online, @CAPS4 on a website online, a group @DATE1 men were talking about now much they hated kids so they decided to shot them @ their bus stops.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues examples within the same illegal-crimes group; no distinct organizational function is clear."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Thank god that the police caught them before they were to do the crime",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the second example within the illegal-crimes group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In conclusion, I am concenred that people are spending too much time on the computer because it causes trouble, voilence, & illegal crimes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly closes the body by restating the position and the three concerns previewed at the opening."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This @CAPS5 like totally needs to stop before everyone is addicted to spreading rumors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final appeal but does not provide a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Thank you for your time in reading this letter",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional courteous closing for the letter."
+    }
+  ]
+}

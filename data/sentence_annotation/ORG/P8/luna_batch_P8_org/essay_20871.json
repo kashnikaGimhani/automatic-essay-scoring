@@ -1,0 +1,82 @@
+{
+  "annotation_order": 30,
+  "essay_id": 20871,
+  "gold_score": 4,
+  "prompt_id": 8,
+  "trait": "organization",
+  "essay_set": 8,
+  "overall": 20,
+  "content": 4,
+  "organization": 4,
+  "word_choice": 6,
+  "sentence_fluency": 4,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": 6,
+  "target": "{'content': 4.0, 'organization': 4.0, 'word_choice': 6.0, 'sentence_fluency': 4.0, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': 6.0, 'overall': 20}",
+  "essay_text": "Laughter is good for every one.@CAPS1 helps the body be more awake infact believe it or not, @CAPS1 is an extercise for the body. Laughter clears the body when people are really stressed out.@CAPS1 is like a cure for the body and also,Laughter is not just good foro you but also when others see you @CAPS1 it alsogives another person courage to do the same.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Laughter is good for every one.",
+      "start_char": 0,
+      "end_char": 31,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A broad opening claim, but it does not establish a specific situation developed by the essay.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 helps the body be more awake infact believe it or not, @CAPS1 is an extercise for the body.",
+      "start_char": 31,
+      "end_char": 129,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds general claims about laughter without establishing a narrative sequence or a distinct organizing relationship.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Laughter clears the body when people are really stressed out.",
+      "start_char": 130,
+      "end_char": 191,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Another general benefit claim, with no specific structural connection to a narrated experience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 is like a cure for the body and also,Laughter is not just good foro you but also when others see you @CAPS1 it alsogives another person courage to do the same.",
+      "start_char": 191,
+      "end_char": 357,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reiterates the earlier claims that laughter benefits the body, extending the general discussion rather than developing a narrated experience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

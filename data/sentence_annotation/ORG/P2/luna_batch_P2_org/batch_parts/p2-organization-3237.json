@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No I do not belive that certain materials should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position on whether materials should be removed."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I belive that people should be able to have freedom of speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces freedom of speech as the first reason supporting the stated position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I also belive that if somebody has something on their mind they should should be able to say it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the preceding freedom-of-speech reason without advancing it, stalling the progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I all ways tell peolple to mean what you say and say whay you mean.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the same expression-and-speech idea rather than developing a distinct supporting point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Now if its younger kids getting ahold of magazines and movies with inpropriate material in it then yes it should be censored or they shouldn't be placed in places with younger kids can get to them",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Abruptly shifts to a qualified case for censorship without clearly connecting or resolving it with the earlier opposition to removal."
+    }
+  ]
+}

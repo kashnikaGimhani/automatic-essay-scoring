@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I think that being on the computer too long is bad for people because, you could get obsessed with the computer. You could get in trouble, and it could effect your education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_with_preview",
+      "reason": "States the position and previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One reason I think that being on the computer too long is bad for people is because you could get obsessed with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the first body reason, corresponding to the previewed point about obsession."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example, if you were playing outside on a nice day and you called a friend and asked them to come over and they said no I can't @CAPS3 on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an example but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You said why todays a nice day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the existing first-reason group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then your friend said @CAPS3 playing games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Thats an example of being obsessed with a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Explicitly ties the example back to the first reason, closing that idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another reason that being on the computer too long is bad for you is because you could get in trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals and begins the next reason in the essay's ordered progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Getting in trouble online is bad because you could get sued or the owner of the website could delete it from your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the trouble reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also if your parents found out you would be in even more trouble because then you would get grounded.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence within the same reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That means you wouldnt be able to use the computer for a long time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a consequence of the preceding detail without advancing the essay's structure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My last reason that being on the computer too long is bad for you is because it could effect your education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the final body reason and advances the essay's clear sequence of points."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If someone was on the computer too long instead of doing their homework that could effect their grades a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the education reason with a relevant detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If you are in @CAPS5 @CAPS6 and this happens you wouldnt be alowd to graduate and go to college.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the education idea group with a consequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That is not a good thing if you are trying to get into a good college.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the consequence without a distinct structural role."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Even though the computers is important in @CAPS5 @CAPS6 you still shouldn't be on it to long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position but does not clearly serve as the essay's closing, which follows in the next sentence."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In conclusion everything I have said about why being on the computer too long is bad for you proves that too much computer is bad for people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure and brings the essay's reasons back to its central position."
+    }
+  ]
+}

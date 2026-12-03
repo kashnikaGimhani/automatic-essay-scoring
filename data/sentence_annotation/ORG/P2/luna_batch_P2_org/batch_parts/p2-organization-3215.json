@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you believe that certain materials, such as books, music,movies, magazines, should be removed off of the shelves if they are offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the censorship question that the response addresses."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My personal opinion is that they should not be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the essay’s position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "unless they are so inapropreate that children should not be avle to see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_qualification",
+      "reason": "Qualifies the preceding position by identifying an exception."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That is my opinion because if readers go into the library and find an offinsive book to us might not be offinsive to him/her and his/her standards.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the essay’s main reason, based on differing readers’ standards."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And if it is offensive to him/her so what he/she is the one checking it out so he/she obviously knos what he/she is getting in to so there for we should not remove books off the shelves if they are offinsive, because offinsive to one is not offinsive to the other.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the differing-standards reason and the no-removal position several times without advancing the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "well actually my opinion goes half and half because if the movievs and librarys are inapropreate then aldults should be the only ones to buy them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts to a half-and-half position and an adult-only purchase rule without integrating this new direction with the earlier no-removal argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That is my personal opinion many others @MONTH1 have different opinions on this subject but i just think every thing should just stay on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the no-removal position after the qualification and repeats the earlier stance without resolving the competing positions."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And movies sold to aldults and aldults only.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a fragmentary restatement of the adult-only rule, leaving its relationship to the essay’s position unresolved."
+    }
+  ]
+}

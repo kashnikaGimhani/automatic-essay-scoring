@@ -1,0 +1,82 @@
+{
+  "annotation_order": 29,
+  "essay_id": 9723,
+  "gold_score": 1,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 3,
+  "content": 1,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 1,
+  "language": 1,
+  "narrativity": 2,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 1.0, 'language': 1.0, 'narrativity': 2.0, 'style': nan, 'voice': nan, 'overall': 3}",
+  "essay_text": "The author uses this paragraph as a symbol of realization, and new beginnig for Saeng. She spent so much time missing the past, that she didn�t know how to enjoy the present, which theme-wise the author is saying �live in the moment�. The hibiscus represents strength, as her mother said,\"It's strong enough to make it through the winter months,... that�s what matters. the author is say ultimately that tough times are irevitable, so hold on to the moments that make you smile, for they will help you perservere through the times that are tough.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The author uses this paragraph as a symbol of realization, and new beginnig for Saeng.",
+      "start_char": 0,
+      "end_char": 86,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "Identifies the ending as a new beginning for Saeng, reflected in her vow to retake the test in spring.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "She spent so much time missing the past, that she didn�t know how to enjoy the present, which theme-wise the author is saying �live in the moment�.",
+      "start_char": 87,
+      "end_char": 234,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misinterpretation",
+      "reason": "Claims the story's message is to live in the moment, although the ending emphasizes Saeng looking ahead and trying again.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "The hibiscus represents strength, as her mother said,\"It's strong enough to make it through the winter months,... that�s what matters.",
+      "start_char": 235,
+      "end_char": 369,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "evidence_explanation",
+      "reason": "Connects the hibiscus's ability to survive winter, as her mother explains, to the idea of strength.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "the author is say ultimately that tough times are irevitable, so hold on to the moments that make you smile, for they will help you perservere through the times that are tough.",
+      "start_char": 370,
+      "end_char": 546,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Offers a source-grounded theme that holding onto meaningful moments can help Saeng persevere through hardship.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

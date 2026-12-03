@@ -1,0 +1,428 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was some day in @DATE1, I was on my way to school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Opens with the day's setting and establishes the frame for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My friend @PERSON1 was walking with me because we both lived on the same street.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the companion and circumstance without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He lived a few houses away from me but we always walked to and from school together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes their shared routine, which helps integrate the morning and return-home episodes."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well on this particular day i decided to wear a pair of sneakers that had absolutely no traction on the bottom of the shoe and there was snow out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Introduces the shoes and snowy conditions that set up the repeated slipping episodes."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I slipped a few times but never fell.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an early action within the established situation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We were laughing because I would be right in the middle of saying something and id almost fall over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the slipping premise to the laughter that frames the day's story."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We got to school and he started telling everyone about it, I joined in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It was pretty funny because even at school I would almost fall over because the floors were wet from the dried snow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the slipping at school within the ongoing episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I thought about just walking home and changing my shoes but I would have to wait until lunch because I couldn't leave school until then or i would get in trouble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an intermediate thought and constraint in the day's chronology."
+    },
+    {
+      "sentence_id": 9,
+      "text": "After first period I found a puddle of water and started sliding across it for fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the account forward to another instance of sliding."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My friends tried doing it too but their shoes had too much traction on it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an ordinary response within the puddle episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The bell rang for second period to start and I headed to my class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine time transition in the school-day sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It was fun trying to get to class because I slid around everywhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sliding account without establishing a distinct structural link."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Once I got into class the teacher told me we where going on a field trip to the ponds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the field trip, shifting the day's progression to the central pond episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I was about to skip out on it but the teacher was walking right behind me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an immediate thought and circumstance in the new episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We boarded the bus and started heading out to the ponds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the journey to the field trip location."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My teacher called our names out to make sure we were all there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a routine detail from the bus ride."
+    },
+    {
+      "sentence_id": 17,
+      "text": "He must have done it about every @NUM1 minutes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a minor detail about the attendance checks."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It was pretty annoying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reports a reaction to the preceding bus detail."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The bus driver was playing country music too, I don't really mind country music but that day I didn't really want to listen to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a minor bus-ride complaint without disrupting the event sequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I went to get my ipod from my pocket and found out it wasn't there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a small discovery during the bus ride."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I had left it at my house when I was rushing to get to school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding discovery, but does not shape the narrative's organization."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We finally arrived at the ponds and we unloaded the bus to begin our field trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly moves from the bus ride into the field-trip episode."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Our teacher told us not to go to close to the ponds because if we fell in we would be soaked and the bus driver wouldn't let us back on the bus.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Sets up the risk of getting wet, which gives context to the later fall near the ponds."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I thought he was just talking smack and I asked the bus driver if he was serious.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the warning into a question that the driver's explanation answers."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The bus driver told me if we got wet he would have to wait for us to dry off so we didn't get the seats wet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies the reason behind the warning and completes the question-and-answer exchange."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Again I thought it was a bunch of bull.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the narrator's disbelief without materially changing the episode."
+    },
+    {
+      "sentence_id": 27,
+      "text": "We met up with our tour guide dude and started listening to him tell us about the history of the ponds and what they are used for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces routine field-trip activity before the slipping incident."
+    },
+    {
+      "sentence_id": 28,
+      "text": "While walking around the ponds I started to slide on the ground.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Returns the established slipping motif to the field-trip setting and initiates the main accident."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I grabbed onto my friend so I wouldn't fall over but he had pretty bad balance and we both fell over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the attempted recovery leads directly to both friends falling."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Everyone started laughing as well as myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate reaction to the fall."
+    },
+    {
+      "sentence_id": 31,
+      "text": "My friend didn't think it was too funny at first.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the friend's initial reaction within the incident."
+    },
+    {
+      "sentence_id": 32,
+      "text": "But once he got up he started laughing and joked about how I couldn't stand up right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Completes the friend's reaction by showing the incident turning into shared laughter."
+    },
+    {
+      "sentence_id": 33,
+      "text": "On our way back to the school we talked about what we learned and if we would want to go back and learn more or even volunteer to work at the ponds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Marks the return journey and transitions from the pond incident to reflection on the trip."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I thought it would be pretty fun if I didn't slip around the whole time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Relates the reflection on returning to the ponds to the day's repeated slipping."
+    },
+    {
+      "sentence_id": 35,
+      "text": "We unloaded the bus again and headed into the school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next chronological movement."
+    },
+    {
+      "sentence_id": 36,
+      "text": "I found out the little puddle i had found earlier hadn't dried up, I got a running start and slid across it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Returns to the earlier puddle episode, linking the morning's sliding to the later part of the day."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I didn't fall over this time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the outcome of the puddle slide."
+    },
+    {
+      "sentence_id": 38,
+      "text": "The bus had brought us back just in time for the last class of the day, which unfortunately for me was @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Locates the next episode in the day's timeline and signals the transition to the final class."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I got to the gym and asked my teacher what we were going to be playing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary action at the start of the class episode."
+    },
+    {
+      "sentence_id": 40,
+      "text": "He told me we were going upstairs on the wrestling mats to play a dodge ball game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the activity and location for the class episode."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Upstairs on the wrestling mats was a small area and we only went up there if we had a small class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background detail about the location without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I lucked out big time because we have to take our shoes off when we play on the mats.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the class activity to the slippery-shoe problem established earlier."
+    },
+    {
+      "sentence_id": 43,
+      "text": "I got done with @CAPS1 and the bell rang to tell us school was over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the chronology from the last class to the end of school."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I got dressed into my normal clothes and headed home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the transition from school to the journey home."
+    },
+    {
+      "sentence_id": 45,
+      "text": "My friend @PERSON1 was waiting outside for me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reintroduces the friend for the shared walk home."
+    },
+    {
+      "sentence_id": 46,
+      "text": "We started heading home and I slide around with every step I took.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Returns to the opening's slippery conditions and carries the motif into the final walk."
+    },
+    {
+      "sentence_id": 47,
+      "text": "The sun had melted the top layer of snow and turned it into ice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the changed, icy conditions that account for the skating on the walk home."
+    },
+    {
+      "sentence_id": 48,
+      "text": "I looked over at @LOCATION1 and laughed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a moment of laughter during the return walk."
+    },
+    {
+      "sentence_id": 49,
+      "text": "He laughed too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the friend's response within the same moment."
+    },
+    {
+      "sentence_id": 50,
+      "text": "The whole way home I was skating on ice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the continuing walk home."
+    },
+    {
+      "sentence_id": 51,
+      "text": "It was a really fun day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Offers a concise summative closure after recounting the day's episodes."
+    },
+    {
+      "sentence_id": 52,
+      "text": "Except right when I got home I fell on the deck because the step was icy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Adds a final fall that echoes the slippery-day pattern and gives the ending a concrete final incident."
+    }
+  ]
+}

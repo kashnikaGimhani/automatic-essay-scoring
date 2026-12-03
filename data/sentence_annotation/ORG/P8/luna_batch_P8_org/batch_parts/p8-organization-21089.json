@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " After a long day at the @ORGANIZATION1 mom said it was my turn to decide where we went to dinner that night.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Begins a compressed retelling of the dinner choice that is immediately recounted again in greater detail."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I chose @CAPS1 @CAPS2 because I love their seafood.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the restaurant choice and seafood preference before the narrative restarts and explains them."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We got @CAPS6 legs, popcorn shrimp, and coconut battered shrimp.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Previews the meal, which is then recounted with the same food details in the longer narrative."
+    },
+    {
+      "sentence_id": 3,
+      "text": "After the food we got two slices of double chocolate lava cake.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Previews the dessert before the story later develops the dessert episode in detail."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For some reason it sent us into a fit of laughter.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Summarizes the laughter episode before the narrative restarts and unfolds that same event."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We laughed so hard, we started to cry.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Further summarizes the outcome of the laughter episode that is narrated again later."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We had just finished going clothes shopping at the @ORGANIZATION1 and mom said that I could pick where we went out to eat.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Restarts the dinner-choice setup already summarized at the beginning, creating a redundant opening."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My brother started whining about it but mom said it was fair because he got to choose last time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary background explaining the sibling's response to the choice."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I chose @CAPS1 @CAPS2 which is what my brother said he would have picked anyway.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the choice and the brother's reaction without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I picked that restaurant for two reasons, first because it was close to the @ORGANIZATION1, and second because I love seafood.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains the choice by linking the restaurant to the shopping location and the narrator's preference."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Mom didn't have a lot of money so she said we should all share a few things instead for everybody getting their own.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The budget constraint motivates the shared meal that the following sentences describe."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We bought two pounds @CAPS5 @CAPS6 legs, and order of popcorn shrimp, and coconut battered shrimp (mainly for herself).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the ordinary details of the shared meal."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I'm kind of glad we all shared because it was cheaper and it was just the right amount of food so we didn't have to take home boxes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the earlier decision to share with its practical outcome, completing that thread."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We never eat leftovers anyway.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief supporting comment about leftovers without changing the sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "After our dinner my brother and I begged our mother to buy a dessert.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the account to dessert, an ordinary next event in the meal."
+    },
+    {
+      "sentence_id": 15,
+      "text": "after much thought and convincing she said alright and ordered two slices of the best cake I've ever tasted in my entire life!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the dessert order without a distinct structural effect beyond continuing the event."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It was so rich my mom and I could barley finish our slice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary detail about the cake and how much they ate."
+    },
+    {
+      "sentence_id": 17,
+      "text": "My brother gulped his down with ease.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief meal detail without a distinct organizing role."
+    },
+    {
+      "sentence_id": 18,
+      "text": "After we were done the waiter came by and replaced our plates with the tab.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes the next event in the meal's chronology."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We all glanced at it and decided not to get dessert again(which never actually happened).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces a decision whose parenthetical aside signals that it will later be contradicted by their return for dessert."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Then mom got a bad case of the giggles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the shift from the meal and bill to the laughter episode."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Shortly after my brother and i caught the giggles like a disease.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the laughter spreading from the mother to the other family members."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Giggles turned into laughter and the laughter became hysterical.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Compresses the escalating laughter into a clear progression toward its peak."
+    },
+    {
+      "sentence_id": 23,
+      "text": "We couldn't seem to figure out what was so funny or how it happened.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes their reaction within the laughter episode."
+    },
+    {
+      "sentence_id": 24,
+      "text": "People were starting to stare at us but we still couldn't contain ourselves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence of the laughter without independently changing the narrative structure."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Pretty soon our eyes started to water and then there were tears.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the physical description of the laughter."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Tears of joy I'd assume but I new one thing for sure, we had to get out of there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Turns the laughter's escalation into a clear immediate outcome: the family needs to leave."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Mom managed to pay the tab just fine, but as soon as she got in the car and herd me and my brother laughing, she started busting up again!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Carries the laughter beyond the restaurant and the attempt to leave, extending the episode into the car."
+    },
+    {
+      "sentence_id": 28,
+      "text": "She was absolutely convinced it was the cake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the mother's explanation for the laughter."
+    },
+    {
+      "sentence_id": 29,
+      "text": "she said there is no other reasonable explanation that we would laugh and laugh about nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates the mother's explanation without a separate structural effect."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Now I believe that statement because we've tried every other dessert and none of them had the same effect on us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Connects the mother's explanation to later experience, supporting the cake as the cause of the recurring laughter."
+    },
+    {
+      "sentence_id": 31,
+      "text": "We go back whenever we know we can afford dessert and want to have a nice long laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier aside about not getting dessert again by explaining that they return for it."
+    },
+    {
+      "sentence_id": 32,
+      "text": "I guess its not just the seafood that I like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the earlier seafood preference while turning the focus to the cake."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I rather enjoy the cake too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly restates the narrator's liking for the cake."
+    },
+    {
+      "sentence_id": 34,
+      "text": "We call it the double chocolate laugh cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends by naming the cake after the laughter, giving the central episode a concise concluding detail."
+    }
+  ]
+}

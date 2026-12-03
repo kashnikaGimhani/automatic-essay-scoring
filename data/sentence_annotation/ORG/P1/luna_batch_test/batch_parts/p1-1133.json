@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 news editors, @CAPS2, my name is @PERSON1, and I would like you to write an article on the effects computers have on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter-style salutation and states the subject for the article."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers have been the technological item to have over the past @NUM1 or so years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They allow people to learn many new skills, get important work done, and even socialize!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists benefits as content rather than establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "However some experts believe that people spend to much time on computers, and that people are not as active or healthy because of it, and.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a counterclaim, but no clear organizational disruption is established by this sentence alone."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Everyone wants to be healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "While computers are fun and useful, could they have a negative effect on society?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "framing_question",
+      "reason": "Frames the issue as a question that leads into the essay's discussion of computer effects."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERCENT1 of @CAPS3 are employed as of @DATE1, and with that number dropping people need to get more work done to keep their jobs, or even keep their businesses open.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces employment and productivity as the first major body argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "With computers available at work (or school) much more work can be done, with programs like @ORGANIZATION1 @CAPS4 people can type reports, and with programs like @CAPS5, @ORGANIZATION2, and iCalculator, workers can calculate taxes faster, so they have more time to work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the productivity argument with examples and explanation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Some people are working with stocks, and these days, the stocks could be good or bad, so you need to keep up!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail related to the work and productivity discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You can go to the stock websites and control what you buy and sell, without raising you phone bill from calling the brokers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the stock-related discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Laptops make work possible on the go to!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another work-related detail without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers teach many skills you need to know for jobs, and other skills you @MONTH1 need times in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Shifts from work productivity to the distinct idea that computers teach useful skills."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can learn typing, work programs, and programing which are all needed in some lines of work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the skills argument with examples."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Computers increase math skills and hand eye coordination to!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the existing skills discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And you can read your favorite books via online scans!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an additional computer-use example."
+    },
+    {
+      "sentence_id": 15,
+      "text": ", now you @MONTH1 be wondering why not pick up a real book?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a question within the discussion of online reading.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "now you @MONTH1 be wondering why not pick up a real book?"
+    },
+    {
+      "sentence_id": 16,
+      "text": "Well, you can�t online scans, and some are free!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding question as part of the same idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Not only do computers teach skills and work, they are very fun too!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_new_reason",
+      "reason": "Connects the preceding skills-and-work discussion to the next major idea, computer entertainment and socializing."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Between @CAPS6, twitter, email, googleBUZZ, mySpace, ooVoo, skype and gamesradar, there are lots of ways to talk to friends and meet new people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples supporting the entertainment and socializing point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "On @CAPS6 I can have up to @NUM2 people talk to whenever I want!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a specific example within the socializing discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Why not talk to real people?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a question within the ongoing discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "you ask, well the answer is simple, maybe it is a lazy @DATE2 and nobody wants to go out anywhere, or maybe your friends want to talk right before bed time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question with examples."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Talking to real people is important, but can�t be done all the time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the discussion of online socializing."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Online gaming has become an sensation!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins a distinct gaming subtopic within the broader discussion of computer entertainment."
+    },
+    {
+      "sentence_id": 24,
+      "text": ", and not only an @NUM3, @NUM4 and @CAPS8, @CAPS9 and @CAPS10 can �game� too!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about who plays games.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "and not only an @NUM3, @NUM4 and @CAPS8, @CAPS9 and @CAPS10 can �game� too!"
+    },
+    {
+      "sentence_id": 25,
+      "text": "So many people are gaming now, that if your not, you are missing out on an amazing experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the gaming discussion with a claim about its popularity."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Some people think gaming is a waste of time, but the same can be said for any indoor leisure activity, everybody needs a fun activity they can do anytime!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents and responds to an objection within the gaming discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Besides everybody likes having fun!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief supporting claim to the entertainment argument."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Some people believe the ludicrous notion that technology is making @LOCATION1 into fat, lifeless losers, but, it is opposite, you can socialize online and meet new people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_and_response",
+      "reason": "Introduces a broader objection about technology and responds to it, shifting toward the essay's concluding position."
+    },
+    {
+      "sentence_id": 29,
+      "text": "People (like myself) can balance computers and games, with exercize and sports.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_reason",
+      "reason": "Develops the balanced-use response as part of the final argument."
+    },
+    {
+      "sentence_id": 30,
+      "text": "With computers you can efficently complete work and learn new skills!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Returns to work and learning benefits to recap ideas developed earlier."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Computers are posotive if used correctly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_position",
+      "reason": "States a concise final position that follows the essay's balanced-use argument."
+    },
+    {
+      "sentence_id": 32,
+      "text": "I hope you like this artice, thanks for reading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a courteous closing appropriate to the letter form."
+    }
+  ]
+}

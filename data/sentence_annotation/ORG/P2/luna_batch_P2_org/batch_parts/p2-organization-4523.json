@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libraries are filled with books, magazines, music, movies, and many more materials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the range of library materials under discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "All of the materials cover a really wide range of topics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail to the opening without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example, movies can be a comedy, mystery, or adventure.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an illustrative detail without changing the organization."
+    },
+    {
+      "sentence_id": 3,
+      "text": "However, some of this material is not suitable for some viewers and can be very offensive to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_to_position_transition",
+      "reason": "Shifts from describing materials to the concern that motivates the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For this reason, these offensive materials should be removed from libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the essay’s position and establishes the direction of the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "One reason offensive material should be removed from libraries is because it can lead to violence in teenagers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the first distinct reason that the following sentences develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If a teenager is continually reading books or watching movies that have violence in them, then they might think violent behavior is all right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They might not know that violence is not the answer to many problems, and they will not realize that there are other solutions to a problem.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the violence argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "One case that proves seeing offensive material can lead to violence occurred in a high school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_example_transition",
+      "reason": "Signals a specific case as further development of the violence reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "A straight-A student got a grade she thought she did not deserve from a teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the circumstances of the case without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This student then painted her face white, put on red lipstick, and took a knife to the teacher's classroom during school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sequence of events in the example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She then proceded to threaten to kill the teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example’s event sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She got the idea from the movie '@CAPS1', and her costume resembled the @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details connecting the case to a movie."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some students in the classroom at the time called @NUM1, and the police officers convinced the girl to put down the knife.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the events of the illustrative case."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Maybe if she had not seen the movie she would not have threatened to kill her teacher.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_link_back",
+      "reason": "Links the completed case back to the essay’s claim about violent material."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Another reason offensive material should be removed from libraries is because the material is sometimes inappropriate for younger children.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Clearly introduces a second, distinct reason after completing the first reason and its example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The children might just be looking at books and magazines in the library and not even check it out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the younger-children argument with a supporting detail."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This way no one will know that they read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the preceding detail."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Some of the books in libraries have subjects like sex and drugs in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the second reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When the child reads this, he might want to do everything that is in the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a possible consequence within the younger-children argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I have  read a book that contains sex and drugs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail within the same idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The book might put awful ideas into the child's head if he read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the second reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "After all is said and done, offensive material should be removed from libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay’s central position."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The material can lead to violent acts in people, even if it does not seem like that kind of behavior could possibly come out of that person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recalls a body reason as part of the concluding summary."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The material can also be inappropriate for younger children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recalls the second body reason in the conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "All in all, material in libraries can be offensive to some people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_restatement",
+      "reason": "Provides a final broad restatement that closes the argument."
+    }
+  ]
+}

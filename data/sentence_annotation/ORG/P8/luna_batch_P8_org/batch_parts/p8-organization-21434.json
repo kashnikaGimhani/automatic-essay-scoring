@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time i went @CAPS1-wheeling!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A title-like opening that names the activity but does not itself establish the narrative situation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One time when i went @CAPS1-wheeling with @PERSON3, @PERSON5, @PERSON1, @PERSON4 and i we went up @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the outing and participants that form the setting for the narrated incident."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This is the arrangements of who was in what trucks.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces background about the vehicles, without a distinct organizing effect on its own."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was @PERSON2 and I in my @CAPS2 @NUM1, @PERSON1 and @PERSON4 in his tracker @NUM1, and @PERSON3 and @PERSON5 in his @NUM3 wheel drive jeep @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies who rode in each vehicle as background to the subsequent descent."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When we started to head back down the mountain @PERSON3 let @PERSON5 drive down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the outing into the descent and establishes who is driving before the accident."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERSON5 can't see very well at night because she wears glasses and her eye sights not very good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background about the driver, but does not clearly explain the later crash, which is attributed to speed and the unfamiliar road."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well i was following them down the mountain and we finally got to the pavement and @PERSON5 was going pretty fast for that road because its a narrow curving road and that was the first time she had ever been on it before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Builds the circumstances leading into the crash by identifying the road, the driver's speed, and her unfamiliarity with it."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She went to go around a really sharp corner and got up on two wheels and flipped over right in front of me so i had to slam on the brakes so that i wouldn't run into them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Presents the crash and directly connects it to the narrator's urgent response, advancing the central incident."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So i shut my truck off run over there as fast as i could and helped @PERSON5 out of the truck and when i turn back around to go help @PERSON3 out hes already on top of the truck.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Orders the narrator's rescue efforts and the discovery of @PERSON3 on the truck as consecutive developments of the accident."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He looks at @PERSON5 ans says \"@CAPS4 look at what you did to my truck, i have tried many of times to roll it and never have been able to god damn you!\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue conveys the participants' reaction to the crash but does not create a distinct structural connection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So we all started laughing and then i got a chain out of the back of my truck and pulled him back over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports laughter and the immediate recovery action as ordinary continuation of the accident scene."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then it was really quite and @PERSON4 farted and we all started to laugh again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a second comic moment within the scene but does not substantially change or connect the narrative progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Well then @PERSON3 found out that he got a hole in his radiator i had to pull him back to his house and it seemed like the longest drive ever because his truck weighs way more than mine so i had to pull him home in @CAPS1 wheel drive and you cant go over thirty in @CAPS1 wheel drive because stuff can break.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The radiator damage explains why the narrator must tow @PERSON3 home, extending the accident's consequences into the next stage."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So we finally get to his house and his dad comes out side and he saw the truck and was really pissed because he gave that truck to him for a graduation present and he messed it all up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Brings the towing episode to its destination and introduces the truck's consequential reception at home."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then he finally cooled of cause he said no one was hurt and he was glad for that so we went in the house and ate dinner and went to bed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the father's anger through the recognition that no one was hurt and completes the group's return home."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So the moral of the story is be very careful because things can happen when they are unexpected.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by drawing a brief lesson from the unexpected accident just narrated."
+    }
+  ]
+}

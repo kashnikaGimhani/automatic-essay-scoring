@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I played soccer for a rec.Team called the cheetahs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the soccer team that provides the setting for the later decision to try out for another team."
+    },
+    {
+      "sentence_id": 1,
+      "text": " Rec means I was in the best division possible you could be in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the division label but does not create a distinct connection or stage in the events."
+    },
+    {
+      "sentence_id": 2,
+      "text": " Rec soccer was fun, but my two best friends and me were doing all the work no one else on the team were not doing anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the imbalance on the rec team that motivates the later decision to try out for a select team."
+    },
+    {
+      "sentence_id": 3,
+      "text": " So I decide to go try out for a select team.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the problem with the rec team to the narrator's next action."
+    },
+    {
+      "sentence_id": 4,
+      "text": " A select team is in the second highest division you can be in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Defines the select team without adding a distinct event or connection to the sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": " When try outs came I was really nervous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from deciding to try out to the arrival of the tryouts and the narrator's reaction."
+    },
+    {
+      "sentence_id": 6,
+      "text": " After I tryed out for three days, if you were selected you would get a phone call saying you made the team.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the selection call as the anticipated outcome after the tryouts, setting up the ensuing wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": " It took long time to get a phone call it felt like it took a country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the established wait for the selection call by describing its perceived duration."
+    },
+    {
+      "sentence_id": 8,
+      "text": " In between those days I had to wait and wait and wait and wait and so on,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Returns to the days before the anticipated call and emphasizes the ongoing wait that the next statement connects to patience."
+    },
+    {
+      "sentence_id": 9,
+      "text": " when you wait for a long period of time thats called patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the preceding extended wait to the essay's central idea of patience."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I was patient was when me and my mom and dad and my big brother were going @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family outing that the following packing and waiting account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": " We had to pack up and leave in an hour ?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Adds the immediate departure constraint to the outing established in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": " wanted to leave it for a room and tints and  ??? packed up and  ??? the ??? so then  ? during its long ways any ?  ? ?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The corrupted, fragmentary material does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": " I decided to hv my haed down and wait for a hot ? heading my way so dis  I dreaming about the lines having  no lines so I can get on every ? in a hungry so as im about to get on a ride I felt someone  ? ? saving were born as I gained light it was my brother  ? ? shaking one  I got up  ?  ? �.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear sequence does not reliably establish how these actions connect to the later waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I knew her as a big old sign says welcome to @CAPS1 @CAPS2 .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear reference to the sign does not establish a distinct connection to the subsequent waiting account."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After all that sleeping it had petied off after all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the preceding sleep to its payoff, linking the earlier waiting to what follows."
+    },
+    {
+      "sentence_id": 6,
+      "text": " so as i think  there are no lines I was heart broken.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the expectation of no lines and the disappointment that begins the clearer waiting sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": " The lines was as long as having to @LOCATION1 itself something told me it was going to be a long wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The long lines explain the realization that the wait will take time."
+    },
+    {
+      "sentence_id": 8,
+      "text": " As I grew in patient I started to draw that somebody grabbed me it was my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the long wait into an interaction with the narrator's mother."
+    },
+    {
+      "sentence_id": 9,
+      "text": " She said why are you mood I said because these lines are the san just be patient it will be worth the wait that�s what I did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's advice responds to the narrator's frustration and motivates the patience described before the outcome."
+    },
+    {
+      "sentence_id": 10,
+      "text": " Finally our turn so I got on and she was right being patient in line was worth the wait and it was so much funnier to get on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the waiting episode by reaching the ride and confirming the mother's prediction that waiting would be worthwhile."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So as I think theer are no lines I was heart broken.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reintroduces the no-lines expectation and disappointment already used to start the episode, without signaling a new occurrence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": " So as i think theer are no lines I was heart broken."
+    },
+    {
+      "sentence_id": 12,
+      "text": " The line was as long as having to @LOCATION1 itself something told me   it was going to be a long wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier long-line description and realization after the episode has already reached its outcome."
+    },
+    {
+      "sentence_id": 13,
+      "text": " As I grew in patient I started to drawn somebody grabbed me it was my mom.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Reannounces the narrator's waiting and the mother's interruption as though the same established events are happening again."
+    },
+    {
+      "sentence_id": 14,
+      "text": " She said why are you I said because these lines are the sant just be patient it will be worth the wait that�s what I did.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the mother's advice and the narrator's response after that advice has already led to the completed ride episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": " Finally our turn so I got on and she was right being patient in line was worth he wait and it was so much funnier to get on",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the completed resolution and reflection, creating a second closure without a distinct later event."
+    }
+  ]
+}

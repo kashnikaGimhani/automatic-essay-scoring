@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some people think that offensive books should be off the selves, but some other people think that this should not be allowed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the disagreement over censorship, establishing the essay's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I do not believe that certain materials (books, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_introduction",
+      "reason": "Begins stating a position but ends as an incomplete thought, leaving the opening argument unresolved."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If we take evey book off the self then we would not have any book to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the argument that removing books would leave readers without books."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If we start taking offensive books off the self then every body coming in would be taking @NUM1 books off the self.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Extends the removal scenario introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then with in two days there would be not books left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_conclusion",
+      "reason": "Uses the preceding removal scenario to complete this idea group with its predicted outcome."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If we do not have any books then are eyes would be bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces eye harm as a new claim without integrating it with the preceding argument about books being removed."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We should not take books off the selves because of some people like to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Returns to the central position and introduces a distinct reason about readers' access to books."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If people do not like the books in the library then they should not go to the library to get books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the reader-access reason by proposing an alternative to removing books."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is why people should not take offensice books off the selves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding return to the essay's position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This will make peoples eyes so bad that they would not see good at all.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "After the conclusion, it reopens the eye-harm claim from sentence 5 rather than completing the closing summary."
+    }
+  ]
+}

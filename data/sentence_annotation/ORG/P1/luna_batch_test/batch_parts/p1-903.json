@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I believe that people should stay with computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and states the letter's position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have three reasons for this issue and they are @CAPS1, @CAPS2 and @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals a three-part body structure that the following reason sections attempt to develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think these reasons woul'd be a good for this issue because every human being can do these three this on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One of the reasons why I think people should stay to computers is because they can learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Opens the first identifiable body reason, returning to the previewed reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People can learn by using computers because if a child is in something like animals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the learning reason with an example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They can go on the internet and look up what they need to find",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the learning section."
+    },
+    {
+      "sentence_id": 6,
+      "text": "children can also learn on the computer by putting their jump stat first grade give in the drive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the learning section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "children can learn like this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reiterates the learning point without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My second reason why people should use stay to computers us @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Marks the start of a second body reason and signals progression from the first."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I think @CAPS2 because you can talk to your friends about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason but does not create a distinct structural relationship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They can also talk about if they want to go some fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail within the current reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example same good exercise.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_integration",
+      "reason": "Introduces an example whose relationship to the computer-and-talking reason is unclear, disrupting the group's progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Another reason why I think @CAPS2 is if your friend is explaining something to you, that your.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Announces another reason before the preceding reason is coherently developed, interrupting the progression of the body."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I also think @CAPS2 can be had for other to a and.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an unclear claim but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The last reason why I believe people should stick to computer is because people can discover different things on there",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Clearly signals the final body reason and advances the essay's sequence."
+    },
+    {
+      "sentence_id": 15,
+      "text": "these things can be had and some can be good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the discovery reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For example a good thing that I can discover is that if there is something wrong with my computer and I figure out how to fix this that would be good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the final reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And I will know about computers and man what to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's explanation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "A bad thing about @CAPS3 the computer I can do is bringing up a virus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the computer-discovery discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That know matter what I do I can't make it go away and the computer ends up being broken.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the virus example within the existing idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Conclusion, Local newspaper this is why I believe that we should keep our computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the conclusion and restates the position to close the letter."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Because many people even young children can learn and they will end up remembering the things that they learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_support",
+      "reason": "Completes the closing by returning to the earlier learning reason as support for the position."
+    }
+  ]
+}

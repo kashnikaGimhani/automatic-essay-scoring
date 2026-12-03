@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, I think that people spend way too much time on the computer these days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a letter salutation and establishes the writer’s position for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They get less exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Don't get to enjoy the nature around them, and they don't get to interact with their family and friends!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds concerns that are later developed, but does not itself organize them."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If people stop spending so much of their day on the computer, then they wouldn't be having too many issues.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People need to spend less time on computers, and spending more time exercising!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the exercise-related argument that the following sentences develop."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers all over the world do not involve much interaction with any part of your body other than your hands.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the exercise argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You don't tend to want to get up or do anything else when you're on your computer, right?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same argument with an explanatory question."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Well that needs to change.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the claim but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Often, peolple get cranky while they are using a computer or if they need to get off of one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the existing discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Some people are so obsessed, they might even break down and have a fit!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the computer-use concern with an example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Nobody want's to see someone throw a fit because they have to get off the computer do they?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If they don't get exercise anytime when you're not on a computer it can deffinately shows.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the exercise discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Jimmy @CAPS2 syas, \"@CAPS3 @NUM1 kids are on their computers way to much!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example related to the existing computer-use argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They never come out of their rooms, and if they ever do, then they are normally very cranky.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the quoted example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They're getting fat!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizing role."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I can tell because all they eat is junk food.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation within the example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This needs to \"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The quoted thought is left unfinished, interrupting the example before the essay abruptly moves to a different family-time concern."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS4 can't even have a little of time with his children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a family-time example that is developed in the later family section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They should go on a family trip and enjoy together!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a recommendation within the family-time example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That brings us in next issue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals a move from the preceding discussion to the next major reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We all need to enjoy nature more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens the nature-related reason signaled by the preceding transition."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Why would you spend your time on a computer looking of pictures of nature when you have it right there in your .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature argument with a rhetorical question."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It's because kids are too lazy to get off their lazy and go outisde.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature-related argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The best thing about nature is that if you are  about need to be alone or even just need to get , nature is always there for you anytime you need it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the nature discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "You can laways go otside with your friends and family too!.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail connecting nature with spending time together."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I'm sure that they would apreciate people getting off their computers to spend some quality time together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of spending time together."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Yet again, our next and final issue.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_final_reason",
+      "reason": "Signals the final major reason before the essay develops the importance of family and friends."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Computer obsessed teenagers and adults need to be with their family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly introduces the final family-and-friends reason."
+    },
+    {
+      "sentence_id": 28,
+      "text": "When talking to your friends why bother talking to them on the computer when you can just get together and go do something fun?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final reason with a relevant example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "ALso, when you spend time with your family, it brings them a lot closer toy ou.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the family-and-friends section."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Nobody likes to not talk to the people you love and the people who reised you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 31,
+      "text": "When you're on a computer I just think of all the places you could , place you could be with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related thought within the final reason."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Nobody wants to be distant from their friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the final reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Therefore, people should turn off their computers, go exercise, be around nature and have some quality time with their friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Provides closure by restating the position and bringing together the essay’s main reasons."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Thank you",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Functions as a brief closing in the letter format."
+    }
+  ]
+}

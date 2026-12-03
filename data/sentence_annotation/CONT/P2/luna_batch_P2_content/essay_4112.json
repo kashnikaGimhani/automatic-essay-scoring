@@ -1,0 +1,82 @@
+{
+  "annotation_order": 819,
+  "essay_id": 4112,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "I think that it is should be left alone the way it is because it put that way for a reason. They might not know the reason so thats why i think it should because the person might get mad if you mess it up just cause you dont like it the way it is because it is offensive to some people. Other reasons is because people are gonna home and watch it online or on tv so how is it gonna make a difference. It is not goiing to make one difference at all.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that it is should be left alone the way it is because it put that way for a reason.",
+      "start_char": 0,
+      "end_char": 91,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "superficial_reasoning",
+      "reason": "Says materials should be left as they are because they were placed that way for a reason, without explaining why that justifies keeping them.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "They might not know the reason so thats why i think it should because the person might get mad if you mess it up just cause you dont like it the way it is because it is offensive to some people.",
+      "start_char": 92,
+      "end_char": 286,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea",
+      "reason": "The claim that the person might get mad if it is changed leaves unclear whose reason or reaction supports the position.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Other reasons is because people are gonna home and watch it online or on tv so how is it gonna make a difference.",
+      "start_char": 287,
+      "end_char": 400,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_idea",
+      "reason": "Suggests removing material from libraries makes no difference because people can find it online or on TV, but does not explain why that access is comparable.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is not goiing to make one difference at all.",
+      "start_char": 401,
+      "end_char": 448,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_content",
+      "reason": "Repeats the preceding claim that removing the material will make no difference without adding support.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

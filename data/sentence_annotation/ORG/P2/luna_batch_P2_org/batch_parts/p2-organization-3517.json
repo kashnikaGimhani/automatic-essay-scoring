@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you think there are certain books and magazines that should not be displayed in librarys?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by posing the censorship question that frames the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well here's my perspective.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_signal",
+      "reason": "Signals that the essay is moving from its opening question to the writer's position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that librarys shouldn't have certain books due to racism, violence, and etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason_preview",
+      "reason": "States the position and previews reasons that the next sentence organizes."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One, because there are young children that read books throughout the library, and two because books and magazines due to racism and ect. can be offensive to others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Uses an explicit two-part sequence to group the reasons supporting the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "How would you feel about your children reading about stuff like that?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_connection",
+      "reason": "Returns to the concern about children's exposure and connects it to the following explanation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "That's something a child doesn't need to know at an early age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the children's-exposure reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So that's my perspective on it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure by returning to the writer's perspective."
+    }
+  ]
+}

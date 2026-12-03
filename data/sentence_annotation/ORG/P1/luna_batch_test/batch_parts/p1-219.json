@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @CAPS1 has lately come to my attention that people were saying that computers aren't important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and introduces the issue for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well, I strongly disagree with that statement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly establishes the writer's position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think computers teach excellent hand eye coordination, give people the ability to learn about far away places, and even allow you to chat online with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Previews the three main reasons that the body develops in sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers teach a lot of hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "begins_first_reason",
+      "reason": "Begins the first body section by returning to the first reason in the preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Study's show that @PERCENT1 of all football players have excellent hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail within the hand-eye-coordination section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I'm sure this is because after the football players get home from a big game or something they log into @CAPS2 and make thier status all about thier win.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Plus, they probably pull up pingball and see how long they can go without getting the little ball down the hole.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the existing first-reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Do you have good hand eye coordination?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the first reason, without a distinct organizational role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My second reason that I disagree with the previous statement would have to be that computers give people the ability to learn about far away places without ever leaving home",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transitions_to_second_reason",
+      "reason": "Explicitly signals the next reason, following the first reason in the preview."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I mean @CAPS1 is so much faster than having to go to the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation within the second-reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "At the library you would have to first get there, secend pick out your book, and third check @CAPS1 out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the library comparison with supporting detail."
+    },
+    {
+      "sentence_id": 11,
+      "text": "with a computer in all that time you could be completely finished with you whole project!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the comparison within the second reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finally, the reason why computers are so important is because @CAPS1 keeps people in touch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transitions_to_third_reason",
+      "reason": "Signals and introduces the final reason, matching the third item in the preview."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Do you have family members who live far away from you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a question within the communication reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I @CAPS3 I do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question within the same idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I can't always call them on the phone @CAPS4 I want to talk to them so I just log on to @CAPS2 and if there online I can have my conversation with that person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same communication reason with a personal example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I don't @CAPS3 about you but I'm really close to my grandma.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail that continues the communication example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Unfortanitly she doesn't even live anywhere close to @NUM1 hours to me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the grandmother example within the third reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "She's way down @LOCATION2 in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a location detail to the same example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "By car thats one and a half days and by plane thats three hours!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example by describing travel time."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So @CAPS1's so much easier to log on @CAPS2 and have a private conversation with her rather than driving a day and a half or flying for three hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Draws a local point from the example but remains part of the third-reason development."
+    },
+    {
+      "sentence_id": 21,
+      "text": "So in conclusion I'm sure you totally agree with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals the essay's conclusion after the body reasons."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Computers are just amazing!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position within the concluding section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They help you get hand eye coordination, let you research something super quick, and let you stay in touch with far away friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summarizes_reasons",
+      "reason": "Closes by recapping the three reasons introduced in the opening and developed in the body."
+    }
+  ]
+}

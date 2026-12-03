@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The censorship in libraries should be as gog as it is for that age group.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Introduces the essay’s age-based position on censorship, which organizes the following reasons."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Children of the age @NUM1 to @NUM2 should be able to read books with any profanity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "age_group_reason",
+      "reason": "Begins a distinct argument about what material the first age group should be allowed to read."
+    },
+    {
+      "sentence_id": 2,
+      "text": "they should be mature enough to get through a book that has name calling and uses the profanity without laughing or taking it offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding age-group claim without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Children that are @NUM3 should not have books in their libraries with much of this pro-found languge.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_shift",
+      "reason": "Moves the argument to a distinct age group and its different level of access."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They are young and should not be expecting the fact that there people that use these words to express feeling or name calling.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation for the preceding restriction without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They should be able to hear very little or see very little but when they get older they are suppose to be use to this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the younger-age argument without distinctly changing or completing its structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If they dont hear it as much then yes i would agree but they should have a point of censorship in the libraries they are in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Connects the preceding exposure argument to a qualified position on censorship in the libraries for this age group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "With children that are younger than @NUM4 years of age they should not read or seee things that have profanity or bad scenes unless their parents let them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_age_group",
+      "reason": "Introduces a further, younger age group and gives its distinct rule, continuing the age-based progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We cannot controll what parents lets their children do but we can in the schools and in the public libraries",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts to what can be controlled in schools and public libraries but leaves what “we can” do unstated, so the final point is not fully integrated or closed."
+    }
+  ]
+}

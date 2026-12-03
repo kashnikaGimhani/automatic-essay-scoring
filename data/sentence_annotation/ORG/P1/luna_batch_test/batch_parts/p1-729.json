@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I think that computers are a great thing to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter salutation and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "For instance they are entertaining, they have communication, and they help make designs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons that the following body sections develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason is that computer are entertaning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first body reason and follows the opening preview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I hate to go look at nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the entertainment discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But I love to play videogames on my computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the current reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I still get my exercise though, because I go out and play basketball then play on my computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same entertainment-and-exercise discussion with a supporting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The computers are still a good thing though because after @CAPS1 done with basketball, hanging out with friends, or if its raining I like to play some good old gun blasting computer games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with examples rather than establishing a separate structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My second reason is that you can comunicate with computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Clearly marks the next reason, maintaining the announced sequence of body points."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I love to talk to my friends on facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the communication reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You can just login and talk to anyone in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the communication point without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There is also video chat you can actually see someone who is talking to you from anywere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another communication example within the existing idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Plus email is great for work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related communication example, but does not create a separate structural anchor."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can send information from one computers to the other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the email example within the communication discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "My last reason is for designs every modern car that you drive, is originally from a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the final previewed reason and advances the essay to its last body section."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People get on these computers and make blue print designs to make cars.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the design reason with an example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "These are my reasons that computers are good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Provides a brief concluding statement that closes the letter by referring back to the reasons."
+    }
+  ]
+}

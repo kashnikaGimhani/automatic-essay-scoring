@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON2, Have you ever noticed how different our society is today, even from just ten years ago?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct salutation and engaging opening to establish the letter's audience and introduce its topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That's because of computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly connects the opening question to the topic without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Yes, it is true that computer give us advantages like messaging and information, but they also take away from some of the greater aspects of life: staying fit, enjoying nature, and spending time with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_with_preview",
+      "reason": "States the position and previews the three major reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Without those, life would be horribly unbeneficial.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis to the thesis without establishing a separate organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "While surfing the web @MONTH1 be fun, it has been proven unhealthy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_opening",
+      "reason": "Begins development of the first previewed reason, health, after the thesis."
+    },
+    {
+      "sentence_id": 5,
+      "text": "\"if a person was to spend more than two and a half hours on the computer every @TIME1 for about a month they would see a sudden increase in their gain. And if they kept the behavior up, they could gain up to one third their initial body weight until medical help was provided,\" say @PERSON3, a specialist in obesity at @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence within the health discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, @PERCENT1 of all computer users snack while online, which only increases weight gain even more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another health-related detail within the established reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Unfortunately those that spend alot of time on the computer are not usually okay with exercising either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health argument with a related claim."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Instead of outing down just a half an hour out of their computer time to play with the dog, take a jog, or try some aerobics, computer lovers usually just stay in front of the screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the health discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That's too bad, because it causes health problems for them and maybe even the generations after them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws the health discussion to a local consequence before the essay moves to another previewed reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Nature, is being ignored @CAPS1, more than ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Opens the next major reason from the thesis preview, shifting from health to nature."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@PERSON1 can recall the time when the trails @CAPS2 runs were overrun with people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the nature discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "\"@CAPS1\" @CAPS2 says \"They're being overrun with woods and. Those are harder to act rid of that people.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example and quotation in the nature discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But it's live, the trails and that to be fuller nature lovers are numbers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Introduces an unclear statement about trails and nature lovers that does not establish how it relates to the surrounding nature argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Because of today's new technologies, especially computers, the beauty of nature is being almost completely passed by.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the nature reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Some worry if it will fade entirely and instead of trying to maintain what's left, well just let it do so.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature concern without a distinct structural role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Hopefully though, the next generation of people will reconize this horrible mistakes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Provides a forward-looking wrap-up to the nature discussion before the next major reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Doctors, @CAPS3, all people alike are seeing more and more how computers affect family life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the third major reason previewed in the thesis, moving to family life."
+    },
+    {
+      "sentence_id": 18,
+      "text": "How often do you eat dinner with the whole family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Poses a question to develop the family-life argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When you don't, where are you most of the time?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sequence of questions within the family-life discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At the computer?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the question sequence without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 21,
+      "text": "That's what I thought.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding rhetorical questions."
+    },
+    {
+      "sentence_id": 22,
+      "text": "When computers and other technologies are available there is much less of a chance that you will actually interact with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the family-life claim within the established reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "mrs @PERSON4, an @NUM1 grade teacher in @LOCATION1, noticed that her family spent less time together than ever before when each family member got a laptop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the family-life discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS2 believes this is pulling her family apart.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Do you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Engages the reader within the family-life argument without changing its organization."
+    },
+    {
+      "sentence_id": 26,
+      "text": "As you can conclude, computers have an awful influence, on society: people do not take, the time to stay fit, nature is being completely ignored, and Family interaction rates are poor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_recap",
+      "reason": "Recaps the three major reasons in the same order as the thesis, signaling the conclusion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Whaat can we do to fix this problem?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_solution",
+      "reason": "Connects the summary of the problem to the proposed solution."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Just set a little time aside daily to observe these aspects of life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation",
+      "reason": "Provides the solution prompted by the preceding question."
+    },
+    {
+      "sentence_id": 29,
+      "text": "This way, life with computers will be beneficial after all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes the letter by returning to the overall effect of computers and resolving the proposed solution."
+    }
+  ]
+}

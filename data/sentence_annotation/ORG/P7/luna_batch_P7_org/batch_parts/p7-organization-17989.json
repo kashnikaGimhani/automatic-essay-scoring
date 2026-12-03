@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Every day I have this kid sit by me on the bus.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring bus situation developed through the student's interactions with the kid."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He is annoying every day but I listen to him anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the difficulty and the student's choice to listen, which the later conversations and reflection develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We usely et a long but we debated about things sometime.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the listening situation by describing the conversations and debates between them."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He tells out rages story about @CAPS1 and snipers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of what the kid says without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He�s not really my friend but he come one to talk to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Clarifies that the kid comes to the student to talk, connecting their conversations to the student's later explanation for listening."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think if I listen and talk to this kid is a god sent mission because he doesn�t have many friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the established conversations and the kid's need for companionship, giving the recurring situation a closing rationale."
+    }
+  ]
+}

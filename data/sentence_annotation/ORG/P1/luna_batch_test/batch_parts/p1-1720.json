@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1, @CAPS1 in your newspaper, I read an article that sparked my interest.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Opens in letter form and establishes the article as the context for the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The article was about the negative effects computers have on the community.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I couldn't help but disagree with the article, @PERSON1 because, in my opinion, computers are a step in the right direction for modern technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Moves from the article's viewpoint to the writer's opposing position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe computers are a benefit to society because they premote hand-eye coordination, you can learn about almost anything, and you can talk online to other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_preview",
+      "reason": "States the main position and previews the three reasons developed in the body and conclusion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "How do computers help with hand-eye coordination, you ask?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the start of the first previewed reason and introduces its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When you are typing on the computer your eyes are on the screen while your hands are typing and strengthening at an incredible rate!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye coordination point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A study made by students at @ORGANIZATION1 shows that the chances of developing arthritis by the time you are @NUM1 dropped almost @PERCENT1 in people that use computers often.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the hand-eye coordination group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also, the hand-eye coordination you get from typing, goes a long way in sports such as tennis and baseball.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the existing reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So if someone needs to build up their hand eye coordination I suggest that they take a computer class, like the ones that are offered in many schools all over the country.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the hand-eye coordination discussion with a practical recommendation before the next reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Secondly, using the internet on computers makes finding information on a variety of subjects much easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals and states the second reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Say you wanted to go on vacation with your family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the information-finding reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Instead of calling a number, why not go online and plan your entire trip from your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are so many websites that make it fast and easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the current example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In addition, sites can teaching people how to clothings are always nearby.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an unclear detail within the information-finding discussion, but does not establish a distinct organizational disruption."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If you wanted to learn how to knit, just type in \"how to knit\" in your favorite search engine and there are over @NUM2 sites to help you, making it easy to learn to make a great or fix a bike.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of information available online within the second reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In addition to learning about new things the internet allows you to friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift from finding information to the third previewed reason, online communication."
+    },
+    {
+      "sentence_id": 16,
+      "text": "After camp, I would always say \"oh we will keep in touch,\" but I never would be able to keep any promise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background for the online-communication example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Once I found an instant messager or webcam application on the internet, it was very easy to talk to my friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Every once in a while I talk to my friend who now lives in @LOCATION1!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the communication group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, my dad is always stressed about meetings with other countries, but now that he can use webcams to talk to his other international bosses, he is so excited about his meetings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example of online communication within the same reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "He always says that the computers nowadays are very easy to use for talking to people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a further detail within the communication discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "In conclusion, I believe that computers are a benefit to the world because they help with hand-eye coordination, make it easy to get information, and talk to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure, restates the position, and recaps the three reasons introduced in the thesis."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@CAPS1 on�. Said my little brother.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the brother's remark that leads into the account of waiting in line."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS2 line is tacking forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the prolonged wait that the following ride and line details develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS2 is the last time we are coming on @CAPS2 ride�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the ride and frames the waiting episode around a final visit."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The ride that we were on was space mountain at @ORGANIZATION1 land in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the ride mentioned earlier, grounding the waiting episode in a specific experience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "As we got into line at the ride there was a sighn I have and @NUM1 min wate from @CAPS2 point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Connects entering the line to the posted wait estimate, establishing why the wait matters."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was hot and it felt like I was walking smil.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds physical detail during the wait without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The line would not go any faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the difficulty of the established wait by showing that the line was not advancing."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My older brother was happy for some reason.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction during the wait but does not connect it to a later action or change."
+    },
+    {
+      "sentence_id": 8,
+      "text": "No one could understand we were standing in line in @NUM2 weather.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds the weather as another difficulty within the prolonged line-waiting episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was being as patience as I could be I just stood in line wish, hoping to pay self we could get on the oder.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's effort to remain patient with the ongoing wait and hope of boarding."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The first hour went by and another sighn came up @NUM3 hour from @CAPS2 point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode by marking elapsed time and giving a new estimate."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We all got mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows a changed reaction after the elapsed hour and renewed wait estimate."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The walk way sounded silent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the atmosphere after the group's frustration, leading into the description of how quiet it was."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I know that everyone could hear a pin drop as a drop or someone�s?? hit the ground.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Elaborates the preceding description of silence by illustrating how quiet the walkway seemed."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Everyone being patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the patience theme but does not clearly advance or connect the events."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Finally we wated @NUM4 hours to go on just @NUM3 ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Brings the prolonged wait to its outcome, fulfilling the earlier expectation of getting on the ride."
+    },
+    {
+      "sentence_id": 16,
+      "text": "That was the first time I was that patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed waiting episode by connecting its outcome to the narrator's patience."
+    }
+  ]
+}

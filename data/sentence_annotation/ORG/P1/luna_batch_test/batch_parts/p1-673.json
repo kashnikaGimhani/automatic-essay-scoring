@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 my opinion on this is that people do use computer's a lot!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens in letter form and states the writer’s position, giving the essay a recognizable starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people don�t care about exercising, or enjoying nature, maybe people dont even have friends so they spent a lot of there time on the computer because they have no life or maybe they just go on websites that are addictive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies claims and possible explanations within the argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example @CAPS2.com, people/kids have one of those?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an example, but its relationship to the preceding claims about having no life or addictive websites remains unclear."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They chat with friends or maybe even boyfriends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the website example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Enyways thats my opinion.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals that the opinion is finished, but the essay then restarts with another reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another opinion is that I think people should not spend most of there time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift to a further reason, creating a recognizable sequence after the opening argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think that because people should be having fun, socializing with people, and living there life!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reason introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So this is what I I think, my opinion about \"Computers\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides an identifiable ending that returns to the writer’s opinion."
+    }
+  ]
+}

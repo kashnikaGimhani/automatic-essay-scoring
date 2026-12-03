@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that some materials in the libary should be taken off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position that establishes the essay's subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people @MONTH1 find them offensive because they might have bad things in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting explanation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some types of music have bad language in them and people dont want little kids finding them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a specific music-related reason after the general opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If a little kid saw that stuff then they would learn bad things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music-related concern with an example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And they would say it in front of everybody and then everybody would being saying it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Alot of books are ok to read because they dont have bad things in them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from music to books, starting a distinct media-based idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "some people like reading books that have drama and some people dont.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the books discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Most books re ok to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the existing books group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But some can have langauge in them and ahouldnt be aloud in the libary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding claim within the same books discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But they can still be in there because some people might want to read them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification that relates to the book-removal position."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If people dont want to read them then they shouldnt get them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the qualification without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some movies have bad stuff in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a separate movies-based idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That kind of stuff should not be in there because alot of people dont want to watch movies like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim within the movies group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And if a kid would walk in there and get one and if it had that stuff and the parent fount out then the libary could get sewed for having that stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a possible consequence within the movies argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So they should be taken out of the libary so people wont get them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws a conclusion from the preceding movies discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The libary can keep children movies in there to watch because they are not bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the movies-based recommendation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If i worked at a libary then i would take magazines out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a distinct magazines-based group and frames its recommendation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Sports magazines would be ok to keep in there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a qualification within the magazines discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "But alot of the others ones should not be there because they have alot of bad things in there and i wouldnt let people take them so i wouldnt have them in there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the recommendation about non-sports magazines."
+    },
+    {
+      "sentence_id": 19,
+      "text": "But sports and stuff would be ok because sports are not bad for people to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the sports-magazine qualification and explains it."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People like reading about sports because it is interesting to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the sports-magazine qualification."
+    },
+    {
+      "sentence_id": 21,
+      "text": "That is just what i thank.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a move from the media-specific reasons toward a concluding reflection."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Other people might see it the other way and they can.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a differing-viewpoint qualification."
+    },
+    {
+      "sentence_id": 23,
+      "text": "People are different and they will thank different things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the differing-viewpoint point without advancing the conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Some people might want to read that and some people dont.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reiterates the same preference difference already established, stalling the closing progression."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So it just shows you that people are different because they thank things different then other people do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the people-differ conclusion rather than moving the argument toward closure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "And some libaries have that stuff and some dont.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related observation before the final recommendation."
+    },
+    {
+      "sentence_id": 27,
+      "text": "sp if you are one of those people that like that stuff then go to one of them that have that stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "practical_recommendation",
+      "reason": "Begins a practical concluding recommendation that follows from the differing preferences."
+    },
+    {
+      "sentence_id": 28,
+      "text": "And if you are one of those people that dont then go to one that dont have that stuff so you can get what you want and they can get what they want",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Completes the paired recommendation and closes with a way to accommodate differing preferences."
+    }
+  ]
+}

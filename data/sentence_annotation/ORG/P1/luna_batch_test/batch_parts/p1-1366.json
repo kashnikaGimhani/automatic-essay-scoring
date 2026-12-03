@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local newspaper, I think that computers have a bad effect on people because they will have no time to exercise, less time with friends and family, and it could give a younger child a bad influence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter opening to state a position and preview the essay's three reasons."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here are my detailed reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals that the opening is moving into the promised reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The most important reason why computers have a bad effect on people is that the time they spend on the computer they could be exercising to stay healthy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Clearly establishes the first reason previewed in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example my mom runs @NUM1 miles everyday and still has time to go on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the exercise discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you use the computer @NUM2 its bad, but if you use it in moderation then its a little better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the first reason rather than establishing a new structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For instance my mom lets me go me go on the computer, but she @CAPS1 makes me go outside and run around",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the exercise discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 people are always talking about obesity, and computers are one way its happening to kids and adults.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point to the exercise argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They just sit their on the computer and do nothing while on the other hand they could be outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise-related explanation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Here is my second reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly marks the shift from the exercise reason to the next previewed reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The next most important thing is that kids and adults won't have time to spend time with their families and share memories with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Introduces the second reason and develops the announced sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mom always tells me the best part of your childhood is making memories with the people you love.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail supporting the family-and-memories idea."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My friends and I love to be outside and go to playgrounds and act like little kids, but it makes us laugh and people say that laughing keeps you happy and healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example and explanation within the second reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Here is my last reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a clear move to the final reason in the announced sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The last most important reason is it can give a younger chilld the wrong ideas.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Clearly establishes the final reason previewed in the opening."
+    },
+    {
+      "sentence_id": 14,
+      "text": "For example I have @NUM1 younger sisters and they love to go on the computer and some websites are not good for younger kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example that develops the final reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "One website could be @CAPS2 because bad peole post videos and the little children could see then and get the wrong idea.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the final reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Here is my conclusion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Clearly signals that the essay is moving from its final reason to its conclusion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "In conclusion I think computers have a bad effect on people because they spend less time staying healthy, less time and with friends and family and it gives kids the wrong idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Restates the position and recaps the three main reasons, providing essay-wide closure."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I hope I got my point across that they are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final closing statement after the recap."
+    }
+  ]
+}

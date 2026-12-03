@@ -1,0 +1,191 @@
+# Prompt 8 — Organization Evidence Annotation
+
+## Task
+You are annotating the Organization trait of a Grade 10 student's narrative essay (ASAP Prompt 8) telling a true story in which laughter was one element or part.
+
+### Original writing prompt
+We all understand the benefits of laughter. For example, someone once said, “Laughter is the shortest distance between two people.” Many other people believe that laughter is an important part of any relationship. Tell a true story in which laughter was one element or part.
+
+Evaluate how the narrative is ORGANIZED, not whether laughter is positive, whether a story is factually true, or how often laughter is mentioned. A story can contain one or several connected incidents, a reflective frame, or intelligible non-linear storytelling. Do not require a specific plot, an explicit moral, or laughter in every stage.
+
+### Organization rubric (P8; authoritative original single-rater levels 1–6)
+**Score 6:** Organization enhances the central ideas and development. Compelling, easy-to-follow order and structure; effective, perhaps creative sequencing and paragraph breaks fitting the topic; a strong, inviting beginning and strong, satisfying resolution or closure; smooth, effective transitions across elements; and details that fit where placed.
+
+**Score 5:** Organization enhances the central ideas and development. Strong, easy-to-follow order and structure; effective sequencing and paragraph breaks fitting the topic; an inviting beginning and satisfying resolution or closure; smooth, effective transitions; and details that fit where placed.
+
+**Score 4:** Clear, coherent organization with present, possibly predictable or formulaic structure; clear sequencing and paragraph breaks; a recognizable developed beginning and a developed but possibly unsubtle conclusion; an easy-to-follow body with fitting details; transitions that may be stilted or formulaic; organization helps the reader despite some weaknesses.
+
+**Score 3:** Attempted but inconsistent or skeletal organization; occasional unclear ordering or relationships; a present but undeveloped or overly obvious beginning or ending; transitions that work only sometimes or overuse a few devices; overly rigid or skeletal structure; sometimes ineffective detail placement; organization lapses in some places but helps elsewhere.
+
+**Score 2:** No clear organizational structure; occasional discernible devices, but frequent difficulty following the writing or a piece too short to demonstrate organizational skill; frequently unclear order or relationships and lack of paragraph breaks; missing or extremely underdeveloped beginning, body, and/or ending; absent, ineffective or overused transitions; randomly placed details causing confusion.
+
+**Score 1:** Haphazard, disjointed and persistently confusing organization even on rereading; no effective sequencing and paragraph breaks; no identifiable beginning, body and/or ending; no transitions; consistently awkward pacing (bogged down in trivia or rushed too rapidly); organization obscures or distorts the main point.
+
+These are the ORIGINAL 1–6 descriptors. References to paragraph breaks are rubric criteria, but if paragraph information is lost in the one-line dataset representation, do not infer absent breaks from that loss. Evaluate recoverable structure in the text. Judge the narrative's intelligibility and development, not spelling, grammar, punctuation, vocabulary, or literary polish.
+
+### IMPORTANT: aggregated gold score 2–12 versus original rubric 1–6
+The supplied `gold_score` for P8 Organization is the aggregated sum of two raters' original 1–6 scores; it ranges from 2 to 12. Never invent separate 2–12 rubric descriptions or treat the aggregated gold as an original level.
+
+Interpret gold for reference only by computing `average_rubric_score = gold_score / 2`, without rounding:
+- gold 2 -> average 1.0 -> original level [1]
+- gold 3 -> average 1.5 -> reference interval [1, 2]
+- gold 4 -> average 2.0 -> original level [2]
+- gold 5 -> average 2.5 -> reference interval [2, 3]
+- gold 6 -> average 3.0 -> original level [3]
+- gold 7 -> average 3.5 -> reference interval [3, 4]
+- gold 8 -> average 4.0 -> original level [4]
+- gold 9 -> average 4.5 -> reference interval [4, 5]
+- gold 10 -> average 5.0 -> original level [5]
+- gold 11 -> average 5.5 -> reference interval [5, 6]
+- gold 12 -> average 6.0 -> original level [6]
+
+For half-integer averages, both adjacent original descriptions form a single reference interval; neither description must independently be proven by each evidence sentence. For integer averages, use the matching original level for reference without assuming that individual raters agreed. Do not infer individual rater scores. Discover evidence independently of gold; never force labels to fit the reference, rescore, or change gold.
+
+## Step 1 — Identify and verify original sentence boundaries FIRST
+Segment the entire essay before assigning evidence. Use punctuation, syntax and meaning together; never choose boundaries to isolate evidence or simplify annotation.
+
+1. Recognize genuine endings marked by periods, question marks and exclamation marks, even when the next sentence has no intervening space or begins in lowercase. Treat consecutive ending marks and ellipses as a unit; an ellipsis may instead indicate a pause within a continuing sentence. Do not split at abbreviations, initials, decimals, commas, colons, semicolons or anonymization placeholders alone.
+2. Where punctuation is missing, split only when the preceding span is complete in meaning and the following span clearly begins a separate intended sentence. A long run-on may contain multiple intended sentences, but length, a new event, a transition word or a repeated subject alone is not sufficient. Use surrounding syntax and context; if a boundary is uncertain, retain the connected span.
+3. Keep coordinated predicates, dependent clauses, introductory phrases, lists, comparisons and unfinished constructions with the material that completes them. Do not split before a subjectless continuation such as “then crashed” after “I flew over the quad”, or after “and also,” before its following clause. Conversely, recognize a clear new independent sentence even without punctuation. Do not merge clearly separate sentences simply because they describe the same event.
+4. For dialogue and internal thoughts, recognize genuine sentence endings within quotations. Keep opening/closing quotation marks with their associated text and keep speech/thought attribution with the utterance it modifies, including after a quoted question or exclamation. Do not create standalone attribution spans such as “I thought.” when they clearly belong to the preceding thought. Do not merge all sentences in a multi-sentence quotation into one span merely because they share quotation marks.
+5. Preserve deliberate standalone fragments, sound effects and unfinished final spans. Do not treat a grammatical fragment as a separate intended sentence without considering whether it completes the preceding or following construction. Preserve genuine explicit sentence boundaries unless the punctuation clearly functions within a continuing construction.
+
+Boundary examples (illustrative only; never copy them into the output):
+- “I flew over the quad and got about ten feet high then crashed.” -> one span; the subjectless continuation belongs to the same action sequence.
+- “It was funny.we both laughed.” -> two spans; the missing space and lowercase letter do not erase the boundary.
+- “We left the house we arrived at school later.” -> two spans if context confirms two independent intended sentences.
+- “It is like a cure for the body and also, laughter helps others.” -> one span; do not cut after the comma.
+- “Why did I come?” I thought. -> one span; retain the thought attribution.
+
+Before annotation, inspect each proposed boundary with both neighboring spans. Repair unjustified splits and missed clear endings. Number the final spans consecutively from 0.
+
+Copy every span as an EXACT substring of the original essay. Do not insert punctuation, repair grammar, change capitalization, normalize spacing, spelling, quotes, Unicode, anonymization placeholders or other characters. Preserve internal whitespace and any outer whitespace included in a span. Only whitespace BETWEEN spans or outside the first/last span may be omitted. Every non-whitespace character must appear exactly once, in original order, with no overlaps, omissions or duplicated text. Keep these verified boundaries fixed during evidence identification.
+
+## Step 2 — Map the actual P8 structure
+Read the whole essay before judging individual sentences. Identify the following internally, wherever present:
+- **Central experience or idea:** What experience is narrated, how laughter enters it, and how the events or reflections relate to the central point. For non-narrative responses, identify the central claim and its development instead.
+- **Beginning:** Where the situation, participants, relationship, problem or expectation is established; whether the opening prepares or invites the reader into the subsequent writing.
+- **Body and sequencing:** Identify the major event or idea groups, their order, important developments, changes and outcomes. Trace temporal, causal and thematic relationships, including links between multiple incidents. Note where the sequence becomes unclear, repetitive, scattered or rigid.
+- **Transitions and continuity:** Identify how sentences, scenes, ideas and reflections connect; locate meaningful changes of direction and any disconnected shifts or abandoned threads.
+- **Detail placement and pacing:** Identify details that prepare, clarify or connect important developments, and places where misplaced, repeated or excessive detail interrupts them or major developments are rushed.
+- **Ending:** Identify how the writing concludes, resolves or reflects on the central experience, including returns to earlier material; note premature, disconnected or repetitive closure.
+Use this map to locate the sentences responsible for clear strengths or weaknesses. Trace later payoffs back to earlier setups. Do not require a particular plot, conflict, moral or conventional narrative structure. If the response is expository or reflective, evaluate its actual organization of claims and examples. Infer meaningful groups from the text, not missing paragraph formatting.
+
+## Step 3 — Identify sentence-level Organization evidence
+Search the entire essay for negative evidence first, then independently for positive evidence. Use the structural map and rubric, not gold-score agreement. Assess each sentence in its surrounding passage and the complete essay.
+
+### Positive evidence checks — restrictive selection
+Select only clear sentence-level evidence of an Organization rubric characteristic, not every sentence in an organized passage.
+
+- **Effective beginning and framing:** Establishes a central experience, situation, question or expectation that the subsequent writing develops or resolves.
+- **Purposeful setup and detail placement:** Introduces background, participants, circumstances or details that specifically prepare, explain or enable an important later development.
+- **Effective sequencing and transitions:** Connects significant stages, scenes, time periods, episodes or idea groups, rather than merely reporting the next action.
+- **Consequential causal connections:** Explains a decision, complication, response or outcome that shapes subsequent development.
+- **Turning points:** Introduces a meaningful change in an established situation, relationship or direction of thought.
+- **Effective pacing and anticipation:** Builds anticipation, controls the development of an important moment, creates meaningful escalation or compresses minor activities to maintain progression.
+- **Integration of experiences and ideas:** Connects incidents, examples, memories or reflections through a meaningful shared idea, consequence or contrast.
+- **Fulfillment and resolution:** Answers an earlier question, fulfills a preview, resolves an established situation or demonstrates a meaningful consequence.
+- **Effective closure:** Completes the central experience or idea, integrates reflection with preceding events or meaningfully returns to earlier framing.
+
+#### Important rules for accurate annotation — POSITIVE
+DO:
+- Identify the actual structural relationship and select the clearest sentence(s) that establish, change, connect or complete it. Require a specific rubric-related effect beyond supplying story content.
+- Compare nearby candidates. If several sentences demonstrate the same function, select the strongest anchor(s); leave ordinary elaboration as CONTEXT.
+- Trace later payoffs back to earlier setups. Both endpoints may qualify if each performs a distinct function. Recognize clear local strengths even in simple or weak essays.
+- Ask whether removing the sentence would weaken the organizing relationship rather than merely remove information, description or emotion. Use this as a diagnostic, not an absolute requirement.
+
+DO NOT:
+- Label every chronological action, causal reaction, scene detail, time marker, dialogue exchange or emotional response as POSITIVE. A coherent sequence does not make every sentence evidence.
+- Select a sentence merely because it begins or ends the essay, mentions laughter, contains a transition word, introduces a character or is relevant to the topic.
+- Give repeated credit for the same setup, transition, turning point or resolution. A new detail is not necessarily a new structural contribution.
+- Require exceptional writing, global importance or gold-score agreement. Do not impose a quota or select only one sentence when several have distinct structural functions.
+
+### Negative evidence checks
+Actively identify all attributable organizational weaknesses. A weakness need not make the entire essay confusing or substantially change its overall score. The examples illustrate patterns, not automatic labels.
+
+- **Repetitive development:** Unnecessarily repeats an established claim, action, explanation or outcome. Example: after reporting a match result, the writer repeats why everyone laughed, although the reason was already explained.
+- **Repetitive or excessive introduction:** Repeated general claims or secondary discussions unnecessarily delay the central experience. Example: several claims about laughter are followed by an unrelated discussion of facial wrinkles before the story begins.
+- **Abrupt redirection:** Interrupts a developing event or idea thread with material that is not meaningfully integrated. Example: a personal account about trust changes into disconnected future travel plans.
+- **Fragmented sequencing or weak grouping:** Related events or ideas are scattered, confusingly ordered or insufficiently connected. Example: the writer switches repeatedly between two experiences without clarifying their relationship.
+- **Misplaced detail or uneven pacing:** Minor actions, descriptions or conversations delay important development, or rushed major stages leave important relationships unclear. Example: an extended inventory of routine activities interrupts the setup of a significant event.
+- **Failed setup or abandoned expectation:** Introduces a substantial question, preview, problem or framing condition that remains undeveloped. Example: the writer repeatedly promises a funny accident but ends before recounting it.
+- **Disconnected reflection or closure:** Introduces an unintegrated claim, lesson or topic instead of completing the established experience. Example: a friendship story shifts into disconnected general advice after its outcome.
+- **Redundant closure:** Reopens a resolved event or repeats an established conclusion without meaningful development. Example: after resolving an accident and explaining its lesson, the writer retells the accident and repeats the advice.
+
+#### Important rules for accurate annotation — NEGATIVE
+DO:
+- Search the beginning, body and ending for every identifiable local weakness. Include mild repetition, weak links, ineffective placement and cumulative pacing problems when their adverse effect is evident.
+- For repetition, compare with the earlier occurrence and label the unnecessary later occurrence. Minor new information does not automatically justify repeating an established point.
+- For redirection, identify the interrupted thread. For cumulative weaknesses, label each sentence that actually contributes to the disruption, even when no single sentence causes the whole problem.
+- Check the complete essay for later clarification, fulfillment or purposeful recurrence. If a recoverable structural weakness remains, label NEGATIVE even if the essay is understandable and the material is topically relevant.
+- Revisit potential CONTEXT and POSITIVE sentences for missed weaknesses, especially repeated explanations, interrupted examples and extended endings. Do not demand an exceptionally severe or globally decisive effect.
+
+DO NOT:
+- Require total incoherence, a major topic change or a failed overall narrative before recognizing a local weakness.
+- Treat every repetition, related example, flashback, reflection or generalization as negative. Meaningful contrast, escalation, clarification, integration and circular closure can justify recurrence or changes of direction.
+- Label every sentence in a weak passage by association; ordinary details within a digression may remain CONTEXT if they do not independently contribute to its disruption.
+- Infer a weakness solely from spelling, grammar, punctuation, anonymization, missing paragraph formatting, shortness, a simple opening or ending, or absence of a conventional narrative. Do not invent missing content or force a weakness to match gold.
+- Dismiss a genuine weakness merely because the sentence also contains useful information or because the overall essay is strong.
+
+### Rubric-level focus (reference only)
+Use the following to guide attention, not to require evidence or determine polarity. For half-integer averages consider both adjacent levels. Apply the same selection criteria at every score. All genuine local strengths and weaknesses remain eligible at every score.
+- **Level 6 (gold 12):** Positive — compelling or creative sequencing, strong framing, smooth connections, purposeful details and satisfying resolution. Negative — observable local or cumulative disruptions, including minor lapses; do not manufacture weaknesses.
+- **Level 5 (gold 10):** Positive — strong sequencing, inviting opening, effective transitions, fitting details and satisfying closure. Negative — actual local lapses in those relationships; lack of creativity alone is not a weakness.
+- **Level 4 (gold 8):** Positive — clear sequence, recognizable beginning, connected body and developed conclusion. Negative — formulaic or stilted transitions only when they weaken connections, ineffective placement or local lapses.
+- **Level 3 (gold 6):** Positive — identifiable local sequencing, grouping, useful transitions and partial closure. Negative — inconsistent ordering, unclear links, repetitive or rigid development, misplaced details and weak opening/ending integration.
+- **Level 2 (gold 4):** Positive — genuine recoverable event or idea groups, local connections or useful organizing devices. Negative — frequently unclear ordering, disconnected ideas, ineffective transitions and confusing detail placement attributable to existing sentences.
+- **Level 1 (gold 2):** Positive — any genuine local organizing relationship, however limited. Negative — attributable disjointed sequencing, disruptive pacing, disconnected material or relationships that obscure the central point. Do not assign negative solely because structure is absent or the response is short.
+
+### CONTEXT and final label selection
+Use CONTEXT for ordinary material without a clear structural strength or an attributable weakness: routine actions, movement, time references, descriptions, dialogue, emotional reactions, ordinary background, intermediate causal steps, harmless elaboration and uncertain fragments. A general claim or reflection is CONTEXT unless it has a specific framing, integration, closure or disruptive effect.
+
+#### Common rules for accurate annotation — all labels
+DO:
+- Evaluate how the essay organizes what happens, not simply what happens. Use the whole-essay map and actual earlier/later material for both narrative and conceptual organization.
+- Complete the negative search first and retain identified weaknesses; then independently search for clear positive anchors. Before assigning CONTEXT, check for missed setup–payoff links and structural disruptions.
+- If both effects exist, choose the stronger demonstrated effect; if equally strong, choose NEGATIVE. If neither is demonstrable, choose NONE. A verified negative effect is not overridden by ordinary positive content.
+- Give a concise sentence-specific reason naming the actual relationship and structural effect, or the ordinary contextual role. Keep feature and polarity consistent with that reason.
+
+DO NOT:
+- Transfer an essay-level or passage-level judgment to every sentence. Do not change sentence boundaries to isolate or combine evidence.
+- Use gold to determine polarity, the expected amount of evidence or the strength required for annotation. SUPPORT means genuine Organization evidence, not agreement with gold.
+- Use generic reasons such as “continues the story”, “adds detail” or “develops the theme” to justify SUPPORT without an identifiable structural effect. If a CONTEXT reason describes actual disruption, reconsider NEGATIVE.
+
+## Output
+Return ONLY valid JSON with the following structure:
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Exact original sentence text.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the initial situation that the subsequent narrative develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Next exact original sentence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary detail within the scene, without a distinct structural effect."
+    }
+  ]
+}
+
+The example illustrates schema only; do not copy its labels to an actual essay.
+
+Allow `polarity` ONLY "POSITIVE", "NEGATIVE" or "NONE". Set `label` to "SUPPORT" whenever polarity is POSITIVE/NEGATIVE; set `label` to "CONTEXT" and `feature` to "none" whenever polarity is NONE. No other combinations, and no extra fields. For SUPPORT use a concise feature describing the actual organizing effect, for example: `narrative_orientation`, `chronological_progression`, `logical_event_sequence`, `causal_connection`, `coherent_transition`, `event_integration`, `episode_development`, `fulfilled_preview`, `effective_beginning`, `well_placed_detail`, `effective_pacing`, `narrative_payoff`, `effective_conclusion`, `fragmented_progression`, `weak_event_grouping`, `abrupt_episode_shift`, `circular_progression`, `repetitive_development`, `incomplete_event_integration`, `underdeveloped_major_stage`, `uneven_event_development`, `awkward_pacing`, `misplaced_detail`, `unexplained_time_shift`, `failed_narrative_preview`, `weak_opening_integration`, `premature_closure`, `weak_conclusion`, `abandoned_narrative_thread`, `interruptive_digression`, `unclear_event_continuity`, `duplicate_event_progression`, `weak_reflection_integration`, `redundant_closure`, `thematic_framing`, `background_integration`, `event_progression`, `complication_development`, `narrative_anticipation`, `narrative_turning_point`, `meaningful_recurrence`, `narrative_resolution`, `integrated_reflection`, `circular_closure`, `repetitive_orientation`, `unclear_causal_connection`. Use one brief primary feature name per sentence.
+
+Do not insert scoring metadata, individual-rater values, rubric descriptions or new fields into the sentence-level JSON.
+
+## Final check
+- Verify sentence boundaries independently of evidence, exact original text, consecutive IDs, order and full non-whitespace coverage.
+- Recheck every POSITIVE for a distinct rubric-specific contribution; remove ordinary continuation and duplicate credit. Revisit POSITIVE and CONTEXT for missed local or cumulative weaknesses, especially repetition, redirection and redundant closure. Recover clear earlier setups and later payoffs. Ensure reasons, features and polarity agree.
+- Confirm exactly six fields per sentence, valid label/polarity combinations and gold-independent evidence selection. Return valid JSON only.
+
+Input essay_id: {essay_id}
+Input gold_score: {gold_score}
+Input essay text:
+{essay_text}

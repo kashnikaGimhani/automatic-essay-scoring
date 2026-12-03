@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, A recent survey said that @NUM1 out of @NUM2 doctors think the advances we have made with technology and computers is helping us rather than hurting us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with context that leads into the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I agree that computers are having a positive impact on us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the position that organizes the body and conclusion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Advances in technology are helping us become more efficiant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a reason but does not itself establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers also give us the ability to research places and things we @MONTH1 never get the opportunity to see in person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim within the opening sequence of reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We are also able to talk online with other people who we might have not met otherwise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further claim to the opening sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The most important, though, is our advances in technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift from the initial list of benefits to the technology-development discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Recently on the news I saw a segment of how at @ORGANIZATION2 they are using robots to make surgery more efficient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the technology-development discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This also means that there are smaller incisions being made, so that means a faster recovery.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding surgery example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Another part of society that has been advancing is crime solving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens a separate example of technological advancement."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Before there were computers, there was no blood testing, no fingerprinting, and most likely no x-rays.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies detail within the crime-solving subtopic."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Computers made these things much easier for people to accomplish.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the crime-solving point locally, without a distinct essay-level structural role."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers are also useful for lending us the ability to research far away places or other topics that they @MONTH1 just have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the research benefit previewed near the opening and begins its development."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some people @MONTH1 never have the opportunity to go to places like @LOCATION4 or @LOCATION3, but with the computers it's almost like they have been there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research-and-places idea with an example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Or maybe is in @CAPS1, but @CAPS1 isn't a very popular sport in @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a sport-related aside whose relationship to the preceding point about experiencing faraway places is unclear."
+    },
+    {
+      "sentence_id": 14,
+      "text": "And then they go on there computer and see that there is a ragby @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "digression",
+      "reason": "Continues the unclear sport aside rather than integrating it into the research argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Then their problem is solved.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_local_closure",
+      "reason": "Closes the sport aside without clarifying how solving this problem supports the surrounding point about researching places."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When you go to a new country, you also get the opportunity to meet new people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces meeting people as a new angle leading into the online-communication discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But with computers and online sights like @CAPS2, @CAPS3 or you can talk to virtually anyone in the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the benefit within the online-communication discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I could be sitting in a chair at my home in @LOCATION2, and be having a conversation with someone across the country, or maybe even across the ocean!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the online-communication point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Or possibly you could be talking to some of your really close friends who live just across town.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Either way, the computer is a convinient place to go and talk to someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the alternatives in the online-communication examples and closes that idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I believe that computers are doing us more good than their harm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the central position as the essay moves into its closing summary."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Our advances in technology have helped us emensly with things like games and robotic surgery.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_reason",
+      "reason": "Begins a conclusion that revisits the technology benefit developed in the body."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They also give us the ability to search topics we want to know more about or a faraway place we've never been to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_reason",
+      "reason": "Continues the closing review by returning to the research benefit."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Finally, we are able to talk online with people that @MONTH1 just be across town or across the ocean.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_sequence",
+      "reason": "Completes the ordered review of the essay’s main benefits."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I hope that my reasoning helps you understand my point of view.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a direct closing to the letter after the summary."
+    }
+  ]
+}

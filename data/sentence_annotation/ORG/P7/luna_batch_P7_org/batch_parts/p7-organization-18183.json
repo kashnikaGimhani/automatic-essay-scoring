@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was on the farm waiting for my dad to get home so I could ride my for-wheeler.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the anticipated ride and the waiting situation developed in the following events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Then later that night he called me saying he will be later than I was expecting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the first delay to the anticipated ride."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He came home three hours later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Fulfills the stated delay and leads into the explanation that the ride must be postponed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That meant I had to ride my four-wheeler tomorrow because nobody was home exept for my grandma,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the late return and lack of an available adult to postponing the ride."
+    },
+    {
+      "sentence_id": 4,
+      "text": "my dad don�t want me to ride my four-wheeler when my dad or my uncle @PERSON1 is not their.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the rule behind the postponement and sets up why the uncle's later arrival matters."
+    },
+    {
+      "sentence_id": 5,
+      "text": "At that point I was inpatient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction within the established delay but does not distinctly change or connect the sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The next day my dad called me saying he had to work late again so I could not ride again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the postponed ride into a second setback through the father's late work."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was impatient even more, but then my uncle @PERSON1 showed up and I asked him if I could ride my four-wheeler and he told me I could if my dad said it was @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shifts from the repeated delay to a possible solution, while making the ride conditional on the father's approval."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I called my dad and he said it was @CAPS1 if my uncle @PERSON1 said it was fine with him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the approval condition introduced in the uncle's response."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then I could ride my four-wheeler, and I was not impatient anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the anticipated ride and the impatience established at the start."
+    }
+  ]
+}

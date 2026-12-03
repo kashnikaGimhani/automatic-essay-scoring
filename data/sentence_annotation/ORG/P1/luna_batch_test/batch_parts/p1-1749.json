@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, I think that computers are great for researching things like for a car or sereach for people places and thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and states the writer’s position while opening with a reason."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@ORGANIZATION1 are great because you keep in touch with you family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Introduces a distinct communication reason after the opening research reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like you can email them webcam chat and you can instant message them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the communication idea group without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think a lot of people should get into @ORGANIZATION1 because you can do everything on them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Signals a new broad reason, shifting the body from communication to other computer uses."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You can save you picture, download music, play games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples developing the preceding reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People say that some people spend to much time on the @ORGANIZATION1 well i think they should because they should learn new and different things about different countrys city or even states.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the opposing concern with a learning-related claim; no distinct structural disruption is clear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I don't think there is noting wrong about spending time on a @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure",
+      "reason": "Restates the writer’s position at the end, providing a simple closing statement."
+    }
+  ]
+}

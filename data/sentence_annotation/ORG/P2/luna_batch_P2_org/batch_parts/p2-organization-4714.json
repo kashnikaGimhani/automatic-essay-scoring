@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that some books in the library some people might take offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by introducing the issue of potentially offensive library books."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But some of those books have a meaning behind it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_qualification",
+      "reason": "Adds a qualifying perspective that sets up the later argument about preserving a book's meaning."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think theres one book out there that alot of people love to read, and that is @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specific_example_introduction",
+      "reason": "Moves from the general issue to a specific book that anchors the body discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The book uses the '@CAPS3' word alot and many people take that offensive, but why?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There was a big arguement about alot of book companies changing the word in the book to @CAPS4 @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the controversy within the example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "From my perspective I think it should stay the same.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly states the writer's position after introducing the book and controversy."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Why change that now?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the position but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Many english teachers use that book because it talks about a white boy named @CAPS6 saving @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Begins a concrete explanation supporting the stated position that the book should remain unchanged."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Its not being used in a bad why at all just using the terms of how they did back in the olden days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "continues_reason",
+      "reason": "Extends the preceding explanation by connecting the book's language to its historical setting."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The book is strong and shows readers a strong aspect in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general supporting claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Yes you shouldn't go around saying that word, but also not change it now, after its been out for along time to the public.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Acknowledges a qualification about using the word while restating the argument against changing the book."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The book would not bring the same meaning as it would if it is  being changed",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by returning to the earlier concern that changing the book would alter its meaning."
+    }
+  ]
+}

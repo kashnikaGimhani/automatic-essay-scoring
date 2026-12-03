@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This was one day when I had to do something that I didn�t want to do and if I didn�t do it I couldn�t go no were or go to the movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces an unwanted task and its consequence, setting up the later accounts of being made to help."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When I was at my aunt house an I had to clean up her house an I didn�t want to do it so she had told me that her house should be clean when she come back home an I was the only one there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the aunt's expectation and why the narrator must clean, developing the initial unwanted-task situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When I went to @CAPS1 point everybody went on this scary high in the sky ride an you have  to take your shoes of than we got something to eat.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the aunt's cleaning task to a ride and food without connecting this episode to the established situation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The next day when everybody wolk up we heat from the hotel and went home an ate breakfast an than I didn�t won�t to ride my uncle four wheeler down the hill but he had started it up an push it but I had on knee pads and elbow pads and gloves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Moves from the trip to a four-wheeler episode, but the relationship between that episode and the earlier unwanted task remains unclear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I got to my grandma house.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces arrival at the grandmother's house after the four-wheeler account without clarifying how the events connect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I didn�t know that every body was help but I dint want to but my mum made me help so nobody went outside to play football",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains that the narrator's mother required help, linking the chore at the grandmother's house to missing football."
+    },
+    {
+      "sentence_id": 6,
+      "text": "it was a good game cause I look out the window the whole game",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the missed opportunity to play with watching the football game from inside."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I didn�t patient cause I wasn�t in it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on not being patient in relation to the preceding account of watching a game rather than playing."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Wow a was watching the football game out the window",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reannounces watching the football game out the window, which was already stated immediately before, without developing a distinct stage."
+    },
+    {
+      "sentence_id": 9,
+      "text": "the other childs run out the door an I was not done with the wall",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the other children going outside with the narrator still having the wall to finish, extending the chore-and-missed-game situation."
+    }
+  ]
+}

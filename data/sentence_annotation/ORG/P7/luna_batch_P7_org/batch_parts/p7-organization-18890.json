@@ -1,0 +1,208 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@CAPS7 were  is I dad he didn't come hone yet, right  ??? .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the father's absence, which the later explanation and search for his letters develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\"@PERSON1, sweet heart,\" @CAPS2 @CAPS7 begain,\" Your father was called out in to war.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the father's absence by connecting it to being called away to war."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\"@CAPS1\" I ran up to @CAPS2 room passing back and forth saying he could have said good bye, I haven't seen him in two weeks now he's gone.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the absence into the narrator's immediate distress and establishes the emotional problem behind the later letter-seeking."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS2 @CAPS7 walked in \" @PERSON1 I know this is hard for you but you can send him letters.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Introduces letter-writing as a response to the separation, setting up the narrator's later attempts to contact the father."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I know I was going to start one now same we.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the suggestion of writing letters to the narrator's decision to begin one."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS3 \"she said as she walk out I wrote a letter saying dad you could have said good bye but you left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator acting on the plan by writing a letter that expresses the earlier hurt about the father's departure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well I would waited @CAPS4 went past no sign of a letter from him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the letter-writing episode into a period of waiting without a reply."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I very day I came home from school I sad @CAPS7 any either @CAPS7 dad?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the waiting into repeated checks for a message from the father."
+    },
+    {
+      "sentence_id": 8,
+      "text": "\" @CAPS5, hony nothing for you.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the answer to the narrator's daily question, reinforcing that no letter has arrived.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS5, hony nothing for you.\""
+    },
+    {
+      "sentence_id": 9,
+      "text": "I started to grow up still no letters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the continued absence of letters over time, carrying the waiting episode forward."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS2 brothers and sisters got them but not me @CAPS6 felt forgot on.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds the siblings' letters as a contrast that deepens the narrator's concern about being left out."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS7 why have I not gotten a letter from dad but everyone else did she said \"I don't know.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Returns to the missing letters and connects the siblings' contrasting experience to the narrator's unanswered question."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS3.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closing attribution fragment does not establish a distinct organizing effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I would send him a letter every day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_attempts",
+      "reason": "Establishes the narrator's continued effort to contact the father after the earlier unanswered question."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I didn't got one letter back I started to wonder why.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the repeated attempts to the continuing lack of replies and the narrator's growing uncertainty."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Did he hate me?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding sentence's stated wondering about why there is no reply without advancing the uncertainty."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Did he not want to talk to me?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Continues the series of speculative questions about the same unanswered letters without developing a new stage."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Has he forgot on of one?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Adds another version of the same speculation about why the father has not replied, extending the repetitive questioning."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I \"@CAPS9 @CAPS7 yelled \"@CAPS1\" \"you have mail\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces the first announcement of mail, changing the established pattern of waiting without a reply."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I ran down the stairs to the kitchen and them was something on the counter for me @CAPS6 hard @CAPS2 name on @CAPS6 and @CAPS6 didn't say who @CAPS6 was from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the mail announcement into the discovery of an unexpected item whose sender is not yet clear."
+    },
+    {
+      "sentence_id": 20,
+      "text": "\"@CAPS7 who is @CAPS6 from \"open @CAPS6 and find out \"@CAPS3\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the discovery forward by having the narrator ask about the item and receive an invitation to open it."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I slowly took of the letter and started reading they.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects the instruction to open the item with the narrator beginning to read its contents."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Don't  @CAPS5 I have not written to go yet but maybe this will make @CAPS6 up \" @CAPS12 you more than anything in the world @CAPS12 daddy",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_expectation",
+      "reason": "The letter's affectionate message begins to resolve the narrator's earlier fears that the father did not care or want to talk."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I open the package and @CAPS6 was @CAPS2 dads pitch of are us and his ran sack with all the letters a sent him and all of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Reveals the package's contents, extending the discovery and linking it to the narrator's earlier letters."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Were upon and read they all had a teller form that in all envelopes and that very night he called and said\" but, I @CAPS12 you no matter @CAPS1 keep lot-ding say so soon.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the preserved letters to the father's call that night, providing a concluding response to the long wait."
+    }
+  ]
+}

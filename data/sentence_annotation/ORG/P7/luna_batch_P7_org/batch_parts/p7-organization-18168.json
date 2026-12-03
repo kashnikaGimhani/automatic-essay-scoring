@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "We had been patient enough on the plane ride to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces an earlier instance of patience that the next sentences connect to the restaurant test."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We had been patient checking in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds another earlier wait, building the sequence of patience that leads into the announced test."
+    },
+    {
+      "sentence_id": 2,
+      "text": "now was time for a true test of patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a shift from the earlier waits to the restaurant episode developed next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We sat down at a table in a restaurant of the hotel.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the restaurant setting for the meal delay that follows."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Our waitress came over, ordered our drinks and food, then dissappered.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets up the disappearance that explains why the family receives drinks but must wait for the meal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We got our drinks and waited for our meal @NUM1 min, @NUM2 min.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the extended wait that leads to the later request for bread and complaint."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@NUM3, @NUM4, @NUM5 min.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues listing wait durations but adds no distinct structural development beyond the established delay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "after an hour we called her over and asked for bread.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the prolonged wait into a new stage: the diners act by calling the waitress and requesting bread."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Lo and behold, she brings bread!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Fulfills the bread request from the preceding sentence before the diners ask about their meal."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We ask her where is our food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "After receiving bread, the diners renew their focus on the still-missing meal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She promises to bring it out right away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds to the food question and establishes the expectation that precedes the continued wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We wait until we�ve been waiting for @NUM6 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the promise does not end the delay and advances the episode toward the manager complaint."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We call the manager over to complain, and he brings out the food a minute later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the complaint to the manager's immediate delivery of the long-awaited food."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After @NUM6 hours of patience, we finally got our food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by resolving the meal delay and recalling its duration."
+    }
+  ]
+}

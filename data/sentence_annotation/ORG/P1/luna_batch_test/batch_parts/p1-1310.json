@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I am writing to you about how technology affects people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My argument is that some people think that Computers are taking to much of people time,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "Begins stating the argument and sets up the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I will tell you how technology keeps people from excersizeing and gaining life expieriences.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the two main topics later developed in sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now I will explain in further details.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Announces further explanation without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My first reason for sayi-ng computers affect people is that they cant get excersize when there face is glued to a computer screen all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Clearly begins the first reason group, matching the earlier preview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And especially with the amount of kids palying video games or playing on the computer, the childhood obeasity rate will slowly rise due to them not getting excersize or they will just get very weak.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason with supporting details."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That is why computers have a negative affect on people by not letting them get the excersize they need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the first reason group before the next reason begins."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My seconed reason for saying computers have a negative affect on people is that they won't be able to gain life experience I say this because when something asks you \"@CAPS3, what did you do today?\" youre only answer could be \"@CAPS4, can we chande the question to what did I not do today?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Introduces the second previewed reason and develops it with an example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS5 when your on the computer all day you wont be able to explore and obseve nature well maybe you could do that on a @CAPS6 server but it isnt the same.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the life-experience reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And even when parent ask if you want to go for a walk you should do it, You could learn somthing or see somthing you wouldn't be able to see on a daily basis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same reason with a related example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That is why computers have a negative affect on people when their face is glued to a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Provides a summary statement closing the second reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So now I am going to close this letter and I hope you see that excersize and gaining life experiences will change your life forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the letter's ending and recalls both previewed reasons."
+    }
+  ]
+}

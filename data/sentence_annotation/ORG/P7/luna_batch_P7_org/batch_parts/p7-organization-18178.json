@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Finally, all those months of waiting are coming to an end!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the long-awaited outcome that the following account explains and later revisits."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mother is going to give me a cell phone!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the anticipated goal that motivates the later explanation of the conditions and efforts."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Although it was her old one, it will be new to me, I�ll be able to talk to my friends whenever I want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details about the anticipated phone without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I @MONTH1 not get the services I want, but at least I�ll have to stop worrying about being late for appointments.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence of having the phone without creating a distinct stage in the account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Like I said, the waiting is almost over.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the opening claim that the waiting is ending before the account has explained the conditions behind it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Okay, so I�m not the most patient person in the world, but this is worth it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief reflection on patience without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You see, I�m going into track, cross-country, and choir.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the activities that explain why the narrator needs a phone."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Since I ride the bus home and all of these activities end long after the buses leave, I need someone to pick me up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the transportation problem created by the activities, developing the reason for needing a phone."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In order for that to happen, I need a cell phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the pickup need to the central goal of getting a phone."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My mom said that first, I need to be thirteen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Begins the ordered set of conditions the narrator must meet to receive the phone."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Second, she needs to transfer everything to her new phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Continues the explicitly ordered conditions for receiving the phone."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Last of all, I need to prove that I am deticated, I can keep my grades up, and that I am responsible enough to have one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Completes the list of prerequisites and establishes the responsibility requirement developed next."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I turned thirteen in @DATE1, she�s transferred everything, I�ve proved I�m deticated, I�ve kept my grades up, now I just have to prove that I am responsible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows which earlier conditions have been fulfilled and identifies responsibility as the remaining challenge."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In order to do that, I�ve been watching the neighbor�s pets while they are away, mowed their lawns, helped babysit their grandchildren, and I�m working on cleaning the house and keeping it clean.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the remaining responsibility challenge through a series of efforts, including ongoing house cleaning."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So far, I�ve been able to persuade my dad and grandmother that I,m responsible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Reports progress from the narrator’s efforts while the phone decision remains unresolved."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Even my brother and half-sister think I should have a cell phone!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds further support for the narrator’s goal before contrasting it with the mother’s uncertainty."
+    },
+    {
+      "sentence_id": 16,
+      "text": "But my mum still isn�t sure.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the family’s support with the unresolved obstacle that keeps the central goal in suspense."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I think that if I can clean half of the house and keep it clean until @CAPS1, she will finally give me her old cell phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Sets a future condition and anticipated reward that the following cleanup sentence revisits."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I�ll probably have to clean up the mess after @CAPS1 too though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the anticipated deadline to an additional cleanup responsibility rather than leaving it as an unrelated detail."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When I get a cell phone, I�ll have to continue everything I�m doing now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Connects the ongoing responsibility efforts to the anticipated period after receiving the phone."
+    },
+    {
+      "sentence_id": 20,
+      "text": "So, I won�t be off the hook or anything, but I will have a little more freedom!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Draws out the consequence of continuing those responsibilities while gaining the anticipated freedom."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I still have a long ways to go but it will all be worth it in the end.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the remaining effort and links it to the earlier anticipated reward."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I will finally have my own cell phone!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the central phone goal introduced at the beginning."
+    }
+  ]
+}

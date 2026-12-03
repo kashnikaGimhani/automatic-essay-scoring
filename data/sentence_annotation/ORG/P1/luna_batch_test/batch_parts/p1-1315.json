@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 this ever happend to you?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "engaging_opening",
+      "reason": "Opens the letter by addressing the reader with a question that sets up the following scenario."
+    },
+    {
+      "sentence_id": 1,
+      "text": "\"@PERSON3, did you do your research?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A line in the opening dialogue without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\"@CAPS3, my computer crashed.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail in the opening dialogue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "\"@PERSON1 did you practice typing @TIME1.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A line in the opening dialogue without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "\" @CAPS3, my computer crashed.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A repeated detail in the opening dialogue."
+    },
+    {
+      "sentence_id": 5,
+      "text": "\" @CAPS5, why weren't you online @TIME1? I really needed that sales report!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A line in the opening dialogue."
+    },
+    {
+      "sentence_id": 6,
+      "text": "\"I'm sorry @PERSON2, my computer crashed.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A line in the opening dialogue."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS6 it @CAPS2, you have realized that computers do benefit people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "Turns from the opening scenario to state the letter's central position."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Whether its doing a class project, practicing for a computers class or exchanging buisness ideas, computers are a big help to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main areas the body develops: schoolwork, research, and communication or business."
+    },
+    {
+      "sentence_id": 9,
+      "text": "First of all computers are a big help when it comes to a computer class at your school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_topic_sentence",
+      "reason": "Begins the first body reason, returning to the school-related idea previewed in the introduction."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There might be a certain speed that a person types and to pass the class, and the teacher could assign practice on your own home computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the computer-class reason with an example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It is a fact that @PERCENT1 of kids that have some kind of personal ocmputer at home get @CAPS7 A's in their computer class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail supporting the first body reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I can back that up as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief claim introducing further support, without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In my computers class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragment that begins the following example; the idea continues in the next sentence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "our teacher stresses the importance of practicing at home to get your typing speed a little higher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example supporting the first body reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Every @TIME1 I would practice but one @TIME1 my computer crashed, and I could not practice for the whole work with my luch the final exam @CAPS2 on @DATE1 instead of getting a @CAPS8 or A, I got a @CAPS9+.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the computer-class idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I blame that grade on not having a computer at home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Connects the example's outcome back to the body section's point about the usefulness of a home computer."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Secondly, computer can be used for learning @MONTH1 different things as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_topic_sentence",
+      "reason": "Clearly signals and introduces a second body reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Maybe on a class report you needed to write something about the traditons of @LOCATION2, @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example developing the research reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Instead of running over to the library and wasting your time with a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragment in the development of the research example, not a distinct organizing anchor."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You could just open up your laptop and look it up on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the research example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Not only does it make for less time, but @CAPS6 you look it up on the internet, you will get way more search results than @CAPS6 you search on a library derectory.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details to the research reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In addition, by using computers, you can look up the cutomers of a foreign country, or look up programs than could help you learn a new language on computers, you can not only learn about your own country but you can learn about foreign ones.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_idea_groups",
+      "reason": "Shifts from research for a report to language learning and knowledge of countries without clearly separating or integrating these related but distinct points."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Thirdly, computers can enchance many skills that are needed in the modern buisness word, such as socialization skills communication skills, and even learning about the younger generation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_topic_sentence",
+      "reason": "Signals and introduces a third body reason about communication and business skills."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS6 someone had not gone on an instant messaging program or a video chatting program.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A detail in the communication-skills discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They would not make it in the world of today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The people need to learn to intract with each others, and solve problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A claim within the communication-skills discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@CAPS6 someone is not used intracting with people, they @MONTH1 not make a good buisness man or woman.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the communication-skills point."
+    },
+    {
+      "sentence_id": 28,
+      "text": "People must be able to communicate as well @CAPS6 people do not communicate with each other.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_progression",
+      "reason": "Repeats the communication claim after the discussion has already developed that point, interrupting its progression."
+    },
+    {
+      "sentence_id": 29,
+      "text": "We will all end up dies in the headlights.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A claim in the communication-skills discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "We will al be lost and will be able to run buisnesses, or hold meetings, for example I needed to plan at adore for my project group to work on a project, and so I went on my computer hoping they were online basically they never showed and so I could not work with my partners at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A personal example within the discussion of communication and working with others."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I ended up doing all their work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example."
+    },
+    {
+      "sentence_id": 32,
+      "text": "In conclusion I hope you have absolutely coundered my opinion about the computers have on people like I said, computers can be helpful @CAPS6 comes to computer classes, researching foreigh affairs, and even communicating with others thanks again for even reading this letter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Signals the conclusion and recaps the main body reasons before closing the letter."
+    }
+  ]
+}

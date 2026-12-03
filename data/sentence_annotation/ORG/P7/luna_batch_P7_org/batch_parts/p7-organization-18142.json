@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@NUM1, @NUM2, @NUM3, @NUM4, @NUM5, @NUM6, @NUM7, @NUM8!� my poms coach @PERSON1 says as we practice the dance over and over again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the poms team and practice context that leads into the first performance episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I love poms but at times it gets very tiring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general feeling about poms without establishing a distinct connection in the event sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We have practice @DATE1, and @DATE3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives routine practice information without a distinct structural role in the performance episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We also have six girls including me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background about the team but does not distinctly organize the later events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My coach loves to make us do the dance one time by ourselves .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a practice detail without a distinct structural effect on the later performance sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "On our first game we had practice right before we left for our very first performance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the first performance and the practice immediately preceding the central waiting episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All of us were so excited we all just wanted to go and perform all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the team's anticipation, which gives purpose to the subsequent delay and waiting."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But the game was at @NUM5:45 pm and they didn�t even start until @NUM6:00 pm which was way later than expected.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the unexpected delay that causes the team and their families to wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So all my poms team, our coach, and all of our family had to wait patiently on the bleachers for over @NUM11 until we actually, finally got to perform.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the delayed start to the group's extended wait and links that wait to the eventual performance."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Finally it was the @DATE2 and the clock bit three, which ment we all went on the track to stretch .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the established wait forward to the time the team begins preparing to perform."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We were all so happy but still a little sad that we didn�t get to perform earlier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the team's feelings about the delay without distinctly advancing or connecting the episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We had a minute on the clock so we walked to the other side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the preparation stage toward the performance as the remaining time runs down."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Getting in our formation the clock quickley started to drop from fifty seconds to @NUM12 then quickely we only had @NUM13 seconds until we went on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the final preparation and countdown into the imminent performance."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I couldn�t believe it, only @NUM13 seconds until our very first performance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reacts to the just-stated countdown but does not add a distinct stage or connection to the progression."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The thrill rushed through my head as the man announced �@CAPS1 performing @CAPS2 @CAPS3 @CAPS4 pom pon team� then our names over the speakers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the countdown into the announcement that immediately precedes the team's entrance."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The crowed roared as we entered the field.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the announced performance into the team's entrance on the field."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We quickley all reminded our self to smile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds a brief preparation action within the entrance-to-performance sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Then the music came on and we all danced our hearts out honoring and thanking our coach and our parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the earlier anticipation by showing the performance itself."
+    },
+    {
+      "sentence_id": 18,
+      "text": "After we finished we were automatically huttled around by friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the completed performance to the team's post-performance reception."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And waiting and being patient wasn�t so bad anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Revisits the earlier wait in light of the completed performance and its reception."
+    },
+    {
+      "sentence_id": 20,
+      "text": "It was all worth the wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by tying the successful performance back to the central experience of waiting."
+    }
+  ]
+}

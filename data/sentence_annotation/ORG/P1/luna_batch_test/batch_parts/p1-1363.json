@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, @CAPS1 has come to @CAPS2 attention that we are debating on weather or not computers benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and frames the issue for the reader."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well if you ask me, I think @CAPS1 does.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For one computers help with entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_reason",
+      "reason": "Introduces the first reason in the essay’s preview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Second of all, they're very information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_reason",
+      "reason": "Identifies the next reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, computers make life less stressful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_reason",
+      "reason": "Completes the preview of the essay’s main reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In the following paragraphs I will explain on @CAPS2 reasoning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "roadmap",
+      "reason": "Signals that the body will develop the stated position and reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Firstly, computers give entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Opens the body’s first reason, following the preview."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now I can see why people say we should go out side more and excersize but, what are supposed to do on a rainy day?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting example within the entertainment discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Well, you could go on the computer!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question as a supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Plus, computers give children enjoyment and make them happy, instead of being sometimes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing entertainment reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Another reason why computers are good, is they can give children modivation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related supporting claim within the body, without a distinct essay-level structural role."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Say you're child really wants to play a new game on his favorite website, but his homework isnt done you could tell him if he gets his homework done he can play on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the motivation claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also, you could give him a time limit on @CAPS1 too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Lastly, for a teenager or older they are more social than little children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conflicting_sequence_signal",
+      "reason": "The sequence signal suggests a final reason, although the essay’s preview places two major reasons after entertainment."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They go on things like ; twitter, facebook and myspace.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples supporting the social claim."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers is probably their @NUM1 or @NUM2 way they communicate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the social claim."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Unfortuneatley.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief pivot introducing the following detail, without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some people abuse these rights and people get in trouble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the discussion of computer use."
+    },
+    {
+      "sentence_id": 18,
+      "text": "But the good thing is you can customize you page so that won't happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding concern within the same idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Any way children become more social.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the social point locally but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Secondly, computers are informational.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_transition",
+      "reason": "Moves from the first body reason to the next reason in the previewed order."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They can tell you a lot by just the touch of keypad and the click of a mouse.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the informational reason with a supporting detail."
+    },
+    {
+      "sentence_id": 22,
+      "text": "You can search someone or something across the whole world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the informational idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If you want to know the mother and how to prepare for @CAPS1, just look @CAPS1 up and do what you have to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a further example supporting the informational reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Also, if you find out something new tell people, you can spread the knowledge.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the informational discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Thirdly, computers make things less stressfull.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_transition",
+      "reason": "Introduces the final previewed reason after the informational section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "which would you rather do, type or @NUM3 pages?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the less-stressful reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Well I'd type!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question as part of the example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "computers make things more organized so @CAPS1's easier to find things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the less-stressful reason with a supporting detail."
+    },
+    {
+      "sentence_id": 29,
+      "text": "@CAPS1 also makes @CAPS1 easier to find things, like files because you can just do to \"@CAPS2 documents\" and find @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the same idea group."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As you can set computers are an important part our lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_statement",
+      "reason": "Begins the essay’s closing by drawing a broad conclusion from the discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Can you imagine a world without computers?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the closing, without a distinct structural role."
+    },
+    {
+      "sentence_id": 32,
+      "text": "I sure couldn't!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question."
+    },
+    {
+      "sentence_id": 33,
+      "text": "So far i've said computers are entertaining, informational and make things less stressful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap",
+      "reason": "Recaps the three reasons previewed in the introduction, reinforcing the essay’s structure."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I hope you take @CAPS2 letter into concideration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Closes the letter with a direct appeal to the reader."
+    }
+  ]
+}

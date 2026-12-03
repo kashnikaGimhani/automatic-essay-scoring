@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, Have you even been on a computer too long & haven't spent time excersising, or haven't spent any time with your family?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_hook",
+      "reason": "Uses the newspaper salutation and a question about the central issue to open the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well, that's a big problem here in the @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_issue",
+      "reason": "Connects the opening question to the problem the letter will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "In my opinion, to make this problem better, people should only be allowed on the computer for a certain amount @ORGANIZATION1 time & after they enjoy themselves with a nice workout, time outside & most importantly with their families.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the proposed solution and previews the connected priorities developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think this will make the problem better, because you can enjoy yourself a little bit more rather than getting home from school & shooting right to wherever your computer is & being on it for the rest @ORGANIZATION1 the night.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops one benefit of the proposal without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I also think this will help the problem because it will also allow you to get better grades.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_new_reason",
+      "reason": "Signals a second reason for the proposed limits, moving from free time to academic benefits."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If your on computer all the time & don't have any time to excersise, go outside, and bond with your family then that most likely means you have no time to do homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the relationship between computer use and time for homework within the academic reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "By not doing homework, your grades could go lower & you most likely won't understand what you are learning in that class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the academic reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This one problem ran also affect you so many other ways.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_topic_shift",
+      "reason": "Announces other effects but does not specify how this new direction connects to the developed academic reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The problem with computers & why people, mostly kids are so attached with them is because @ORGANIZATION1 websites such as twitter, facebook, youtube, etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_subtopic",
+      "reason": "Begins a distinct explanation of children's attachment to computers."
+    },
+    {
+      "sentence_id": 9,
+      "text": "& kids are @CAPS1 to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the explanation of children's attachment."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This is part @ORGANIZATION1 the problem because kids can't get off @ORGANIZATION1 them, they like it so much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same subtopic by explaining why the websites keep children engaged."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This problem leads to the main problem because if parents say \"Time to get off... go get some fresh air.\" the kid always goes \"one minute\" & the parents let them get away with that, but then that \"one minute\" turns into an hour at most.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the discussion of children's computer attachment."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This is bad because by the time the kid gets off the computer, its dark out and they can't go run around outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a consequence of the preceding example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I think this is important because think that facebook & twitter should be limited amount @ORGANIZATION1 time and should log you off after @NUM1 minutes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_policy_shift",
+      "reason": "Returns to a specific limit proposal after the attachment example without clearly integrating it into that discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In conclusion, this problem is a national issue & in my opinion should be a new law, that kids have to play outside, and spend time with their families before going onto any computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure and restates the central policy position and priorities previewed in the opening."
+    },
+    {
+      "sentence_id": 15,
+      "text": "As you can see having all these great websites leads into a problem with kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recap",
+      "reason": "Returns to the websites subtopic as a brief recap supporting the letter's concluding point."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Thanks for your time on reading why I think computers are a big problem here in the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional courteous closing for the newspaper letter."
+    }
+  ]
+}

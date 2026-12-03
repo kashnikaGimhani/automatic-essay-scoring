@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once when I was patient when we went to green bay and it took @NUM1 ever to get in to our @CAPS1 and when it was finally the time we got in the @CAPS1 and it was @NUM2 there time which was which is @NUM3 our time and I was a little upset.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the Green Bay delay, the eventual entry, and the narrator’s reaction as stages of the same experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The next day we went to toy r us and my sister was mad and my mother wanted to get a van and we tried a whited van and me my bro and dad like the white one but my mom and stupid sister didn't like like  the white dodge van and we tried the silver van and my mom and dum stupid sister loved it but me my bro and dad hated it oh and we got the dum silver van and it took @NUM4 to get the du van and it was stupid going home.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the Green Bay delay to a van-shopping episode the following day without connecting that episode to the earlier waiting experience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The @CAPS2",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This incomplete final span does not establish a distinct organizing effect."
+    }
+  ]
+}

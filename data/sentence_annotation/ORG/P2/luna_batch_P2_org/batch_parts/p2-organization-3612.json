@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What is a library?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue-opening",
+      "reason": "Opens with a question that introduces the subject of libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A library is a place you go to that has books, movies, music, magazines, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Defines a library but does not distinctly organize the censorship argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "With these things a person can do research or use for entertainment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail about library materials without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Should there be censorship in libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic-transition",
+      "reason": "Moves from general library context to the essay’s central question."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In my opinion there should be very @CAPS2 censorship in a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position-statement",
+      "reason": "States the qualified position that guides the following arguments."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If there was a complaint about being offended by something in the library and it was removed from the shelf, there would be nothing left to use in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason-development",
+      "reason": "Introduces the concern about excessive removals as an initial reason for the position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Many people like to go to the library to relax and have some good peace and quiet time and while there at the library they let their minds flow, imaginate, and dream.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the library-use point with an example, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They don't worry about being offended by a @CAPS1 @CAPS2 book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the preceding point about library users."
+    },
+    {
+      "sentence_id": 8,
+      "text": "However censorship in a library can be a good thing if used delicately.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified-counterpoint",
+      "reason": "Signals a meaningful shift from opposing removals to the essay’s qualified allowance for censorship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For example, moving grown up books to a section where children will not read them and have nightmares about a picture they saw in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the limited censorship approach but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "What I'm trying to say is have censorship in the library, but at a very low standard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position-clarification",
+      "reason": "Clarifies the qualified position after the example and frames the following discussion of excessive censorship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If a library had high censorship and everything was taken off the shelf what is the point of going to the library, it would be an empty room.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive-reason",
+      "reason": "Reopens the already-established argument that removals leave the library empty, repeating sentence 5 without meaningful advancement."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If someone is offended by something in the library, depending on how severe they where offended take the appropiate measures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new-reason-group",
+      "reason": "Introduces a distinct decision rule based on the severity of offense."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For instance if something just offended someone unintentionaly leave it where it is, but if something offends someone intentionaly by their race, ethnicity or something like that, it would then be appropriate to take it off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "rule-development",
+      "reason": "Develops the severity-based rule by contrasting cases and specifying corresponding actions."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Having low censorship in libraries would be good because there would be a good quantity of stuff for you to do your research on and there would be more topics to choose from to let your imagination soar.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding-reason",
+      "reason": "Returns to the low-censorship position and gathers the benefits into a closing argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "While at the same time you would not have to worry about being severely offended",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished-closure",
+      "reason": "Ends on an incomplete concluding thought, leaving the final point and the essay’s closure unresolved."
+    }
+  ]
+}

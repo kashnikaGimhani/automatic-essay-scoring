@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 @CAPS3, @CAPS4 you think that computers have a bad effect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a salutation and opens with the central question about the letter's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Briefly states the writer's position immediately after the opening question."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People spend to much time on the @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_topic_sentence",
+      "reason": "Introduces the first reason, which the following sentences develop through examples of distraction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When they need to be working on their @CAPS5 they get distracted and start to go and @CAPS4 their own thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the distraction reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Other people sit at their @CAPS5 and get mad or angry at @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about anger without clearly establishing a new organized section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When people dont know what to @CAPS4 they just go on their @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail about computer use."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When working on the @CAPS5 you get distracted.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the distraction idea without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I am sight, People get distracted because they see that little intenet button cont of the corner of their eye.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "The abrupt, unclear opening phrase interrupts the development of the distraction explanation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "then they just click the internet symble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding example of distraction."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then their on the internet out doing their job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The internet is not the only distraction on a @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals an additional example within the established distraction reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The games are @CAPS10 distraction, @PERSON1, @PERSON1, and hearts are all game that came on the @CAPS5",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of the additional distraction."
+    },
+    {
+      "sentence_id": 12,
+      "text": "People get mad or angry at their @CAPS5 because @CAPS6 does not enough @CAPS6 delets a they need, or @CAPS6 simply wont turn on because its dead.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_idea_groups",
+      "reason": "Returns to the earlier anger idea after developing distraction, shifting among reasons without clearly organizing their relationship."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They blame all of this on the @CAPS5: @CAPS6 @CAPS6 does not load fast enough the person might say, \"@CAPS7 on why use you being so slow I need to get my paper for work!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the computer-problem example introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS6 the @CAPS5 delets the paper the person @MONTH1 go, \"@CAPS9 is the paper I saved @CAPS6! are you play a game on me?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example of computer problems."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But if the poor @CAPS5 is dead and wont turn on then the person @MONTH1 go, \"why are you turning on you stupid computed\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the computer-problem group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS10, people all of their time on the @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from computer malfunctions to time spent on computers without integrating the new reason with the preceding discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They are and con't find same thing to @CAPS4 they for the @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the time-use discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Not the best idea I say,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Briefly closes the preceding discussion before the essay turns to broader effects of computer use."
+    },
+    {
+      "sentence_id": 19,
+      "text": "People in the @ORGANIZATION1 have actsets to a @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces a new subtopic about people's access to computers."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At home, evern on their phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples to the access claim."
+    },
+    {
+      "sentence_id": 21,
+      "text": "the @CAPS5 in the @LOCATION1 is becoming a problem in my eyes spending to much time on the @CAPS5 can lead to be over weight because you are going on the @CAPS5 in stead of going out and hangin with your Friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Combines a claim about a computer problem with the health argument without clearly organizing how the ideas relate."
+    },
+    {
+      "sentence_id": 22,
+      "text": "in @CAPS11 I belive that @CAPS5 have bad effect on people, They get distracted on them at work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Signals a conclusion and begins recapping the position and a previously discussed reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They blame them for thing the forget to @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another recap detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They use them to much these for people can stop going to gyms and get over weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further reason in the concluding recap."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So @CAPS4 @CAPS5 have a bad on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Returns to the opening question to frame the essay's closing."
+    },
+    {
+      "sentence_id": 26,
+      "text": "yes they @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Provides a brief final answer that closes the letter."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@NUM1)I heard one true story about one normal @CAPS1 businessman.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the anecdotal frame that the essay develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "he wasn't that high levelin his company.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the man's low starting position, which gives the later promotion a clear contrast."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS2 he always say hello to everyone in company with his big laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Introduces the behavior that later explains why coworkers recommend him."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One day, the boss of company came to his company and asked everyone  who doingwork hardest?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the boss's question that prompts the coworkers' response and advances the anecdote."
+    },
+    {
+      "sentence_id": 4,
+      "text": "\" @CAPS2 nobody didn't answer that question.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Establishes the initial lack of response before the boss offers another route.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 nobody didn't answer that question."
+    },
+    {
+      "sentence_id": 5,
+      "text": "then the boss said \"or recommendsomeone for promote level\" and then everyone recommended that business man.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Connects the boss's alternative prompt to the coworkers' recommendation."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Becausehe always say hello to everyone with big laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the recommendation by linking it to the man's previously introduced behavior."
+    },
+    {
+      "sentence_id": 7,
+      "text": "and he goes to highest level in his company except the boss.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Completes the promotion outcome established by the recommendation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "what I'm trying to say is the laugh make people happier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "States the general idea illustrated by the preceding anecdote and frames the ensuing reflection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "and when i was with my friends,laugh was make us more friendly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related personal observation without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "also laugh is good for health too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the story's social effect to a separate health claim, interrupting the essay's line of development."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you laugh a lotyour life is getting way more longer than before.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Extends the health topic with a claim that is not integrated with the anecdote or its social theme."
+    },
+    {
+      "sentence_id": 12,
+      "text": "of course it is good for mind too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Continues the health-related aside rather than developing the anecdote's central point."
+    },
+    {
+      "sentence_id": 13,
+      "text": "that business man wasn't very good worker.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Returns to the businessman after the health aside without a clear connection back to the story's development."
+    },
+    {
+      "sentence_id": 14,
+      "text": "He just made everyone happier to his laugh.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier explanation that the man's laughter made people happy."
+    },
+    {
+      "sentence_id": 15,
+      "text": "that's why he could be a highest level of the company.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Restates the promotion outcome already given, without adding a new consequence or development."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I think laugh is really good for everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a broad concluding opinion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "and I also laugh a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal statement that does not further organize or resolve the anecdote."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I want people make happier.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ends with a general wish, but it does not clearly resolve or integrate the narrative."
+    }
+  ]
+}

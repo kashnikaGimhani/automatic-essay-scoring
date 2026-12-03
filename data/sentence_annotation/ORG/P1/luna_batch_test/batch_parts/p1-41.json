@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think computers are good because you can talk to your friends and family on the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the writer’s position and gives an initial reason, providing a basic opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People needs computers to look for a job.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_reason",
+      "reason": "Introduces a separate reason without connecting it to the opening point about talking with friends and family."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some people spend to much time on the computers then on homework",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts to a concern about time spent on computers without integrating it with the preceding job-related reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "people need to stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Offers a brief recommendation that locally completes the preceding concern about computer use."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1: Have you been sent a photo of a @NUM1 year old child with no clothes on?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and an opening question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well, if you have this is called sexting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Defines the topic introduced by the opening without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It can be put on the computer or any type of device.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related detail within the opening topic."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People should stop using Computers more because it can lead to bad things like sexting from teens, bad for the younger kids, and teens could be, talking to someone they don't know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews several concerns that structure the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lexi @NUM1, says that \"she has goting facebook texts to her cell phone of other teenage kids that are excuset\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example supporting the sexting concern."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERCENT1 of @LOCATION1 population teenagers have @CAPS2, @CAPS3 and @CAPS4 chat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing online-activity discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Any of these websites can ford photos to their mobile device.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same discussion with a supporting detail."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This has goting out of the hand and what ever is on the computer now will be on forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws together the preceding sexting and website details as a concluding warning for that idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "More childern under the age of @NUM3 years old are on the computer know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the next previewed concern, children's computer use."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Where there are chat rooms were they can interact with others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the children's computer-use discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "For example, @PERSON1 is a childerns game that has a chating interaction, were you can talk to who ever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the established subtopic."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But, we you create this @PERSON1 you child has to give a parents email address were they have to read the following terms to chose for their child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's explanation of the game and parental terms."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But, most parents don't even read it .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim within the discussion of parental terms."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERCENT2 of these parents just agree to these terms and don't even read them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the preceding claim rather than establishing a new structural relationship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON2, was followed home from soccer practice when a man about @NUM4\" and around the age of @NUM5 said \"@PERSON2 come get some candy\"",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from parental terms to a specific stranger encounter without clearly connecting the anecdote to the preceding explanation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@PERSON2 said \"how do you know my name\"?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote."
+    },
+    {
+      "sentence_id": 16,
+      "text": "\"@CAPS5 said cause I play with you all the time\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same anecdote."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@PERSON2 quickly ran home and @CAPS5 told his parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the anecdote's immediate sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERSON2 plays on @CAPS6 another intraction game and told this stranger @CAPS5 lives in @LOCATION2 field and @CAPS5 goes to @LOCATION2 @CAPS7.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related information to the stranger-safety anecdote."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Giving strangers you information they can trace you down and find the street you live on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "inference_and_transition",
+      "reason": "Draws a general lesson from the anecdote and connects it to the concluding safety appeal."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We need to keep our children safe and off of the computers more so sexting, and young children stay off, so kidnapping stops.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Returns to the essay's main concerns and states a concluding recommendation."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Help @LOCATION1, @CAPS8 to become a safe place for our childern.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "call_to_action",
+      "reason": "Closes the letter with a direct appeal to readers."
+    }
+  ]
+}

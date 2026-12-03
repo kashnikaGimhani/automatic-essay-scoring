@@ -1,0 +1,53 @@
+{
+  "review_notes": "",
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "letter_opening",
+        "basic_introduction"
+      ],
+      "rubric_component": "basic introduction",
+      "confidence": "high",
+      "reason": "The opening greeting and statement of opinion provide a recognizable letter-to-editor opening, fulfilling the introductory requirement of a satisfactory organization as described in the rubric."
+    },
+    {
+      "sentence_id": 1,
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "weak_transition",
+        "underdeveloped_idea"
+      ],
+      "rubric_component": "basic introduction lacking clear thesis",
+      "confidence": "medium",
+      "reason": "The sentence offers a vague claim without a clear link to the preceding opening or a preview of arguments, illustrating a weakness in the introductory structure that is inconsistent with the higher end of a score‑4 organization."
+    },
+    {
+      "sentence_id": 2,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "argument_preview",
+        "recognizable_argument_sequence"
+      ],
+      "rubric_component": "basic body preview",
+      "confidence": "high",
+      "reason": "This sentence lists the main ideas (exercise, socializing, \"you time\"), acting as a preview that organizes the forthcoming body paragraphs, which aligns with the rubric's expectation of a basic body structure."
+    },
+    {
+      "sentence_id": 3,
+      "proposed_label": "SUPPORT",
+      "organization_polarity": "POSITIVE",
+      "organization_features": [
+        "body_development",
+        "topic_continuation"
+      ],
+      "rubric_component": "body development",
+      "confidence": "medium",
+      "reason": "The sentence begins the first body point (exercise) introduced in the preview, showing continuation of the organized argument sequence and contributing to the basic body development required for a score of 4."
+    }
+  ]
+}

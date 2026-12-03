@@ -1,0 +1,69 @@
+{
+  "annotation_order": 557,
+  "essay_id": 19127,
+  "gold_score": 3,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 12,
+  "content": 3,
+  "organization": 3,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 3,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 3,
+  "voice": null,
+  "target": "{'content': 3.0, 'organization': 3.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 3.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 3.0, 'voice': nan, 'overall': 12}",
+  "essay_text": "One time I wanted this awesome @CAPS1 @CAPS2 @CAPS3 it looked great so I asked my mom and she said we and it tommow so I waited and waited. I was very patient but I started to get alittle irritated cause it was taking so long. I was kind of getting impateint, I didnt complain though but I still want that @CAPS3 to this day im just have to be patient.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I wanted this awesome @CAPS1 @CAPS2 @CAPS3 it looked great so I asked my mom and she said we and it tommow so I waited and waited.",
+      "start_char": 0,
+      "end_char": 139,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the desired item and the mother's response, establishing the situation that leads to waiting.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was very patient but I started to get alittle irritated cause it was taking so long.",
+      "start_char": 140,
+      "end_char": 226,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prolonged wait to the narrator's growing irritation, developing the waiting experience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was kind of getting impateint, I didnt complain though but I still want that @CAPS3 to this day im just have to be patient.",
+      "start_char": 227,
+      "end_char": 352,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Develops the impatience into not complaining and revisits the lasting desire, ending with the need to remain patient.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

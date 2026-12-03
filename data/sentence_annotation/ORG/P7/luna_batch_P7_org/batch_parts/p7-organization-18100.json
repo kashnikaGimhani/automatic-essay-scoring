@@ -1,0 +1,184 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Are you good with being patient?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The opening question introduces the topic but does not establish a distinct connection among events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sometimes I am but sometimes @CAPS1 not @CAPS2 going to tell you a story when I was patient when @CAPS1 normally not patient in situations like this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the story as an instance of patience, setting up the waiting experience that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had want to school with my mom so she can take a test @CAPS4 drop me at the mall to meet my friends up there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip with his mother and the plan to meet friends, framing the situation for the waiting episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "While I was waiting I was texting and on the internet, @CAPS4 my stomach started to rumble, I was hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Moves from waiting and passing time to hunger, establishing the difficulty that motivates the next decision."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I wanted to text my mom and make her rush so I can get something to eat as I was texting I stopped and thought about what was I about to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects hunger to the impulse to hurry his mother, then introduces a pause and reconsideration that leads to patience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I knew @CAPS5 hard long she had studied for that test.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why he reconsiders rushing his mother: she had studied hard for the test."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I didn`t want her to get a bad grade so I just sat there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links concern about his mother's test result to his choice to wait rather than rush her."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I texted people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity during the wait without a distinct structural effect on the episode's progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People called me so my mind was off food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the texting into a distraction that helps him cope with the hunger established earlier."
+    },
+    {
+      "sentence_id": 9,
+      "text": "After my mom finished her test she came out the room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the anticipated point when his mother finishes the test and comes out."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I asked her �@CAPS5 did it go?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects her emergence from the test to his response and begins the outcome of the test episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "� she looked at me smiled and said �I felt confident, but know @CAPS1 hungry I shouted out �me to� we got in the car and went to subway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the exchange about the test into their shared hunger and the resulting trip to Subway.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "she looked at me smiled and said �I felt confident, but know @CAPS1 hungry I shouted out �me to� we got in the car and went to subway."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I had got the forest now meal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the meal but does not establish a distinct structural connection beyond the preceding trip."
+    },
+    {
+      "sentence_id": 13,
+      "text": "With cooking, chips, and a drink it was delicious.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the meal without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My mom had dropped me off at the mall I told my friends what happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the earlier plan to meet friends at the mall and moves the account from the meal to telling them about the experience."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We laughed for some reason.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the retelling without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS4 we went @ORGANIZATION1, charlete, @CAPS7, @PERSON1 and others places as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds outings with friends after the mall episode but does not distinctly develop or redirect the patience story."
+    },
+    {
+      "sentence_id": 17,
+      "text": "After I thought about it I never want to do that again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the experience after the later outing and offers a reflection on repeating the long wait."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I was starting and my but started to hurt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds a physical consequence of the prolonged wait, reinforcing the difficulty that prompted the reflection."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I sat there for @NUM1 hours with nothing to do never again will I do that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reiterates that he waited for hours and would not do it again, repeating the immediately preceding reflection rather than advancing the closing."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At least I had bounding rime with my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Balances the earlier discomfort with a positive outcome of spending time with his mother."
+    },
+    {
+      "sentence_id": 21,
+      "text": "That�s one bright side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by explicitly framing the time with his mother as the positive side of the experience."
+    }
+  ]
+}

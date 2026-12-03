@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My story about laughter is going to be a true story about me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General introductory statement that does not yet establish a specific organizing frame."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This story is about my trip to the doctors.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_opening_integration",
+      "reason": "Frames the story as a trip to the doctors, but the account instead develops a football injury and never narrates a doctor visit."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I love to play sports always have, always will.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Background about the narrator, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Iv been playing football for about @NUM1 years now and iv never been hurt, except one pracitce.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the narrator’s history of playing football and the exception that leads into the narrated injury."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was in @NUM2 grade.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a time reference without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My football team always does one hitting drill once a week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Introduces the recurring practice that provides the setting for the injury."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The drill is called truck and trailer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the drill but does not independently advance the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Its where you have @NUM3 people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an explanation of the drill’s setup."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Two people on offence and two peole on defense.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the drill description as ordinary background."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The two people on offence are trying to score and the two people on defence are trying to stop them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the drill’s rules without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Of course I get stuck with running the ball and not to mention the worst person on the whole team blocking for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the unfavorable matchup that makes the upcoming play feel consequential."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This kid couldn't do anything on the football field other then keep the bench warm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds characterization within the established matchup."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The two biggest and best hitters were on defence trying to kill me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Raises the stakes of the play by identifying the formidable defenders before the collision."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I knew that this was going to be bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Explicitly anticipates the trouble established by the preceding matchup."
+    },
+    {
+      "sentence_id": 14,
+      "text": "All I could do was run fast, so i do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Connects the narrator’s response to the anticipated challenge and moves directly into the play."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My coach (my dad) hikes the ball and I take off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action in the play."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Soon enough they catch up with me and take me off my feet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the action sequence without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "One went high and the other went low.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies how the tackle happened as ordinary event detail."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I hit the ground and stayed down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate result of the tackle."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I hear my teammates start screaming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces a reaction that prompts the narrator’s mistaken interpretation and the injury reveal."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I thought it was because i got ''cracked\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the narrator’s initial interpretation of the teammates’ reaction."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I thought wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Signals a turn from the narrator’s mistaken assumption toward the actual injury."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I sit up and my knee kinda hurts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the first physical symptom after the tackle."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I look at it and it looks like rubber.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the narrator’s immediate discovery of the injury."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My leg was pointing the opposite way that it's supposed to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Reveals the serious injury that explains why the teammates were screaming."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Iv only seen a brake like that on tv and youtube.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the injury without a distinct structural effect."
+    },
+    {
+      "sentence_id": 26,
+      "text": "My dad doesnt hesitate too call @NUM4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate response to the injury."
+    },
+    {
+      "sentence_id": 27,
+      "text": "The ambulance came to the field @NUM5 minutes later.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the next event and its timing."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They came down to the field and put my on a strecher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the account of the ambulance response."
+    },
+    {
+      "sentence_id": 29,
+      "text": "My team wasnt the only team that used that field.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Introduces the presence of other teams, which sets up the later embarrassment and laughter."
+    },
+    {
+      "sentence_id": 30,
+      "text": "About @NUM5 other teams practiced at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the other teams’ presence."
+    },
+    {
+      "sentence_id": 31,
+      "text": "All eyes were on me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Shifts the focus from the injury response to the public attention that shapes the embarrassing aftermath."
+    },
+    {
+      "sentence_id": 32,
+      "text": "And on my leg.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragment emphasizing the attention already stated, without a separate structural effect."
+    },
+    {
+      "sentence_id": 33,
+      "text": "The other teams didnt know what happened except that they had a big ice back on my private area.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the misunderstanding that makes the following mistaken belief and laughter intelligible."
+    },
+    {
+      "sentence_id": 34,
+      "text": "All my friends thought I hurt my man parts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the misunderstanding as part of the aftermath."
+    },
+    {
+      "sentence_id": 35,
+      "text": "It was embarrasing and funny at the same time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the embarrassing misunderstanding with the story’s laughter element."
+    },
+    {
+      "sentence_id": 36,
+      "text": "When they all found out it was my leg they still woud make fun of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the aftermath from the misunderstanding to the friends’ reaction after learning the truth."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I had horrible nicknames for a long time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence of the teasing without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 38,
+      "text": "It wasnt fun for me and especially not funny.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the lasting teasing but does not resolve the account."
+    },
+    {
+      "sentence_id": 39,
+      "text": "But all my friends thought it was hilasious.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats that the friends found the situation funny immediately after saying the teasing was not funny, adding little closure or development."
+    }
+  ]
+}

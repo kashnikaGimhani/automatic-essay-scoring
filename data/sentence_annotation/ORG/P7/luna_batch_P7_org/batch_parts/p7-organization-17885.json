@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient on the trip to @LOCATION1 it took two days to get down there I got hungery and had to go to the bathroom when ever I was hungery I had to what until next stop when we got gas so when it was on full I had to be patient with out complaining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long trip and the need to wait for stops, which the next sentence develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So, I had to be patient until the gas tank was empty that�s when we got gas and I could eat something or I had to be patient until there was a @CAPS1 on the right hand or a test area because the have a vending machine there and bathrooms there too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reasons for waiting and connects the need for gas or a suitable stop to opportunities to eat or use the bathroom."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On the right hand side because we can get off on get back on the high way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds why a stop on the right-hand side works, linking the stop area to getting back onto the highway."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That�s when I had to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the patience theme without clearly resolving or advancing the sequence of waiting for a stop."
+    }
+  ]
+}

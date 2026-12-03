@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My opinion on the effects computer have on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Provides a recognizable opening that introduces the essay’s topic, though it does not clearly state a position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A good effect that computer have on people that it teaches them how to have good hand-eye coordination @CAPS1 if they work as a doctor on anything that needs it that would help them do better in their jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Begins a distinct first reason and develops it with a related example."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason why computers have good effects on people it let them chat with their famile memebers case if your family went to a whole new countries for a trip then you beable to see how there doing and it's like there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a second reason and gives a related example, making the essay’s progression recognizable."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another one would be that you could learn about another states and countries around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces a third distinct reason, continuing the recognizable sequence of arguments."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It tell you how many people like there and what type of culture they have when it found probably now when I want to learn about texas I look up information on it and tell me when it was found the capital and how many people live there.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The attempted explanation shifts into a personal example and details without clearly organizing how they develop the stated learning-about-places reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another good thing that you could play games with your friends like all types shooting games racing sport arcade all type.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces another major reason at the end without developing or closing the preceding idea, leaving the progression unfinished."
+    }
+  ]
+}

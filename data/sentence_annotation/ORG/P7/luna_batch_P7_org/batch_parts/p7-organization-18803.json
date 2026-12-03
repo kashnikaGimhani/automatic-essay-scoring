@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My friend was waiting for @NUM1 hours to talk to my dad,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the prolonged wait and its goal, which the later repair and conversation develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "my dad was busy fixing his @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the friend must wait before asking my dad about riding the item."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He was waiting, waiting, and waiting till he fixed it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the established wait forward to the repair being finished."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was wondering what the question was.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator’s curiosity but does not develop or connect the main waiting sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He was sitting inside, watching tv waiting for him to be finished.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the established wait without creating a distinct stage or connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then my dad was done so my friends asked if we could ride the @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The repair’s completion ends the wait and allows the request that the opening established."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My dad said yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Provides the response to the request and advances the episode to its outcome."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My friend was being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by connecting the friend’s patience to the waiting described earlier."
+    }
+  ]
+}

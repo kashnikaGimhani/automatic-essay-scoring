@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 @NUM1 @DATE2, @DATE1                                   @CAPS1 @CAPS2",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An apparent date and address line without a distinct organizational function in the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You should be able to read any book, listen to any music and watch any movie you want right?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens with a broad question about access to materials, introducing the censorship issue for readers."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well in some libraries that isn't always the case.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_transition",
+      "reason": "Connects the opening question to the problem the essay will address."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some people find books, music and movies offensive and not suitable for public libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_context",
+      "reason": "Establishes the concern that frames the essay's discussion of library materials."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In a public library I think that all books should be there to check out!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the first distinct position and the essay's books section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The books might contain material that is more adult, but thats okay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the books position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For the books that are more inappropraite the library needs to offer an adult section.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the books proposal with a specific accommodation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Just for the books that contain more adult material and are not suitable for younger readers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies which books the preceding proposal concerns, without a separate organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The person checking the book out should make the final decision if they think the book they have selected is right for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the books position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Music in libraries should not be censorshiped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly begins a distinct music section after the books discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The lyrics might be inappropraite, but most teenagers listen to that type of music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting qualification within the music discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For younger children they should not be able to check out a @CAPS3 that is more adult.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the age-based qualification for access to music."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In @CAPS1 opinion, for the music that is more adult you should be at least thirteen years old.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the age restriction within the same music idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Children under thirteen years of age should not have the option to check out that music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the age restriction as a supporting detail."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some parents don't know what their child has checked out from the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting concern related to the music restrictions."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The child should have parent concent to check out any music if under the age requirement.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related safeguard within the music discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I think that some movies should defenitely be removed if they are found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct movies section and states the writer's position on that material."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some movies have scenes that are horrible and that should be in the adult section.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting detail for the movies position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In a library you aren't expecting to find a movie that contains very adult material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the rationale within the movies section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "At a movie rental store you would expect to find movies that are adult, but not in a public library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the library-versus-rental-store comparison within the same idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Movies for kids to check out should be educational, fun and most importantly, appropriate!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the movies discussion with a clear standard for children's selections."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Katherine Paterson says, 'All of us can think of a book that we hope none of our children or any other children have taken off the shelf' that is exactly right.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_return",
+      "reason": "After completing the movies section, this returns to books without a clear transition or connection to the preceding movie argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I would not want @CAPS1 little cousin reading books with racial comments and just plain out inappropraite content for a child that age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example supporting the book-related point."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Even if the child doesn't understand what all of the content means, they will ask questions that the parent is most likely not ready to answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal example's concern about children's exposure to content."
+    },
+    {
+      "sentence_id": 24,
+      "text": "As children,they might get the wrong idea in their head and say things that are not right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the potential effects raised in the example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "In public libraries books should not be censored movies should be censored and music should not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Summarizes the essay's distinct positions on all three material types."
+    },
+    {
+      "sentence_id": 26,
+      "text": "It all comes down to what do you allow your children to read, watch and listen?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Brings the separate material discussions together as a concluding question for readers."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Its a debate that has gone through several libraries over the content of the material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds general context without a distinct organizing function."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Now that you know @CAPS1 opinion on censorshiped, maybe others will consider this an important topic, too",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_closure",
+      "reason": "Addresses readers directly and closes by inviting consideration of the public issue."
+    }
+  ]
+}

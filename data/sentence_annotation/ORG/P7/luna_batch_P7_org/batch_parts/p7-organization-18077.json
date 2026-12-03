@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Time my friend was patient!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the friend’s patience as the central experience developed by the report-card events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "one day it was @DATE1@NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Begins locating the report-card episode that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "and that day was when report cards came out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clarifies the opening time reference by identifying the event that starts the episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My grades were good",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Sets the narrator’s contrasting situation before introducing the friend’s failing grade."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I had @NUM2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a grade detail to the narrator’s situation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But my friend @PERSON1, was failing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Contrasts the narrator’s grades with the friend’s problem, establishing the central difficulty."
+    },
+    {
+      "sentence_id": 6,
+      "text": "maths, she had an @CAPS1, and she knew if her mom see,s it she would get in trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the failing grade and the anticipated consequence that motivates the friend’s later actions."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON1 tryed to cross it out and put an good grade but she knew her mom will find out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the grade problem into an attempted cover-up and shows why that attempt is uncertain."
+    },
+    {
+      "sentence_id": 8,
+      "text": "so she told her mom �report cards didn�t come out yet�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the cover-up from changing the grade to giving her mother an explanation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And her mom believed her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the immediate result of the friend’s explanation, setting up her next attempt."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So then she tried re printing it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the cover-up after her mother believes her by introducing a new attempt."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She called me and tried to get my opinion and �I told her my honest thought and I said @CAPS2�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the narrator’s advice, which is recalled in the later reflection about telling her to say yes."
+    },
+    {
+      "sentence_id": 12,
+      "text": "but �if you dant wanna get in trouble then yeah�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the content of the advice without a distinct structural effect beyond the surrounding exchange."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And she said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief dialogue attribution that does not clearly establish a distinct connection or new stage."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When her mom asked her �did the report cards come out�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns the episode to the mother’s question, leading directly to the friend’s answer and discovery."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She said �yeah� then her mom found out its not a real report card.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the friend’s answer to the discovery that the report card is fake."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So her mom called the teachers and  it was a fake grade.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows how the discovery is confirmed, progressing the conflict toward its consequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Then she got introuble and she was patient about it and she said the truth.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Moves from the exposure of the fake grade to the consequence and the friend’s decision to tell the truth."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Her mom went to the  office and got the real grades and my friend @PERSON1 was patient while she said the truth.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the mother’s retrieval of the real grades and ties it to the friend’s truth-telling during the consequence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That�s a time were my friend @PERSON1 was patient about her grades.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the opening claim by identifying the report-card episode as the example of patience."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Even though she lied and tried to change her grade.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Frames the earlier cover-up as a contrast to the honesty described in the following reflection."
+    },
+    {
+      "sentence_id": 21,
+      "text": "She still was honest, and patient about it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Connects the friend’s later truth-telling to the essay’s opening focus on patience despite the earlier lie."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I know that it was wrong for me two tell her yeah, but she begged me so she wont get in trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the narrator’s earlier advice and links it to the friend’s motive for seeking help."
+    }
+  ]
+}

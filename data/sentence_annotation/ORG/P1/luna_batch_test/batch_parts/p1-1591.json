@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 has come to my attention that you have asked people to tell their opinions on the effects computers have on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter's purpose."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In my opinion computers do not have a good effect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that organizes the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The reason I think that is because kids are on the computer instead of doing their homework, people do not exercise as much because they are always on the computer and they do not spend as much time with their family and friends,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three major reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS2 are many kids that go on the computer all night and never get to doing their homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the previewed homework reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I read an article that said, \"Computers are the number one problem for kids not doing their homework.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting evidence within the homework discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People get @CAPS4 distracted on the computer that they never end up doing anything else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the homework-related discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Eight out of ten kids say that they sometimes don't do their homework because they get distracted on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting detail in the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I interviewed a student in the @NUM1 grade and she said, \"@CAPS3 class inastly gets all homework done but sometimes we forget when we are on the computer. That is really the only reason we don't do @CAPS1.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides interview evidence for the homework reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS4 computers are not a very good electronic if kids are not getting their homework done because of @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Wraps up the homework discussion before the letter moves to another reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But that is not the only bad thing about them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals that the body will move from homework to another reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Since people are always on computers they don't get out and exercise as much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the exercise reason previewed in the opening."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Instead they sit and play games on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I found this quote in an article I was reading \"@CAPS5 since I started spending a lot of time on the computer I have gained weight because I am not out exercising,\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence within the exercise idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Exercising and going outside is a very important things to do but people cannot do @CAPS1 if they are always on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the exercise-related claim."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Nine out of ten people say that @CAPS5 since they started going on the computer a lot, they have not gone outside or exercised in a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence within the exercise discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I interviewed a women and she said, \"I had to not go on the computer for a while because I realized that @CAPS1 was not good for me and I needed exercise.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example in the exercise idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People get @CAPS4 distracted on computers that they never go outside to exercise anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Restates and closes the exercise reason before introducing the next one."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS2 are still some reasons why computers are not very good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals the shift to the final major reason in the opening preview."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Spending time with your family and friends is a very important thing to do, but with computers people to not do @CAPS1 that much anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the family-and-friends reason from the opening preview."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In a magazine I read @CAPS1 said, \"People are not spending time with their friends and family because they are on the computer instant messaging.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies evidence within the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Computers are keeping people from spending time together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the claim within the existing idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Nine out of ten families say that they have realized they don't spent as much time together because of computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting evidence within the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I interviewed some kids and said, \" I don't spend a lot of time with family or friends. I am mostly on the computer instant messaging.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides interview evidence for the same reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Computers are deffinitely not a good thing for families.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_section_closure",
+      "reason": "Closes the family-and-friends idea group before the overall conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Those are the reasons why I think computers do not have a good effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals an overall conclusion that gathers the body's reasons."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Kids are on the computer and don't do their homework, people do not exercise as much and they don't spend as much time with family or friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Recaps the three previewed reasons, completing the letter's overall structure."
+    }
+  ]
+}

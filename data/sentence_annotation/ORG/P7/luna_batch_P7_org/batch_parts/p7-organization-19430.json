@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I had to be patient was on my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the birthday patience episode developed through the grandparents’ lateness and the wait."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One year my grampa and gramhna was late for my birthday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the event causing the wait described in the following sentences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had to wait a few hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the lateness into the central waiting stage before the grandparents arrive."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I sat down intill they got here.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows what the narrator did during the established wait, leading into the grandparents’ arrival."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When they got here we get to eat cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_narrative_expectation",
+      "reason": "Resolves the earlier expectation of their arrival and moves the birthday episode to cake."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After that I open my presents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the birthday events from eating cake to opening presents."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It took them about @NUM1 hour for them to get here.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the duration of the already described wait after the arrival, cake, and presents have completed the event sequence."
+    }
+  ]
+}

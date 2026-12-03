@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Every individual has their own opinion on censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the essay around differing views on censorship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people believe that, in some instances, it is perfectly fine, but others disagree.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about differing views without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I'm one person that thinks that, in some instances, things should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's qualified position before the supporting discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Schools have the right to censor what is put in their libraries for their students to read, especially magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the first distinct reason group, focused on school libraries."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some of the magazines out there have articles in them that arent appropriate for school hours or even in the school building.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the school-library argument with an example but does not independently shape the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Schools @MONTH1 not want something inapropriate on their shelves where students can see it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the school-library point without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Censorship is even more understandable in elementary schools.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_progression",
+      "reason": "Narrows the school-library discussion to elementary schools, advancing the reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Younger students' libraries should be monitored even more carefully.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting claim within the elementary-school subtopic."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Younger kids, such as elementary age, don't really know what they should and shouldn't read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting explanation for the preceding claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In public libraries, things are a little different.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_idea_group",
+      "reason": "Clearly shifts from school libraries to a distinct public-library discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Parents can usually monitor what their kids check out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a claim within the public-library discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Most adults know to read the summary on the back of the book to know what is being checked out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-monitoring point with a practical detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If the summary is too vague, then they know to read a few pages inside the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the practical advice within the same idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "A couple of times, I've gone to the public library and I checked out a book that I thought was a suspense.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal example within the public-library discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When I got home and began reading it, it turned out I was wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the anecdote but does not independently alter the essay's organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The book was a romance book that I didn't care to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the anecdote."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So, I returned the book to the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the anecdote without a distinct broader organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Most of the time you can read the synopsis on the back of the book, but that doesn't always reveal too much about the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the earlier public-library advice and qualifies it, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So, the best thing you can do is read a couple of pages out of the book before you check it out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the immediately preceding advice to read pages when the summary is insufficient, slowing progression rather than adding a new step."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Everyone has a right to their own opinion on censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Signals a return from the public-library example to the essay's overall position."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I believe that in some instances things available to be checked out should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_restatement",
+      "reason": "Restates the qualified position as part of the concluding section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "In other instances, things should be left up to the adults and the parents to decided what they want to be allowed  to checked out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_closure",
+      "reason": "Closes by completing the qualified position and connecting censorship to parental discretion."
+    }
+  ]
+}

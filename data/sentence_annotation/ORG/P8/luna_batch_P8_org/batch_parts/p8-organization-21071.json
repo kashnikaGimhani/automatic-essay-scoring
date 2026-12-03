@@ -1,0 +1,332 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day, a day before the party for my brother's @DATE1 to be exact.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the time and occasion that frame the ensuing account."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were setting up party stuff and cleaning the house and the apartment because that's were the boy's will be hanging out and sleeping.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains why the house and apartment are being prepared, setting up the events that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My cousin @PERSON4 and I were helping mom and the boy's that were already here and their names would be @PERSON5 , @CAPS1 and @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces participants as background, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON6 was already here of course because he's the @DATE1 boy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary background about a participant."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The boy's were suppose to be cleaning the apartment but their boy's and the only things on theirs minds are girls and video games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes the boys' failure to clean, which prompts the next response."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They played video games instead of cleaning and mom got mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows the consequence of the boys' choice and advances the cleaning problem."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Lucky for them mom was in a very good mood or they would have got @CAPS7.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the situation without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The last to boy's showed up now.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the arrival immediately before the account identifies those same boys arriving."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The last two boy's showed up and their names are @PERSON2 and @PERSON3 and @PERSON1 is showing up tomorrow after noon.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding arrival statement, while the additional arrival information does not need that repeated setup."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@PERSON6 was so exited that he was turning @NUM1 years old , he said \" I'm @NUM1 years old now no one can tell me what to do\" and I laughed and said \"@PERSON6 go make me a sandwich\" and he said \"@CAPS3\" and I said \"so much for no one can tell me what to do\" and everyone laughed at him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the birthday exchange into a self-contained humorous incident that supplies one of the story's central episodes."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He gave me my sandwich and all the boy's went to the apartment to clean @CAPS7 but when I got in there they set up @PERSON5's x-box @NUM3 and was playing @CAPS7.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Moves from the joke into the cleaning episode and establishes the renewed problem that leads to the mother's intervention."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I told them to get cleaning but they decided not to listen so I got mom and they sure listened to her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the failed attempt to get them cleaning with the effective appeal to their mother."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She took @CAPS7 and put @CAPS7 on the kitchen table.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate action in the cleaning episode."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They were not happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary reaction within the episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They finally cleaned the apartment and got the x-bow back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the immediate conflict over cleaning and the game."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@TIME1 all of us were watching movies and playing broad games then mom told @PERSON4 and I to clean my room , maybe a hour after that she walked by and said \" bed time\" and boy's go to the apartment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from the cleaning conflict to the evening's shared activities and bedtime."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The next mourning.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "The next sentence immediately repeats this time marker and restarts the morning account."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The next mourning @PERSON4 and I woke up to the sun hitting us in the eyes and I said \"what a great way to start off the day\" and @PERSON4 said \"I know\".",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding standalone morning transition rather than beginning the scene directly."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The best part of today is that we get to hang out with the boy's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief expectation about the day, without a clear organizing payoff."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When @PERSON4 and I got into the living room everybody was in the kitchen and partly in the living room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Locates the participants in the scene."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@TIME1 that @TIME1 the boy's thought @CAPS7 would be fun if they played cops and rubbers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the next activity in the day's sequence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The apartment was the jail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the game setting."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@PERSON2 , @CAPS2 , @PERSON6 were the cops and @PERSON5 and @CAPS1 were the rubbers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the players' roles within the game."
+    },
+    {
+      "sentence_id": 23,
+      "text": "@PERSON4 and I wanted to play so we went outside and ran into @PERSON5 on the otter side of the apartment , he was the only one who knew we were outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Explains how the narrator ends up outside and establishes that @PERSON5 knows, setting the circumstances for the accident and his later role."
+    },
+    {
+      "sentence_id": 24,
+      "text": "When I was running to hide behind the trees I felling in the hole that turns off the water for the apartment and my leg looked like cottage cheese and @CAPS7 was gushing blood and you could see my bone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "The fall sharply changes the day's playful activity into the story's major injury."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I had to stop playing for the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_development",
+      "reason": "States the immediate consequence of the injury and closes the play episode."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Mom told @PERSON4 and I to go to bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief transition to the following morning."
+    },
+    {
+      "sentence_id": 27,
+      "text": "The next mourning mom woke us up and asked if we want eggs and bacon and we said \"yes\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Clearly advances the account to the morning after the injury."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I crawled out of bed because I needed to go to the bathroom so @PERSON4 helped me up the stairs and when we were coming down the stairs @PERSON5 saw me hurting and being the amazing boyfriend he is he picked me up and carried me to the couch in the living room and sat me down on the couch and kissed the top of my head and said \"good mourning beautiful\" and I said \"good mourning to you to baby\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the injury's lingering effect to @PERSON5's caring response, giving the earlier accident a meaningful consequence."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Now everybody is standing around for their food to be done.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary scene detail in the morning episode."
+    },
+    {
+      "sentence_id": 30,
+      "text": "The boy's are making pizza if you wanted to know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An aside about the meal that does not advance the central event."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Then my little sister @CAPS6 walked in to the kitchen and said \"ma'am I want a cookie\" and mom said \" okay , here you go baby\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A separate family exchange within the morning scene."
+    },
+    {
+      "sentence_id": 32,
+      "text": "@CAPS6 ran off with a very big smile on her face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the cookie exchange without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 33,
+      "text": "The boy's got their pizza now and they just went back to the apartment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a routine movement in the day's events."
+    },
+    {
+      "sentence_id": 34,
+      "text": "@PERSON4 and I looked at mom and said \"wow\" mom's like i know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary brief exchange before the closing reflection."
+    },
+    {
+      "sentence_id": 35,
+      "text": "We all laughed and started talking about boy's and friends , family , animals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group's conversation and laughter without a distinct structural effect."
+    },
+    {
+      "sentence_id": 36,
+      "text": "@CAPS7 was a very fun weekend and even though I got hurt we still made the best of @CAPS7.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Summarizes the weekend by connecting the injury with the group's ability to enjoy it."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Even though I got hurt and cant do anything for the next two months or so , we still had a blast with each other and @PERSON6 said \" @CAPS7 was his most favorite @DATE1 he's ever had so far .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Balances the injury's lasting consequence with the birthday boy's positive assessment, reinforcing the account's central contrast."
+    },
+    {
+      "sentence_id": 38,
+      "text": "@CAPS6 wanted her friend to come over but she had fun with mom and @PERSON4 , the boy's when they came in the house and I.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another participant's experience near the conclusion."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Sometimes you got to work with what you got and @CAPS7 might turn out more fun than your normal plan you made.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Draws a general lesson from the disrupted birthday plans and the events just recounted."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Just make sure your happy with the people around you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Shifts from the specific lesson about making the best of plans to generic advice about one's companions, leaving the ending less integrated."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is a story about patience, pateince is when someone gives you a older or specific job to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience through being given a job, framing the job episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Then you do the job or order with no @CAPS1 askd even if you dont wont to do it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the opening description of patience to the later example of doing a difficult job despite reluctance."
+    },
+    {
+      "sentence_id": 2,
+      "text": "last week my mom told me to cleam the living room even know it was hard I still did not it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the general job example into a specific challenge and the narrator's response."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Even know I did not want to do it was unfair",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the reluctance already stated and adds an unfairness judgment without meaningfully advancing the episode."
+    }
+  ]
+}

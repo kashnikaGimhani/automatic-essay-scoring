@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a hot @DATE1 day in @CAPS1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets the time and place, but does not yet establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 1,
+      "text": "my family and I went to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family outing that the following ride and waiting events develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We went on all of the rides.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the outing forward to the later identification of their last ride."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Our last one was the @CAPS2 @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the final ride, establishing the experience that leads into the line and wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The line was short when we were walking there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the line's initially short condition before the next sentence shows it stretching much farther."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Once we got there the line was all the way to the train.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Contrasts the short line seen while walking with the much longer line upon arrival."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was like waiting for a pig to fly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison about the wait without changing or connecting the event sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My brother and I had to go to the bathroom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the reason the children leave the line, which motivates the parents' next action."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My dad and mom stayed to save our spots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the family intends to keep its place while the children go to the bathroom."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When we got back my parents were another back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the line after the bathroom trip and continues the family's place-in-line episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "\"@CAPS4 are we so far back?\" my brother said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the brother's reaction to the preceding report that their position in line has changed."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My parent got out of line so they could get a drink.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a new action within the ongoing wait, before the account returns to the families in line."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Ten families wanted got in line.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Introduces ten families joining the line, but their relationship to the preceding account and the later discovery of the wrong line is unclear."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We waited and waited until, something spontanious happend to us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Summarizes the prolonged wait and previews the unexpected event explained in the next sentence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The ten families were is the wrong line so we got to be in front (behind three other families).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the unexpected event and connects the ten families' being in the wrong line to the family's improved position."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My family and I had so much fun it was worth waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the waiting episode by relating its outcome to the family's enjoyment."
+    }
+  ]
+}

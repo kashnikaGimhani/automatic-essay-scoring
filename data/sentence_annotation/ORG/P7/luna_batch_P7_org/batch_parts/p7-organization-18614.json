@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This story is how I have been patient waiting for my birthday in three days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday wait that the later anticipation and plans develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have been patient by wanting to see what I get for my birthday even though it bugs me really bad!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the birthday anticipation to the difficulty of waiting, developing the initial situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also I�ve been patient because I�m having a sleepover with all my close friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the sleepover as another anticipated birthday event in the established waiting experience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It seems like it is taking for ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Links the anticipated sleepover to the felt difficulty of waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "At my sleepover there is going to be cake and ice cream!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Develops the previously introduced sleepover by specifying what is anticipated there."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS1!�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The corrupted text has no recoverable structural relationship to the surrounding events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I�ve also been patient because im turning twelve which means I will be patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the claim of being patient without developing how turning twelve connects to the waiting already described."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then the day after my sleepover my mom, me and my brother are going to the mall and then to the movies and I get a hundred dollars to speand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the sleepover plans into a distinct next-day sequence of activities and an anticipated outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "At the mall!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Reannounces the mall from the preceding sentence without adding a distinct event or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It is very hard being patient to do fun things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the specific fun plans to the broader difficulty of waiting for them."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Finally I�ve been patient by not asking everyone if they are coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a distinct act of restraint related to the anticipated gathering."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some girls forget to ask their parents and it buss me because there is only two days left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why not asking is difficult by connecting the friends' uncertain attendance to the short time remaining."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This story showed how I have been patient waiting for my birthday in three days!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening birthday wait and frames the preceding examples as instances of patience."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But you have to be patient to do fun things I have learned just recently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure and reflection",
+      "reason": "Draws a lesson from the preceding examples of waiting for enjoyable activities."
+    }
+  ]
+}

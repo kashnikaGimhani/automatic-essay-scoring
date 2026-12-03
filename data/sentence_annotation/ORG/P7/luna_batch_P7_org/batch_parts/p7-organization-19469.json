@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was at my dad house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode and setting that the subsequent power outage develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Our power had just went out so we figured wait up to two minutes just like it always happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the outage and the expectation of a brief wait, which contrasts with the later delay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "after a couple days we didn�t have power",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the outage beyond the expected two minutes, showing how the waiting situation changed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was ill patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prolonged outage to the narrator’s reaction, developing the consequence of the delay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "On day three we called people and figured out ???ahead our power lines they fixed it and we got our power back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Moves from the prolonged outage to contacting people and having the power restored, resolving the established problem."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When someone goes to the library, there is multiple items to choose from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by introducing the library setting before moving to the materials under discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are books, music, movies, magazines, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists library materials without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But not all of this is nessessarilly a good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_position",
+      "reason": "Shifts from the general setting toward the essay’s concern about offensive materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are several books, movies, and music albums that can be either offensive or not right for a library's audience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the concern but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The material that is offensive should not be on the shelves for children sake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "Clearly states the essay’s position and establishes the argument developed in the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Although there is much good items in a library, there is also bad or offensive items in a library as well.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the introductory contrast between good and offensive materials after the position has already been stated, delaying the body’s development."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For example, an explicit music album.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_example_introduction",
+      "reason": "Introduces the first concrete example within the body’s discussion of offensive materials."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If an explicit music album is just sitting on the shelf of a library, then any person could listen to it or take it out for awhile.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "By taking out the bad music, that keeps younger kids away from the explicit music that most parents don't want there children listening to anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "music_group_closure",
+      "reason": "Closes the music example by connecting the proposed removal to the reason for that subtopic."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Movies are also a problem in library's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Clearly moves from the music example to a distinct movie-related reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "For example, library's having @CAPS1 rated movies on the shelves for anyone to take out to go watch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_example_introduction",
+      "reason": "Introduces the specific movie example that the following sentences develop."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Most @CAPS1 rated movies have something in them that doesn't make them child appropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail about the movie example without a distinct structural function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Movies that are @CAPS1 rated are rated that because of all the material in the movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the movie discussion without independently changing its organization."
+    },
+    {
+      "sentence_id": 13,
+      "text": "This is why when these movies are played on television, they are edited so all audiences can watch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an illustration within the movie discussion without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So by taking these types of movies off the shelves in library's, it keeps young children away from inappropriate behavior.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "movie_group_closure",
+      "reason": "Draws the movie example to a conclusion by restating its connection to the removal position."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Books are the same way as movies and music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals the next distinct category and links it to the previously developed media examples."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There are books on the shelves that some people concider 'funny', but in all reality, it's a harmful book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim within the book discussion without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "There are books made that include racial material in them, even deragator statements.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the book discussion without independently organizing the argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "By taking these types of books off the shelves of library's, a lot more people wouldn't be introduced to all the racial comments that occur.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "book_group_closure",
+      "reason": "Completes the book example by connecting the proposed action to its stated consequence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "For the sake of the children and young kids, any material that is found offensive in library's should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the central position and signals the concluding section after the three media-category examples."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If library's would just remove all the bad materials, it'll make all library's a more healthy and stable enviornment for studying like it used to be used for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Develops the conclusion by giving a further stated outcome of the proposed removal."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Take out all the offensvie material, then they could put more educational books, movies, etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_recommendation",
+      "reason": "Ends with a concrete recommendation that completes the essay’s call for removal."
+    }
+  ]
+}

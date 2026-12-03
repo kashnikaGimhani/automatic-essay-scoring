@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patinent when we were on the bus, we had just arrived at school the kids were loud and nociy in the day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the bus arrival and crowded, noisy situation that leads to the narrator waiting to get off."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Were a lot to get off the bus when someone jumped in front of ???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct organizing effect beyond the bus situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "then I fell back into my seat,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the interruption on the bus with the narrator's immediate response before waiting to get up."
+    },
+    {
+      "sentence_id": 3,
+      "text": "the was about @NUM1 - @DATE1 kids getting off the bus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This unclear detail does not distinctly advance or disrupt the sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I waited for all the kids to pass me then I got up and walked down the  alie to the door, then the bus driver said\" thanks for waiting\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the crowded bus and the narrator's fall back into a purposeful wait, followed by getting up and the driver's acknowledgment."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then I left",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the bus episode after the narrator has waited and reached the door."
+    }
+  ]
+}

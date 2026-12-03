@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "i fell that this test is stupid",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "off-topic_opening",
+      "reason": "Opens with a complaint about a different test rather than introducing the assigned library-censorship argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "i hate reading and writing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "off-topic_development",
+      "reason": "Continues the unrelated opening complaint, leaving the essay without an introduction to the assigned issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "i think that you all should only make sure that we can read on level and write on level bc alot of kids arn't even going to really try on this test till like their @NUM1 or @NUM2 grade year and also alot of teachers dont even teach this material till the end of the year",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Develops an argument about a different test, so the essay's central discussion remains disconnected from the assigned topic."
+    },
+    {
+      "sentence_id": 3,
+      "text": "so i think that some of the stuff that u all test on should be changed like the stuff you test on and how long the test is and should be more focest on reading and writing levels",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same test-reform idea without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "however i do agree that the test should still be here because it helps felter people who passed the class by cheating and who passed it by hard work",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Signals a contrast and adds a qualifying position to the preceding call for test changes."
+    },
+    {
+      "sentence_id": 5,
+      "text": "i think there should be an alternative test that is taken on paper to because some kids test better on paper then on a computer",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another test-related suggestion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "this is the way i feel about the test.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Signals the end of the test discussion before the essay turns to a new subject."
+    },
+    {
+      "sentence_id": 7,
+      "text": "i know i was supose to write about offensive material but i couldnt think how i felt about it and this is the stuff that was on my mid so i thought i would enform u think you very much",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "After signaling closure, shifts to explaining the departure from the prompt and ends with an appended sign-off, rather than completing an argument about library censorship."
+    }
+  ]
+}

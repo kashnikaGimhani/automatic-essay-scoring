@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 or @ORGANIZATION1@NUM1'm writing your newspaper company this letter because @CAPS2 the same way Katherine Paterson feels, and we should not be able to have any of the following books @NUM2,and any sexual books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address",
+      "reason": "Addresses the newspaper and begins a public argument, establishing a functional letter-to-the-editor frame."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because they can scar a kids mind forever, so in my opinion any books with thatstuff in the book should not be on the self for any public library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The rationale begins as a dependent clause and shifts into a conclusion, leaving the connection between the claim and its support structurally unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also we should have more sensory in books with inaproprite speaking because it can give a person a change in thought.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Introduces another restriction without clearly separating it from the preceding argument about removing books, weakening the grouping of reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also let me give you a example,lets say a little boy asks were the action books are, the libarien would say well aren't you a little too young to be reading this books an the child would say no but I heard this was a really good book an my big brother said it a good book too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The hypothetical example shifts to action books and a child's exchange without clearly connecting that scenario to the earlier reasons about sexual content or inappropriate speech."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And in my opinion that is all I need to say.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Signals an ending without summarizing or resolving the preceding argument, which remains only loosely connected."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Sincerly your customer @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_convention",
+      "reason": "Provides a sign-off that reinforces the newspaper-letter form."
+    }
+  ]
+}

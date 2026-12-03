@@ -1,0 +1,69 @@
+{
+  "annotation_order": 427,
+  "essay_id": 4210,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 2,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 2.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "What I think about that is that you have your own thoughts about a book, just because you don't like it doesn't mean that others won't. There @MONTH1 be something that you like in a book that you don't like in a movie, and there mmay be something that you like in a movie that others @MONTH1 not like in a book that doesn't mean that it should be taken off the shelf.     About magazines if there are things in a magazine that you don't want to look at or have your children look at then yes they should be taken off the shelf I mean come on now it's a libary there should be certain things that are up there that's al I'm saying",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What I think about that is that you have your own thoughts about a book, just because you don't like it doesn't mean that others won't.",
+      "start_char": 0,
+      "end_char": 135,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Argues that one person's dislike should not determine what others can access, supporting retention of books.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "There @MONTH1 be something that you like in a book that you don't like in a movie, and there mmay be something that you like in a movie that others @MONTH1 not like in a book that doesn't mean that it should be taken off the shelf.",
+      "start_char": 136,
+      "end_char": 367,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_idea",
+      "reason": "The book-and-movie comparison is unclear and does not explain how it supports the claim that material should remain on the shelf.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "About magazines if there are things in a magazine that you don't want to look at or have your children look at then yes they should be taken off the shelf I mean come on now it's a libary there should be certain things that are up there that's al I'm saying",
+      "start_char": 372,
+      "end_char": 629,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "superficial_reasoning",
+      "reason": "Reverses the earlier access principle by saying magazines should be removed when a reader objects, without explaining why that objection warrants restricting everyone’s access.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is a quality or characteristic of a person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct structure for the later story."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is not easy to be patient, but some people are very patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general observation without organizing the specific events that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Especially when you know you want to be mad at someone, but you don�t.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general thought about patience without a distinct connection to the story's event sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My older brother was always patient with me, especially the time I look back at and wish I could erase.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the brother and a particular remembered experience that the next sentences identify and develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was that night I was going to stay at @PERSON2 and @PERSON4, my aunt and uncles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the specific overnight stay referenced in the preceding sentence as the story's setting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had always had trouble staying places because I got home sick and cried.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the background difficulty that motivates the distress during this particular stay."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That is exactly @CAPS2 happened that night I regret.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the general background to the regretted events of that night, which the next sentences recount."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON3, @PERSON6, and I were playing games in their room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the account of the evening with an activity that precedes the narrator's homesickness and attempt to cope."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I couldn�t stop thinking of my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the homesickness that prompts the self-reassurance and later request to go home."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I told myself over and over �stiff upper lip.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategy",
+      "reason": "Shows an effort to manage the homesickness introduced immediately before it."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I had forgotten about her for a while then the feeling came agian, so I thought of how much fun I would have tomorrow if I just stayed the night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the changing homesickness and the narrator's attempt to persuade themself to remain, before that effort fails."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It didn�t work",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks the failure of the attempt to stay, leading directly to the narrator's request to go home."
+    },
+    {
+      "sentence_id": 12,
+      "text": "tears rolled faster than @CAPS1 falls.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the distress but does not establish a distinct structural relationship beyond the surrounding account."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�I want to go home� I managed to sniffle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Turns the distress into an explicit request, prompting the narrator to seek help downstairs."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I ran downstairs to tell my older cousin @PERSON1, who was babysitting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the request for help by taking the narrator to the cousin who is babysitting."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS3 finally opened her door and brought me upstairs to get the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects the narrator's appeal to the next step of contacting their mother."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My mom answered and relized it was my voice and said �@CAPS2� all grouchy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the phone-call episode from getting the phone to the mother's response."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I had sniffled and said �I want to come home, I miss you.� and sniffled more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the call by showing the narrator explaining the request and expressing the homesickness."
+    },
+    {
+      "sentence_id": 18,
+      "text": "�Someone will pick you up soon. Be packed and ready.� @CAPS3 said and hung up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The instruction to get ready sets up the narrator's packing and waiting in the next sentence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I sadly told @PERSON3 and @PERSON6 as I packed and waited on the wooden bench by the door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator carrying out the instruction and waiting for the promised pickup."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Soon enough a car came up the driveway and honked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the promised pickup after the narrator's waiting."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It was @PERSON5, I said bye once more and went out into the cold, wind and hopped in @LOCATION1�s car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Identifies the arriving person and advances the pickup into the departure from the house."
+    },
+    {
+      "sentence_id": 22,
+      "text": "�@CAPS4 didn�t you want to stay?� @PERSON5 asked calmly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "The question connects the departure to the narrator's earlier wish and difficulty staying away from home."
+    },
+    {
+      "sentence_id": 23,
+      "text": "�I don�t know.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Responds to the pickup person's question, continuing the exchange during the departure."
+    },
+    {
+      "sentence_id": 24,
+      "text": "And it wasn�t brought up until I walked through our front door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from the car ride to the later point when the matter was discussed at home."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I already knew my punishment, no more staying the night somewhere for a couple weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends the episode with the consequence of the overnight stay, completing the account of the narrator's return home."
+    }
+  ]
+}

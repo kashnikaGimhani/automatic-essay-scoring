@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When my friend and I went to @ORGANIZATION1, it was very busy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the busy setting for the ride experience and the waiting described next."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We dint have to wait a long time , @CAPS1 my ride we ??? to wait a longtime  to get on",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The text is too unclear to establish a distinct structural connection or weakness."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 my friend  was very patiente and I was not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Contrasts the friend's patience with the narrator's impatience, setting up the narrator's complaints that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I kept complaining on how long it took.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the narrator's impatience from the contrast with the friend's patience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 eventually we got on the ride and had a blast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to boarding the ride and its enjoyable outcome."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was horrible waiting, @CAPS1 it was worth it because the ride was the @ORGANIZATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the unpleasant wait to the positive outcome, resolving the episode's central contrast."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It's the best ride in the whole wide world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by reinforcing the favorable judgment that makes the wait seem worthwhile."
+    }
+  ]
+}

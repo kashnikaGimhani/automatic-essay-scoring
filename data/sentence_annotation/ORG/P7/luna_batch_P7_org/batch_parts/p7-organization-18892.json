@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is one of the worlds most important lifeskills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea, later developed through the narrator’s experience with @LOCATION1."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Having my best friend live across the street is great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the neighbor relationship that leads into the account of meeting and knowing @LOCATION1."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He has @NUM1 older sister, named @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Introduces @LOCATION1, the person whose characteristics and need for patience are developed next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@LOCATION1 was blessed with downs syndrom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the circumstance that explains the slower understanding described in the following sentences."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This basically means she doesn�t understand things as fast as you and I.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the condition introduced earlier creates a context for the patience discussed later."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You also can see it from the way she acts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general observation about her behavior without establishing a distinct connection or new stage."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@LOCATION1 is one of the happiest people I have ever met.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a characterization, but does not distinctly advance or connect the account’s progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Knowing @LOCATION1 as well as I do also comes with a downside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Turns from describing @LOCATION1 to introducing the challenge of knowing her, which leads into the need for patience."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You need to be extremely patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "States the central response to the downside introduced just before it and prepares for the example that follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When talking to her, lots of people would give up and leave because she doesn�t get it, but her closest friends have developed patient like no other kind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the patience challenge through a contrast between people who leave and close friends who have learned to be patient."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Having @LOCATION1 as my neighbor is one of the greatest things that could have happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the neighbor relationship introduced earlier and frames the account’s outcome positively before explaining what the narrator learned."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She has made me a master at one of the most important lifeskills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the patience theme from the opening to the experience developed in the account."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@LOCATION1 is a wonderful person and, I guess a great teacher, but when you are having a bad day, be grateful because not everyone is as blessed as you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by revisiting @LOCATION1 as a teacher and extending the preceding account into a reflection."
+    }
+  ]
+}

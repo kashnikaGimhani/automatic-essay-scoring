@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, @CAPS2 you know that over @PERCENT1 of @CAPS3 own computers?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opening question to establish the letter's audience and introduce its topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are one of technology's greatest and are sweeping the nation, as well as the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a broad claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "As you can probrably tell, I believe that computers have positive effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that organizes the reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers teach hand-eye coordination and create the ability to learn and research quickly and efficiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the main benefits that the following body sections develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And don't forget get that they offer ways to chat online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim to the preview without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Have you ever played a game of baseball where you just can't seem to just hit the ball?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the hand-eye-coordination example that develops the first previewed benefit."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well, sounds like you need to work on your hand eye coordinator.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the baseball example within the existing idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Studies have shown that @PERCENT2 of people that use computers have an increased hand eye when doing activities like sports or games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the hand-eye-coordination group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So if you use a computer, you'll be hitting homeruns, not striking out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the baseball example and completes the first benefit group before the next scenario."
+    },
+    {
+      "sentence_id": 9,
+      "text": "After you've won your baseball game, it's time for homework, and guess what?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Uses the baseball scenario to move coherently from the first benefit to the next, research and learning."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Your teacher assigned a project that's due tomorrow!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the homework example without independently organizing the essay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Don't panic, get online!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the homework example within the research-and-learning group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Computers help you learn and research, which is faster than going to the library and getting a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second previewed benefit with an example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Say you need the date olympic gold medalist @PERSON1 was born, google it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the research example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finally, once you have your information all you have to @CAPS2 is your source.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Finishes the research scenario and signals a move from homework to the next previewed benefit."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Ok, now your homework is done and you want to talk to your friend about your plans on @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Connects the completed homework scenario to the third previewed benefit, online chatting."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers offer numerous ways to chat online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly introduces the online-chatting idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "There's @CAPS4, @CAPS5, @CAPS6, woVoo, @CAPS7, and many more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the online-chatting group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So you sign into @CAPS7, and talk with your best friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the existing chatting group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Now your not bored anymore.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States an outcome of the example without a distinct organizational role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Computers are a great way to decrease boredom, just by talking with friends online, but you better go to bad soon because you have @ORGANIZATION1's in the morning!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Wraps up the chatting scenario and closes the body with a return to the everyday-life setup."
+    },
+    {
+      "sentence_id": 21,
+      "text": "As you can see, computers are incorporated into our daily lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the concluding section and draws together the preceding examples."
+    },
+    {
+      "sentence_id": 22,
+      "text": "They're everywhere!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis to the concluding claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I believe that they're changing society, mostly for the better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_thesis",
+      "reason": "Restates the essay's position in the conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They teach hand eye coordination, help you research and learn, and let you chat with friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Recaps the three benefits previewed in the introduction and developed in the body."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Additionally, if you don't already have a computer, then get one!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_call_to_action",
+      "reason": "Ends the letter with a call to action that follows from the stated position and summary."
+    }
+  ]
+}

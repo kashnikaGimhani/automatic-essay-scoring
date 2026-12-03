@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 you think computers have a positive or negative effect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens with a question that introduces the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In my opinion, I would say that computers have negative effects on us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "Clearly states the position that organizes the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This is because we would get less exercise, less time to enjoy nature, and interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If your on the computer most of the time at home, how would you get your exercise?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first previewed reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You wouldnt because the whole time you would be stuck sitting down at the desktop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the exercise argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This is also a proble because this is how obeseity can occur from no exercies, and just sitting all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the exercise argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Or people who have heart problems nad need exercise can worsen by being distracted by the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the exercise argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Being home on the computer does not let you enjoy nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the next body section by developing the second reason in the preview."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Instead of going outside in the warm wheather, having fun people are staying home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the nature argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is not good because they should be out having fun, not on the computer all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature argument without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Missing time with family and frinds is unexeptable when your on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the third reason previewed earlier and begins a new body section."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This is because yar supposed to keep your family and friends company and not daze off on what your doing on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the family-and-friends argument within its section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also you miss family gatherings or leave yar friends lonley.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the family-and-friends argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Thats because yar to busy on the camourar nad not paying attention to anyone arand you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the same argument without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 14,
+      "text": "This is why I think computers have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion by returning to the essay's central position."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This is because of less exercise, less time to enjoy nature, and interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Closes by recapping the three reasons previewed in the introduction and developed in the body."
+    }
+  ]
+}

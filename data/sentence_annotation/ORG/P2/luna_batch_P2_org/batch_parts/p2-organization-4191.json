@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think all books and other stuff should stay on the shelfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay’s position at the outset, giving the response a recognizable starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because other people should have the right to learn about something if you have already learned it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins a reason with “Because” but leaves it as a fragment, so the explanation does not develop into a complete, self-contained idea."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Censorship is kind of out of the way.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a new claim without explaining how it relates to the preceding right-to-learn reason, disrupting the progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think it really doesnt matter if they see it now or later because they are still going to see it and learn about it later on in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops a distinct argument about access by explaining why delaying access would not prevent later exposure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If someone wants to read it I think they have right to because it is their own choice.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_argument_shift",
+      "reason": "Shifts to choice as a separate reason without connecting it to or developing the preceding argument about when people encounter material."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I have been observing students and adults in the libaries and every where they think they can run everything.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an observation but does not clarify how it supports the censorship position or connect it to the earlier reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But this is what I think is right",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the writer’s position at the end, providing a brief closing statement."
+    }
+  ]
+}

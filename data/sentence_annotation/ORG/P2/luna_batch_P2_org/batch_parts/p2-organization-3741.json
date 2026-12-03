@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship in Libraries",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The heading names the topic but does not establish an organizational relationship among the ideas."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that censorship in a library is fine",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay’s position, giving the response a recognizable starting point."
+    },
+    {
+      "sentence_id": 2,
+      "text": "some people @MONTH1 feel that children don't need to see certain things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces others’ concern without clearly connecting it to the stated position or organizing it as a distinct counterargument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Which that @MONTH1 be true there are a lot of things that even adult shouldn't even see themselves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The unclear connection to the preceding concern leaves this idea group fragmented rather than developing a coherent argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If there is going to be bad things in the library the owners might make a section just for those things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_response",
+      "reason": "Offers a concrete response to the concern about unsuitable materials, extending the preceding discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People should have the right to be able to look at anything that they want in the library",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Ends by asserting unrestricted access, reversing the opening support for censorship without reconciling the conflicting positions."
+    }
+  ]
+}

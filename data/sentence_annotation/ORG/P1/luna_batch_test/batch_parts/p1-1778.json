@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I think that computers have a lot of effect on people @CAPS1 their not getting the exercis they need coz there just exercising there fingers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_position",
+      "reason": "The salutation and opinion establish a recognizable letter opening and introduce the subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And while there at the computer there not looking at nothing else but the screen and thats not good for anyones health if there just looking at a computer screen the hole time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related detail within the exercise and health idea group without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason why i think at affects people @CAPS1 there not eatin wat they need to eat there just eatin something quick like junck food so they could on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from the exercise-related point to a distinct eating-related reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "All are this effect stay on the @CAPS1 people either go places or have atheres might not be going out time their effects need to",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_ending",
+      "reason": "The ending introduces unclear, disconnected ideas and leaves the progression unfinished rather than closing the letter."
+    }
+  ]
+}

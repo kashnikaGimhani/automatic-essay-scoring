@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @LOCATION1 news paper, I think computers are a bad and good thing because computers keep some people inside more than usual and then on the other hand a computer allows you to talk with family members that you haven't seen in a long time, search for upcoming events and see if they are canceled and to search up other stuff like when a movie is playing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form, states a position, and previews contrasting effects of computers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are a big part of school too, because without computers it would be hard to study and for some teachers most of their homeworks aquires you to use a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related supporting reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There is some other things that are bad about computers too for example: my friend stayed on his computer playing video games for most of the day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift to a negative effect, fulfilling the contrasting side introduced in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Its like when he's on that computer he dosen't listen or hear anyone, not even his parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the existing negative-effect idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He barely goes down to eat dinner and when he does he has his laptop right beside him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the same example without a distinct structural role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "His parents started to get tired of it so they took his tv and laptop away so he could go outside and play with his friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's events in sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After a while he started to come outside a lot mostly every day when it was nice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They gave him back his computer and tv.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the next event in the example's sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The only time he goes on it now is rainy days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the anecdote by showing its outcome and completing the example."
+    }
+  ]
+}

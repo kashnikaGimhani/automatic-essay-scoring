@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is a story about a vampire named @CAPS1 who goes to a regular middle school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the protagonist and school setting for the first-day experience that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was the first day of school and @CAPS1 was waiting in line for his schedule and later combonaiton.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the first-day goal and waiting situation developed through the line episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And this line was really long.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the established line without creating a distinct structural development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 was late on his first day and he had to get in the way back of the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why he is at the back of the line, strengthening the setup for his extended wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The person in front of him kept complaining and @CAPS1 was getting ??.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the other person's complaints and @CAPS1's reaction, setting up their exchange."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This will take forever!� complained the person in front.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established complaining through a specific remark that prompts @CAPS1's response."
+    },
+    {
+      "sentence_id": 6,
+      "text": "�@CAPS3,shut up,man.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins @CAPS1's response to the complaint, advancing the confrontation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I dont like this any more than you do but do you see me complaining? �exclaimed @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes his response by contrasting his own patience with the other person's complaints."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Everyone in the gymnasium stopped talking and looked in his direction.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence",
+      "reason": "Shows the immediate consequence of @CAPS1's outburst and advances the confrontation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This was not a good sign.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the preceding reaction without establishing a distinct new connection or stage."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 stopped talking and just waited in line .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shifts from the confrontation back to waiting, returning the narrative to its central line episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "After @NUM1 long minutes of listening to music at  his ipod @CAPS5, he was @NUM2 people away from the  front of the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait in time and shows his approach toward the front of the line."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Then something bad happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews an obstacle that the following schedule mix-up develops."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�@CAPS3 this isn�t my schedule!� said a blonde girl.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the specific problem behind the previewed obstacle.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "�@CAPS3 this isn’t my schedule!� said a blonde girl."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The person who was giving  out the schedules had to call everyone back up to see who had her schedule.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows how the girl's incorrect schedule leads to everyone being called back, extending the delay."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So @NUM1 more minutes passed until he finally got his schedule.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the schedule mix-up to additional waiting and resolves the original goal of getting his schedule."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If @CAPS1 hadn�t patience,he wouldn�t have standed the @NUM4 minutes in line!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the patience required by the long wait, tying the ending back to the central experience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "If @CAPS1 hadn’t patience,he wouldn’t have standed the @NUM4 minutes in line!"
+    },
+    {
+      "sentence_id": 17,
+      "text": "Good thing he brought his ipod @CAPS5!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the earlier music-listening detail as a fitting closing note on how he managed the wait."
+    }
+  ]
+}

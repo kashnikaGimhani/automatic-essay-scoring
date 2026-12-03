@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @ORGANIZATION1 I think the effects that computers do on people are really positive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter opening to state the writer’s position and introduce the subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers can be used for all sorts of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Broad claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Examples like finding things out about history.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Begins an example list as a fragment, leaving its connection to the preceding general claim unclear."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People that changed the world and other information.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another disconnected fragment rather than clearly developing the preceding example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers give the power for children to learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, their are lots of websites that offer online tutoring or good ways to help you pass school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Other positive way is online dateing sites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from learning to another distinct reason in the body."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can meet new people and is a good way to make life even better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-dating reason with a supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Popular sites like @CAPS1, @CAPS2, @CAPS3, and so on make a good way to keep in touch with friends from your past, or even make new ones.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples and details about meeting or staying connected with people."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But the most that I think thats the best in my opinion is going to school online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Marks a further shift to the writer’s preferred reason, establishing a progression toward the final point."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Once your done with colloge and you are a nuse, for an example you can get a higher degree like a registered nurse then being a @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the online-school reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I think computers has a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the opening position to close the letter."
+    }
+  ]
+}

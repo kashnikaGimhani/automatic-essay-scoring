@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Ok, ink to start o yeah this is the good one once mom no no one day no ok",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Fragmented opening material does not establish a clear structural relationship to the story."
+    },
+    {
+      "sentence_id": 1,
+      "text": " some years some time back I had to be patient for my phone and it was my first phone I how to be good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the phone as the focus of the patience story, setting up the later wait to get it."
+    },
+    {
+      "sentence_id": 2,
+      "text": " It was band new phone it just came out and I had to have if I nid a lot around the house and school to my mom said I can get it next week and I was dertmined to get it so the next week @NUM1 im so happy but she said next week @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the desired new phone and the mother's delayed promise, giving a reason for the waiting established earlier."
+    },
+    {
+      "sentence_id": 3,
+      "text": " Im just doing what I was doin what I was saposd to be doin",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports routine behavior during the wait without a distinct change or connection that advances the episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": " and on that @DATE1 I was so happy I got in trouble",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the promised date and advances the wait to the complication of getting in trouble."
+    },
+    {
+      "sentence_id": 5,
+      "text": " and I still got paid for doin my house work did not have at some did some help with the next door people and got some more and got the phone that take a long time but that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Connects chores and help from neighbors to earning more money and eventually getting the phone, developing the outcome despite the unclear wording."
+    },
+    {
+      "sentence_id": 6,
+      "text": " That is my patient story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Explicitly closes the phone-waiting episode introduced at the start."
+    }
+  ]
+}

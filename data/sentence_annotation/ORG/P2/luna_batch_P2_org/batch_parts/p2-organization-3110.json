@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do I think that certain materials such asd books, music, movies,magazines,etc., should be removed froom libraries, no, because people might need to know a certain information, certain lessons are taught in different sources, all sources are liabilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason_preview",
+      "reason": "States the position and previews several reasons that the essay attempts to develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Now, you just @MONTH1 need certain information, and in those sources there are an unnumbered amount of lessons to learn.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Revisits the opening's information-and-lessons rationale without clearly separating or advancing those ideas."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example if were to go in a library an need a book on religion I would need a book or movie to teech me on that particular subject, or even sex I would need a magazine or move to watch to know new information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_of_reason",
+      "reason": "Develops the information-access idea from the preceding sentence with concrete examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are different lessons taght in different aspects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces the separate idea that different media teach different lessons, setting up the next example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For example some people learn by example, movies, music, and magzines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example for the learning idea without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I it were to be me lokking for a source on music theory I might need one of those things to get what i need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal illustration within the learning-by-different-media idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally, those things are liabillities.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Signals a final reason about liabilities, but the following development shifts to everyday dependence without clarifying that claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Don't get me wrong like we need them on a daily bases, but in a sense we sort of do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The qualification remains unclear and does not resolve how daily need relates to the announced liability argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We use search engines for everything, everyday.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_support",
+      "reason": "Introduces search engines as a new point without connecting them clearly to the preceding library-material argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "so what do you think.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief audience-directed question that does not distinctly advance or disrupt the argument's structure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In conclusion i believe we need those sources because, someone @MONTH1 need certain information, there are diffferent lessons learned and taught in different things, a lastly ALL sources are liabillities",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_summary",
+      "reason": "Signals the conclusion and gathers the essay's main reasons into a closing statement."
+    }
+  ]
+}

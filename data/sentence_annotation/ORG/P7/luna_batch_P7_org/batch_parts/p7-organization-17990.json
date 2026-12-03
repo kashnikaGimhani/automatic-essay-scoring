@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever been patience ?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opens with a general question but does not establish a specific episode or developed idea."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe we should be patience .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the general claim about patience that the following examples illustrate."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think patience is something weall need in the futher .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general importance of patience without adding a distinct organizing connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You can be patience while at the fair ,in the lunch line ,and when your teaching a dog tricks .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the three settings that the essay subsequently develops in sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I�m going  to talk about patience at fair .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals the first of the settings listed in the preview and begins its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You should be patience at the fair .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the general fair-related claim without establishing a distinct stage or connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When your in line for rides ,you need to be patience .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the fair example by specifying waiting in line for rides."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When your getting tickets or a bradet ,you need to patience .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another specific fair situation to the developing example of when patience is needed."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That is one way you need to be patience .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the fair example without adding a distinct transition or development."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Now the lunch line .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly shifts from the fair example to the next setting previewed earlier."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You need to be patience .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a general claim within the lunch-line section but does not develop its sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We all are going to eat so we should wait .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why waiting in the lunch line is necessary, developing the section's patience claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I, have people at me all time ,they didn�t have patience .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example related to patience, but its connection to the lunch-line situation is not clearly established."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That�s another way we should have patience .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Refers generally to another example but does not clearly connect it to a specific preceding event."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Now teaching your dog  tricks .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves to the final setting from the earlier preview, maintaining the sequence of examples."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS1 one you need a lot of patience .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim about the dog example but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You can�t just expect a dog to know tricks",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the difficulty in teaching the dog that the following patience advice addresses."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS1 is working progress .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the preceding point by framing learning tricks as a process."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You need to be slow and patience .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Offers a response to the gradual learning process described in the preceding sentences."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That is why you need to be patient .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a local conclusion from the preceding explanation of teaching a dog."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You need patience at the fair ,in the lunch line ,and teaching a dog tricks .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Reunites the three settings developed in the body, echoing the earlier preview."
+    },
+    {
+      "sentence_id": 21,
+      "text": "At the fair you need to be patient .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reintroduces the already developed fair claim after the three examples have been summarized, without adding a new stage."
+    },
+    {
+      "sentence_id": 22,
+      "text": "At school you need patience .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces school as another setting after the essay has summarized its three examples, with no development or connection to that sequence."
+    },
+    {
+      "sentence_id": 23,
+      "text": "At home you need patience .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abandoned_narrative_thread",
+      "reason": "Adds another setting after the brief school reference but does not develop or integrate either new setting."
+    },
+    {
+      "sentence_id": 24,
+      "text": "That is why patience is important .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the essay's opening claim about the importance of patience."
+    }
+  ]
+}

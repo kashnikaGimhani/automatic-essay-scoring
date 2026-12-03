@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On @DATE1 we went to the doller tree",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing that leads into the narrator's stated desire to go to Game Stop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I want to go to the game stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the destination goal that the following sentence fulfills."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But I was patient then we went to the game stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the narrator's patience to the earlier wish by showing that they later went to Game Stop."
+    }
+  ]
+}

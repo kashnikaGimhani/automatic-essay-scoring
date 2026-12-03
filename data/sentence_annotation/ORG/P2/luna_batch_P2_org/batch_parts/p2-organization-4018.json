@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Conflicting works of art such as books, music, and movies, have always been seen in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the subject of materials in libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Whether it's @CAPS1 or @CAPS2 @CAPS3 @NUM1, someone is going to be offended.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of potential offense without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But whether or not these offending works should be banned is a common topic among authors, musicians, and movie-goers alike.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Moves from the opening observation to the essay’s central censorship question."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I personally believe that all of these works have a right to be seen, heard, or read, because the creator has put much effort into stating their opinion and have a right to freedom of the press.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "Clearly states the position that the works should remain available and introduces a reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You could take any famous work and someone could be offended @CAPS5 it because it displays something contrary to their beliefs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the possibility of offense without independently organizing the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But this does not mean that that work should be banned!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Turns the example of offense into the first body argument against banning."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Banning a book would mean total rejection to the author's thoughts and opinions, and everyone has a right to those.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the argument against banning without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The censorship of any work is unconstitutional because as citizens of the @LOCATION1 we have total freedom of the press.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct freedom-of-the-press reason within the body."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You simply can't apply censorship because whether you keep it on the shelves or not, people are going to be offended.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the preceding argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, as shown in @PERSON1's @CAPS4 @NUM2, the censorship of books could lead to a society unable to have a real knowledge of the past and the feelings and thoughts of the people of that age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_reason",
+      "reason": "Signals and introduces another distinct argument, concerning society’s knowledge of the past."
+    },
+    {
+      "sentence_id": 10,
+      "text": "To me, 'offensive' books, movies, and music are not bad, they are merely a stimulant for debate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Begins a distinct body idea about offensive works prompting debate."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They can allow you, rather than just the author, to express your feelings on what was presented in the works.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the debate idea with an explanatory detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But to completely remove the cometition of the debate would be sabotage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the debate idea to the consequence of removing the works."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERSON2 @LOCATION1 that 'if I have the right to remove that book from the shelf...then you also have exactly the same right and so does everybody else.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_support",
+      "reason": "Introduces a quotation that develops the debate section’s case against removal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS5 saying this she is expressing that if we all could go into a library and remove the books, magazines, movies, or music that we do not like, then there would be absolutely nothing left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "quote_explanation",
+      "reason": "Explains how the quotation supports the argument about unrestricted removal."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Every work would be remove because at least one person is offended @CAPS5 every work of the sort.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the quotation without a separate structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Therefore, to allow books to be read, music listened to, and movies watched is to allow everyone the freedom of writing down their thoughts or stances.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_conclusion",
+      "reason": "Draws a conclusion from the removal example and completes this argument group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The censorship of any work, anywhere, is allowing for the 'shutting up' of ideas.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the general censorship claim after the preceding argument’s conclusion, repeating the essay’s established position rather than advancing a clearly new group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "These ideas are the ones that keep society going @CAPS5 making us think and helping to formulate our opinions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about ideas with an explanation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS5 allowing this we are creating future generations of great thinkers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the ongoing discussion of ideas."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In this case, @CAPS5 keeping books, magazines, and music on the shelves, we can continue to 'learn from the past' and utilize the information and ideas that have been used throughout history",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier knowledge-of-the-past reason without clearly reconnecting it to the intervening discussion of ideas, leaving the ending without an integrated close."
+    }
+  ]
+}

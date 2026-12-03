@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1, @CAPS1 you know that @PERCENT1 of @CAPS2 spend to much time on their computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a direct salutation and opens the letter by framing the issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I belive people should spend more time outside with their family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position early, giving the letter a clear direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This can certainly lead to brain problems, hard time seeing and the biggest thing is death.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the major problems that the following body discusses."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First of all there are people with brain problems because they are on the computer to much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the first reason from the preview and begins its development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When they are out with their family they think of their computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the current argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "People stay on their computer for a non-stop amount of time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a claim within the existing argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "In a resent survey it showed that teenagers stay on the computers the most.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting information within the current idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Most people don't have a life outside their computer room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the computer-use argument without introducing a distinct structural move."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Most of all eye doctors have been getting call from parents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Shifts from the first reason toward the previewed vision concern."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They are worried that their child/children have a hard time seeing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the vision concern within the new idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I interviewed an eye doctor and this is what he had to say, \"I had one child come into @CAPS3 office and he had the hardest time seeing\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the vision concern."
+    },
+    {
+      "sentence_id": 11,
+      "text": "He asked the kids mother why is he having a hard time seeing and she said, \"@CAPS3 son spends on average of three and a half hours on the computer.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the vision argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The child had to get a pair of special glasses so that he could see better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an outcome to the example without a distinct organizing role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "These glasses aare really expensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the vision example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I have read about children and adults deing from using the computer to much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Begins the previewed death-related reason after developing the vision concern."
+    },
+    {
+      "sentence_id": 15,
+      "text": "They have fried their brain from using the computer to much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the current reason with a supporting claim."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Their brain tells them to do things that are illegal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the death-related argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "For example: breaking in homes, killing people, and high sacking cars.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the current idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I heard one kid used the computer to much that he started to kill people and got shot by a cop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example supporting the current argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The more people die from using the computer to much the higher the death toll will be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the death-related claim without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 20,
+      "text": "It is now or never @CAPS3 friends out there to work together on cutting down on how much we use the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "call_to_action_closure",
+      "reason": "Turns from the developed reasons to a concluding appeal for collective action."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I'm sure that no one wants to be part of the death toll until we really have to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_reinforcement",
+      "reason": "Reinforces the concluding appeal by recalling the essay's major concern."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It is time to go outside and have fun with your family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the proposed action as the letter moves to its ending."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They miss spending time with you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail supporting the concluding appeal."
+    },
+    {
+      "sentence_id": 24,
+      "text": "So get off your butt and go outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_call_to_action",
+      "reason": "Provides a direct, emphatic call to action near the end."
+    },
+    {
+      "sentence_id": 25,
+      "text": "But wait, make sure you trun your computer off so that you are not temted to go back on it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a concrete final instruction that completes the call to action."
+    }
+  ]
+}

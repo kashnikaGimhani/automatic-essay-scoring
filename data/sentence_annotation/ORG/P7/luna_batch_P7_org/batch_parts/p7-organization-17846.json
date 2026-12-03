@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One nice sunny day I was traped in a doctors office with no air conditioning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor's-office setting and uncomfortable situation that the patience episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "this doctor�s office had @NUM1 chairs in the dirty waiting room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the waiting room without creating a distinct progression or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was already cramed in the room with about @NUM2 people for @NUM3 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the crowding and wait that explain the difficulty of remaining patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was trying to be patient but the patience was wearing off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the established wait by showing the narrator's patience beginning to fail."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Sweat dripped of of my face on to my black @PERSON1 short-@CAPS1 shirt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds physical detail to the scene without distinctly advancing or connecting the events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was starting to get hot and mad, but I kept my patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows the growing discomfort while establishing that the narrator continues to endure the wait."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I know if I was going to get mad even more, it wouldnt help or make the time faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator's increasing anger would not help, connecting the discomfort to the choice to remain patient."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then all of a sudden, �creeeeeck,� the door opened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the door opening, a new event after the narrator's efforts to stay patient."
+    },
+    {
+      "sentence_id": 8,
+      "text": "A tall white woman with green schrubs on said, �@CAPS2.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the door-opening event by introducing the woman and her announcement."
+    }
+  ]
+}

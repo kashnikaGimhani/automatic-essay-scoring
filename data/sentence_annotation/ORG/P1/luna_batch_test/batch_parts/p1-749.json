@@ -1,0 +1,312 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, Have you ever forgot the book you needed for homework?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and an opening question to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Did you ever miss the newest episode of your favorite show?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A second attention-getting question, without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well, all these things and more can be solved by using the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_to_thesis_transition",
+      "reason": "Connects the opening questions to the essay's focus on computers."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The computer gives us all the things we need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim within the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Whether that's information, games, or online friend chatting websites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples of computer uses without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The computer is necessary for our society today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the essay's overall position before the supporting reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Countless times I was in desperate need for information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the information-access reason developed in the following sentences.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Countless times I was in desperate need of information."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If I'm doing a school report on animals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the information-access group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I can just go on the computer and search whatever I want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example of finding information online."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There's no more need for driving to the town library and then searching through countless books and encyclopedias.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the information-access argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I just think that that is a waste of time, when you basically have everything you need twenty foot away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the convenience claim within the same idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And it's in your house!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis to the preceding convenience detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There is no more need to search for hours through biographies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example in the information-access group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If you need to know state capitals, you can find it in no time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of quick information access."
+    },
+    {
+      "sentence_id": 14,
+      "text": "To me, that's a life saver.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly evaluates the preceding examples without shifting the organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Not only can computers help you with information, it can make school projects so much easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from finding information to a distinct, related benefit: completing school projects."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In my own experiences, I've needed pictures on school projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the school-project reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Instead of drawing it, the internet can save time and effort.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the project example with a specific benefit."
+    },
+    {
+      "sentence_id": 18,
+      "text": "All you need to do is print out the pictures!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "However, if you have an essay that's, let's say, supposed to be ten pages who wants to write all that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another schoolwork example within the same reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "With a computer, you can type it out in half the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of using a computer for the essay example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Then, when done, you can print it, or even send it straight to your teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a connected next step in completing schoolwork."
+    },
+    {
+      "sentence_id": 22,
+      "text": "But, if it's not finished, you can save it on a thumbdrive, and use it on any computer you want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related capability to the schoolwork discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "All in all, that's a huge help.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Summarizes and closes the school-project benefit before the next major reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My final reason why computers are good, is that they serve instant pleasure.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Clearly signals the final major reason and begins a new idea group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Computers have millions of games that a kid can play for free.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the instant-pleasure reason with an example."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Also, it has many website, like @CAPS1, or @CAPS2, that let you interact with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example of online entertainment and interaction."
+    },
+    {
+      "sentence_id": 27,
+      "text": "If you need to tell them something, there is no need for a phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands on the online-friends example within the same group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Plus, if you miss certain shows, or want to watch music videos, there are websites for that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the instant-pleasure group."
+    },
+    {
+      "sentence_id": 29,
+      "text": "As a kid, I'm usually never home because of sports and school activites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides personal context for the following missed-show example."
+    },
+    {
+      "sentence_id": 30,
+      "text": "If I miss something on @LOCATION1, it is almost definitely going to be on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example of using a computer to watch missed shows."
+    },
+    {
+      "sentence_id": 31,
+      "text": "You don't have to wait a week or so before they replay that episode.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the convenience in the same example."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Who wants to do that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question reinforcing the example, without a distinct structural role."
+    },
+    {
+      "sentence_id": 33,
+      "text": "In the end, I think computers benefit people around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and restates the overall position after the body reasons."
+    },
+    {
+      "sentence_id": 34,
+      "text": "No more driving to libraries, or going out and buying games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recalls supporting examples in the closing without disrupting the essay's progression."
+    },
+    {
+      "sentence_id": 35,
+      "text": "The computer has everything you want for free.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a closing claim supporting the overall position."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Basically, I think the computer is a huge time and effort saver that every household needs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position as part of the conclusion."
+    },
+    {
+      "sentence_id": 37,
+      "text": "It definitely benefits society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends the letter with a concise final reaffirmation of its central claim."
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, I believe computers are a huge benefit to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a letter salutation and states the writer’s position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I myself have a computer; it is very important and useful to me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Over @PERCENT1 of the families in our town own at least one computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting fact within the introduction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers are a great source of information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Introduces the information benefit that the body develops next."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They also allow you to talk to people, even if they are far away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another benefit in the introductory list."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They are also very convenient and easy to use, in mu opinion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a benefit to the introductory list without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Based on these positives, @CAPS3't you agree with my opinion?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introductory_transition",
+      "reason": "Closes the introductory overview and leads into the body’s development of the stated benefits."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers are a great source of information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Returns to the previewed information benefit to open the first developed body section."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Unlike books, which you must find and buy, there is an enormous amount of information just a mouse click away!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the information benefit with a comparison."
+    },
+    {
+      "sentence_id": 9,
+      "text": "With computers, you can learn about far away places and people without having to visit or talk to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the information section."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Let me compare this to a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a local comparison but does not establish a distinct larger organizational relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Let's say you wanted to do research on @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the book comparison."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You would have to go to the library and search for a book about him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And what would you do if you couldn't find one about him?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example with a question."
+    },
+    {
+      "sentence_id": 14,
+      "text": "With a computers you could type \"@CAPS2 of @PERSON1\" into a search engine and receive of information in under a minute!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the book-versus-computer example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I love saving time, and computers help me do that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit within the information discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They also augment the information I use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail about information access."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Another astounding development in computer technology is that you can talk to other, no matter where their location is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Signals a shift from information access to the distinct communication benefit previewed in the introduction."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Email is extremely faster than writing a letter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the communication section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "having to pay to travel.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "This standalone fragment has no clear connection to the email comparison or the communication argument, disrupting the local progression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Who @CAPS3't like that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the communication discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Computers are very convenient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Clearly opens a separate convenience section after the communication argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "You can surf the internet, talk to people, and much more from the comfort of your bedroom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of convenience within that section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There are jobs that you can do from home on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related example within the convenience section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "No need to go anywhere to work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the work-from-home example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "My uncle is one of those people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the work-from-home point to a personal example."
+    },
+    {
+      "sentence_id": 26,
+      "text": "He is s stockbroker, and operates his whole job from the computer in his house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the personal example."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It is a convenient and a well-paying job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I asked him what he thought of his job.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up a quotation within the example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "He said, \"I love my job because I can work when I want to work, and from the comfort of my home.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the quotation supporting the convenience example."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS3't you want to have his job?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question following the example."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I would most definately.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the preceding question without a distinct organizing function."
+    },
+    {
+      "sentence_id": 32,
+      "text": "In conclusion, computers are very beneficial to us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the conclusion and restates the overall position."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Did you know computers were first invented by @ORGANIZATION1 to perform calculations that were very long?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conclusion_interruption",
+      "reason": "After the conclusion begins, this introduces a new historical detail and interrupts the essay’s closing progression."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Look at what they have involved into @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the historical aside without a distinct organizational function."
+    },
+    {
+      "sentence_id": 35,
+      "text": "They bring us information at amazing speeds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a benefit as part of the conclusion."
+    },
+    {
+      "sentence_id": 36,
+      "text": "They let us talk to people all over the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a benefit as part of the conclusion."
+    },
+    {
+      "sentence_id": 37,
+      "text": "They are very convenient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a benefit as part of the conclusion."
+    },
+    {
+      "sentence_id": 38,
+      "text": "These are major benefits to society, and everybody should embrace computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Synthesizes the listed benefits and ends with a final appeal."
+    }
+  ]
+}

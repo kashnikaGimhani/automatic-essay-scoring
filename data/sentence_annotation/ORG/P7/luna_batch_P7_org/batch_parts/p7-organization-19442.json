@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In my thirteen years of expirience I have road many roller coasters, and when there is a rollercoaster these is normally a two hour wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the usual roller-coaster wait, providing context for the unusually long wait in the specific ride experience that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In the @DATE1 @NUM1 I took my best friend @PERSON1 to \"@CAPS1 @CAPS2,\" and we had just gotten in line for a ride called \"The @CAPS3.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing and the ride line that the subsequent delays and waiting develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When we got to the entrance @CAPS4 said a forty-five minute wait so we got in line and the ride broke down for over three hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Moves from the posted wait and joining the line to the breakdown, establishing the central unexpected delay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally the ride was up and running but @CAPS4 took another half hour for testing and when that ended @CAPS4 was a two hour wait in the back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the breakdown into successive testing and a further reported wait, advancing the episode toward the riders' eventual turn."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We were at the front so @CAPS4 didn't realy affect us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Explains how being at the front reconciles the reported two-hour wait with their own position in the line."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We finaly road that ride and was totaly worth @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the established wait by showing that they rode the anticipated ride and reflecting on its payoff."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Most of the lines later that day were small but thats still one hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the completed ride to later lines that day, extending the account and contrasting their shorter waits with the earlier delay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I just hope next time that ride doesn't break down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the ride's breakdown, linking the final hope to the central difficulty of the experience."
+    }
+  ]
+}

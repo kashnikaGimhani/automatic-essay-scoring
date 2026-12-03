@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Write in your own say about patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct relationship among the story events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@PERSON2 and his mom are on their way to @CAPS1 @CAPS2 @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes their destination and travel situation, which the later waiting and delays develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@PERSON2 been waiting his whole life to go there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains why reaching the destination matters and gives significance to the delays that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Bill�s mom gets a call from cousins, @PERSON3, bob and @PERSON1,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the first interruption to the trip, beginning the series of requests that delays the arrival."
+    },
+    {
+      "sentence_id": 4,
+      "text": "his cousins ask can they go?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The cousins’ request explains the call’s relevance and sets up the mother’s decision."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERSON2�s mom say sure.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Fulfills the cousins’ request and leads into their being picked up."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON2 is patient boy so he just lets it go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the added delay to his patient response, developing the story’s central situation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Still patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reasserts that he is patient immediately after the preceding sentence already states that he lets the delay go, without advancing the episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Once @PERSON2�s mom gets his cousins, his mom gets another call from his five friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from picking up the cousins to a new interruption, extending the sequence of delays."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They all ask the same question his cousins ask.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the friends’ request to the cousins’ earlier request while establishing a new group to pick up."
+    },
+    {
+      "sentence_id": 10,
+      "text": "His mom says yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Resolves the friends’ request and leads to the explanation of the resulting travel delay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They each live in a different place far apart, so it will take twenty minutes to get to each house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why collecting the additional friends lengthens the trip and delays reaching the destination."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finaly there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks arrival after the earlier pickup delays, shifting the story to @PERSON2’s reaction."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERSON2 is so mad but is still patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows how his response changes from letting earlier delays go to feeling mad while remaining patient."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When his mom gets another call @PERSON2 says who is it now !?!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces another call after arrival and develops his reaction to the repeated interruptions."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Its his dad calling to say.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Identifies the caller and sets up the information that explains the next change in the situation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I�m at the @CAPS3 with @PERSON2�s brother and sister, where are you?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Reveals that the father and siblings are already at the destination and asks where the traveling group is, prompting the mother’s response."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@PERSON2�s mom responded, I palling in now",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Answers the father’s question and reconnects the call to the family’s trip toward the destination."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS4 is my story about patients.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Shifts from the mother’s response to an unconnected statement about the story, leaving the narrative without a connected closing."
+    }
+  ]
+}

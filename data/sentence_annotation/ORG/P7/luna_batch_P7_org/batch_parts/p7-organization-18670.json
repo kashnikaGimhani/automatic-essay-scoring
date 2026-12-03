@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My mom is very patient woman.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the claim about the mother’s patience that the following homework example develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She shows it by helping my brother @PERSON1, with his homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the homework-helping situation as the example supporting the opening claim."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@PERSON1 hates every thing about doing his homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the difficulty that explains why helping him calls for patience."
+    },
+    {
+      "sentence_id": 3,
+      "text": "He hates, doing his math, reading, but most of all he hates, spelling.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the homework difficulty with specific disliked tasks, leading into the explanation of his resistance."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When my mom is helping him with all three of thoose things she shows patience because since he hates all of thoos homework assignments he doesn�t always do them without a sit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects his dislike of the assignments to his difficulty completing them and to the mother’s patience while helping."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When he does throw a fit she is very patient with him and works on it with him until he is done",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the example from his resistance to her continued help through completion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "that is how my mom shows patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the opening claim and summarizes how the completed homework episode demonstrates her patience."
+    }
+  ]
+}

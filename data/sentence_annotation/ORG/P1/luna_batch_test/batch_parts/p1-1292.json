@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I have some arguments to tell you how computers aren't all bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and establishes the letter's position as an opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One you can use them to get information for a project, talk to your friends, or learn about something you have never known before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first argument is that most people use there computer to get information for a project they have to do for class.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly begins the first body reason, returning to the project-information point in the preview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example, they could need information for a country like @LOCATION2, @LOCATION3, @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There are many way you can get this information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the existing information-research discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So if you didn't have a computer where could you get all this information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with a question, without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you get it from a it might not have what you are looking for your project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the comparison within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Had the computer here a bigger range of knowledge then a have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Remains on the first reason; its wording does not establish a separate organizational disruption."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My second example, is you can talk to your friends you haven't seen or talked to in a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals and begins the next previewed reason about communicating with friends."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are many ways you can do this",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces details within the communication reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "On @CAPS1, @CAPS2, twitter, yahoo.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the current reason rather than advancing the essay structure."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You could always because it is always better to make new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim related to the communication discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Even better to a family member.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same relationship topic and does not create a new structural group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I know it is alot better to talk to a family because they already know you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further detail within the communication reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finally, it is always better out something you never knew before or something you have been wondering about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals the final previewed body reason about learning new information."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But you could always go on google, ask or wikipedia.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the learning reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They can all help you you have been looking for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the existing reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But that doesn't mean you can't find it in a book either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related qualification to the learning discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They are chalk full of answer and ideas that can help you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the book comparison within the same idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "My conclusion, is that you can always find ways to get the answer you need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly begins the conclusion and recalls the essay's information-seeking theme."
+    },
+    {
+      "sentence_id": 20,
+      "text": "But that also doesn't mean that you should be sitting on the computer when you could be going outside, or playing with our friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_qualification",
+      "reason": "Adds a final qualification that returns to the prompt's concern about time away from offline activities."
+    },
+    {
+      "sentence_id": 21,
+      "text": "And nothing is better then spending your time outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the concluding point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "So use the time on the computer better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_recommendation",
+      "reason": "Moves from the conclusion's qualification to a closing recommendation."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Then go out side and enjoy the outdoors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Provides a final imperative that completes the letter's closing thought."
+    }
+  ]
+}

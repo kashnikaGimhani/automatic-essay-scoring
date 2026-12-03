@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 we all know more and more people are using computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and establishes the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some believe that this would be a concern because it affects peoples health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an opposing claim but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that with the advances in technology it would give us positive effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the writer’s position before presenting the reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Here are three reasons why, first would be that with advances in tech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals a three-reason structure that the body proceeds to develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It would teach us to be more intelligent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail for the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Second would be it it would give us the ability to have access to intresting things we can't get at the library like biographics and finally access to communicate online.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_reason_preview",
+      "reason": "The preview blurs the second and third reasons, making the announced sequence unclear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My first reason @CAPS2 I mentioned before was it would give us intelligence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Returns to the first previewed reason and begins its body development."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If we have questions to something we dont know we could search on the computer and find our answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We would learn this and would be able to teach others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the first reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The computer can give us alot of useful information that can benefit us in the future.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My second reason is that advance in tech. would help us because it give us access to helpful website that teaches us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly signals the second body reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Not all information is found in the library the computer has access to biographics educational website and most important the access to educational advances for example online tutoring for students with difficulties in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples developing the second reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My third and final reason why advance in tech. would and could benefit us is that it gives us access to online communication.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the third and final reason, completing the announced sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some people will have e-mail for good reason for example teachers have e-mail for educational cause if a student is having problem in work, the student simply send the teacher a e-mail of the what the students difficulty is and what the student can do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the communication reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That is all I have to say for now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Signals that the body has ended and provides a clear local closure."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I hope you think about this",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends with a direct closing appeal to the reader."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, it has come to my attention that more and more people use computer, but not everyone agrees that this benefits the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and frames the issue for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I strongly believe that computers do benefit society for three reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States the position and signals an organized set of reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First, computers are a great source to do school work on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Introduces the first reason from the announced sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers let you learn more information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In addition, computers are a great way to keep in touch with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Signals another reason in the initial overview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Clearly you can see why computers have positive effects on people and society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the overview before the essay develops its reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My first reason why I believe computers benefit society is because computers are a great source to use do school work with.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_reintroduction",
+      "reason": "Restarts the first reason immediately after the overview has presented and closed it, creating avoidable repetition."
+    },
+    {
+      "sentence_id": 7,
+      "text": "An example of this would be if a science teacher gave their class an assainnment to do that had to be typed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the schoolwork reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Its impossible to type an essay without a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Further more, if the project or assignment needs to have information looked up and their is no time in your day to go to a library, the computer is a great source.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the schoolwork discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Now doesn't that make sense?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computers don't just help you with homework, but many people go to college online also.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example of computer use within the same reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My parents don't have enough money to afford me to go to college, \"says @NUM1-year old @PERSON1,\" so I take free course online and they work great!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example supporting the schoolwork and online learning discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "\"@CAPS1 it obvious that computers have a good effect on people?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question without a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In addition to schoolwork, computers are a great place to look when you need information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Clearly moves from the schoolwork discussion to the information reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For example, you have just bought a new house and want to know more about that area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the information reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The computer is an great place to look at updated pictures, and learn about your new hometown.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Sixty-nine percent of people use information from the computer to buy a home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information to the existing subtopic."
+    },
+    {
+      "sentence_id": 18,
+      "text": "People @MONTH1 also want to learn basic information about bears or bees is my belief that the computer is a great source to do learn infromation obviously, computers have a great effect on people and it benefit society.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The sentence shifts from the information example into an unclear assertion and a broad essay-level claim, disrupting development of the subtopic."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Lastly, computers are helpful ways to keep in touch with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the final major reason in the sequence previewed earlier."
+    },
+    {
+      "sentence_id": 20,
+      "text": "\"I have my whole mom's side of the family living in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the family-and-friends reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "When I get to use the computer to keep in touch with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example; no distinct organizational function is evident."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I feel closer and part to keep in touch with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "i feel closer and part of one big happy family,\" @PERSON2 of @STATE1, @NUM2, says.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quotation supporting the current reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "People who have family living in other states, countries and even other countries, don't get to see eachother every day of the year @CAPS2 is why computers can help, the people keep in touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the family-and-friends argument with a related explanation."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Another example would be if your mom or dad went away for a few days, weeks or months and you wanted to talk to them of ten.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another related example within the same reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "A good way to do that would be using email or instant messaging.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example with a relevant detail."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Therefore, i strongly believe that computers are great for people and do benefit the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a return to the central position and begins the essay's conclusion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "to sum it all up, computers benefits society and have possitive effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Explicitly signals a summary that reinforces the essay's overall conclusion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Computers are great sources to do school work, they give you information your looking for, and are great ways to keep in touch with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the three major reasons in the order established earlier."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Clearly you can see why I strongly believe that computers have a strong and possitive effect on people and benefit the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Returns to the thesis to provide a clear final statement of the position."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Thank you!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional closing for the newspaper letter."
+    }
+  ]
+}

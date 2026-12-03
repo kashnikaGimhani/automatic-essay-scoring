@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, @CAPS1 you want to learn good hand-eye coordination?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and begins the letter with a reader-directed opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 you want to have the ability to learn about far away places?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And @CAPS1 you want to talk online with other people?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the opening questions."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If you said @CAPS3 to all of these questions then using a computer is the way to go!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Gathers the preceding questions into an initial position on computer use."
+    },
+    {
+      "sentence_id": 4,
+      "text": "While using a computer you can @CAPS1 many things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can look up a good healty recipe for your family or find a good relaxing place to @CAPS1 your daliy yoga.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the computer-use discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Although some people say that using a computer cuts down your time for exercising and enjoying nature, but it really doesn't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_transition",
+      "reason": "Shifts from general computer benefits to addressing the exercise-and-nature concern raised in the prompt."
+    },
+    {
+      "sentence_id": 7,
+      "text": "A recent poll was talking at the planet fitness in newington @CAPS2 and it showed that @PERCENT1 of the exercising people discovered planet fitness by the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting example within the exercise discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON1 nature of the department of health and wellness said \"@PERCENT2 of my customers take online corses of exercising at home so that they don't have to be in public.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS3 i know it seems lazy to not go to a gym but, some people are terrified about what others think at them, so its I mean who doesn't want to exerise in the warning conforts of your own home and not have to go to a sweaty old gym?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the existing at-home exercise point, despite its language issues."
+    },
+    {
+      "sentence_id": 10,
+      "text": "All right-minded people would stay at home and exersie from thier computer and not have to go to a sweaty and smelly gym.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same exercise argument without a separate structural contribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So its never.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Ends the exercise point with an unclear, incomplete statement that interrupts the progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS1 you go to a sweaty old gym, or @CAPS1 you stay at your beautiful clean have with the inernet?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "restarted_argument",
+      "reason": "After the preceding apparent wrap-up, reopens the gym-versus-home argument rather than progressing toward closure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Image, as soon as you get up in the well rested, instead of going to a yuchy gym you can stay home and enjoy a relaxing walk out in the comfort of your own home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the at-home exercise idea with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Certently you care about your nose and want to be able to smell a nice warn apple one.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_idea_integration",
+      "reason": "Introduces a smell-related point without establishing how it connects to the gym-versus-home argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But if you dont thats fine too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief follow-up to the preceding detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "So don't go to a gym, stay at home and enjoy your day with your internet!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the repeated stay-at-home argument as a concluding recommendation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I say stay at name and love your internet!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_position",
+      "reason": "Ends by restating the writer's position, providing a clear final statement."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Don't you hate when you come across a book that you wish was never written?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens with the issue of objectionable books and engages the newspaper audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I'm sure we all come to that point in our lives, constant readers, or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general observation without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like a qoute i once read, 'All of us can think of a book that we hope none of children or any other children have taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introductory_context",
+      "reason": "Introduces a quotation that frames the essay's issue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But if I have the right to remove that book from the shelf then you also have exactly the same right and so does everone else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted argument without independently organizing the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And then we have no books left on the shelf for any of us.'                         - Katherine Paterson, Author",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quotation and attribution but does not add a distinct structural move."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you ask me, I think there should be a certain autority to these books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position",
+      "reason": "Moves from the opening quotation to the writer's own position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Maybe if we could make a petition and have at least @NUM1 people sign it then the book could be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_process",
+      "reason": "Develops the position with a specific proposed process for removal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "All of this goes for music, movies, magazines, even bibles in librarys.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the proposal to other materials without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I'm not saying we should make a law that says if one person dosen't like something then no body should have the right to have it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Qualifies the proposal by distinguishing it from unrestricted individual censorship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But as a public if enough people all agree we shouldn't have something then maybe its best that we dont.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Follows the qualification by clarifying the writer's threshold for removal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We all worry about our children, having to keep a constant eye on them making sure there not getting into something there not supposed to be in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces parental concern as a new reason in support of the position."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Same goes with books and movies, even music and magazines nowadays, and for certain people, even bibles.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Applies the preceding concern to media already listed, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now dont get me wrong, I'm sure we all know that when a child goes to a library and trys to check out an 'inapropriate' book then the checkout counter will deny the child and take the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument",
+      "reason": "Introduces an apparent safeguard that sets up the following limitation."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But just think for a minute here, That doesnt meen the child cant go into the library find a book and just read it there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "response_to_counterargument",
+      "reason": "Directly counters the checkout safeguard by explaining how it can be bypassed."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Theres also the senario where, mind me it @MONTH1 not be your child but with todays crime records then this is very probable, the child could grab a book, magazine, even a film and just steal it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the bypass discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In the long run there are many things we can do to prevent things like this from happening.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_transition",
+      "reason": "Shifts from describing risks to proposing ways to prevent them."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There could be an adult section of the library, not just for '@CAPS1' rated books or films but just a place where we can keep all the books we dont think children should be reading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "Develops the prevention section with a concrete library arrangement."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Still we should definately have the option to petition off books we don't think our children should be reading.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the earlier petition proposal after presenting a different solution, reopening the same point rather than advancing the solutions."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Think what you will but this is my opinion of library censorship, hopefully its yours now too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay's ending and restates its public persuasive purpose."
+    }
+  ]
+}

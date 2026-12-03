@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I amwriting a story about a time when I was patient,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience experience that the subsequent account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When I was in @NUM1 grade I went to @CAPS1 @CAPS2 in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes when and where the meal episode begins."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I ordered with my mom and dad and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from arriving at the restaurant to the waiting that drives the episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The waiter said about @NUM2 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Provides an expected wait time that frames the later delays."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Our food didn�t come after @NUM2 minutes or @NUM4 or @NUM5 or @NUM6 or even @NUM7 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Extends the established wait through successive missed time expectations."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Our food came after an hour and @NUM8 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the prolonged wait established by the missed time expectations."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All the time i was waiting  I was getting more and more hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the duration of the wait to its growing difficulty."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I didn�t start complaining or yelling",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows the response to the prolonged, increasingly difficult wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I sat in my seat and waited patiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the episode by showing the patient behavior introduced at the beginning."
+    }
+  ]
+}

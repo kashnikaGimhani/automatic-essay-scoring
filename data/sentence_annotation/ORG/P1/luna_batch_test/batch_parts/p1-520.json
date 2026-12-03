@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, I think computers are good for you because talk online, teach hand eye coordination, and other stuff too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a newspaper salutation, states a position, and previews reasons for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One reason @CAPS9 he helps you with your hand eye coordination for example teach you how you look while typing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Signals the first reason from the opening preview and begins its development."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS3 we don�t learn hand eye coordination we won't know how to do other stuff that @CAPS9 hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The second reason @CAPS9 @CAPS1 you have a webcam you can use @CAPS1 for example when a family member @CAPS9 living in a different state you can see their face and talk to them like you do in person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_transition",
+      "reason": "Marks a second reason, moving the discussion from coordination to communicating with family."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The last reason @CAPS9 searching the web because @CAPS3 you want to get @CAPS4 ticits for a trip look online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_transition",
+      "reason": "Signals the final distinct reason and advances the sequence of the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1's the best way to get them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the web-search reason without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "researcher say @NUM1 out of @NUM2 people say getting online @CAPS9 the best way because you can see when the @CAPS4 take off, when the next @CAPS4 also when to come back home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the web-search reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "All in all I say that compuetrs are a good thing because they help with you hand eye coordination also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_conclusion",
+      "reason": "Signals a concluding summary of the position and returns to a reason from the opening."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 you have a web cam you can see family members from different states and see the face and talk to them like you are talking In person.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure_restart",
+      "reason": "After the essay signals its conclusion, it restarts body development with the webcam reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The last thing @CAPS9 searching the web for @CAPS4 tickets @CAPS3 you want to go somewhere far a way go online and see when the @CAPS4 and comes back because researchers says that @NUM1 out of @NUM2 People say that getting online for @CAPS4 ticket @CAPS9 the best way to get them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_body_after_conclusion",
+      "reason": "Continues the post-conclusion restart by returning to the web-search reason and repeating its earlier development."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Ask your self woild you like to have the web to seach or not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Ends with a direct question that functions as a final appeal to readers."
+    }
+  ]
+}

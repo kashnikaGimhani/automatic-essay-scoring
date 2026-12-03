@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I got sent to my room, also I have sit on my bed and I could @CAPS1 do eny thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the room restriction and inability to do anything, the situation developed by the later request and waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I ask one time to get out and he aded more time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The request to leave causes more time to be added, extending the established restriction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So forl about an hour and a half I has to sit in my room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the added punishment into the resulting period of waiting in the room."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I took a nap for about twenty minits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a distinct activity within the established waiting period, showing how that period continued."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was so bord and then he finily let meat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Moves from boredom during the restriction to its eventual end, closing the sequence of waiting."
+    }
+  ]
+}

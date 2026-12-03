@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computer are good and bad because computers are good because that is a way we can comunicate with other people in different states.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The opening repeats the claim that computers are good without establishing a clear direction for the mixed good-and-bad argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Another reason computers are good because they can keep you out of trouble and can keep you entertained.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_sequence",
+      "reason": "Signals a second reason and briefly continues the essay's positive-argument thread."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are bad because they can become a computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a negative reason that does not form a clear connection to the earlier positive reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Freak and become highper when it comes to computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Breaks off from the preceding claim and leaves the negative idea structurally unclear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers are good because it can do alot of things that other objects cannot do.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_return",
+      "reason": "Returns to a new positive reason after the negative section without connecting it to the prior argument or closing the essay."
+    }
+  ]
+}

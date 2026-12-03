@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What compters stop you from doing is your homework in school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "initial_reason",
+      "reason": "Opens with a recognizable concern about computers, establishing an initial direction for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But when you do something on the computer your not soposes to do, you get stuck on a website you can't get off your screen.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Shifts from homework to getting stuck on an inappropriate website without clearly connecting that concern to the opening reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So what I'm trying to say is to don't stay on the computer than just @NUM1 min.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Signals a concluding recommendation, though the essay does not clearly integrate it with the separate concerns above."
+    }
+  ]
+}

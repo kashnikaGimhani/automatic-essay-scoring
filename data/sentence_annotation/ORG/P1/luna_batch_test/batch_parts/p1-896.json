@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper, This is a letter about how I feel about the effects of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and introduces the letter’s topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think computers are great you can, interact with family and friends, learn about things going on around the world, and it could help you with school work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_preview",
+      "reason": "States the writer’s position and previews the reasons developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First I would like to say that you can interact with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Signals and begins the first reason from the opening preview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You can just go on facebook, @CAPS1, or,myspace and talk, send pics, and comment on other peoples things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the first reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There are many groups you can join too, wich allows you to talk to other people and meet new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can also interact with your family if they have a facebook or @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues developing the first reason with an example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The second reason why computers are not bad is because that there are many websites that you can find different information like science, math, history and all that kind of stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly shifts to the second reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are alot of different topics you can learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the information-learning reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can find information from the weather to where your family history comes from.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the second reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My last reasoning for thinking this way is that many kids do their homework on computers and if people are saying that computers are bad than the parents are not going to allow them to use the computer for educational purposes like homework and projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the final reason and advances to the education topic previewed in the introduction."
+    },
+    {
+      "sentence_id": 10,
+      "text": "There are many other reason why computers have a positive effects of people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_new_claim",
+      "reason": "Introduces unspecified additional reasons after presenting the stated final reason, interrupting the progression toward closure."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But interacting with family and friends, learning about things around the world and your education depends on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_recap_and_closure",
+      "reason": "Returns to the three previewed reasons and provides a concluding recap."
+    }
+  ]
+}

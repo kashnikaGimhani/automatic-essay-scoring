@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computers are good to use because it tells you everything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "States the writer’s position and opens the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Like if you need a number to a restaurant you can just get it off the computer and sometimes when you wanna go on a vacation and if you wanna know how much it cost you go onto the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the opening reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And computers are good because if you wanna travel to different places you can go onto the computer and look for a map and print it out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Introduces another benefit after the first set of examples, advancing the body to a new point."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But sometimes computer are bad because when people go on web sites to chat peoples can be grown ups but talking to little kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrast_transition",
+      "reason": "Signals a shift from benefits to a possible negative effect, giving the argument a recognizable progression."
+    }
+  ]
+}

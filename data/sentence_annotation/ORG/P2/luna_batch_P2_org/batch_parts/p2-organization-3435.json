@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This statment is not right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens by rejecting the quoted position and sets up the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Peolpe should be alound to read what ever they went or linst to or watch what ever movie they went.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_scope",
+      "reason": "States the essay’s broad position and previews its focus on books, music, and movies."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When someone read somthing thats bad they @MONTH1 or not like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So people should not take away books, movies,and music that are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "interim_claim",
+      "reason": "Draws a clear interim conclusion from the opening claims and restates the central position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One thing that peolpe should have a choose of what they read and other stuff.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_reason_opening",
+      "reason": "Introduces choice as a new reason, but leaves the thought incomplete before the essay moves to specific media."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books some people like reading bad stuff beacuse they enjoy it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the books point with an example but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If the person do not like it they should put back and find somthing else to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the book example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now movies are a lot of fun to watch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_shift",
+      "reason": "Clearly signals a move from books to the next media category."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But when you watch a new movie you should rent it first to see if you like the offensive sence or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the movie point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And the age thing yay you should watch a movie with andult if your to young.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_qualification",
+      "reason": "Introduces age supervision as a qualification to the movie point, but its relationship to the preceding rental advice is not developed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Now music is one thing that is offensive should not be takn off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_shift",
+      "reason": "Signals another media category and states the essay’s position on music."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Becasue if you dont like it do not pick it up from the shelves and tell people thats bad music when it could be some great music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an explanation for the music claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Ok there is one thing that can be taken off the shevels is the magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position_shift",
+      "reason": "Marks a clear shift from the general opposition to a specific exception for magazines."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Its bad for people to be reading those tip of magazines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reason for the magazine exception without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "if they went them they should order them offline mail at their house.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a practical detail within the magazine point without distinctly advancing the essay’s structure."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So people should not take off the shelves are books, movies, and music but they can take away magzines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_qualified_position",
+      "reason": "Summarizes the essay’s main position and its magazine exception after the category-by-category discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People like the books and stoffe that have bad stofe in them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Returns to the earlier books claim after the summary, repeating it rather than progressing toward closure."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And there should be no taking off the shevels.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "contradictory_restated_position",
+      "reason": "Restates an absolute ban after the essay has explicitly allowed magazines to be removed, disrupting the qualified position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Thats what i think of if somone toke somthing off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final statement that closes the response, though it does not resolve the conflicting position immediately before it."
+    }
+  ]
+}

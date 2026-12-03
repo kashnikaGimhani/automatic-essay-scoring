@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was waiting in line at @LOCATION1 adventure for a ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the ride-line situation that the later impatience and waiting describe."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was becoming impatience just waiting their.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces impatience as the difficulty that the later calming and continued waiting respond to."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But sudden ly I saw the line move.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The line moving changes the waiting situation and leads into the narrator calming down."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So then I calmed down and waited, when it was our turn to ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the line's movement to the narrator's response and carries the episode through to the ride turn."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I just reilized it was a hour we been waiting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a time detail to the waiting episode without a distinct effect on its progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Under standing in patience means you know why you have to stand their waiting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Shifts from the ride-line episode to a reflection that relates patience to understanding why one waits."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Because you can�t push or shuvie your way to the front of the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives a reason for the preceding reflection by explaining why waiting in line is necessary."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Tolerance means you can�t do or get what ever you wan�t unless you truble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general definition of tolerance without a distinct connection to the ride-line episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can�t hit, cut, push, or shuve to the front of the line, you just have to wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the prior explanation that one cannot push to the front and must wait, restating that point rather than advancing the reflection."
+    }
+  ]
+}

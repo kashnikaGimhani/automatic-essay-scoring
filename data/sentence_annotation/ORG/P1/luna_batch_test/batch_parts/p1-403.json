@@ -1,0 +1,316 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local @CAPS1, I think that computers have a posotive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and states the writer’s position as an opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There is many ways computers can have posotive effects on humans, first computers bring people together and let people interact with each other,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the reasons that the body later develops, including interaction and connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They let people talk to each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the previewed interaction reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers also let people learn about new things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names another reason, but the sentence does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The internet has so much information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the learning reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers also let people do things that they can't do with out computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States another reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Summarizes the position before the body begins, then the essay restarts its argument with the same reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers let people interact with each other.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Returns to the previewed interaction reason and begins its development in the body."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The computers bring people together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the interaction reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "People can use the internet to send emails to each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the interaction reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When you need to write a letter to some one it might take days for them to got it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up a comparison within the email example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But with email they would get it the second you send it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the comparison supporting the interaction reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There is also website like face book that let you talk to your friends",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives another example within the interaction reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "websites like that connect people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the relevance of the preceding example within the same reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "When you and you freind cant talk together you just have to get on you computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the interaction argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers also have web camera, those let people talk to echother.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the interaction reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "and you can see them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the webcam example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "It lets people see the other persons facial expressions and hear the there voice which is better than on a phone and writing a letter to someone",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the webcam example within the interaction reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "thats why computers are a positive effect on people",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the developed interaction argument by linking it back to the essay’s position."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Computers also let you learn about new things when ever you want to find somthing out or if you have a question you go to the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the developed interaction reason to the next previewed reason, learning."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If you someone else they might not know the answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the learning argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Computer let people see pictures and videos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces examples within the learning reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If you wanted to see a picture of @CAPS2 are that you are going into a computer and type it in",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example supporting the learning reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "computers let people see pictures that they couldn't see in real life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the picture example within the learning reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Vidios let you watch things like something funny to cheer up you day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the learning reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If you love a show on to, and you missed it you can find it on computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a further example within the learning reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "That is why computer benifit people positively.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the learning examples and closes that reason group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Computers also let you do things that you couldn't do without.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the third reason previewed at the beginning and starts its body development."
+    },
+    {
+      "sentence_id": 28,
+      "text": "When a teacher asks me to type a paper I always do it on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the third reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "If there were no computers I would have to use a typewriter and if I made a mistake I would have to type the whole thing again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the typing example within the third reason."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Computers also alow you to play music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example of what computers allow people to do."
+    },
+    {
+      "sentence_id": 31,
+      "text": "On the computer you can put a cd in and it will play the music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the music example within the third reason."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Computers alow you to do things that couldnt do without",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the third reason as a brief closing statement for its idea group."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Computers benifit society an have a positive effect on people,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Begins the final recap by restating the overall position."
+    },
+    {
+      "sentence_id": 34,
+      "text": "They let people interact with each other and they bring people together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the first major reason in the concluding sequence."
+    },
+    {
+      "sentence_id": 35,
+      "text": "They let people talk to each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the concluding recap."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Computers also let you learn about newthings.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Continues the conclusion by recalling another previewed and developed reason."
+    },
+    {
+      "sentence_id": 37,
+      "text": "They also let you do things that you couldnt do without.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Completes the recap of the three reasons presented in the body."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Computers have many positive effects on people so I hope you agree that computers benifit soctity",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends the letter by returning to the position and asking readers to agree."
+    }
+  ]
+}

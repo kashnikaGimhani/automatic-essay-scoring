@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was the @DATE1 and I, @PERSON1, had applied for @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the application that motivates the waiting developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had applied in @DATE2 and was patiently waiting for a letter addressed to @CAPS1 @PERSON1 from @ORGANIZATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Identifies the anticipated letter and establishes why the narrator is waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "From the beginning of the @DATE1 I had checked the mail box every day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the ongoing mailbox-checking routine that develops the waiting episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Every day as I ran down the drive way I hoped that day would be the day the letter would come.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Connects the established daily routine to the narrator's continuing expectation of the letter."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was afraid because @NUM1 of the @DATE1 had passed and still no letter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the elapsed waiting time and missing letter to the narrator's fear."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was like waiting for that one moment at the climat of the movie when you think the main character will make his move.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The comparison conveys anticipation but does not establish a distinct connection or stage in the event sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS4 was the first @DATE3 in @DATE4 and l was eating lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account to a specific day and moment before the narrator's renewed expectation and the mail truck's arrival."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I thought to myself \"@CAPS2 is the day it has to be.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expectation for that day that leads into the mail truck and the narrator's rush to the door."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I heard the sound of the mail truck pulling up to our mail bat and botted for the door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the day's expectation into the narrator's response to the mail truck's arrival."
+    },
+    {
+      "sentence_id": 9,
+      "text": "As I met the mail lady she smiled, everyday she sees me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the arrival at the mailbox with the recurring interaction between the narrator and mail lady."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Every day she sees my smile fade as I check the mail for that one letter address to @CAPS1 @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Develops the recurring encounter by connecting the narrator's mailbox checks to the mail lady's observation of disappointment."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She looks at me and says \"@CAPS4 is that day.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Returns to the specific day's expectation through the mail lady's remark, connecting the recurring encounter to the central wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Patience is a hard thing to get, but in the @DATE1 I had had my fair share of patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by reflecting on patience in relation to the waiting experience developed throughout the account."
+    }
+  ]
+}

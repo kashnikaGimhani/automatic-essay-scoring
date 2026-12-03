@@ -1,0 +1,82 @@
+{
+  "annotation_order": 856,
+  "essay_id": 3147,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "organization",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 2,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 2,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 2.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "IN MY OPINION I THINK THAT SOME BOOKS PROBABLY SHOULD BE REMOVED FROM THE SHELVES IF SOME OF THE BOOKS AREW FOUND OFFENSIVE. SOME OF THE MOVIES AND BOOKS PEOPLE FIND OFFENSIVE CAN BE PRETTY BAD AND SAY NASTY THINGS AND STUFF LIKE THAT.      SOME MUSIC CAN BE PRETTY OFFENSIVE TOO BECAUSE IT CAN SAY NASTY THINGS AND THINGS LIKE THAT BUT NOT ALL MUSIC IS BAD.. IT DEPENDS ON THE KIND OF MUSIC YOU LIKE TO LISTEN TO IF IT SAYS NASTY THINGS BECAUSE THERE IS MANY DIFFERENT TYPES OF MUSIC TO LISTEN TOO.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "IN MY OPINION I THINK THAT SOME BOOKS PROBABLY SHOULD BE REMOVED FROM THE SHELVES IF SOME OF THE BOOKS AREW FOUND OFFENSIVE.",
+      "start_char": 0,
+      "end_char": 124,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the position on removing offensive materials, establishing the essay’s central direction.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "SOME OF THE MOVIES AND BOOKS PEOPLE FIND OFFENSIVE CAN BE PRETTY BAD AND SAY NASTY THINGS AND STUFF LIKE THAT.",
+      "start_char": 125,
+      "end_char": 235,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting claim but does not distinctly organize or connect the argument.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "SOME MUSIC CAN BE PRETTY OFFENSIVE TOO BECAUSE IT CAN SAY NASTY THINGS AND THINGS LIKE THAT BUT NOT ALL MUSIC IS BAD..",
+      "start_char": 241,
+      "end_char": 359,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces music as another category of material and qualifies that claim, extending the essay’s discussion beyond books and movies.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "IT DEPENDS ON THE KIND OF MUSIC YOU LIKE TO LISTEN TO IF IT SAYS NASTY THINGS BECAUSE THERE IS MANY DIFFERENT TYPES OF MUSIC TO LISTEN TOO.",
+      "start_char": 360,
+      "end_char": 499,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts from whether offensive music should be removed to listeners’ preferences and music variety without resolving how those points relate to the position.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

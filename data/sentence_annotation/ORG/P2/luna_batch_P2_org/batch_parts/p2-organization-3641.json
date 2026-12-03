@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that if you are at a library or movie store, or where ever and there are books,movies, magazines, or cd's that you think are offensive that they should most likley be taken off of the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a clear position that gives the response an organizing direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever walked into a store and seen something not approprite for little kids, and you get a little embarassed yourself?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises an illustrative scenario without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I know I have at least one point and time in my life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal experience to the example but does not independently shape the essay's organization."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Which is why I believe that it should be removed from the store, or at least the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Connects the preceding example back to the position and completes that idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I always try to think of how my grandparents would feel if they new what kind of music most teen's are listening to today.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Moves from the personal store example to a new music-and-grandparents discussion without integrating the shift into the preceding argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There is so much terrible language and talking about violence and bad things that really just isnt appropriate for anyone to hear, or even talk about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music discussion with supporting details but has no distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Some people feel differant about this, and some people take it a little to serious, but you have to remember everyone has their own opinion",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_closure",
+      "reason": "Introduces a qualification at the end without resolving its relation to the position or providing a clear concluding closure."
+    }
+  ]
+}

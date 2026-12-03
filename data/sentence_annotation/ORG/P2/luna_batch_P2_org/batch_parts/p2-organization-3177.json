@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The way i see it movies or books shouldnt be taken off the shelf .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens by stating the essay’s position on removing books and movies."
+    },
+    {
+      "sentence_id": 1,
+      "text": "becouse it should be up to ower own right to take a movie or to tonot take the movie .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also music such as country or sad music ant like movies or books how can u take music of the radio u canot do it .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Introduces music as another kind of material and extends the discussion beyond books and movies."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Becouse it dnt matter what u do with the radio shut it off turn it down or change the chanel with the way the world is now days there will all ways be things on the radio that u wont wanna hear and there will be things that u do wanna hear ,thats my opinion about movies and music",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Declares the discussion of movies and music to be the writer’s opinion, but the next sentence reopens the argument with a new, conflicting claim."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also if there was any way to keep movies away i would probaly have it done there are goood movies and there are bad but one movie that is afensive and shy is (shylo) about the old man hittin the dog and stuff thats verry afensive to some one that was raised around beetings.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "After arguing against removal, shifts to wanting movies kept away and gives an example without resolving the conflict with the earlier position."
+    }
+  ]
+}

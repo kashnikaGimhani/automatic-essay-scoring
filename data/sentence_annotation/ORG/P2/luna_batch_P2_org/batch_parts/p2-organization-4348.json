@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I disagree with library censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position on the essay’s central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Every person should be allowed to produce their reflection of their believes or ideas.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting principle without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If certian books found offensive were to be removed from libraries then there would be nothing left for anyone to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "initial_reason",
+      "reason": "Develops the opening position with an initial reason against removing books."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If parents are concerned with what their children are checking out from the library to read then they should read it before their child to see if they think it is appropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces parental review as a distinct response to concerns about children's reading."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In my opinion children should be able to read what ever they like and by doing that they can teach themselves many things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about children's freedom and learning without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books can also help children to escape from every day life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Introduces a new, identifiable benefit that is developed in the following sentences."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Admitedly, children should not always escape, or use reading to hide from real life, but occasionaly they need too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the escape argument without disrupting its progression.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Admiteedly, children should not always escape, or use reading to hide from real life, but occasionaly they need too."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I know as a young child when things were not going so well I could always turn to reading to get my mind off of the bad things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the escape idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If children are allowed these escapes they can do better on their school work and with their peers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an outcome connected to the escape argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Reading can help a child to expand their imaginations.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Clearly opens another benefit-based idea group after the escape discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If a child reads a couple times a day it is proven that said child will do better in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting claim within the imagination and learning discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "No one likes boring people, and how can you be boring with such a wide imagination?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical illustration without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It is impossible!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the preceding point but does not meaningfully advance or organize the argument.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " It is impossible!"
+    },
+    {
+      "sentence_id": 13,
+      "text": "In recent online polls, parents who's children can access books say that their children to better in school and in every day life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to school and daily-life benefits already raised in the escape discussion, scattering that reason after the imagination group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "By reading, these children can easily expand their vocabularies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the poll-based learning claim."
+    },
+    {
+      "sentence_id": 15,
+      "text": "With this knowlege they can learn with less difficulty and can excell in acedemics with ease.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the learning detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In conclusion, If certian books are censored from the libraries they will be inavailable for children to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals the conclusion and returns to the central consequence of censorship."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Children need books to provide an escape, to expand their imaginations, and to help them in school and life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Collects the essay's main benefit groups into a closing summary."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Do not let libraries censor books!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "call_to_action",
+      "reason": "Ends with a direct appeal that reinforces the essay's position for its public audience."
+    }
+  ]
+}

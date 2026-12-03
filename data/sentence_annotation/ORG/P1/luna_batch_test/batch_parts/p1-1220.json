@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "To whom it @MONTH1 concern: I will agree that computers have caused many people to spend less time outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and establishes the position that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "However, it has kept kids inside instead @ORGANIZATION2 on the streets causing trouble.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers have become a part @ORGANIZATION2 our everyday life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general claim within the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some use it to stay connected with family or to reconnect with old friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail about computer use."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Experts say it's bad but the @ORGANIZATION2 gives us a computer class in @ORGANIZATION1?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Introduces the school-use reason before the letter develops its street-safety and family reasons, leaving that topic interrupted until it is revisited later."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We learn keyboarding skills.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail about the briefly introduced school topic."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@ORGANIZATION3 techniques and how to research any topic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the school-use idea."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@ORGANIZATION1, itself has influenced computer use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the school-related claim but does not independently establish an organizing relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If we could travel back in time, we would most likely see kids hanging around the streets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins the street-safety reason after the opening's concern about children being outside."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Now-a-days, kids spend a lot @ORGANIZATION2 time inside, on the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the street-safety discussion with a related observation."
+    },
+    {
+      "sentence_id": 10,
+      "text": "This isn't necessarily a bad thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the writer's view within the existing reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I bet you, or your parents, or maybe even your grandparents used to hear @ORGANIZATION2 gangs or fights going on in the streets.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the street-safety idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now that computers have become an important item in many people's lives you don't hear those types @ORGANIZATION2 things as much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same street-safety argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I'm not saying they don't happen but you don't hear your child come home and talk about gangs and fights.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies and elaborates on the preceding point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Therefore, being on the computer isn't that bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the street-safety section to a clear local conclusion before the next reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In history you probably learned about immigrants coming over to @LOCATION1 to get away from their ruler.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Introduces a distinct family-connection reason after closing the street-safety discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Well, not everyone was able to come.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the historical setup for the family-connection reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some people have family in another country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Due to time difference, it is hard to stay in touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the difficulty that the following example addresses."
+    },
+    {
+      "sentence_id": 19,
+      "text": "My mother came over here when she was @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal example within the family-connection reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The rest @ORGANIZATION2 her family still lives in @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context to the personal example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "To stay in touch they email or @CAPS1 chat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting detail in the same idea group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The five hour time difference makes it difficult to know when to call.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the communication difficulty."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The invention @ORGANIZATION2 computers has made it easier to catch up with family!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Concludes the family-connection reason by linking the example back to the benefit of computers."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Most importantly, the use @ORGANIZATION2 computers is influenced in schools.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Clearly signals the next major reason after the family discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "My @ORGANIZATION1, @ORGANIZATION1, has a computer class, where we learn how to skillfully type.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the school-use reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We are also taught how to correctly cite and research work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the school-use idea group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "This is helpful because if we don't know this information we could plagiarize and plagiarism is illegal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the value of the skills described in the preceding sentences."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Frequently, teachers give us projects that ask for computer use..",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the school-use reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Either we have to look something up for specific, accurate information or we have to type a @ORGANIZATION3 document.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the computer tasks associated with the projects."
+    },
+    {
+      "sentence_id": 30,
+      "text": "As well as using the the online @CAPS2 book instead @ORGANIZATION2 taking it home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the school-use discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "After reading all the facts, I'm sure you will agree that computers can benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay-wide conclusion and returns to the persuasive purpose."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Students stay off the streets and only cause trouble with siblings at home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the street-safety reason in the concluding section."
+    },
+    {
+      "sentence_id": 33,
+      "text": "People won't feel like they've left or lost their family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the family-connection reason as part of the conclusion."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Schools influence computer use to help us learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the school-use reason, completing the conclusion's review of the main points."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Certainly you cannot disagree with me!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final persuasive closing to the letter."
+    }
+  ]
+}

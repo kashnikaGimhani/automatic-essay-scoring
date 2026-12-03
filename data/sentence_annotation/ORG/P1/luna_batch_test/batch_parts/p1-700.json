@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper; I bileve that computers are good for our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a letter-style salutation and states the writer’s position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are maney resons as to why I beleve this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_body_reasons",
+      "reason": "Signals that supporting reasons will follow, giving the letter a basic organizing direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One reson is that it makes life easior, it also helps us understand what is going on in our lives today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the ease-of-life and understanding reasons developed later."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If we didn't have computers how would we talk with people without phones and spred news.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "Introduces communication as another reason between the preview and the development of the ease-of-life reason, interrupting the progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers make life easior by maney ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_topic_sentence",
+      "reason": "Returns to the first previewed reason and opens its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, if you needed a docters permition to play a sport, it would be alot easior to send him/her an email telling him/her to send you can email saying you can you can show it to the sports team and they will alow you to play.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the ease-of-life reason with an example but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We can also lirn things about our world today by using the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_previewed_reason",
+      "reason": "Moves from the ease-of-life group to the other reason previewed in sentence 2."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We can go on the internet and go to a news website and look at the wether so we can make plans for the day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning-and-information reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We can find the newest technology \"I phone\" or \"@CAPS1 \".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the existing information group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are some people in the world that don't but have a computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts away from learning and information to computer access, beginning a communication topic that was previously raised but not developed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "For example, my uncle is in the airfore and the only way we can get to talk to him is through the computer because they don't alow phones.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example for the communication topic."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also if there is a pirson with good news and they want tell a lot of people send an email and forward it to everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another communication example within the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I hope you understand why I beleve computers are a good thing to have in new society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals the conclusion and returns to the central position."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I have that they make life easyor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the earlier ease-of-life reason as part of the closing."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It also helps us understand our life today and it helps us talk to people around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the other major reasons in the closing, linking them back to the essay’s earlier ideas."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I hope you agree on my topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a direct appeal to readers, providing a recognizable letter conclusion."
+    }
+  ]
+}

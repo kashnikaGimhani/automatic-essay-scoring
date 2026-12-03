@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Hi!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_greeting",
+      "reason": "Provides a recognizable greeting appropriate to the letter form."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am writing in which computers are a bad thing to the society or good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_context",
+      "reason": "Introduces the subject and frames the letter's purpose."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that computers are good thing to have around.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position to orient the arguments that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They help us in a lot of way and they also help us find new friends and new updates.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives general supporting details without a distinct organizational role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This is going to be my first opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Signals the first reason, which is developed in the following sentences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think that computers have effects on the society in a good way because people can find @CAPS1 of the latest updates on the weather, society and country's.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an example rather than adding a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It helps the society in a good way because people don't have to look though an old Newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the first reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "All they have to do is click and there there reading it all and probally seeing pics and stuff of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is my second reason why computers are a good effect on the society they help us in a lot of ways on which meeting new people and staying in close good with them and talking with them and sending pics of stuff and you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Marks a shift from the first reason to a second reason, making the essay's sequence recognizable."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My last opinion for computers are a good effect on society is that @CAPS2 you have a buissness or anything you can sell any of your merchandise, keep buiness plans, And also you can make a website for your business after a while @CAPS1 of people will know about it and it would make a really big inpack on your buiness.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Introduces the final reason and develops it as the next distinct idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That was my three opinion on which why computers are good effect on the society and I think that computers are really good effect on the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by recapping the three opinions and restating the overall position."
+    }
+  ]
+}

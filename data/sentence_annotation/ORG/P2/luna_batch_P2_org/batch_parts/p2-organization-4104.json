@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are thousands of books in libraries now a days, some are from @NUM1 years ago.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background detail without establishing a clear organizational direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Books are books, and anyone at any age should be able to remove any type of book off of a shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "The claim that anyone should be able to remove any book conflicts with the apparent opposition to removal later, leaving the central position unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Books, music, movies and magazines are all mad to interest people and what they enjoy reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a broad claim about media but does not clarify the preceding position or establish a reason group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Authors and publishers should not be pentalized for their hard work they achieved.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct author-focused reason for opposing removal."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There are many people in the world, who like all different types of books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Begins a new reader-preference idea group after the author-focused point."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But just because a book has censorship inside the story doesn't mean any human being will enjoy the story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reader-preference point without a distinct structural effect beyond its claim."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I enjoy reading stories about romance, and I'm sure there is censorship inside a romance story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the reader-preference idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I only prefer romance stories, and if every single romance story had censorship and libraries removed the books from the shelves, I wouldn't read any type of book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the personal example into a consequence of removing books."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Because I only enjoy reading about the romance.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "A dependent fragment repeats the preceding sentence's reason rather than advancing the idea, interrupting its progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I only find adults and young adults reading romance stories, and these people have the matureness not to act out about censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Moves from the personal-preference argument to a distinct age-and-maturity reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It's not best to ruin the stories for adults and young adults who like to read about the censorship inside of stories.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_prior_reason",
+      "reason": "Returns to the adult-reader point and applies it to the argument against removing stories."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There many be people who find it so interesting, that if it's based on a true story then they would want to be willing to help the person out based on the situation.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a true-story example whose connection to the preceding maturity argument and broader progression remains unclear."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Don't take away the chance for these authors to succeed more in life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_appeal",
+      "reason": "Returns to the earlier author-focused reason as the essay moves toward its closing appeal."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Let these young adults read about everything they are interested in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Continues the closing appeal by returning to the reader-interest argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I'm sure there are many different people who would be upset if the censored stories were eliminted from the shelves in libraries",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure",
+      "reason": "Ends by restating the consequence of removing stories as a final appeal to the newspaper audience."
+    }
+  ]
+}

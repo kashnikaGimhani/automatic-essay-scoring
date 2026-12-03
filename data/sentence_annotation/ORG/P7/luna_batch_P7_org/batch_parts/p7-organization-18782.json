@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One rainy day my dad's leg was brothering him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the leg problem that motivates the trip to the hospital."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He took medican but that didn't work so we took him to the hospitle in coro.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the unsuccessful treatment to the decision to seek hospital care."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They looked at his leg and they told us we had to the hospitel in covent hospitle in @LOCATION1 so we got on our way to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the hospital episode from the initial visit to the instructed trip to another location."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When we got to the hospitle these was like @NUM1 people in the wating room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the family at the next stage, the crowded waiting room, after the trip."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My dad had patience to wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the waiting-room situation to the essay's central idea of the father's patience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When we had to go in the room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Mentions entering the room but does not clearly establish a distinct connection or progression beyond the surrounding events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My dad had to get x-rays.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the examination stage that leads to waiting for news about what was wrong."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He was also had enough patience to wait to see what was wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Links the x-ray stage to the father's continued waiting for the result."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When he found out what was wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Signals a later point in the episode, but the fragment does not explain what was found or create a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He had to wait even longer to see if he had to get surgey on his legs",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Extends the earlier waiting into a new stage, uncertainty about whether surgery is needed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "well after he had all the patience he had to go through surgey.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from waiting for a surgery decision to undergoing surgery."
+    },
+    {
+      "sentence_id": 11,
+      "text": "He had enough patience to go through surgey.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats that he went through surgery, already stated in the preceding sentence, without adding a distinct event or stage."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It is a good thing my dad had all the patience because his legs are all better",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the father's patience and surgery to the outcome that his legs are better, resolving the opening problem."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I didn't think my dad had enough patience.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Adds an unconnected judgment after the recovery outcome, without explaining how it relates to the preceding account."
+    }
+  ]
+}

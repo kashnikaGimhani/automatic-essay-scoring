@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What I think about that is that you have your own thoughts about a book, just because you don't like it doesn't mean that others won't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_claim",
+      "reason": "Opens with a recognizable position that differing opinions should affect whether a book is removed."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There @MONTH1 be something that you like in a book that you don't like in a movie, and there mmay be something that you like in a movie that others @MONTH1 not like in a book that doesn't mean that it should be taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "Shifts between books and movies in a confusing comparison, leaving the relationship to removal unclear and not completing the opening argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "About magazines if there are things in a magazine that you don't want to look at or have your children look at then yes they should be taken off the shelf I mean come on now it's a libary there should be certain things that are up there that's al I'm saying",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a contrary position on magazines without connecting it to or reconciling it with the preceding opposition to removing books, and ends without resolving the conflicting positions."
+    }
+  ]
+}

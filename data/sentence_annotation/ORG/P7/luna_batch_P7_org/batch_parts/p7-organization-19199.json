@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a nice warm sunny @DATE1 day!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing's initial weather, which contrasts with the rain that disrupts it later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We decided we could go pick up every one from my dads house and go to the genesee county farm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the group's plan and destination that the following events develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We got to my dads house and pick up my step brother, step sister, real brother, step mom, and my dad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies who joined the outing but does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We start heading to the genesee county farm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the established plan into the trip to the destination."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We started walking around waiting to see if it was going to rain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the weather-related uncertainty that motivates the next decision."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If it was going to rain that would be a waist of money.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the group is concerned about rain and seeks a way to avoid losing the cost of admission."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We walk up to the ticket booth to see if we could come back tomorrow with the same wrist bands if it starts raining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Turns the concern about wasted money into a concrete inquiry about what to do if rain arrives."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They said no so we decided to stand there and wait a little bit longer then it starts poring down rain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the denied request to the choice to wait, then advances the anticipated rain into an actual problem."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We had to go sit in this metal barn until the rain stopped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows the group's response to the downpour and establishes the sheltering stage that the next events continue."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Meanwhile the barn starts flooding.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a new complication to the group's attempt to shelter from the rain."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Then we get phone calls saying that tornados just hit a few miles away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Raises the stakes during the storm and continues the unfolding sequence of complications."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Finaly it stopped raining and we all go back outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Resolves the immediate sheltering stage and returns the group outdoors."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We waited for the rides to start back up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the group's next effort to continue the outing after returning outside."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Once they finally started back up the rain started back up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects the rides reopening to the renewed rain that changes the group's plans."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So we all ran to the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the immediate response to the renewed rain established in the preceding sentence."
+    },
+    {
+      "sentence_id": 15,
+      "text": "We were soaking wet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group's condition but does not distinctly advance or connect the event sequence."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We decided to stop trying on the fair and do something else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Makes the change of plan a consequence of the repeated rain and failed attempt to enjoy the fair."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So instead we all went out and ate toco bell and burger tong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Fulfills the decision to do something else by showing the group's alternative activity."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should books, magazines, or movies that are found offensive be removed from the shelves?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the central censorship question for the reader."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that the book, magazine, or movie should stay on the shelf even if it is found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Directly states the essay’s position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If it is offensive to one person, it doesn't mean that it is to every person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a reason for the position by distinguishing individual reactions."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Everyone has their own view on the subject of offensive or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the preceding point without creating a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I don't think the person that wrote the book or magazine meant for it to be offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a second reason focused on the author's intent."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They were just writing what they thought went along with the story and some people took offense from the book or magazine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the author's-intent reason with an explanation but no distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But, they shouldn't argue over it because, like I said before, the author probably didn't mean for it to be offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the author's intent already stated and explained, repeating that point rather than advancing the argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In conclusion, the books should stay on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and restates the central position."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Everyone has different point of view.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_closure",
+      "reason": "Revisits the differing-view point from the introduction within the conclusion without adding a new closing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The author probably didnt mean for the book or magazine to be offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_closure",
+      "reason": "Repeats the author's-intent reason again in the conclusion, leaving the ending as a reiteration rather than a developed synthesis."
+    }
+  ]
+}

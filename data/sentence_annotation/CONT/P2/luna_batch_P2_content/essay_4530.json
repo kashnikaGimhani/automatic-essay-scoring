@@ -1,0 +1,69 @@
+{
+  "annotation_order": 665,
+  "essay_id": 4530,
+  "gold_score": 2,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 3,
+  "content": 2,
+  "organization": 2,
+  "word_choice": 2,
+  "sentence_fluency": 2,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': 2.0, 'sentence_fluency': 2.0, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 3}",
+  "essay_text": "I think that this kaind of books they maybe sometimes offend to some people that depending of what kaind or type of book, magazine, movie, music don't want to see there and agree and not agree on this because they are some some type of thinks that are not bad for kids like games for they age or music that are appropiate for there age and others like animals, cultures and all that thinks but that only think that I am not agree is that they can not be books, music, magazines, or even movies that have sexual arrasment that type of stuff not go into a library I think that that type of stuff can be dangueres or affencive for some parents and people that have or don't have kids and I think if they are in some libraries that I agree that they need to take that off because I don't want or people want that kids be disrespecfull and learn that type of thinks that they don't go with there educasion and with there age. I desagree too that this type of music that some artist are meading that they are tooking about drugs, gongs and narcotrafic and even sex and I know this because sometimes I heer this on the @CAPS1 and radio that they are sining and this influence to kids to have another directions on their life and us like parents we don't want that for our kids, don't want that fro their future, we want that they have a good future and be succefull and give them the same example to their kids to went they wrog up and  be a parent to and they are going to see what we are tooking about.I been seen it and parts of the world people been kill or people killing at other inocent persons for this type of things more for drugs that they are saling drugs and they are doing money that they are hurting to other people or kids that consume this drugs that maybe can be our kids or some friends kid and sometimes if they don't pay that money that they need to pay they kill them or that police are traying to faind them because are doing bad thinks and I hope that artist, or people that put this on the libraries think firts that maybe they are doing something wrong of steff that are thinking that are doing something good",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that this kaind of books they maybe sometimes offend to some people that depending of what kaind or type of book, magazine, movie, music don't want to see there and agree and not agree on this because they are some some type of thinks that are not bad for kids like games for they age or music that are appropiate for there age and others like animals, cultures and all that thinks but that only think that I am not agree is that they can not be books, music, magazines, or even movies that have sexual arrasment that type of stuff not go into a library I think that that type of stuff can be dangueres or affencive for some parents and people that have or don't have kids and I think if they are in some libraries that I agree that they need to take that off because I don't want or people want that kids be disrespecfull and learn that type of thinks that they don't go with there educasion and with there age.",
+      "start_char": 0,
+      "end_char": 920,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Supports selective removal by distinguishing age-appropriate materials from sexual-assault content the writer considers unsuitable for libraries.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I desagree too that this type of music that some artist are meading that they are tooking about drugs, gongs and narcotrafic and even sex and I know this because sometimes I heer this on the @CAPS1 and radio that they are sining and this influence to kids to have another directions on their life and us like parents we don't want that for our kids, don't want that fro their future, we want that they have a good future and be succefull and give them the same example to their kids to went they wrog up and  be a parent to and they are going to see what we are tooking about.",
+      "start_char": 921,
+      "end_char": 1497,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "specific_supporting_detail",
+      "reason": "Uses hearing music on television and radio as a concrete basis for concern about songs mentioning drugs, gangs, and sex.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I been seen it and parts of the world people been kill or people killing at other inocent persons for this type of things more for drugs that they are saling drugs and they are doing money that they are hurting to other people or kids that consume this drugs that maybe can be our kids or some friends kid and sometimes if they don't pay that money that they need to pay they kill them or that police are traying to faind them because are doing bad thinks and I hope that artist, or people that put this on the libraries think firts that maybe they are doing something wrong of steff that are thinking that are doing something good",
+      "start_char": 1497,
+      "end_char": 2128,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "questionable_support",
+      "reason": "Links violent crime and killing to the presence of drug-related material in libraries without establishing that connection.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

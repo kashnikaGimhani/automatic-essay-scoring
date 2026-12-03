@@ -1,0 +1,82 @@
+{
+  "annotation_order": 601,
+  "essay_id": 4750,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "organization",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 2,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 2.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "There should not be sensorship on the books in the library just think of how many great pieces of literature out there that no one would be able to get there hands because they didn't reach your standards. People wouldn't be able to reads some of their favor right books. Would you really want to take that from the people? If my arguement did' change your mind you copuld atleast put the sensored books behind the counter.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There should not be sensorship on the books in the library just think of how many great pieces of literature out there that no one would be able to get there hands because they didn't reach your standards.",
+      "start_char": 0,
+      "end_char": 205,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason_opening",
+      "reason": "States the position and begins the argument with a reason about readers losing access to books.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "People wouldn't be able to reads some of their favor right books.",
+      "start_char": 206,
+      "end_char": 271,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the prior access-to-books point without developing it, leaving the argument stalled.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Would you really want to take that from the people?",
+      "start_char": 272,
+      "end_char": 323,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_prior_reason",
+      "reason": "Turns the access concern into a direct question that reinforces and connects to the preceding reason.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "If my arguement did' change your mind you copuld atleast put the sensored books behind the counter.",
+      "start_char": 324,
+      "end_char": 423,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_alternative",
+      "reason": "Offers a fallback solution to the stated position and gives the essay a concluding direction.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day, I had to be patient why cause I had ask my mother can I go skate but she told me to be patient so we wait and till she said yea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the skating request and waiting episode that the next sentence continues."
+    },
+    {
+      "sentence_id": 1,
+      "text": "After wait we was mad cause my mother had to go get the money for my sister.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The mother's errand is given as the reason for being mad after the sentence says she had already agreed, leaving its connection to the skating wait unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So next awayz be patient but if you do not be patient you will not get your wayz.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Turns the first waiting episode into a general lesson that leads into another example of waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Like one day my sister haven and I want to go to the movie with our friends so we had to be patient for a whole hour why cause we had to wait and till mom got off of work for she can give haven @MONEY1 and me @CAPS1 @MONEY1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops a second, distinct example that illustrates the lesson by explaining the hour-long wait and its purpose."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So that is how you be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by returning to the essay's central idea after the two waiting examples."
+    }
+  ]
+}

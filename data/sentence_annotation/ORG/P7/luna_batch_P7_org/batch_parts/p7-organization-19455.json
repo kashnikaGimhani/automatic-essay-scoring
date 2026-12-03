@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are many times I was patient, but this one was not to long ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a specific patience episode, which the next sentence locates in time."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In fact, it was yesterday when I was taking the meap.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Specifies when the introduced episode occurred and establishes the test-taking situation developed in the following sentences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I just sat there finished, just read and drawed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the test situation by describing what the student did after finishing."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was absolutely boring, lame, and seconds felt like hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the extended wait to the student's growing boredom and sense of time passing slowly."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was terrible, but I didn�t complain",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the difficult wait to the central patient response of not complaining."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I just sat there and did nothing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the response to the difficult wait by describing the student's inaction."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And that was probably worst time when I want to talk but couldn�t.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the episode as a particularly difficult time, connecting the ending to the earlier boredom and restraint."
+    }
+  ]
+}

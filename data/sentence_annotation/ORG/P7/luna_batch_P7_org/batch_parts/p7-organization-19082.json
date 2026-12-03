@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I have to have patience some times is in class",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the class setting and patience experience developed by the following account."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have to have patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the opening without adding a distinct connection or stage."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I don�t have a lot of patiences.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general qualification, but its structural connection to the class episode is not developed here."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have to have patiences in @NUM1 block",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Narrows the general class setting to the block in which the patience challenge occurs."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@NUM1 block is moth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the block without a distinct structural effect on the episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We as the students have @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a participant but does not clearly connect this detail to the waiting sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON2 talks all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the talking that explains why the students must wait for work."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He talks till luch wich is about for a half an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the talking episode by specifying its duration, extending the reason for the wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I have to wait for a while till he gives us work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the preceding talk to the resulting wait and identifies when the wait ends."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That how I have patiences.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the waiting episode as the example of patience established at the start."
+    },
+    {
+      "sentence_id": 10,
+      "text": "To conclude that when I have to have patience in class.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Begins another conclusion by restating the class-patience framing immediately after the episode has already been summarized."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Though I don�t have a lot of patience at all, but in class I do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the earlier contrast about having little patience and resolves it by emphasizing patience in class."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was pashit I was doing my math @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the math task and patience context that the later difficulty and changed outcome develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I cold it figer out",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces difficulty with the math task, developing the situation established in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The @DATE1  my ant did it @CAPS2 me at all",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural connection or effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I @CAPS3 quit at That poit",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Presents quitting as a consequence of the earlier difficulty figuring out the math."
+    },
+    {
+      "sentence_id": 4,
+      "text": "but this time I was pashit and @CAPS4 and I @CAPS5 it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Contrasts the earlier quitting with a patient later attempt and its outcome, completing the episode's development."
+    }
+  ]
+}

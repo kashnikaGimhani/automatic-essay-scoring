@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Removing certain materials from the shelves of libraries is not the way to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_opening",
+      "reason": "Opens with a clear position on the essay’s central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "No matter how offensive they might be, there are many other ways to solve this problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_alternative",
+      "reason": "Previews the alternative-solutions direction developed later."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that certain materials such as books, music, movies, magazines, etc., should not be removed from libraries for being too offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that organizes the following reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First off, many people have different opinions about what is offensive and what is not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces the first distinct reason supporting the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For example, many people have different intrests than others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general supporting detail without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some people @MONTH1 like certain kinds of books and movies while others @MONTH1 not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preference example without changing the organization."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For instance, one of my favorite types of movies to watch is a comedy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an illustration within the established preferences reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "On the other hand, there are many friends of mine that love to watch horror movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a contrasting example within the same reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This is something you can not change.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a claim about preferences without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Everyone is going to have their own preference on what they want to read, listen to, or watch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates and elaborates the established point about differing preferences."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Why would you take things away that people actually enjoy?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the same reason rhetorically without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are other ways to solve this problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_solution",
+      "reason": "Connects the preferences argument to the alternative solution developed next."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I believe that we can solve this problem by just seperating certain materials from others in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_reason_opening",
+      "reason": "Introduces a distinct, concrete alternative as the next body idea."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example, if something is thought to be offensive, then it can be placed with others like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the proposed separation solution with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "These materials do not have to be removed completely.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the solution’s implication without a separate organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Mothers are often worried about their children picking up things in the library that they think are offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a concern relevant to the proposed solution."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If these materials are seperated from others, there will not be a problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_application",
+      "reason": "Returns to the separation proposal and connects it to the concern just raised."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Certain materials do not have to be removed completly from a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the solution’s point within the same body group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "All in all, there is no need to remove materials from a library because many people have different interests.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Signals the conclusion and summarizes the position with its first reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In conclusion, I believe that materials should not be removed from libraries for being to offensive",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Adds a second conclusion marker and repeats the position immediately after the preceding summary, making the ending unnecessarily repetitive."
+    }
+  ]
+}

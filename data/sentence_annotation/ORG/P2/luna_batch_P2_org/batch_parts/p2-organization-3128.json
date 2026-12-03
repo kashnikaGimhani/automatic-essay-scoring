@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Books can be good things, but are they always good?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens with the essay’s central question about whether books can also be harmful."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They teach us things, entertain us, and are sometimes good pillows, but they can also be bad things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening contrast without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When a book is inappropriate for the reader, then it should not be on the shelves of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position",
+      "reason": "States the essay’s position and gives the ensuing reasons a clear direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Music is the same way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview",
+      "reason": "Signals that the discussion will extend beyond books, a topic developed later."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The library should absolutely take the book off the shelf if it is found offensive by someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Restates the position as a clear opening for the body’s examples of potentially offensive material."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some books @MONTH1 be offensive in religious ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct religious-offense reason for considering removal."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A person @MONTH1 believe in something very strongly, and then a book goes and makes fun of it or trashes it in some way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how a book might offend someone within the religious-reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Some @MONTH1 say that the person just shouldn't read the book, but if it were me, I would want the book gone so it didn't remind me of what it had said everytime I walked by it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Connects an opposing suggestion to the writer’s response, completing the religious-offense point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Books @MONTH1 even be inappropriate for little kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct reason group about material unsuitable for children."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It @MONTH1 have language in it that the parents don't like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the children-focused reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "People have said that they should just make a section for those books to where little kids can't get to them, but you don't know what the childs parents are like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument",
+      "reason": "Introduces an alternative solution and connects it to the essay’s concern about parental differences."
+    },
+    {
+      "sentence_id": 11,
+      "text": "they could think a word is bad when you think it's fine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the difference in parental judgments introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Everyone is different.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the parental-difference point before the discussion adds another example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Furthermore, a book @MONTH1 contain images not suitable for children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the children-focused reason without changing its structure."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It comes back to what I was saying before, you can't just make a section for these books and say the heck with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection",
+      "reason": "Explicitly returns to the proposed separate section and connects the new example to the earlier objection."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Libraries could even consider censoring some of their books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Offers a concluding recommendation for the preceding book discussion before the essay shifts to music."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Some religions believe that some types of music is the devils music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the music discussion previewed earlier with a distinct reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I know from experience that my mother thinks that scream-o is the devils music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an illustrative experience within the music reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "She says that it is not right for them to sing like that and that @CAPS1 wouldn't like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a separate structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Other peoples parents @MONTH1 feel the same way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development",
+      "reason": "Broadens the personal example to other families, completing the music-reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Magazines @MONTH1 also have words or images in them that someone could take the wrong way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct magazine-related reason and moves the discussion to another medium."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Although I don't believe libraries should remove them, but they should still watch who reads them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Distinguishes the writer’s qualified position on magazines from the earlier removal argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "They could even put a little label on the front cover of the magazine that says it @MONTH1 not be suitable for everyone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation",
+      "reason": "Develops the magazine qualification with a specific alternative to removing the material."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Books are usually good things, although they can be very bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Returns to the opening contrast to prepare for the final recommendation."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In the end, libraries should consider censoring their books, or if the book is bad enough and gets enough complaints, take it off the shelves completely",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by restating the essay’s position and giving a final qualification for removal."
+    }
+  ]
+}

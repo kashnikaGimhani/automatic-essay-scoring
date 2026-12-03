@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day when I was buying a dirt bike helmet online it said three day shipping and to me it wasn�t very long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the helmet purchase and expected shipping time that set up the later delay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When the third day came and I was waiting on my porch for my helmet to come, my mom broke the news to me that my helmet got stuck in @LOCATION1 and it wouldn�t be here until next week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the missed delivery expectation to the new obstacle of waiting another week."
+    },
+    {
+      "sentence_id": 2,
+      "text": "after she told me I figured that did just have to be patient, as for the next week I just went to work with my dad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the news of the delay to the narrator's acceptance and describes what happened during the waiting week."
+    },
+    {
+      "sentence_id": 3,
+      "text": "after my week was up, and I was sitting on my porch waiting and I almost fell asleep when a @ORGANIZATION1 truck came and gave me my brand new helmet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the porch waiting and fulfills the earlier expectation of receiving the delayed helmet."
+    }
+  ]
+}

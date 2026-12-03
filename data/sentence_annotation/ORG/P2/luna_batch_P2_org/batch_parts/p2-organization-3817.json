@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear editor,     I feel that we should not take any movies, books, and music off the self.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper-directed_introduction",
+      "reason": "Addresses the editor and states the central position, establishing the essay’s purpose."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I mean realy it will start confliced.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_supporting_reason",
+      "reason": "Introduces conflict as a consequence that the following examples develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then we have law suight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have seen what happens when you take a book off the self.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens a specific example group about removing books after the general claim about conflict and lawsuits."
+    },
+    {
+      "sentence_id": 4,
+      "text": "the people start yelling because they did not find it offending.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the book-removal example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then they say that they are going to suw.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the sequence of reactions in the book example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Last it costs mouney to go to corght.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final consequence within the same book-removal example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I have also seen what happens when u take music off the self.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parallel_reason_group",
+      "reason": "Signals a distinct second example group, parallel to the preceding book example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "people yell at first.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the development of the music-removal example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then they start to get vilent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the reaction sequence within the music example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Know you have a mob of people destoyinh your store because you took down some music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "completes_example_sequence",
+      "reason": "Completes the music example’s progression from initial reaction to an escalated consequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This is why we need to keep them all up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Draws the examples together into a concluding recommendation consistent with the opening position."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can take this any way  that you want but i hope you learn before it is to late.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper-directed_closure",
+      "reason": "Addresses the reader directly in a final appeal after the recommendation."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I hope that you will put this in the peaper thank you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "editorial_request",
+      "reason": "Makes the newspaper audience explicit and continues the closing appeal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Sinserily Your,                                             @PERSON1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a recognizable sign-off that completes the letter-to-the-editor form."
+    }
+  ]
+}

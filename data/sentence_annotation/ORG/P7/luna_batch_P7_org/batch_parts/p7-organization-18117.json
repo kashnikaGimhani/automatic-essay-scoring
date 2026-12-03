@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is difficult to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic, but does not establish a distinct event or connection developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Waiting in line for something or waiting for a letter to come in the mail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers general examples of waiting without connecting them to the specific poem episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A time when I had to use patiences was when I thought of a great poem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the poem experience that the following sentences develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I heard about a book that you could enter your poem and then might put it in the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the opportunity that motivates the effort and submission described next."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I worked for a couple of days as hard as I could and I only ended up with @NUM1 lines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the attempt to create a poem before the narrator decides to submit it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I couldn�t think of anything else so I entered the poem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects difficulty continuing the poem to the decision to submit it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It said on their website that the letter will arive in @NUM2 to @NUM3 business days so I waited for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the expected response time and the ensuing wait that leads to the later letter."
+    },
+    {
+      "sentence_id": 7,
+      "text": "One day @NUM2 months from when I sent the poem in I got an apology letter for it being so long for them to respond.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation of a response, showing that it arrived much later than stated."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Anyways I kept reading and it said that I used patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Continues reading the letter from the previous sentence and closes the episode with its message about patience."
+    }
+  ]
+}

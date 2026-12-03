@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Has your daughter or son ever asked you that they want computer in their school?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "engaging_opening",
+      "reason": "Opens with a question that introduces the topic and addresses the intended audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Were you ever baffled when they said they were talkking about @CAPS2 in the school, that they can teach hand eye coordination, gives them the ability to learn from far away places, or even allow them to talk to people all around the world?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples of the benefits under discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "What did you think about that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An additional rhetorical question that does not advance the essay's organization."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Did you agree?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you did then your thinking about the positive side and not the negative.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_position",
+      "reason": "Shifts from the opening questions to the writer's opposing viewpoint."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Many reasons why I don�t agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Signals that several reasons will follow, setting up the body's structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Saftey, the money, health.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_outline",
+      "reason": "Names the three reasons that broadly organize the body discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Many people said that its good to interact with other people but not all the time if your son or daughter interacts with people they @CAPS1 know are you going to be worried.?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_first_previewed_reason",
+      "reason": "Begins the safety discussion, developing the first reason from the preview."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They can be asked who they are, were they live.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the safety discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Sometimes they even ask if they can meet up face to face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the existing safety idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My friend @PERSON2 said her school got those computers and her friend @PERSON3 was asked to meet or with somebody she never knew and she ended up saying yes and @PERSON2 says she nevered showed up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a further example within the safety discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Would you ever want that to happen to your child?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Returns to the safety example's concern for the reader's child, closing this idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Well this is only the begining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals that the discussion will continue beyond the safety example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Once your child�s school gets computers they will be addicted to @CAPS2, @PERSON1 said that \"if a child does not go out and enjoy there childhood but they want concentrate on their homework, they will just eat and be on the computer eventually they will become obese.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_health_reason",
+      "reason": "Moves into the health concern previewed earlier and develops it with an explanation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS2 is very imperative that your child does go out and have fun and get exercise because then they will just be on the computers @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail within the health discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Have you ever wondered that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not establish a distinct organizational connection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Another thing is the school will have to pay alot of money, if your child ever damages the computers then you will also have to pay a lot of money too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_next_reason",
+      "reason": "Clearly shifts to the money concern, another reason in the earlier preview."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Not only if your childs school gets computers @CAPS2 will benefit you guys alot.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupts_progression",
+      "reason": "Interrupts the money discussion with a benefit claim whose relationship to the argument is unclear."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I trolly and sincerly do not belive that students should get computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Restates the position like a conclusion, but the body resumes with further reasons afterward."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also your students computers @MONTH1 get viruses because of inappropriate sites.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "returns_to_prior_reason",
+      "reason": "Returns abruptly to the earlier safety topic after shifting to the money discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Then your going to pay for that as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a cost consequence to the preceding point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Lastly the school will not have enough money for materials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_final_reason",
+      "reason": "Uses a clear signal to present a final money-related point."
+    },
+    {
+      "sentence_id": 22,
+      "text": "What will you do?!?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Your child is not there to be addicted to computers your child is there for education!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the argument without a distinct organizational role."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Do you still support these computers!?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that does not meaningfully advance the structure."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I hope not because there is a @PERCENT1 chance that they will or will not get @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concluding appeal but does not provide a clear structural link."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Hopefully I gave you enough information about the saftey, money and health.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summarizes_reasons",
+      "reason": "Returns to the three previewed reasons in a summary near the essay's end."
+    },
+    {
+      "sentence_id": 27,
+      "text": "This is very urgent situation so please be aware.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final audience-directed closing statement."
+    }
+  ]
+}

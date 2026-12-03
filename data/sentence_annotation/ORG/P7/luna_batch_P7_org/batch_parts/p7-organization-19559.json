@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A patent person in my life is my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the person whose patience the following examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Aicason my mom is patient because she always drives me to soccer events.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives driving me to soccer as a reason for the opening claim about my mom's patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Soccer practice friends home and other places if I need to go there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Expands the preceding driving example with the kinds of places she takes me."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also she spends money on our soccer, our hobbies and other things we need or sometimes want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a distinct example of her support after the driving example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She is never certain and is always kind when were sad or anry and takes lot of time to do stuff for us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds her kindness and time spent helping as further examples of the patience introduced at the start."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also whenever were havinn trouble in school she helps us study,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces school help as another example, which the following examples develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "an example of most of these events would be that she spends @MONEY1 on our sports every year and thats not including additional things like gear, uniforms and team stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the earlier mention of spending on soccer and hobbies to a specific recurring sports example and related costs."
+    },
+    {
+      "sentence_id": 7,
+      "text": "An example of her driving us places is that she dedicates about an hour even has to driving me and my brother places like cross country, soccer and basketball",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the earlier driving example and develops it with the time and activities involved."
+    },
+    {
+      "sentence_id": 8,
+      "text": "she also helps us with our homework @CAPS1 because when I needed help with a test she stayed with me for corily @NUM1 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the earlier school-help idea with a specific test-preparation example that explains her support."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also whenever I do bad in school she just encourages me to do better but still is a little discouraged because she wants me to do good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a related school example that shows how she responds when I struggle."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She also supports me being a vegetarian even though it means making two meals",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a final, distinct example of her accommodating me before the concluding judgment."
+    },
+    {
+      "sentence_id": 11,
+      "text": "in conclusion my mom is one of the most patient people I know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes by returning to the opening claim about my mom's patience after the supporting examples."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I dont thank so due to the fact that most libraries in towns and cities are open to the public.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens with a position tied to the public nature of libraries."
+    },
+    {
+      "sentence_id": 1,
+      "text": "if the person or persons find the peice of material offending then they should pass the item.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "advice_group",
+      "reason": "Begins a connected sequence of responses for readers who find material offensive."
+    },
+    {
+      "sentence_id": 2,
+      "text": "or they can skim over it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "advice_group",
+      "reason": "Adds a second option to the response introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "on the other hand the person or persons does have the right to freedom of speech but should not exceed their opinion above the level of the law.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_shift",
+      "reason": "Shifts from reader responses to a legal qualification without connecting it to the options just given."
+    },
+    {
+      "sentence_id": 4,
+      "text": "if music is played in the library that others do find offended then in my opinion yes they should and can speak up for their rights.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces a music-specific case and speaking up, leaving its relationship to the preceding advice and legal qualification unclear."
+    },
+    {
+      "sentence_id": 5,
+      "text": "books and magazines should be allowed in the public library even if they feel offended.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_position",
+      "reason": "Returns to the central question with a clear claim about library materials."
+    },
+    {
+      "sentence_id": 6,
+      "text": "this is due to the fact that it is a public library and there should be many many different kinds of books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the claim about allowing books to a supporting reason about the library's public role and variety."
+    },
+    {
+      "sentence_id": 7,
+      "text": "this is because people hav different personalities which mean we wll like different things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the variety argument by explaining differing preferences."
+    },
+    {
+      "sentence_id": 8,
+      "text": "that does not mean that others can not speak their opinion because like i said earlier every one in the united states of america has the right to speak what is on their mind even though it @MONTH1 not be what others want to hear they can still do it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to freedom of speech after the books-and-variety rationale, overlapping the earlier rights point without resolving its relation to the central claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "well that is my opinion on what i think should happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the end of the response and closes the argument."
+    }
+  ]
+}

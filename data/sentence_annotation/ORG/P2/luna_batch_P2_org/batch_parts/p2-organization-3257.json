@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No because the writer is explain th way the story really happend.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_position_opening",
+      "reason": "Opens with a direct answer and a reason, though the position and explanation remain unclear."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If ur kid ask u the word tell him/her it not a good word to say, r u can take the book back and get him/her a new one.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_alternatives",
+      "reason": "Offers loosely connected responses to a child’s question without clarifying how they support the opening reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Say him/her kids comes home from school and say a couse word and u asked him/her were they learned it from.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces a school anecdote without establishing its connection to the preceding advice."
+    },
+    {
+      "sentence_id": 3,
+      "text": "An they said the teacher said it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote but adds no distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "U can tell the teacher u dont wounting ur him/her reading that book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote with a related response, but does not resolve the larger argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Cousing is a way of explain the story better to them i guess.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_final_reason",
+      "reason": "Introduces a new claim at the end without connecting it to the anecdote or developing it as a conclusion."
+    }
+  ]
+}

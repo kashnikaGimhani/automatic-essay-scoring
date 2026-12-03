@@ -1,0 +1,128 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Im @PERSON1 and a year ago I was a foster kid.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the foster-care situation and time frame for the patience experiences that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to have patience for a lot of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews multiple patience challenges, which the following episodes identify."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First of all, my foster parents got divorced with kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the family circumstance that leads into the first stated period of waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to have patience waiting till my foster mom found a home to move to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the parents' divorce to a specific waiting challenge involving the foster mother's search for a home."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Secondly I wasn�t told when I could go home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces another patience challenge after the foster-mother housing situation.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Secondly, I wasn�t told when I could go home."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had to wait till everything was over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the uncertainty from the preceding sentence as a continued wait before going home."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally, they told me after a year and a half that I could go home to my mom within a week.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier uncertainty about going home and gives the timeframe for the return."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I packed and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the return-home episode from receiving the news to preparing and waiting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I had to have patience with everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general patience theme without distinctly advancing or connecting the events."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was hard, extremely hard, mind crazy hard.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats that the experience was hard several times without adding a new stage or meaningful development."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It took two weeks and a day to get home",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Provides the duration of the wait and advances the return-home sequence toward its outcome."
+    },
+    {
+      "sentence_id": 11,
+      "text": "and on top of all that I had to move all my stuff home and unpack",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the move and unpacking as further work following the return home."
+    },
+    {
+      "sentence_id": 12,
+      "text": "to this day I am still unpacking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the move to an ongoing consequence, extending the unpacking stage beyond the initial return."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Being a foster takes a lot of patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a general conclusion from the preceding foster-care experiences."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I learned that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Closes by connecting the stated lesson to the patience challenges described."
+    }
+  ]
+}

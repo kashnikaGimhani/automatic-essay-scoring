@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "ARE YOU @CAPS1!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_hook",
+      "reason": "Provides an attention-getting opening for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are great, they're great because of these @NUM1 reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and signals that supporting reasons will follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Kids can do homework on computers, also you could video chat with friends and family finally because you could look up just about anything you want on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the homework, video-chat, and resourcefulness ideas later developed in the same order."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers are great because kids can do there homework on the computer, thats good because if they forgot there book in school or something like that then they could just get the answers of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_development",
+      "reason": "Begins the first body idea from the preview and develops the homework reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its also good for business men because they count on computers for all there files.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_grouping",
+      "reason": "Shifts from the homework example to business files without clearly connecting that separate point to the reason being developed."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computer are also great because you can video chat with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Moves to the next previewed reason, video chatting, as a distinct body idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Video chatins is awesome because if a friend or relative goes out of town they could just brings there labtop of webcam and then you can talk to them whenever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the video-chat idea with an example but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Video chatins is also good for company's if there buyer is in a different country they could just video chat all the information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the video-chat idea."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally, computers are great because they are so resourceful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_transition",
+      "reason": "Signals and begins the final previewed body reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are hundreds of websites where all you have to do is type in what you want to know and there will be thousands of links for you to search and get your answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example developing the resourcefulness reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They ere also resourceful for pictures or maybe even powerpoint presentation!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the resourcefulness idea."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In conclusion, computers are great because, kids can get there homework done, also its good for video chat finally because the internet is very resourceful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Clearly marks the ending and recaps the three reasons introduced and developed in the essay."
+    }
+  ]
+}

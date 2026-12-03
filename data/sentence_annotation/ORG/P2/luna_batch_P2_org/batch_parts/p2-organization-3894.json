@@ -1,0 +1,240 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "You are not elgible to check out this book', says the libranian.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_opening",
+      "reason": "Opens with a concrete library scenario that introduces the essay's censorship issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You are just too young for this book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_opening_example",
+      "reason": "Completes the opening scenario by showing the age-based restriction at issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "To me censorship laws in libraries are not needed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the position after the opening scenario and establishes the argument's direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The common people should have the liberty to check out what ever they please.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The people who make the censorship laws should be pleased that young people actually want to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting point but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books, music, movies, magazines, etc., are all under censorship.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "broadens_issue",
+      "reason": "Broadens the discussion from library books to the range of materials under consideration."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Everyonee takes things in differently, being said some are mature than others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting observation without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If they want to play that game, or read that book they should be allowed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting claim about individual choice."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The person who picks up the product should know how they are and should know if they can handle the material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the choice argument with a supporting claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Therefore they are held accountable for their actions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_reasoning",
+      "reason": "Draws a consequence from the preceding claim that individuals should assess the material themselves."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Isnt that how legal laws are carried out?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the preceding point without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If any sort of content is found offensive it still shouldnt be removed from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_group",
+      "reason": "Restates the central position as it opens a section about differing reactions to offensive content."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Something @MONTH1 seem offensive to one person but someone else @MONTH1 find that interesting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the supporting contrast that the following example illustrates."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example, when the newspaper talks about a specific athlete they @MONTH1 say things tha offends his?her fans.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example supporting the preceding point about differing reactions."
+    },
+    {
+      "sentence_id": 14,
+      "text": "They people who are not fans of him/her @MONTH1 find it ammusing; so they should remove the post because some people dont like it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_example",
+      "reason": "The example's rhetorical question leaves its comparison to removing library materials unresolved instead of clearly completing the point.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "They people who are not fans of him/her @MONTH1 find it ammusing; so they should remove the post because some people dont like it?"
+    },
+    {
+      "sentence_id": 15,
+      "text": "Someone @MONTH1 like that book, music, movie, or magazine dont inconvience them because of a few people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_main_argument",
+      "reason": "Reconnects the example to the essay's central library-materials argument and completes this reason group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Interest @MONTH1 vary, but a teen @MONTH1 like the same type of books as an adult.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason_group",
+      "reason": "Introduces the distinct age-and-access reason developed in the following sentences."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Censorship laws wont  let the teen read the book they likes because of his/her age, and to me that is unfair.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the age-and-access reason introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It is a new day and age; things have changed from what they once were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the age-and-access discussion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Cencorship laws should be wiped out completly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "advances_position",
+      "reason": "States a firm policy conclusion after developing the age-based argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If you @MONTH1 find a book offensive in any way, shape, or form just dont read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "offers_alternative",
+      "reason": "Moves from the call to end censorship to an alternative response to offensive material."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Nobody is forcing to read that specific book; libraries are filled up with a numerous amount of books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting explanation for the proposed alternative."
+    },
+    {
+      "sentence_id": 22,
+      "text": "There is a book out there that you will enjoy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the alternative-response discussion by pointing readers toward other available books."
+    },
+    {
+      "sentence_id": 23,
+      "text": "In conclusion, certain material shouldnt be removed from shelves if found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay's central position."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Some other peoople @MONTH1 like that same aterial.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting reminder of differing preferences within the conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "There shouldnt be censorship laws in libraries at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reaffirms_position",
+      "reason": "Reasserts the position as part of the concluding summary."
+    },
+    {
+      "sentence_id": 26,
+      "text": "That is just unfair, and unjust to some people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding judgment without a distinct structural function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Its a new time and age and things are different.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_reason",
+      "reason": "Reopens the earlier change-over-time point in the conclusion without advancing or integrating the closing summary."
+    },
+    {
+      "sentence_id": 28,
+      "text": "People of any age should be able to check out any book they please",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_position",
+      "reason": "Ends by returning to the essay's opening concern with age-based access and restating its position."
+    }
+  ]
+}

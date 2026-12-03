@@ -1,0 +1,248 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I walked into the big open room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the classroom setting that the following observations and teaching episode develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The smell of crayon, animal crackers and dirt overcome the air and hit my nose like a big wave rolling in from the sea.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds sensory detail to the setting without creating a distinct progression or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I take my first nervous steps into the room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator’s reaction and movement within the already established entrance."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The floor is covered with toys and a lot of crayons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides classroom detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The kindergartengs are running around screaming like little animals that hear d they were about to be eaten for dinner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the children’s unruly behavior, which becomes the central challenge of the teaching episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The teacher is standing right in the middle of it all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the teacher without changing the episode’s progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She has a distant look in her eyes and she looks like she�s about to cry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the teacher’s expression without a distinct structural connection to later events."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When she sees me and my name tag her face lights up a little bit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the narrator’s arrival but does not develop a distinct event stage."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She practicly runs at me with arms open.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the teacher’s greeting without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The teacher introduces herself then says they�re all mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The teacher’s announcement shifts the greeting into the narrator’s responsibility for the children."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I never would have realized student teaching would have me doing so much teaching.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the workload but does not distinctly organize the events around it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I knew I�d do a little but as the teacher introduced herself, then said she was leaving and I had to teach them the alphabet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the teacher’s departure and the alphabet lesson create the immediate challenge."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So I was stuck with @NUM1 kids and a �war.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Summarizes the consequence of being left in charge and frames the ensuing efforts to manage the class."
+    },
+    {
+      "sentence_id": 13,
+      "text": "� I eventually, with some grabbing and pulling involved, get the kids to sit down criss-cross apple sauce on the floor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances from being left with the children to a concrete attempt to begin teaching.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I eventually, with some grabbing and pulling involved, get the kids to sit down criss-cross apple sauce on the floor."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It�s too bad I underestimated how wild they were.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the challenge without creating a distinct transition or connection."
+    },
+    {
+      "sentence_id": 15,
+      "text": "As I begin, one of kids starts throwing toys at me, so as calmly as possible I half growled,� @CAPS1 @PERSON1, that�s not nice, please stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects beginning the lesson to a new disruption and the narrator’s response."
+    },
+    {
+      "sentence_id": 16,
+      "text": "� @CAPS2 stops for about @NUM2 way too short seconds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the brief result of the narrator’s response before the behavior recurs.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 stops for about @NUM2 way too short seconds."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So this repeats and I end up doing this with all the wild eyed, crazy haired dwarfs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Broadens the toy-throwing problem into repeated efforts with the whole group, developing the patience challenge."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Iit took a lot of stinking patience to get them to finally sit still.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the repeated efforts to their eventual result of getting the children to sit still."
+    },
+    {
+      "sentence_id": 19,
+      "text": "We got to about @CAPS3 when the kinds got fussy again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the lesson forward to a new stage and introduces a renewed difficulty."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At that point I was feeling more like a babysitter than a teacher.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the narrator’s reaction to the difficulty without distinctly changing the event sequence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I was gradually understanding how that teacher was willing to leave.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Connects the narrator’s growing understanding back to the teacher’s earlier departure."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Finally I get that light bulb going off in my head feeling I run to my purse grab my bag of candy and say, �when we finish learning the alphabet A-@CAPS4, anyone who can say the whole thing will get a piece of candy!:",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces a new strategy in response to the difficult lesson and sets up the children’s effort to finish the alphabet."
+    },
+    {
+      "sentence_id": 23,
+      "text": "� I realized tothem that�s like gold to an adult.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the candy’s value without a distinct structural effect on the episode.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I realized tothem that�s like gold to an adult."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I was amazed and couldn�t believe my ears.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction to the children’s success but does not independently advance or connect the events."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Every kid learned A-@CAPS4, I actually ran out of candy, although it took a lot of patience and pointless bicking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the alphabet-and-candy plan and connects the successful outcome to the patience required."
+    },
+    {
+      "sentence_id": 26,
+      "text": "When the bell rings I hastily leave to go home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the end of the classroom episode and the narrator’s departure."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It took a lot of patience but I did it, and reward myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the challenge and its completion before ending with the narrator’s reward."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I slept!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with the narrator’s rest after completing the demanding teaching experience."
+    }
+  ]
+}

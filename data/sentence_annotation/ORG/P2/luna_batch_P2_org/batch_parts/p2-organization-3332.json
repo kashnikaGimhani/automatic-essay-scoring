@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do I believe that certain materials should be removed from the shelves if they are found offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the censorship question that the essay answers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "No, I do not believe they should be, but that is my opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Directly answers the opening question and establishes the essay's position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It is pointless to remove them from the shelves because the children are going to see that kind of material outside of school, so why should we remove it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces the first reason supporting the position and develops the body from the opening stance."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Music, movies, magazines, and books all have material such as; racism, murders, innopropriate language, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples of potentially offensive material without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When we find materials, like those listed before offensive outside of school, we stay away from them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example supporting the first reason but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We ignore it and watch or read something that we do not find offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example about avoiding offensive material without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Movies and books about @CAPS1 @CAPS2 are sometimes found offensive to some people and if we remove them from our libraries then we can not have references for when we right essays over those topics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Introduces a distinct argument about losing useful library references, advancing beyond the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It would be hard to get the right kind of information off the internet because not everything is correct on there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reference argument with a related explanation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "One hundred percent of factual books is correct.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Makes an absolute claim about books without integrating it clearly with the preceding point about unreliable internet information."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You will have no worries then.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_reference",
+      "reason": "The vague assurance does not clarify how the prior claim completes the argument about library references."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Therefore, I do not believe that certain materials that are found offensive to some people should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the central position."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It is a pointless task to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_restatement",
+      "reason": "Briefly reinforces the position as part of the concluding section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Children see it outside of school and stay away from it then so they can stay away from it in school also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Closes by returning to the first reason, giving the essay a final connection to its opening argument."
+    }
+  ]
+}

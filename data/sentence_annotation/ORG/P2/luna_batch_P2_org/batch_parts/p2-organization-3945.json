@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "We all find things offensive, wether it be in a book, magazine, movie, cd, tv show, or a newspaper article.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the broad issue of offensive materials that the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Libraries hold all of those items and somepeople @MONTH1 or @MONTH1 not want to remove the items that they think are offensive, but would that be right?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_setup",
+      "reason": "Connects the opening to the library-removal question that frames the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If everyone went to the library and took everything that they thought was offensive off the shelves, we would have nothing left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_argument",
+      "reason": "Develops the opening question into a clear initial reason against removing materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Maybe writers should just cut down on things that are innapropriate, racist, or things that include foul language.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a different remedy—asking writers to alter materials—without connecting it to the preceding argument about removing books."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then not as many people would be offended and they would not have any problems with letting their children pick out books on their own.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the proposed remedy without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Although, it @MONTH1 not be the writers at fault here.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_transition",
+      "reason": "Signals a turn away from blaming writers and prepares the next reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It @MONTH1 be the readers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_statement",
+      "reason": "States the alternative responsibility that the following sentences develop."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Some people should just stop taking everything so seriously, then they would not have to worry about things like what their children are reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reader-responsibility point without establishing a separate structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Yes most adult things now are innapropriate for children, but that's why it is for adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Begins a distinct age-appropriateness reason for leaving materials available."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Children have their own selection of books and movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the age-based reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "And parents need to realize that maybe they should take their kids to the childrens section.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the age-based argument with a parental recommendation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "All types of entertainment are categorized by age and people should start paying more attention to that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Broadens the children’s-section point into a general age-categorization explanation."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If parents started watching what their kids do, then they would not be worrying about the reading or watching something they should not be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence of parental supervision within the same reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That is what parents are for, taking care of their children and some people do not do a very good job of that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the parental-responsibility group before the essay moves to a related age-and-reading point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If there is a book you read and it is something you do not want your child to read, it is probably something you read when you were older, so do not worry about it until they get to that age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_extension",
+      "reason": "Returns to the age distinction and advances it into a specific argument about waiting until a child is older."
+    },
+    {
+      "sentence_id": 15,
+      "text": "And maybe then it would be ok of they read it, because they are old enough to realize right from wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the age-and-maturity point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Parents can not always control what their children do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Qualifies the preceding recommendation that parents can manage children’s exposure."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And if they do by chance pick up the book their parents never wanted them to read, they @MONTH1 see it in a different way than their mother of father did and they @MONTH1 learn a very valuable lesson from it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_development",
+      "reason": "Completes the qualification by explaining a possible benefit if children encounter the book anyway."
+    }
+  ]
+}

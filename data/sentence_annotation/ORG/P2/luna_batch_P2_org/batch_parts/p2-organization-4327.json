@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that @CAPS4 is fine if you take them out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a recognizable position on removing the material."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Your should be @NUM1 or older to take them out of the libraries or stores if they are really that bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_development",
+      "reason": "Adds an age restriction that develops the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If they are that bad they should have something on them like movies that are rated @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "related_proposal",
+      "reason": "Continues the age-restriction idea with a rating proposal."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have read some books that are really good,but kids shouldn't read them.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a book-related claim but does not connect it to the proposed removal or rating approach."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I read this book @CAPS3 'A @CAPS2 @CAPS3 @CAPS4' and @CAPS4 is really sad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the book discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS4's about this @CAPS2 and he tells us what his mom makes him do when he was little.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the book example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I liked the book but @CAPS4 was sad,but I read @CAPS4 because people were talking about @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without clearly advancing or disrupting the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Some parents won't let their children watch certain things on the t.v. because they think that they are bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from the book discussion to parental restrictions on television without connecting that example to the preceding argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was watching this t.v. show at my grandma's house and she said that I shouldn't watch @CAPS4 but I do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the television anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I'm @NUM1 years old so I think I should be able to pick what I watch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related explanation within the television anecdote."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I don't think she likes @CAPS4 because they yell a lot on the show and she says that is why I yell.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the anecdote without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Some movies are better if they have bad things in them, @CAPS4 makes them funny sometimes and that is what everyone likes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a separate claim about movies without linking it to the preceding television discussion or resolving the essay's position."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I would rather watch a funny movie then a kid movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a preference related to the movie claim without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I watched them before though",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends on an unfinished qualification rather than completing the movie point or closing the argument."
+    }
+  ]
+}

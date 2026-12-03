@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I can think of a book that we hope none of our children or any other children have taken off the book shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Introduces the book-removal issue and establishes the essay’s starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I hope our children or any other children take this book off the shelf because it would be offensive or demeaning to the race of me or the children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "contradictory_progression",
+      "reason": "Reverses the preceding hope that the book would not be taken off the shelf, disrupting the opening’s direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This book would probably make the children asks question that we don't really want to talk about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concern about the book without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This book would probably be a book I wouldn't recommend for my children to read or even look at the pages or cover of the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the book discussion with a related claim but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I mean if it wasn' t demeaning to anybody's race or skin color I would let my children read it, but if it had like profanity and racial slurs in it I would tell my kids that this book is off limits until you are older.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Clarifies the conditions behind the earlier book discussion, giving that idea group a more specific position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Certain magazines such as like swimsuit models and other inappropriate stuff my children shouldn't be aloud to look at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from books to magazines as a distinct category in the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Music is like the magazines if it has like profanity and talks about drugs then I'm not going to let my kids listen to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "category_connection",
+      "reason": "Connects the music reason to the preceding magazine category through a shared standard."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Movies are just like magazines and music, if it has inappropriate stuff in it then my kids don't need to watch or listen to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "category_connection",
+      "reason": "Extends the grouped discussion to movies and explicitly links them to the prior media categories."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My exception for a movie is if it is rated @CAPS1 or @CAPS2, then they are aloud to watch it but if it is rated @NUM1 or @CAPS3 then my kids can forget about watching it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a movie-specific detail within the established media discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So in the end, yes I can think of a book, movie, or magazine that I don't want my children or any children to get their hands on cause you never know what that could lead to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the ending and returns to the essay’s central position across the media categories."
+    },
+    {
+      "sentence_id": 10,
+      "text": "And if your a strict parent like I plan on being don't let your kids watch, look at, or listen to inappropriate stuff because that is just putting bad stuff in their brain.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_extension",
+      "reason": "After the explicit ending, introduces a further recommendation rather than simply completing or summarizing the essay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I have to admit I have watched, listened to, and looked at some bad stuff but I regret it all so very much so.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_new_idea",
+      "reason": "Adds a personal-experience reason after the conclusion without integrating it into the earlier argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are so many inappropriate books, movies, magazines out there in today's libraries, it's bad because little kids can get a hold of this stuff and take it home without their parents noticing that they took this bad stuff home",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_closure",
+      "reason": "Returns to the library-access issue after the personal aside, but the essay ends without resolving this late-added point or providing a final closure."
+    }
+  ]
+}

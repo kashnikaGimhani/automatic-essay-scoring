@@ -1,0 +1,69 @@
+{
+  "annotation_order": 960,
+  "essay_id": 3473,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "libraries shouldn't remove items just becouse some people find it ofensive. People prefer difrent types of books so renoving some reduses the selection. A lower selection of books means less people have a reason to go there.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "libraries shouldn't remove items just becouse some people find it ofensive.",
+      "start_char": 0,
+      "end_char": 75,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea",
+      "reason": "Clearly argues that libraries should not remove materials merely because some people find them offensive.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "People prefer difrent types of books so renoving some reduses the selection.",
+      "start_char": 76,
+      "end_char": 152,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Explains that removing materials reduces selection for people with different reading preferences.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "A lower selection of books means less people have a reason to go there.",
+      "start_char": 153,
+      "end_char": 224,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_development",
+      "reason": "Develops the selection argument by explaining that fewer choices give fewer people a reason to visit.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

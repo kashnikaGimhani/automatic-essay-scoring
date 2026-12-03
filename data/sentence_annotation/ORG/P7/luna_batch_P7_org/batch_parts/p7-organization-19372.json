@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day when I was at my sisters football game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the game setting where the later hunger and line-waiting events occur."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom droped us off at the game because she had to go to work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Explains why the narrator is at the game without their mother, framing the later situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When I got out of the car she asked me if I had my money with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the money issue that leads into the narrator's lack of food and later search for money."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I said no then she said your just going to be hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects having no money to the anticipated hunger that becomes the next stage of the story."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I said @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The obscured response does not establish a distinct structural connection or change."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS2 when the game started.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Marks time within the established game setting but does not create a distinct progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I got really hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Fulfills the earlier expectation of hunger and motivates the narrator's search for food."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS2 I checked all of my packets, it just @CAPS2 happened that I found @NUM1 bucks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the search prompted by hunger to the discovery of money, enabling the next step toward buying food."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS2 I went to see how long the line was.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from finding money to checking the line before deciding how to wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The the was @CAPS2 long it was almost in the street.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the line as a substantial obstacle, motivating the narrator to sit and wait for it to shorten."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS2 I sat back down trying to let the line get shorter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator responding to the long line by waiting for conditions to improve."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But the line had gotten way longer",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows that waiting did not shorten the line and sets up the narrator's decision to join it."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2 I ran in the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the episode from waiting for the line to shorten to joining it."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I had to stand in the line for about @NUM2 mins.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the queue episode by showing the prolonged wait after the narrator joins the line."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS2 when I finally got out of line I stood by the gate and watched my sister cheer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Completes the first wait and moves the account to watching the sister's game."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS2 she came up to us and asked me to bye her some @CAPS3 fries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the sister's request, which prompts a second decision about whether to wait in line."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I said no because the line was to long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the long line to the narrator's initial refusal, setting up the sister's plea and changed decision."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS2 she said please!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The plea changes the exchange and motivates the narrator to return to the line."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS2 I went back in line and it moved way slower.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the narrator acting on the request and develops the second wait as slower than the first."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When I got back she said, what took you @CAPS2 long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the second wait with the narrator's return and the sister's reaction."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I said look at the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the delay by referring back to the line that caused both waits."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@CAPS2 that is one of the times I was patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the completed waiting episode and connects its events to the essay's topic of patience."
+    }
+  ]
+}

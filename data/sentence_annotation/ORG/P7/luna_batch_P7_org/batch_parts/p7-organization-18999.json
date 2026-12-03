@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On a morning @DATE1 when every one of my family members wake up at @NUM1 or @NUM2 o�clock am.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the morning setting for the family's turn-taking episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Me my brother and my sisters told my mom �can @CAPS4 play the @CAPS1 and the labtop.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family's request to play, which motivates the response and waiting arrangement."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS2 said sure but you guys have to wait until each other�s turn� and @CAPS4 said �ok.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets the turn-taking condition and shows acceptance, establishing why the siblings must wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS3 the @CAPS4 played it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the actual play sequence after the turn-taking rule is established."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Each person had one and a half hour to play on both things .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Specifies the allotted turn length, clarifying the arrangement that governs the waiting."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I let my brother and sister s play first because I�m the oldder one and I have to wait ptiencetly until it was my town.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the speaker's choice to let the siblings go first with the resulting wait for their own turn."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Well until it was my turn @CAPS4 wood have to take playing the game on the things, @CAPS4 wold do that until the day was done.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "The account of what happens until the speaker's turn is unclear and conflicts with the preceding account that the siblings play first."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Or until tomoro was done.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_event_continuity",
+      "reason": "Adds an unclear alternative to the prior endpoint of waiting until the day was done, leaving the timing of the turn uncertain."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That wold be it until next @DATE2 or until @CAPS4 can play it again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the waiting account to the next opportunity to play, linking the episode's end to a later turn."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And that�s what I say I do as being patience at home and the respect my brother and sisters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by identifying the described turn-waiting episode as an example of patience at home."
+    }
+  ]
+}

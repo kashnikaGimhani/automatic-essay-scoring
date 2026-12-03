@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, Some people say that computers don't benefit society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not yet establish the writer's position or a clear organizational direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But I think diferent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Signals a shift from the opposing view to the writer's own position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers benefit society more than you would think.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position that the following reasons develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They help people learn and makes work much easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the learning and easier-work ideas that the next group develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They help prevent acidents, and the save lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews safety and saving lives, which become later body sections."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers help people learn and make work easier its a fact.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Returns to the first previewed reasons and begins their development."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You can type you can plan your sedual.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the easier-work idea without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can make a presantation or check your email.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the same work-related idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "All of those things make work easier.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_synthesis",
+      "reason": "Connects the preceding examples back to the work-related reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And there are tons of more things you can do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim within the existing work-related idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "As I said before they can help people learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Shifts from easier work to the other previewed reason, learning."
+    },
+    {
+      "sentence_id": 11,
+      "text": "You can learn trillions of things on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the learning section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can learn about everything on the internet and it is quite amazing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the learning section with a related claim."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You could get a medical degree on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the learning section."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Makeing work easyer or helping people learn aren't the extent of the computers abilitys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Closes the first two reason groups and signals that additional reasons follow."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers can prevent acidents in anything that moves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins development of the previously previewed safety reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For example cars millions on the road today and some can practily drive them selves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the safety section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "And that is all done with computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Also planes, the only reason the piolot is there is in case something gose wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the safety section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Same thing with trains.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the same safety argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Furthermore @CAPS1 are completly computerized all the humans do is tell the computer what they want it to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples within the safety section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Almost everything that moves within its own power has been computerized at some point in time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Generalizes the examples within the safety section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "And that makes the world safer for every one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "States the safety section's takeaway after its examples."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Finaly computers save lives, its completly true.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the final major reason, saving lives, previewed near the start."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In hospitals without computers people would be dieing every day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim within the saving-lives section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They use them to keep records, record vital signs and asist with surgery.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting details within the hospital section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "In surgery computers help by only haveing to make a tiny insision and can be much more acurate than human sergons which save lives.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the surgery example within the same section."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Also computers can mak sure that a operating room is completly sterial which reduces risks of infection.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related hospital detail to the saving-lives section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "As you can see computers benifit society a lot more than you might think.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and returns to the essay's central position."
+    },
+    {
+      "sentence_id": 29,
+      "text": "They help people learn and make work easyer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the first reasons from the introduction in the concluding section."
+    },
+    {
+      "sentence_id": 30,
+      "text": "They prevent acidents with which reduces people going to the hospital.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps the safety reason as part of the conclusion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "And if they do go they are almost garenteed a survival.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding claim about the preceding safety and hospital ideas."
+    },
+    {
+      "sentence_id": 32,
+      "text": "So what do you think about them now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a direct question that provides a recognizable letter-style closing."
+    }
+  ]
+}

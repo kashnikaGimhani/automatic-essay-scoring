@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 opinion about computers is good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the topic, providing a basic opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think that they can help people with what they need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "initial_position",
+      "reason": "Begins the argument with a broad position that gives the following discussion a starting point."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People can also also contact other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about computer use without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "All computers are helpful and not always something negative when someone uses it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general claim but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers help teachers, students, employees, and parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of computer users within the existing discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They aren't always for just helping.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a broad claim without clearly organizing the surrounding ideas."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers can also be used for amusement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces amusement as a distinct use after the preceding discussion of help."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Games, music, and videos are always on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples for the amusement idea."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Contacting other people is also a great reason why computers aren't bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_return",
+      "reason": "Returns to the earlier contact reason after shifting to amusement, scattering the discussion of related uses."
+    },
+    {
+      "sentence_id": 9,
+      "text": "People can always have an e-mail for business and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the contact idea with an example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Myspace, @CAPS3, and @CAPS4 are all websites that people can contact others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the contact idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Having a computer isn't always bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the general position without creating a distinct structural link."
+    },
+    {
+      "sentence_id": 12,
+      "text": "When you do a story for the newspaper does it come out hand written?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example about computer use but does not clearly organize the essay."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You also use the computer to do work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a work-use claim within the discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Computers aren't always bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general claim without advancing the organization."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People have to learn to just limit their time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about computer use without a clear structural role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They can always be a positive affect on people when they need something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Information on anything is always on the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about computers within the body discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Computers have been used for decades and I think they will be used for many many more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces a historical timeline near the end without integrating it with the preceding reasons."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Back then people used computers mostly for work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the historical topic introduced in the prior sentence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Now people of all ages can use it for all different kinds of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the past-to-present comparison, but does not provide a clear essay-wide closing."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, Which article title more interesting, \"Local @CAPS1 wins three mile race\" or \"Local @CAPS1 wins three mile race on computer game.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with a comparison that sets up the essay's central contrast."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS3, the less interesting title is what your news will change to if people keep using computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_to_position",
+      "reason": "Connects the opening comparison to the writer's concern about computers."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some effects computers have on people use cheating an less time with family and friends and lastly, most people aren't learning anything while on the computer, they're just plaing games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the major reasons that the following body sections address."
+    },
+    {
+      "sentence_id": 3,
+      "text": "As you can see, I agree that computers are a bad idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position after the opening and preview, establishing the essay's direction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I bet some people have never thought of this but computers can lead kids, and maybe even adults, to cheating.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Begins the first body reason from the preview: cheating."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are websites on the internet where the user just types the question in, and they get an answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the cheating reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There is @CAPS4 another way of cheating, copying others work, essays or articles form a website.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the same reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Some students could be told to write a biography on a person, and they could just copy an article, switch some words around to make a sound like their own paper, and with no guilt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the cheating examples without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Another can people computer spend less time with family and friends",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals the shift from cheating to the next previewed reason, time spent away from family and friends."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was watching television and playing on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal detail in the family-and-friends discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The wife was very close to because spent the computer helping @CAPS4, there can was always in the on the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example in the same idea group; its wording does not establish a separate organizational effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Because this show I realized that computers kinds anti-social divorce between parents go up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Moves from the example to a broad claim about divorce without clearly integrating the relationship between them."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Do you see all people computers looking up facts about things as going on the computers learning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the final previewed reason, that computer use is not primarily for learning."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I know that when I have time to go on the computer, I am not looking up things to learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example within the learning discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Most people these days dont care too much about learning about countries, other than their own, or people, other than people they know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the learning-related claim with a supporting detail."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I think it's pretty obvious that noone is going on computers to learn, otherwise they wouldn't have so many users on game websites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the same learning idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In conclusion, computers have negative effects that get to all people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure and restates the essay's overall position."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So, @ORGANIZATION1 you want to have your news be the latest divorces and computer game high scores?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_callback",
+      "reason": "Returns to the newspaper framing from the opening as part of the conclusion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Or do you want interesting news that will keep you newspaper going.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_appeal",
+      "reason": "Completes the concluding contrast and reinforces the opening comparison."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Thanks for taking the time to read this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional letter closing."
+    }
+  ]
+}

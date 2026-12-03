@@ -1,0 +1,82 @@
+{
+  "annotation_order": 200,
+  "essay_id": 3656,
+  "gold_score": 1,
+  "prompt_id": 2,
+  "trait": "content",
+  "essay_set": 2,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "I think we should not take it off the shelf beacus what @MONTH1 be offensive to you @MONTH1 not be offensive to me. or some thing that fun or i think or beneficial to me. and what @MONTH1 be offensive to me @MONTH1 not be offensive to you. And i think if some thing are offensive to some one thay should just walk off, or just dont mind i",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think we should not take it off the shelf beacus what @MONTH1 be offensive to you @MONTH1 not be offensive to me.",
+      "start_char": 0,
+      "end_char": 115,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "clear_main_idea",
+      "reason": "Clearly opposes removing material, explaining that offensiveness varies between readers.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "or some thing that fun or i think or beneficial to me.",
+      "start_char": 116,
+      "end_char": 170,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an unclear fragment about something being fun or beneficial, without a sufficiently clear argument.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "and what @MONTH1 be offensive to me @MONTH1 not be offensive to you.",
+      "start_char": 171,
+      "end_char": 239,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the point that material offensive to one reader may not offend another.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "And i think if some thing are offensive to some one thay should just walk off, or just dont mind i",
+      "start_char": 240,
+      "end_char": 338,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Suggests that offended readers can avoid the material rather than have it removed for everyone.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was patient I got a @ORGANIZATION1 last @CAPS1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode and the requested item that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I asked for a @ORGANIZATION1 and my @CAPS2 said maybe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the uncertain response that motivates the ensuing year of waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I waited all year",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode from the uncertain answer to the extended waiting period."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I knew I would get one but I kept waiting and you know what I got a blue @ORGANIZATION1 and on top of that @NUM1 new goues with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the expectation and continued waiting to the eventual receipt of the item and accompanying gifts."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But over the time I wated I was going nuts knowing I was gonna get the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting stage by showing the growing anticipation that precedes finally receiving the item."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But when I finally got it I was glad I was patient the wait was wen worth it especially because I relly waited my @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the waiting episode with receipt of the item and reflects on the patience that led to it."
+    }
+  ]
+}

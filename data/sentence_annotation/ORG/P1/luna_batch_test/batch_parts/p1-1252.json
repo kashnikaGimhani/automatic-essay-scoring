@@ -1,0 +1,364 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "To whom it @MONTH1 concern, @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Establishes the letter format with a direct salutation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My name is @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the writer without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I have written in response to the letter sent to me on the topic of electronics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Orients readers to the topic and purpose of the letter."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers, to be percise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the topic but does not organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "To me, computers are helpful, yet extremely vile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's overall position before the supporting reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "These chunks of metal are expensive, unhealthy and degrading human learning capabilities.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists the essay's concerns without developing a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers have too many negaive features for me to cope with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general claim without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Dell, @ORGANIZATION1, and so many other computer companies sell computers at ridiculously expensive prices.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a focused cost argument that is developed by the following sentences."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You buy one on sale and when you need your computer, @CAPS2!, malfunctions and problems assalt you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the established cost argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Now you have to call a repair man who will charge you even more money!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the cost example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Did you really spend your hard earned cash on a faulty hunk of trash?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds rhetorical emphasis to the existing cost argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This is ridiculous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses reaction within the cost argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I went onto my computer yesterday and what do you think happened?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the ongoing cost discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It crashed!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the outcome of the example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My six hundred dollar computer crashed!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers are too expensive to have to keep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Summarizes the cost group and brings it to a clear local conclusion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When I get rid of mine, I'm not getting another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal response to the cost argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Have you ever sat at your computer so long your eyes watered?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Opens a distinct health-related reason after the cost discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Horrible to endure, that's not the only problem your computer can cause.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health topic without a separate structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Your health is at stake!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the health claim within its established idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "When you sit at your computer working or playing instead of going out for a jog or exercise, your health degrades.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the health claim within the existing group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Gaining weight, pink eye from staring at the screen, do I have to go on!?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the health argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The very computer you @MONTH1 love can harm you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the health claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I say, get rid of that computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Concludes the health argument with a recommendation tied to that reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Visit friends, family and aquaintances.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related alternative within the health discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Be active and stay healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health-related recommendation."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Not for me, but for you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis to the recommendation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "The next point I am about to say @MONTH1 shock, surprise, or scare you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from health to another major reason, learning."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Your computer is making you stupid.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_statement",
+      "reason": "States the new learning-related reason signaled by the preceding sentence."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I can't say it nicely.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds commentary within the learning argument."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Don't call me rude because it's true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis without changing the argument's organization."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I'll give you an example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_signal",
+      "reason": "Clearly signals the example that follows as support for the learning claim."
+    },
+    {
+      "sentence_id": 32,
+      "text": "A student receives a classic home work assignment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the example without an independent organizational contribution."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Define these three or four words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the announced example."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Easy right?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example's setup."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Wrong, I'm afraid @NUM1 out of @NUM2 kids surveyed go home and use computers to retrieve the answers to homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the learning argument."
+    },
+    {
+      "sentence_id": 36,
+      "text": "What if your child is cheating?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a concern within the same learning-related group."
+    },
+    {
+      "sentence_id": 37,
+      "text": "What will happen to then?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concern without a distinct structural role."
+    },
+    {
+      "sentence_id": 38,
+      "text": "They could drop out of school early and live their lives as people who can't learn for themselves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the potential consequence within the learning argument."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Is that the world we want for kids?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorically reinforces the preceding concern."
+    },
+    {
+      "sentence_id": 40,
+      "text": "No!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the rhetorical question but does not add a distinct organizing function."
+    },
+    {
+      "sentence_id": 41,
+      "text": "We should destroy the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_conclusion",
+      "reason": "States a concluding recommendation after the essay's reasons."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Thank you for reading my paper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional closing for the letter."
+    },
+    {
+      "sentence_id": 43,
+      "text": "It was a pleasure as always to write to you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a courteous closing detail."
+    },
+    {
+      "sentence_id": 44,
+      "text": "Have a nice day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Completes the courteous letter ending."
+    }
+  ]
+}

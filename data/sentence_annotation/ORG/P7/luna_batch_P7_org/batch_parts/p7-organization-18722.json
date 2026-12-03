@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I�m currently writing my comic book, I havent begun drawin it yet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the comic-book project that frames the scene presented next."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Here is a major scene in the @NUM1 book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the opening project to the ensuing scene from the book."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS1, @LOCATION1, are we there yet?� @CAPS2 asked with curiosity �@CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the travelers' question about reaching their destination, setting up the lost journey."
+    },
+    {
+      "sentence_id": 3,
+      "text": "not yet� @PERSON1 replied with a sound of fear in her voice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The reply and fearful tone develop the concern established by the question about their whereabouts."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They were lost, really lost.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Clarifies the reason for the fearful reply and establishes the central obstacle."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�Are we there yet?� little @CAPS2 asked again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "The repeated question marks continued waiting after the group is established as lost."
+    },
+    {
+      "sentence_id": 6,
+      "text": "�@CAPS3, @CAPS2, you�ll just have to be patient. �@ORGANIZATION1  said, becoming annoyed very quickly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The response to the repeated question explicitly introduces patience and the adult's growing annoyance."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So the walked for hours, but still @CAPS3 sign of the castle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the journey and shows that hours of walking have not resolved the search for the castle."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Little @CAPS2 was egar to meet the queen, for she had imagined the queen as a kind, patient, beautiful woman.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains why reaching the castle matters to @CAPS2, giving motivation to the established journey."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@ORGANIZATION1 could @CAPS9 that @CAPS2 was tired, lifting her on her shoulders she said t @CAPS2, �@CAPS9 if you can @CAPS9 the castle from here @CAPS2.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The adult responds to the child's tiredness by carrying her and directing her attention toward spotting the castle."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS11 a few long patient minutes, @CAPS2 finnly saw the castle �I @CAPS9 it, I @CAPS9 it!� she said with a smile.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The sighting fulfills the earlier expectation of finding the castle and the adult's suggestion to look for it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Jumping off of @ORGANIZATION1�s sholder, she bolted down the narrow path way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the child's immediate action after spotting the castle, advancing the arrival episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Because she had waited she was as excited as ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the preceding wait to the child's heightened excitement."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Not only because she had found the castle but because she learned how to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by linking the castle's discovery and the lesson about patience to the journey and waiting."
+    }
+  ]
+}

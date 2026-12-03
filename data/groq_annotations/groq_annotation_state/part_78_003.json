@@ -1,0 +1,53 @@
+{
+  "review_notes": "",
+  "sentences": [
+    {
+      "sentence_id": 12,
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "abrupt_topic_shift",
+        "weak_introduction_of_section"
+      ],
+      "rubric_component": "basic introduction, body, and conclusion",
+      "confidence": "high",
+      "reason": "The standalone \"WARNING!\" sentence interrupts the flow without serving as a clear introductory or concluding element, showing a fragmented structure that contradicts the expected basic organization for a score of 4."
+    },
+    {
+      "sentence_id": 13,
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "abrupt_topic_shift",
+        "poor_transition"
+      ],
+      "rubric_component": "basic introduction, body, and conclusion",
+      "confidence": "high",
+      "reason": "Following the abrupt \"WARNING!\", the sentence \"But @CAPS2 computer time!\" continues the disruption, lacking a logical connection to prior ideas and further weakening the essay's structural coherence."
+    },
+    {
+      "sentence_id": 14,
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "underdeveloped_argument",
+        "weak_transition"
+      ],
+      "rubric_component": "basic introduction, body, and conclusion",
+      "confidence": "high",
+      "reason": "The sentence introduces a new suggestion without linking it to the previous warning, resulting in a disjointed progression that undermines the basic body development expected at score 4."
+    },
+    {
+      "sentence_id": 15,
+      "proposed_label": "COUNTER",
+      "organization_polarity": "NEGATIVE",
+      "organization_features": [
+        "repetitive_development",
+        "fragmented_closure"
+      ],
+      "rubric_component": "basic introduction, body, and conclusion",
+      "confidence": "high",
+      "reason": "This sentence adds another idea in the same fragmented manner, repeating the pattern of loosely connected suggestions and failing to provide a cohesive conclusion, which contradicts the rubric's requirement for a satisfactory overall structure."
+    }
+  ]
+}

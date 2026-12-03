@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "People are spending too much time on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with the central position that the body later develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People that spend to much time on the computer do not have time to interact with family or friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reason for the position without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People spened to much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the opening claim before the essay moves into its organized reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The kids that spend time on the computer get bad grades.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim that is developed later, without a distinct structural function here."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They also get tired every easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First of all people spend to much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the beginning of the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERCENT1 of kids spend @NUM1 to @NUM2 hours on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the first reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I once spent @NUM3 hours on my computer on @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "A lot of kids go on @CAPS1, @CAPS2 and iTunes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My friend spent @NUM4 hours on those websites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples within the first reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "People spend way to long on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the first reason within its development."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another reason, kids that spend time on the computer get bad grades.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly introduces the next major reason after the first group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@PERCENT2 of kids that spend a lot of time on the computer forget to study for test.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the grades reason group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Once I spent all night on the computer and the next day I failed a test.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the grades reason group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Kids forget to do homework to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the grades reason group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My friend was having so much fun on the computer he forget to do his homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the grades reason group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Kids should get off the computer and worry about school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a recommendation related to the argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 17,
+      "text": "My final reason, kids get tired from being on the computer for so long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_transition",
+      "reason": "Signals the last reason in the essay's recognizable sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@PERCENT3 of kids get so tired they can't do anything once they get off the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the tiredness reason group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I got so tired from being on the computer for so long I took a nap.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the tiredness reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERCENT4 of kids forget they made plans after school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail within the tiredness reason group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "One kid was so tired he blow the plans off that he made with his friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example related to the preceding detail."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Kids need to get away from the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related recommendation but does not independently mark the essay's ending."
+    },
+    {
+      "sentence_id": 23,
+      "text": "In conclusion, kids spend to much time on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals the conclusion and restates the central position."
+    },
+    {
+      "sentence_id": 24,
+      "text": "People spend to much time on computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the concluding position without a distinct organizational function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Kid end up getting bad grade because they spend time on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps a body claim within the conclusion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Aslo, kids get tired very quickly from being on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps another body claim within the conclusion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Something has to be done about this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Ends the letter with a final call for action."
+    }
+  ]
+}

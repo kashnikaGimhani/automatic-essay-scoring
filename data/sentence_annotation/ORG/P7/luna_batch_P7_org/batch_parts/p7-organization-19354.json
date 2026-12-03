@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Elkhorn jr. High school, @DATE1, @PERSON1 colbonthorne was having A pretty bland days, he absolutely hated school, he just wanted to go home, @CAPS1 his teacher told him to sit down shut up , and do his work , so he trys to kill time by flicking erases toys at the chalkboard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the school situation and his effort to pass time, which the later waiting and teacher interactions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "after about sixty eraser tops, he looks at the clock and it reads, @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from his time-killing activity to checking the clock, advancing the school episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He complains to his teacher and she says''. @PERSON1 if you don't be patient I'm going to send you home!''",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "His complaint prompts the teacher's warning, connecting his impatience to the threatened consequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 exclaims,'' @CAPS2 @PERSON1, to detention after school'' so @PERSON1 sits down in fear of detention and does his work, all day, withought complaining ''finally''.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The detention threat leads to his fearful compliance, developing the consequence of the earlier warning into changed behavior."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The teacher says when the @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "The final teacher statement is left unfinished and does not clearly complete or connect to the preceding outcome."
+    }
+  ]
+}

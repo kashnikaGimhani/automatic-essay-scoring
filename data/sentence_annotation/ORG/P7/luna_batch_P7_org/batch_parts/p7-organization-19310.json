@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I was patient was when I had to be patient for having a difficult task without any hep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the difficult task that the following sentences develop as the patience situation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Not one comeint from me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the narrator’s response to the difficult task, developing how they showed patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was so hard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the task’s difficulty, which the later time requirements and completion challenge elaborate."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had one hour to finish it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the time limit that the next sentence contrasts with the time actually needed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I needed three hours to finish.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the three hours needed with the one-hour limit, advancing the central difficulty."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was so hard not even collage student could finish I t.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier claim that the task was hard before adding its severity, making the progression partly repetitive."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@ORGANIZATION1 was the hardest match test I ever done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the task discussed earlier as a match test, connecting the difficulty and time-limit details to the specific experience."
+    }
+  ]
+}

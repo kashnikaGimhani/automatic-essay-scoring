@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, newspaper @CAPS1 I think computers have both a positive and a negative afect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_position",
+      "reason": "The salutation and opening establish the letter context and introduce a balanced framing of the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "On one hand you can learn about places without having to go there and get fact about what is in that contery such as food, goodes, and jobs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Introduces the positive side as the first of the two sides signaled in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "On the other hand the computer can also be a problum becous kids could spend to much time chating or playing on the computer and not enugh time going outside to play or going to sports practis but sometimes bad things happen from talking to people on the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "mixed_reason_group",
+      "reason": "Combines reduced outdoor activity with online dangers in one extended, loosely grouped shift, weakening the organization of the second side."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some people on the computer arn't always how thay say thay are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of online danger within the preceding concern without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So if I hafe to choose a side on wether the computer is helpful or not I would hafe to go with not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_position",
+      "reason": "Signals a choice and gives a concluding position after the discussion of both sides."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The computer is not very helpful becous lot of bad things could happen from @NUM1 littul mistake on the computer like puting your name, adrres, or picktur on the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_restart",
+      "reason": "After stating a choice as a conclusion, it restarts the body with a new supporting reason rather than completing the ending."
+    }
+  ]
+}

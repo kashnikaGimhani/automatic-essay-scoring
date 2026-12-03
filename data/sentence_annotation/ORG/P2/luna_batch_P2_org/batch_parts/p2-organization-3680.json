@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I will be talking about, do think books, music, or even magazines should be removed from libraries if they are found offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_introduction",
+      "reason": "The opening shifts from an announcement to an incomplete question, so it does not clearly establish the essay's direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In my opinion I don't think books, music, movies, or magazines should be removed from shelves if they are found offensive too some people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position and gives the essay a recognizable argumentative direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Because not all people have the same interests.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a concise rationale for the stated position, which the following discussion develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First of all I think things shouldn't be removed from library shelves because people don't like the items because they get offended.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Signals the first body reason and connects it to the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But the people who like the item say like an explicit @CAPS1 they would probably buy it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the first reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But also the people who don't the explicit @CAPS2 would get offended and would want it off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the offended-person side of the same point without clarifying how it advances the preceding contrast."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Another example can be a book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Clearly introduces a specific example to develop the general argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "what if a person didn't like what he/she read and gets offended.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the first side of the book example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They would return the book and would not want to sell anymore and wouldn't mention it to a friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the book scenario as supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But another person comes along and picks the same book and did like what he/she did read and that person would probably recommend it to a friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the book example by contrasting another reader's response."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The same way goes for a magazine also.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_subtopic_shift",
+      "reason": "Signals a new media example that repeats the already developed pattern without meaningfully advancing the argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "What if a person gets offended at an advertizement.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the magazine example with a supporting scenario."
+    },
+    {
+      "sentence_id": 12,
+      "text": "A person likes it and returns it, then comes along another person who gets offended at it and doesn't like it it shouldn't stop selling for that particcular person.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the contrasting-person pattern from the book example, leaving the body with little progression beyond restating it."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In conclusion I think things in the library shouldn't stop selling because one person gets offended at it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the central position to close the main argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "they shouldn've look at the item in first place.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Adds a new admonition after the conclusion's restatement, weakening the sense of a completed ending."
+    }
+  ]
+}

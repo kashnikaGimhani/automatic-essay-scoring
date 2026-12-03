@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have relized that there as been a disagreement about computers the positive and negative effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contextual_opening",
+      "reason": "Introduces the public disagreement that frames the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It seems to me, in my opinion that computers have more of a negative affect on people than positive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position, orienting the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe tat people are spending too much time on the computer and not exercizing, they don't spend quality time with family & friends and need to get fresh air and enjoy nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the major concerns that the body develops in turn."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Although computers are a great piece of techology, many don't get outside to enjoy the nature & fresh air because their computers are inside their homes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins development of the previewed concern about missing nature and fresh air."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This is not good because when you go outside, it helps skin health from the sunlight & lets in fresh air for your lungs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the nature-and-fresh-air idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In addition, a walk outside to enjoy nature wouldn't hurt either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another related detail in the same idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It can relieve stress & can be relaxing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a benefit of the walk without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Furthermore, it is obvious when people are on the computer, they usually block out what their friends & family are saying to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Moves from the nature concern to the next previewed concern, family and friends."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People can lose track of time & be on the computer for hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the family-and-friends concern."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Instead you should use this time to be with your friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related recommendation within the same idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Being with your family can make your bond between each other stronger and you can get along with each other better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the benefit of family time."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also, having a nice family time is a good way to help be with your family.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the family-time point without adding a distinct organizational step, interrupting the development of the idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@NUM1 out of @NUM2 experts say that eating a family dinner can help a child's grades & prevent them from using drugs or dropout of high school or college.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example related to family time."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Finally, kids are more obese than us because they don't get enough excersize.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals and begins the final major concern previewed earlier: lack of exercise and obesity."
+    },
+    {
+      "sentence_id": 14,
+      "text": "At least @PERCENT1 or more kids are obese from recent studies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information to the obesity concern."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Due to this; this can lead to bone & joint issues, heart diseaase, lung problems, diabetes and athsma.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists consequences within the obesity idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "These issues above are serious health problems if not treated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the health consequences without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If kids excercize instead of being on a computer all day, the number of obese kids will drop drastically.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the proposed alternative to the obesity concern."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Excersize can help kids' self esteem, and get them back in shape.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another benefit within the exercise idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They can either play sports or even take a walk or run.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of ways to exercise."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There are many different things you can do to excersize and its fun for kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding detail to the exercise discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Unquestionably, there is definitely more reasons why there is a negative affect on kids/adults due to computers for the reasons above and more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals a move from body reasons to the essay's concluding summary."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Computers prevent people from enjoying nature to get fresh air.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Recaps the first major concern from the introduction and body."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Likewise, they also prevent families & friends to spend time with each other and lastly, it isnt allowing kids to excersice which can lead to obesity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Completes the closing recap by returning to the remaining major concerns."
+    }
+  ]
+}

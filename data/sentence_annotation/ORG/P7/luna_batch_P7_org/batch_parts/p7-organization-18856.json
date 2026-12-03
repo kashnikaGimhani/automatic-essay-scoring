@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I�m always patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator’s patience, which the following sentence develops through a specific birthday-related exception."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I�m really patient until my birthday then when I get presents I don�t need to be patient anymore because I wait a year for presents and then I wait for @CAPS1 because its only like a month away from my birthday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the birthday and anticipated presents to why the narrator waits, developing the initial claim into a specific situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And this year I�m being patient until @CAPS1 because I�ve already know what I�m getting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the birthday-related waiting and adds this year’s expectation as a continuation of that situation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But that what I�m patient for just about nothing else I�m patient for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by narrowing the account back to the birthday-related waiting as the narrator’s main example of patience."
+    }
+  ]
+}

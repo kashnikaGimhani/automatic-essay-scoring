@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a recognizable newspaper-letter salutation to establish the letter form."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position at the start, providing an opening for the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some adults and mostly kids are not getting enough exercise, or even spending time with family.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reasons",
+      "reason": "Combines exercise and family time as one opening claim, then the body develops these concerns in overlapping groups."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some parents are less active with their kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Kids are failing to do their homework because they are always on the computer when they get home.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_topic_shift",
+      "reason": "Introduces a schoolwork reason before the exercise discussion is developed, interrupting the first idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Adults and kids are getting less excersize.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise claim without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sitting down reading or what ever they do on the computer is not excersizeing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation within the exercise discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They are going to get fat because they eat and sit down and than they get hungery again than eat and sit down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the exercise argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Some people say that your getting finger and arm exsersize by and moveing the mouse, thats not really true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to a counterpoint within the exercise idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Looking at the computer screen all day can cause masive hand",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_idea",
+      "reason": "Ends on an unfinished hand-related claim, leaving that idea unresolved before the essay shifts to family time."
+    },
+    {
+      "sentence_id": 10,
+      "text": "People are also not spending time with family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Returns to the family concern introduced in the opening and signals a distinct body subtopic."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They are sitting infront or a computer and ignoring everyone and everything around them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family-time subtopic with a supporting detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Kids could be enjoying other things besides computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point within the family and activities discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Parents could be outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related example without a distinct structural role."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Playing catch with their kids or even playing a board game with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples related to the preceding point about parents and children."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People are not less active.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the already-developed inactivity concern after the family-time discussion, without a clear recap or new grouping."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They are not going out and haveing fun jumping around with their friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about activity and socializing."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Instead they aim them on computers or message them on facebook or even myspace.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the activity and socializing discussion with examples."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Kids are failing in school because they fail to do their home work after school.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the homework reason first raised earlier, after intervening topics, without integrating it into a new section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They would rather go on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the repeated schoolwork point."
+    },
+    {
+      "sentence_id": 20,
+      "text": "This is why i think computers have an positive effect on kids and adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals an ending and restates the writer's position."
+    }
+  ]
+}

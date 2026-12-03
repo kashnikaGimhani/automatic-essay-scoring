@@ -1,0 +1,212 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, i am writing you this letter, about computers, in the hope that you will publish it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter opening and establishes the purpose of the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Over @NUM1 the people in @LOCATION1 has a computer, but are they really healthy?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an opening question but does not establish a distinct organizational structure."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I don't believe computers are a good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position before the reasons are developed."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People spend to much time on them & less time excirsing, enjoying nature & most of all, it's highly dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main concerns that the following body sections develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I don't believe computers are a good thing because people don't excersise like they did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins development of the exercise-related reason previewed earlier."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some people spend @NUM2 out of @NUM3 hours in a daw on computers",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the exercise and screen-time discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "for others it's there whole life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the same discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People spend so much time on computers they lose touch with the outside world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the existing screen-time idea without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Ever since computers came out, obestity has gone up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim within the health-related reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "all people do is chat to other people & think \"they don't have to know what I look like.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the existing discussion of computer use."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They sit at the computer eating & eating.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the health example without changing the organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That's not healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reinforces the health point but does not serve as a distinct structural anchor."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I dont think computers are good also because they spend less time enjoying nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from the health discussion to the next previewed reason, time spent enjoying nature."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It used to be when I had somoe free time, I could call up a friend & ask them to take a walk with me somewhere & they'd say \"sure!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the nature-related idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Now they say \"@CAPS1 get on the computers & we can take a virtual walk.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example contrasting actual and virtual walks."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That's not the same as an actual walk with the wind in your face the fresh smell, & all the animals, at least not to be.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within the nature-related discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Nature is a thing of beauty & if you don't enjoy appreciate it, it'll turn into something hideous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the nature argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Nature used to be the most peaceful think now it the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature-related idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I dont think computers are good because most importantly they're dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the final major reason, danger, following the earlier health and nature reasons."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Little kids, like myself, think they're grown up & go on computers & meet rapist, murderer, thiefs, all kids of criminals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the danger-related reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Also people send hurtful & violent things to each otehr & it yo're on the computer alot of bad people can track you down.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds related details within the danger discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Also, the military & @ORGANIZATION1 keeps secrets on computers but if your smart enough you can hack it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another detail in the same danger-related section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Computers aren't safe for anyone or anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the danger point but does not introduce a new structural move."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Well, I've told you my main @NUM4 reasons why I think computers aren't such great things, they're not healthy, emotionally or physically.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Signals the conclusion and recaps the main reasons developed in the body."
+    },
+    {
+      "sentence_id": 24,
+      "text": "People don't excirse they don't enjoy nature & computers are highly dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Restates the three established reason groups as part of the concluding recap."
+    },
+    {
+      "sentence_id": 25,
+      "text": "All I can do is hope you publish my letter so everyone can see my point of view & make their own decisions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closure",
+      "reason": "Closes the letter by returning to its publication purpose and ending the argument."
+    }
+  ]
+}

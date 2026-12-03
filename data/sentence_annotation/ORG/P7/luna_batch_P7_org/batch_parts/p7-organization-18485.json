@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Every year we have a family reunion for two weeks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the recurring reunion and its duration as the setting for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Cousins, aunts, uncles come all across the country to enjoy these few weeks together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the reunion without creating a distinct progression or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We go to the small town of @PERSON1 right next to famous @CAPS1 @CAPS2 @CAPS3 @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the reunion destination, which gives context to the difficult drive introduced next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The only problem is its a four hour drive, and if you know me I�m not that patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the long drive as a challenge and connects the trip to the narrator's impatience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My brother and I always rotate every year to see who rides with my mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the recurring choice of who rides with Mom, setting up the coin flip that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We flip a coin and I always lose.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the ride-selection setup with its outcome, continuing the narrator's account of the trip."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you ask me she is the most impatient!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comment about Mom without establishing a distinct connection to a later event or changing the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But once you get there everybody is happy to see to wait for the @NUM1 of @DATE1 to launch of our patience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The wording is too unclear to establish a reliable structural contribution or weakness."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And thats my story being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals the end of the account and returns to its stated subject of patience."
+    }
+  ]
+}

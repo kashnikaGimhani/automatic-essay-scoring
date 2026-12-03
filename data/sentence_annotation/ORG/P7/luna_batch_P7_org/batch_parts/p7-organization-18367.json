@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day my dad needed his keys and I had them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the key-related situation that motivates the subsequent search."
+    },
+    {
+      "sentence_id": 1,
+      "text": "His keys were some were in my room so I looked every were.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the keys being in the room to the start of the search."
+    },
+    {
+      "sentence_id": 2,
+      "text": "After twenty minutes went by I still could not find them but my dad was still patient: I deystroyed my room looking for his keys, they were not in my dresser, closset, bed, or on my floor.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the search from continued failure to a more extensive effort and specifies where the keys were not found."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I just had them to unlock the car and now the keys are gone then when I went to tell my dad who was being so patient for a hour I fond them in my pocket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Revisits the keys' purpose and resolves the search when they are found in the pocket."
+    }
+  ]
+}

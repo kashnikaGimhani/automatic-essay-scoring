@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper- I understand that computers are becoming more of a \"must have\" in peoples everyday life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_letter_opening",
+      "reason": "Addresses the newspaper and opens with the topic, establishing the letter's introduction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe this is a great thing!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly establishes the writer's position before the supporting reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you're on the computer you type which helps improve peoples hand-eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a reason that is previewed and developed later, but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also, you can learn more about people, places, cultures and much more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another previewed reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, you can communicate online with other friends or even meet new people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_body_reasons",
+      "reason": "Completes the introduction's preview of the three reasons later developed in the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "To begin, I think having computers is a good idea because it helps people improve on their handeye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opens_first_reason",
+      "reason": "Signals and begins the first body section, returning to the first reason in the introduction's preview."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My cousin @PERSON3, who is a big time baseball player, used to have trouble catching the when he was younger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background for an example within the hand-eye coordination section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He kept trying over and over again and never gave up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then, for his birthday his parents bought him a computer!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Advances the example within the existing reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He was so excited, but when it came to typing papers, he wasn't the best.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the example without changing the essay's organization."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Not only did he practice baseball but also typing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example and idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "His family realized that buying him that computer was of the best ideas.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the hand-eye coordination example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It improved his baseball career (by throwing and catching the ball) and increased his grades in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's outcomes without a distinct structural function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "However, @PERSON3 is not the only one that has gained hand eye coordination from computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "broadens_reason_support",
+      "reason": "Connects the personal example to broader evidence while keeping the discussion on the same reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A recent study from yale college shows that @PERCENT1 of people that use the computer for atleast a month gains some sort of hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence within the established first reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@PERSON1, a teacher of the computer class at high school states, \"@CAPS1 freshman that I get in my class tells me that computers have made their sports careers easier because they now have better hand eye coordination.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting detail within the same reason group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers have two things in one, you learn to type and help your hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_summary",
+      "reason": "Summarizes the first section's connection between typing and coordination before the next reason begins."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Do you want you @CAPS3 to be lacking that positive ability in life?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a persuasive question within the first reason group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In addition, computers help you learn more about people, places and cultures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opens_second_reason",
+      "reason": "Clearly signals the shift to the second reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I heard a couple nights ago that @ORGANIZATION2 had an earthquake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example of learning about current events within the second reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I also learned about the powerplant explosion in @LOCATION2, @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the same section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "How do I know all of this you ask?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_examples_to_source",
+      "reason": "Sets up the explanation of how the writer learned the preceding information."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The front page on @CAPS2.com!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 23,
+      "text": "But, i'm not the only one who has gained this knowledge from the internet, so many more have too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "broadens_reason_support",
+      "reason": "Moves from the personal examples to a broader claim while maintaining the learning-about-the-world section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@ORGANIZATION1 took a poll about how many @CAPS3 use the computer to do research and @PERCENT2 answered that they did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence within the established second reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Does the society really want to take away @CAPS3 knowledge of whats going on around us and our history?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the section with a persuasive question, but does not clearly serve as essay-wide closure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "In conclusion, people can communicate with friends and relatives.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_closing_signal",
+      "reason": "Signals a conclusion but introduces the third previewed body reason and further development, making the transition structurally misleading."
+    },
+    {
+      "sentence_id": 27,
+      "text": "This is great if you haven't seen them recently, or if you want to just stay in touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the communication reason within its section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "For example, @PERSON4, mycousin, just found me on facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal example within the communication section."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I haven't seen her for eight years abut now I talk to her all the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 30,
+      "text": "We talk about visiting each other and how our family's are doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same example."
+    },
+    {
+      "sentence_id": 31,
+      "text": "But, you can also talk to your friends too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "extends_communication_group",
+      "reason": "Broadens the communication section from the cousin example to the related topic of talking with friends."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Studies show that @PERCENT3 of @CAPS3 between the ages of eleven and eighteen talk to their friends over facebook on a daily basis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence within the communication reason."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Dr. @PERSON2, a teen psychiatrist, says \"I think this is a great idea for @CAPS3 to communicate with other @CAPS3 through the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further support within the same section."
+    },
+    {
+      "sentence_id": 34,
+      "text": "It gives them the chance to interact in a different way.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quoted support without a separate organizational role."
+    },
+    {
+      "sentence_id": 35,
+      "text": "@CAPS3 have such a good lifestyle for them, do you want to feel guilty for ruining that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a persuasive question within the communication section."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Finally, people have perfect opportunities right in front of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_essay_closure",
+      "reason": "Signals the essay's final synthesis after the three body reasons have been developed."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Computers help improve hand eye coordination and helps you learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summarizes_reasons",
+      "reason": "Returns to and summarizes earlier reasons as part of the closing."
+    },
+    {
+      "sentence_id": 38,
+      "text": "It also lets people interact with others in a different way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "completes_summary",
+      "reason": "Completes the closing summary by including the communication reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Do you think that these golden ideas are bad for our society?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Ends with a question that reinforces the writer's position and provides letter closure."
+    }
+  ]
+}

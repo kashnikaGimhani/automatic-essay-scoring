@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I am sure you will agree with me about keeping the computers in this world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and introduces the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am sure you will agree with me about keeping the computers in this world because computers help everyone in their education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_body_reason",
+      "reason": "Restates the position and identifies education as the first reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example when i don't understand some words i go to the computer type www.dictionary.com.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the education reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then i words that i don't understand.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the dictionary example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "After that the definition comes up and in a faster time because when i look in the dictonary i take about @NUM1 to @NUM2 minutes to just find a word but on the computer it takes me @NUM3 seconds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same comparison with more detail."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also computers let us chat and send massages when we can't see or take to a person so we send massages and the receive the message them they send back a message.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Shifts from education to communication without clearly establishing how this new reason fits the developing education argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Lastly computers help on english class like on spelling, writing, typing, editing & revising.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_sequence_signal",
+      "reason": "“Lastly” signals the final reason, but the essay later returns to education and introduces further major reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That's why i think we should keep computers in this world.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like a conclusion, but the essay resumes with additional education arguments and other reasons."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I know everyone doesn't know everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computers could help us in math, by using formilas and a calculator on calculator.com.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of educational use."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also computers help in science, by going to @LOCATION1 and asking questions like, \"what is matter or what are .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another educational example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Finally i am gonna talk about not understanding some words.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the dictionary topic after moving through math and science, interrupting that progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I always go to dictonary.com so that website could give and help understand the word and get the real definition.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the returned dictionary topic."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I always use these @NUM2 websites when i am stuck in math or science or in english.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes examples within the education discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Those websites could help a lot in our education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the extended education group by restating its shared benefit."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That's my way of thinking about the computers helping us in our education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_closure",
+      "reason": "Provides a further clear closing statement for the education reason before the essay shifts topics."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My parents are always staked about me talking to my friends and hanging out with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces context for the communication reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So, when i can see or talk to my friends i go myspace or facebook or msn to talk and send messages to my friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the communication example within its idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We just keep chating and sending can messages because our parents don't let us hang out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the communication example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Mostly everyone does the same.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I do we could also send much other pictures, music and lot more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication examples."
+    },
+    {
+      "sentence_id": 21,
+      "text": "That's my opinion of why we should have comuters because we need to chat or send messages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the communication reason before moving to another benefit."
+    },
+    {
+      "sentence_id": 22,
+      "text": "At the end you know we all need to type our essays, lesson and more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_sequence_signal",
+      "reason": "“At the end” suggests final closure, but the essay introduces another major reason about computers helping with schoolwork."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The computers help use make power points they check our spelling, the could also change why we wright like cursive and more, they also help in editing & revising.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the schoolwork benefit introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I always keep sending words wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the spelling example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "So the computer help me on spelling it also makes your project look better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the spelling example and its benefit."
+    },
+    {
+      "sentence_id": 26,
+      "text": "That's why i think",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_closure",
+      "reason": "Begins a concluding statement but ends unfinished, leaving the final schoolwork reason without a completed essay-level close."
+    }
+  ]
+}

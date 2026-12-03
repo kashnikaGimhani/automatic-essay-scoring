@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I know a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a personal patience episode that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My friend @PERSON1 was coming back to the football field after we scored a grant @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the friend’s return to the field as the situation leading into the waiting episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were gonna hang out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Clarifies the anticipated purpose of the friend’s return, giving context for the wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was two and a half hours before he got their.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Specifies the delay before the friend arrived, developing the waiting situation established earlier."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When he was there we both were patient to play the game or do what others wanted to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the friend’s arrival to what they did afterward, connecting the wait to their shared activity."
+    },
+    {
+      "sentence_id": 5,
+      "text": "AS the day progressed the sun was like a tanning booth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The sun description adds detail to the day but does not establish a distinct change or connection in the episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The grass was also as dry as cactus, but the day moved on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds another condition of the day and indicates that time continued to pass despite it."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Finally when we went are own way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the eventual departure as the next stage after the time spent together."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We knew we had patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the patience shown in the preceding wait and brings the episode to a close."
+    }
+  ]
+}

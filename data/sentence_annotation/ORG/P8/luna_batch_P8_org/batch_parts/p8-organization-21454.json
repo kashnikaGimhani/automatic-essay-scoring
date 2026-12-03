@@ -1,0 +1,540 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Sometime life is complicated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General opening statement that does not yet establish a specific organizing frame."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Nothing is ever black and white.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General reflection without a clear structural link to the events that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This is a short glance of my childhood.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the essay as a recollection of childhood, preparing for the narrated memories."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think the best placed to start is the beginning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Signals a chronological starting point for the childhood account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I was about @NUM1 years of age I had my first memory.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the recollection at an explicitly identified early point in time."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My dad, @PERSON3, my brothers and I were all at a pond over in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides ordinary scene-setting for the first memory."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We were racing @CAPS1 boats that my dad had build.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We would go there every other @DATE1 after school, from the moment I get out of school till it is so dark outside you can'@CAPS4 see you hand right in front of your face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the recurring pond routine that contextualizes the particular visit being recalled."
+    },
+    {
+      "sentence_id": 8,
+      "text": "One particular time I remember going, was the time my brother decided I need to go for a swim.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Shifts from the recurring routine to the specific incident the passage develops."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My brothers and I got along but were never really close to one another.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides relationship background without independently shaping the event sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS9 loved pulling pranks on me, being that I was the youngest.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains the prank context that prepares for the brothers' actions in the incident."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So I was standing next to my dad and brother, there was a whole bunch of small ferns around us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Places the narrator in the scene before the prank."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My brother @PERSON2 jumped out of one of the bushes behind me and it made me jump.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate action in the incident without a distinct organizing function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Meanwhile my brother @PERSON1 was on his hands and knees waiting for be to jump so he can make me trip over him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the second coordinated prank that sets up the narrator's fall."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Well I did, there was a drop off at the edge of the pond that no one really noticed and I went tumbling down the hill.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prank and unnoticed drop-off to the central physical outcome."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My elbow ran into stomach and my head hit a rock, then a @CAPS2!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports details of the fall's impact without a separate structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I was now soaked laying there a gooey green monster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the immediate aftermath of the fall."
+    },
+    {
+      "sentence_id": 17,
+      "text": "At the moment no one was laughing but later on we did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "meaningful_recurrence",
+      "reason": "Connects the immediate seriousness of the fall with the later laughter that fulfills the story's premise."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The rest of that night no one really talked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary aftermath detail."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The sun was just starting to set and I was sitting on the tail of a truck covered with blankets as my dad, brothers and @PERSON3 stood in the setting sun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a scene detail from the evening's aftermath."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I will never forget that loomenesint sight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the scene but does not clearly resolve or integrate the larger narrative."
+    },
+    {
+      "sentence_id": 21,
+      "text": "As years pasted things gradually got worse between my brothers and myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Marks the passage from the childhood prank memory to later, more serious experiences with the brothers."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Things weren'@CAPS4 quit as easy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding claim that relations worsened without adding a distinct development."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There wasn'@CAPS4 a forgive and forget.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a more specific reflection on the changed relationship rather than advancing a separate event."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My brother @PERSON2 is five years older than me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background for the next incident."
+    },
+    {
+      "sentence_id": 25,
+      "text": "He has @CAPS3 and serious relationship problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background information for the brother's later actions."
+    },
+    {
+      "sentence_id": 26,
+      "text": "One day he decided he was going to take out his problems on me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the next incident and links it to the preceding background about his problems."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I was about @NUM2 years old.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a time reference for the incident."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I loved my brothers and I didn'@CAPS4 know his ulterior motive at the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the narrator's trust and lack of awareness, clarifying the circumstances of the upcoming event."
+    },
+    {
+      "sentence_id": 29,
+      "text": "My whole family except my dad was watching @CAPS4.V. in the living room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides scene background for the events that follow."
+    },
+    {
+      "sentence_id": 30,
+      "text": "My brother @PERSON2 went back to his room and put spider man into his mini @CAPS5 player and climbed up the ladder into his bed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports preparatory actions in the scene without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 31,
+      "text": "It was a titanium bed with a desk on the bottom, the top bunk was nearly kissing the sealing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the setting but does not clearly affect the event's organization."
+    },
+    {
+      "sentence_id": 32,
+      "text": "He came out of his room and went into the kitchen and filled up his water bottle.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate action in the sequence."
+    },
+    {
+      "sentence_id": 33,
+      "text": "As he filled his bottle up he asked if anyone wanted to watch spider man.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports dialogue that leads into the next action."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Being my mother was watching the news I took him up on his offer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator accepts the invitation and moves the event into the bedroom scene."
+    },
+    {
+      "sentence_id": 35,
+      "text": "We both climbed up into the top bunk and watched the movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action in the scene."
+    },
+    {
+      "sentence_id": 36,
+      "text": "We watched it for a little.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary passage of time in the scene."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I was cold so he offered me a blankets I got him last @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an incidental detail before the assault."
+    },
+    {
+      "sentence_id": 38,
+      "text": "It was fuzzy thick and warm with a huge tiger on it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Descriptive detail that does not independently shape the organization."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Like most boys he slept in boxers and that was kinda weird seeing him walk around in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An incidental observation within the scene."
+    },
+    {
+      "sentence_id": 40,
+      "text": "But I never said anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly records the narrator's response without a distinct structural effect."
+    },
+    {
+      "sentence_id": 41,
+      "text": "As we laid there he stuck his hand into my pants.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the consequential shift from watching the movie to the assault."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I pushed him away and continued to watch the movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate response within the incident."
+    },
+    {
+      "sentence_id": 43,
+      "text": "He tried it several more times but I wouldn'@CAPS4 let him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the event sequence without a distinct organizing role."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I didn'@CAPS4 think it was right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the narrator's contemporaneous reaction."
+    },
+    {
+      "sentence_id": 45,
+      "text": "But then he pinned my down with his leg across mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Escalates the established assault and advances the incident to a more serious stage."
+    },
+    {
+      "sentence_id": 46,
+      "text": "I didn'@CAPS4 scream.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reports the narrator's response within the event."
+    },
+    {
+      "sentence_id": 47,
+      "text": "He started to wiggle his finger around in my pants, it stung.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports what happened and its immediate effect."
+    },
+    {
+      "sentence_id": 48,
+      "text": "I told him deliberately to stop, he didn'@CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the incident without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 49,
+      "text": "Then he grabbed a pencil from behind him and stuck it in my vagina.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the assault to its most severe described act before the interruption."
+    },
+    {
+      "sentence_id": 50,
+      "text": "Seconds later my dad walked in and said it was bed time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_interruption",
+      "reason": "Introduces the sudden outside interruption that ends the assault."
+    },
+    {
+      "sentence_id": 51,
+      "text": "My brother threw himself back and I went soaring out of his room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the immediate consequence of the father's entrance and completes the bedroom incident."
+    },
+    {
+      "sentence_id": 52,
+      "text": "That night was the first time my dad didn'@CAPS4 read me a bedtime story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Gives a concrete aftermath that closes the account of that night."
+    },
+    {
+      "sentence_id": 53,
+      "text": "A few months later my brother @PERSON1 started acting weird too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly signals a later episode involving the other brother."
+    },
+    {
+      "sentence_id": 54,
+      "text": "He was always jittery around me and was never relaxed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes behavior in the new episode."
+    },
+    {
+      "sentence_id": 55,
+      "text": "One day he went out and bought a whole bunch of my favorite candy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the candy that becomes the means of the next episode's coercion."
+    },
+    {
+      "sentence_id": 56,
+      "text": "Those @CAPS7 \"@CAPS8 @ORGANIZATION1's.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the candy before the following explanation."
+    },
+    {
+      "sentence_id": 57,
+      "text": "@CAPS9 look like a @ORGANIZATION1 that was white and crunchy on the outside and the inside is full of chocolate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the candy; the detail does not materially shape the narrative sequence."
+    },
+    {
+      "sentence_id": 58,
+      "text": "He would bribe me with these, saying, \"I will give you one box of @CAPS8 @ORGANIZATION1's if you let me touch you in three places of my choice.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the candy is used to coerce the narrator, establishing the mechanism of the episode."
+    },
+    {
+      "sentence_id": 59,
+      "text": "I didn'@CAPS4 know it was wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the narrator's understanding at the time."
+    },
+    {
+      "sentence_id": 60,
+      "text": "I just wanted the candy, so I let him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the bribe to the narrator's response and clarifies how the abuse proceeded."
+    },
+    {
+      "sentence_id": 61,
+      "text": "This interaction went on for about a year.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Compresses the repeated interactions into a time span and signals the episode's duration."
+    },
+    {
+      "sentence_id": 62,
+      "text": "He never did anything to invasive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding account without creating a distinct structural connection."
+    },
+    {
+      "sentence_id": 63,
+      "text": "After all this stuff happened I really didn'@CAPS4 know what to do with myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves from the two abuse episodes into the narrator's later response and reflection."
+    },
+    {
+      "sentence_id": 64,
+      "text": "Once I knew it was wrong I cried but that didn'@CAPS4 help.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes a later stage of understanding and the unsuccessful response that precedes trying laughter."
+    },
+    {
+      "sentence_id": 65,
+      "text": "So I tried laughing and it worked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Presents laughter as the narrator's response to the unresolved distress and advances the closing reflection."
+    },
+    {
+      "sentence_id": 66,
+      "text": "Knowing that laughter is a key part in forgetting things, helped me move on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Restates the preceding claim that laughing worked and repeats its role in moving on without adding a distinct resolution."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My friend @PERSON1 was patient last week in the lunch line, he waited about @NUM1 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the lunch-line wait that the following sentences explain and develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I got to the cafeteria before many of the other students were in line.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the narrator's arrival timing without a distinct connection to the friend's wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He was behind the @NUM2 and @NUM3 graders.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Specifies who was ahead of him, setting up the reason the line took time."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 was patient by not cutting in front of them and didn't complian.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Shows how he handled the wait, developing the patience established in the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The line was longer because there was a presentation and then it was lunch, the @NUM2 and @NUM3 graders didn't have lunch yet so that was why @PERSON1 had to wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the graders were still ahead and connects the circumstances to his extended wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I thought he did a good @CAPS2 waiting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates approval of his waiting without advancing or connecting the event sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When many students were filling up the tables I saved @PERSON1 a seat next to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds the narrator's parallel action during the lunch period and sets up the later thanks for saving the seat."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON1 finally got his lunch and I saw him go over to the @CAPS1 and milk cooler and grab a orange @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the established wait by showing him get lunch and advances the episode to the cafeteria."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I waved to him across the room and he saw me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an ordinary interaction in the cafeteria without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When when he came and sat down next to me I told him he did a good @CAPS2 be patient and waiting to get his lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects his completed wait to the narrator's recognition of his patience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was almost done with my macovoni and cheese when @PERSON1 said, \"@CAPS3 for safeing a seat for me.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "His thanks follows and acknowledges the earlier seat-saving action, integrating that thread into the lunch scene."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When we both finished we took care of our trays and walked down the hall to the gym.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves the account from finishing lunch to the next shared activity in a clear sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "We were glad we didn't have to be in that loud, crowded cafaterra.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Links leaving the cafeteria to the preceding walk to the gym by giving the reason for their departure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In the gym other kids were playing a small basketball game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the gym activity that leads into the later ball and game invitation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON1 grab a basketball.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the gym scene from observing the game to taking a ball."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I waited until the @NUM2 grated were done",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a second waiting situation that the following gym events develop."
+    },
+    {
+      "sentence_id": 16,
+      "text": ", I was patient,",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Immediately repeats the waiting and patience already stated, without adding a distinct stage or changed circumstance.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I was patient"
+    },
+    {
+      "sentence_id": 17,
+      "text": "the teacher then told the younger students to go back to class",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a change in the gym circumstances between the wait and the narrator's later turn with the ball."
+    },
+    {
+      "sentence_id": 18,
+      "text": ", when I got the ball I asked @PERSON1 if he wanted to play around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from waiting and getting the ball to inviting his friend into a specific game.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "when I got the ball I asked @PERSON1 if he wanted to play around the world."
+    },
+    {
+      "sentence_id": 19,
+      "text": "It was one at @PERSON1's and I favorite game we played.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Identifies the proposed game as a shared favorite, giving a meaningful closing connection to the invitation."
+    }
+  ]
+}

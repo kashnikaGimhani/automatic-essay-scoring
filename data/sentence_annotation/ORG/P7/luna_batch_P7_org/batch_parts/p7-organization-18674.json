@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My dad has a girlfriend named @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family situation that provides context for the children in the later skateboarding episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She has two kids, one that�s seven years old, and one that is four years old.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives background about the children without establishing a distinct event or connection in the narrative."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The oldest one is @PERSON2, @CAPS1 loves to skateboard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the older child’s interest, which connects to the later plan to go skateboarding."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The youngest one is @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the younger child without a distinct structural role in the later episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 is kind of a spaz and if you jumped out of a airplane, @CAPS1 would too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general description but does not clearly connect to the later events or organize their progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This one day @PERSON2 and I were going to go skateboarding at a park, @PERSON3 wanted to come but @CAPS1 didn�t even know how to ride a skateboard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the outing and the younger child’s inability to skate, setting up the situation that leads to sharing the skateboard."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON2 went over to the park and when we got there, @CAPS1 realized @CAPS1 didn�t have his skateboard.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Advances the outing to the missing-skateboard problem that motivates the narrator’s next action."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I had to let him use my skateboard ??? ???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the narrator responding to the missing skateboard by letting him use theirs, advancing the central episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I didn�t have a problem with him useing it, it�s just that I didn�t get to use it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the cost of sharing, connecting the narrator’s patience to the outcome of the episode."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I agree with the newspaper, people are spending too much time on the computer and not exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "basic_opening",
+      "reason": "States the writer's position and introduces the central concern."
+    },
+    {
+      "sentence_id": 1,
+      "text": "everyone knows computers addictive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim but does not distinctly organize the ideas."
+    },
+    {
+      "sentence_id": 2,
+      "text": "but people need to get out more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Abruptly restates a broad need without clearly developing how it follows from the addiction claim."
+    },
+    {
+      "sentence_id": 3,
+      "text": "but people making it more addicting by creating things such as never ending games and its distracting people from there life, family, work and exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example and explanation within the existing concern about computer use."
+    }
+  ]
+}

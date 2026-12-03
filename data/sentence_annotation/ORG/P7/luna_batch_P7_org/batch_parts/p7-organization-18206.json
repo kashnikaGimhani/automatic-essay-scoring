@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Over the @DATE1 I went to @LOCATION1, @LOCATION2 to visit my aunt @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip to visit the aunt that the later travel events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "  @CAPS2 got up early and drove to @LOCATION4",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the visit from its initial setup to the journey toward the airport."
+    },
+    {
+      "sentence_id": 2,
+      "text": " I was the firts time I was going to go on a plane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the first plane ride as a new experience, setting up the later account of waiting through flights."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My dad said I better have patients or else the ride was going to be boring",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "The father's warning establishes the long ride as a challenge that the narrator's later patience addresses."
+    },
+    {
+      "sentence_id": 4,
+      "text": " me and my sister got on the plane and flew to @LOCATION3 and it took @NUM1 minutes and that was easy",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the journey through its first flight and contrasts its ease with the longer flight that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": " but then @CAPS2 got on another plane and went directly to @PERSON1 and that took @NUM2 hours",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the easy first flight to a distinct, longer second flight, developing the challenge."
+    },
+    {
+      "sentence_id": 6,
+      "text": " I was a very long ride",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the length of the ride without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": " but I had patient, but my sister didn't have any patients at all the whole ride she was asking which @CAPS2 were going to get there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the narrator's patience during the long ride with the sister's repeated questions, connecting the trip's challenge to the central idea."
+    },
+    {
+      "sentence_id": 8,
+      "text": " And that was the time, I had patients.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the narrator's patience after the flight sequence and brings the account to a close."
+    }
+  ]
+}

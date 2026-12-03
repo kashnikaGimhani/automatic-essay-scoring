@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, I heard that you wanted some opinions on whether or not computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the letter's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I know that a lot of people are against these positive opinions but I think computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the letter's position before the reasons are developed."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The main thing that computers are great for is research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces the first main reason, which the following sentences develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Without computers, kids an adults won't be provided with the necissary tools for knowledge.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Studies show that @NUM1 out of @NUM2 students have computers at home and that @NUM3 person without computer access gets about @PERCENT1 of a lower grade because of poor research ability on projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the research idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another reason why computers are good because it can bring the world together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a new, distinct reason after the research discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Facbook, @CAPS2, and twitter users can chat with people accross the street, accross the country and even accross the ocean!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication reason with examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People in the @LOCATION5 can play games and chat with people in @LOCATION1, @LOCATION4, @LOCATION2 and even @LOCATION3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the communication idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My last reason is that computers are great for buiesnessess.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason",
+      "reason": "Identifies the last main reason and advances the essay's ordered progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "A lot of people have websites for their jobs that can get them well known and for people to know what their buisness is about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the business reason with a supporting detail."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Take for example your newspaper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Introduces a specific example that connects the business argument to the letter's newspaper audience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Without computers, you wouldn't be able to get your research or even type or print your newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the newspaper example within the business idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Your website wouldn't be able to persuade people to read your newspaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the newspaper example without a distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Even though some people might abuse their computer privlages by staying on too long instead of exercising or interacting withpeople but thats them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Shifts from the reasons in favor to the opposing concern and the writer's response."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It's only @PERCENT2 of people with computers that do it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support for the response to the opposing concern."
+    },
+    {
+      "sentence_id": 15,
+      "text": "And so what, its their time and they want to spend it on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the response within the same idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "What can you do to change?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical question within the response, without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question within the same idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "And with that, I conclude this letter by letting you know that computers are great for people!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the letter's conclusion and restates the overall position."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They give us research, they help us with school and buiesnessess and they allow us to talk to people around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Closes by returning to the essay's previously developed reasons."
+    }
+  ]
+}

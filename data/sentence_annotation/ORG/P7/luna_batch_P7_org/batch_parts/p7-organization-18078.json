@@ -1,0 +1,152 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever been patient?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The opening question introduces the topic but does not establish a distinct connection to the later events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have and I have to say it was rewarding.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the experience as rewarding, a judgment the later cancellation and outcome explain."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was sitting in the waiting room at the @ORGANIZATION1�s @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the waiting-room situation in which the appointment problem unfolds."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I planned to got my @CAPS1 washed, deep-condioned, and flat-ironed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the planned service, which gives the subsequent cancellation and rescheduling a clear context."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The lady at the front desk called me up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting-room episode to the encounter that brings news about the appointment."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�I�m sorry but @PERSON1 won�t be here today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the absence that disrupts the planned service and leads to an alternative."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS3 there anyone else that you�d like to do your @CAPS1?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Offers an alternative immediately after the cancellation, developing the appointment problem."
+    },
+    {
+      "sentence_id": 7,
+      "text": "� A perplexed expression spread across my face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a reaction to the offer but does not distinctly advance or connect the episode.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "A perplexed expression spread across my face."
+    },
+    {
+      "sentence_id": 8,
+      "text": "�@CAPS3 @CAPS4 here?� I asked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The question responds to the alternative offer and prompts clarification about availability."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�yes, but she has a client right now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the proposed person cannot take the narrator immediately, setting up a later appointment."
+    },
+    {
+      "sentence_id": 10,
+      "text": "She can take you tomorrow at three o�clock. �she suggested.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Resolves the immediate availability problem by proposing a specific later appointment."
+    },
+    {
+      "sentence_id": 11,
+      "text": "�that�s fine.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows acceptance of the delayed appointment, completing the rescheduling exchange."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the preceding dialogue without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 13,
+      "text": "My feelings  were  kind of  upset, but that  all  changed  when I  walked outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change from upset feelings to a different perspective and leads directly to the outdoor discovery."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It was raining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Supplies the circumstance that explains why missing the hair appointment proves beneficial."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So I guess it was a good thing that I didn�t get my @CAPS1 done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Revisits the canceled service and connects the rain to a favorable outcome."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It was a good thing that I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the outcome of the appointment episode back to the essay’s patience theme."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Being patient has it�s advantages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with a general reflection linked to the narrator’s experience."
+    }
+  ]
+}

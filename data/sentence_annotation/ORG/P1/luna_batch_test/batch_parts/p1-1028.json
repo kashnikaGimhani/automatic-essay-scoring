@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @CAPS1 you know that two out of three @CAPS2 own a computer?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and an opening hook to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are a very helpful tool that benefit everyone in society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Establishes the writer’s overall positive position before developing reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They allow people to communicate with eachother, learn, and teach hand-eye coordination and other good things for school..",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews communication, learning, and school-related benefits that organize the following discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers are a very useful and beneficial part of society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the general position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The advance in technology has upgraded computers, and now allows people to communicate through them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the communication discussion but mainly supplies a claim within that idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, new webcams allow people to actually see and talk to each other from you computer screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the communication discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This allows people no matter how far to talk to each other and stay in touch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the webcam example without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "With my webcam I am able to keep in touch with my cousins in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the communication idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Another way of communication is through email.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a related communication subtopic and extends the group beyond webcams."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Through the internet, people can type messages back and forth.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about email communication."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is very fast and easy allowing people to talk to each other more and communicate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the email point with an explanation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "As well as webcams and email computers grants people access to communication websites such as @CAPS3 (instant messaging) or @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the established communication group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "These websites people message each other back and forth very quickly and easily.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail about the communication websites."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It is not difficult to do, like writing a letter would be, so people can communicate more efficiently and easily.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the websites within the same idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Computers are very helpful for communication along with @CAPS6.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_transition",
+      "reason": "Recaps communication and signals an additional benefit before the essay moves to learning."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers are an advancement that could help people learn more about anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens the next major reason, learning, after the communication group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For instace, they could learn about foreigh plaus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example within the learning discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "All they would have to do is go to the internet, type what they were @CAPS5 for, and it would come up on the screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the example works within the learning group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It would allow people to learn about places all over the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of learning about distant places."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, people can see pictures on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the ongoing learning discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "For example, if someone wanted to go on vacation faraway, they could type in the place and see what it looks like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the picture detail with an example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "However, the computer does not just show places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_expansion",
+      "reason": "Signals an expansion from viewing places to other subjects people can learn about."
+    },
+    {
+      "sentence_id": 22,
+      "text": "People could also see animals, other people, the environments, and anything else they want to learn about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists related examples within the expanded learning topic."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Plus, with new websites being created, people could actually see what the earth looks like from space.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the learning discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They can look at houses, the wonders of the world, and much more",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the series of examples within the learning group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "computers give people the opportunity to learn about so much more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the learning examples, though it does not clearly complete the broader essay structure."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@CAPS6 more would help people, especially students to have a better education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces education as another major benefit, advancing from general learning to school-related benefits."
+    },
+    {
+      "sentence_id": 27,
+      "text": "If you ask anyone in school, they will tell you that computers are a very useful tool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supports the education claim but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Firstly it allows them to type.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a detail within the education group; the following sentences develop it."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Students can type a project or paper on the computer faster and easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the typing point with a supporting detail."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It will also look neater and more orginized.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit of typing assignments."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Plus, computers teach students hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals another distinct school-related benefit within the education group."
+    },
+    {
+      "sentence_id": 32,
+      "text": "By typing or even just clicking the mouse, students are bettering their coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the coordination point with examples."
+    },
+    {
+      "sentence_id": 33,
+      "text": "This is due to the fast while they are @CAPS5 at the screen and typing or clicking, they have a sense of direction and know what to hit or where to put their hands without even @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of coordination within the same idea group."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Lastly, computers help students because if they need help, they can just ask one of their friends through the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Marks a further benefit and extends the education discussion to getting help from friends."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Students would better understand the content they are @CAPS6 and when they go to school, they would already know it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the learning benefit of communicating with friends."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Therefore, computers would lead to students getting better grades.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws a concluding outcome from the preceding education benefits."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Computers play a big role in society today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Begins the essay-wide conclusion after the developed reason groups."
+    },
+    {
+      "sentence_id": 38,
+      "text": "They are a way of communication, @CAPS6, and allows students to do better in school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Returns to the major benefits previewed earlier to summarize the argument."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Overall, computers are a very beneficial tool in our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Provides a clear final restatement of the writer’s overall position."
+    }
+  ]
+}

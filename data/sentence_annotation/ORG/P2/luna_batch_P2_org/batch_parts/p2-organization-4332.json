@@ -1,0 +1,340 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The library is a public place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the public setting for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Everyone is allowed acces to the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It supplies everyday people with information that they are seeking to learn about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the general description without distinctly advancing the structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are so many different forms of information and entertainment offered inside libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general background for the following examples."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Books, music, movies, etc, they all can be found there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Since they all can be found, censorship in libraries should not be allowed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "Draws the opening background together into the essay's central position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Genres were created for a reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct argument about how genres organize library materials."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Certain items have different forms to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general development within the genre argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There are many forms of music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting example within the existing reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Classical, rock, and blues are some examples.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Since music is categorized in such a way, there should  be no need for them not to be on the shelves at a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the genre argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If a certain type of music or book is known to be offensive, then that certain genre can be avoided.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the same reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There is no need to even visit a section of the library if one knows that he or she finds it offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the genre-and-avoidance argument before the essay moves to a new reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In the @CAPS1 the @CAPS2 people are given many rights that are often taken for granted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly opens a new body group focused on rights."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The freedom of speech is one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the specific right developed in the group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "It is a privilege that if taken away would tear @CAPS3 a part.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the freedom-of-speech point without a distinct structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The freedom to say what you please also includes singing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the general right to the essay's music example, but does not establish a separate structural move."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Certain music that is on the shelves at a library does have the right to be there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music application of the rights argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Just because a certain group of individuals finds the type of music offensive, does not mean everyone also thinks that way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the current argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "For this reason any genre of music can sit on the shelves at a library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Reasserts the earlier conclusion that genres should remain available, repeating the music argument rather than advancing this group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Another freedom given to the @CAPS2 people is the freedom of press.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals a distinct next rights-based argument about printed materials."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Anything put onto paper is legal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the press argument without a distinct organizing function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Criticizing the government or fantasising about school, it is all legal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the current reason group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Books can be offensive to many people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related detail without a distinct structural effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They can persuade one in ways that is unbelievable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the book discussion without distinctly advancing the essay's organization."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Like music, books have many categories.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the already-developed genre reason within the freedom-of-press group, blurring the grouping of distinct arguments."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Whatever is put inside those books is allowed to be there no matter what.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the book-related claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Movies are located at libraries as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Opens a new media example and moves the argument from books to movies."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They are categorized just as much as books and music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the movie discussion to the previously established category point."
+    },
+    {
+      "sentence_id": 29,
+      "text": "The term ' @CAPS5 judge a book by it's cover' is true sometimes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an observation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 30,
+      "text": "This can also be used with movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_connection",
+      "reason": "Explicitly connects the preceding observation to the movie discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The title of a moive or book will tell what it is about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie-and-book point without a distinct structural function."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Certain movies that are not meant to be seen by children are rated @CAPS6 or @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example that is developed by the following rating sentences."
+    },
+    {
+      "sentence_id": 33,
+      "text": "These ratings help censor things to a certain extent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_of_example",
+      "reason": "Explains how the ratings example relates to the censorship argument."
+    },
+    {
+      "sentence_id": 34,
+      "text": "It is not illegal for a library to have a rated @CAPS6 movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the ratings discussion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "It is illegal however to check one out to a child of a young age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the ratings example by distinguishing library availability from lending to young children."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Censorship should not be allowed in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the central position as the essay shifts into its concluding section."
+    },
+    {
+      "sentence_id": 37,
+      "text": "All types of genres of all types of entertainment can be found in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the range of materials without a distinct structural effect."
+    },
+    {
+      "sentence_id": 38,
+      "text": "From books to videogames there are ratings and generes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding detail related to the essay's examples."
+    },
+    {
+      "sentence_id": 39,
+      "text": "If someone is offended by these types of entertainment they should not visit that section of the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates an earlier proposed response to offense without a distinct new structural function."
+    },
+    {
+      "sentence_id": 40,
+      "text": "It is not illegal to have certain types of music, books, movies, etc inside a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates a supporting claim within the conclusion."
+    },
+    {
+      "sentence_id": 41,
+      "text": "As long as no laws are being broken, there should be no problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends with a concise concluding condition that closes the public argument."
+    }
+  ]
+}

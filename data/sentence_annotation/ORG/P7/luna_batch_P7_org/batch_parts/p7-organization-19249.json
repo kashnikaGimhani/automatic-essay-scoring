@@ -1,0 +1,64 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "You will say that you are board very fast.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces getting bored quickly, which the following account develops through the demands of waiting while hunting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Most people are cause when you get out in the woods theres nothing you can do except watch and waist if you make one noise you will see nothing your whole hunt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why hunting requires waiting quietly and links making noise to losing the chance to see game."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Hunting is all about patients but it is a great reward when that doe, buck or whatever you�re hunting is rite in your sight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the patience described in the hunting situation to the reward of seeing the hunted animal."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are sometimes that I have been impatient and there�s times that I have been patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the writer’s contrasting experiences with patience, which the following account develops over time.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "There are sometimes that I have been impatient and there’s times that I have been patient"
+    },
+    {
+      "sentence_id": 4,
+      "text": "when I was younger I was very important I would got up and walk around but when I got older I got more patient like when.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Contrasts getting up and walking around when younger with becoming more patient later, developing the earlier contrast between impatient and patient experiences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I got my first deer it was an eight point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Follows the preceding “like when” preview with a specific hunting example of the later, more patient experience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Hunting @MONTH1 take patients but I like it and its fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to hunting and its demand for patience, then closes with the writer’s overall positive view of the activity."
+    }
+  ]
+}

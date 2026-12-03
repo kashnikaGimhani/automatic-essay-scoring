@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2,          I think that if a book is on a shelf the book should be taken off if found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_introduction",
+      "reason": "Addresses a reader and states a position, establishing a recognizable opening for the newspaper-directed argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People at libraries fight over a book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They need to have more than one copy of a book if they fight over one book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from removing offensive books to providing more copies, a different remedy that conflicts with the opening position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If the library dosen't have more than one copy of a book it will create a lot of prolums for everyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the more-copies claim with a consequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People in library fight over a sigle book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the earlier fight-over-a-book claim without advancing it, interrupting progression into the next reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think who ever gets there first should get the book, but that just me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Introduces a first-come solution to the same book-conflict issue, diverting from the preceding recommendation to provide more copies."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If two people fight over a book they should be kicked out of the library and never come back to the library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Adds a separate punishment-based solution without integrating it with the earlier proposed solutions."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And that is why we have fights over a book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Claims to explain why fights occur but does not connect the preceding punishment proposal to a cause of the fights."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The next time you are in a library think frist before you act.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes this passage with a direct recommendation to readers after discussing behavior in the library."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Ask yourself '@CAPS3 they get ther before me?'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an illustrative question to the preceding recommendation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The library should have more that one copy of a book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly reintroduces the more-copies proposal as the focus of a new supporting idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Lets say '@ORGANIZATION1 @ORGANIZATION1' book sreies is in the library and thay have one of each book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example supporting the more-copies idea."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now the lat move of '@ORGANIZATION1' is coming out this @DATE2 (@DATE1) and people what the last book to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The kids what it, but there is one book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example by describing the shortage."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So what do you do?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Poses a question within the example but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Get more copies of the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_resolution",
+      "reason": "Answers the preceding question and resolves the example with the proposal being argued for."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This is why libraries should have more than one copy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_closure",
+      "reason": "Explicitly links the example back to the reason and closes this supporting idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If the libraries don't have more than one copy of a book it will create a lot of prolums.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reopens the already-developed more-copies argument by repeating its consequence rather than progressing to a new point."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If they have one copy of a book it will begin fights.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the previously established link between too few copies and fights, extending the stalled restatement."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You don't what to fight in a library (look @CAPS4 @NUM1).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example or appeal within the repeated fight discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Now if it was me, I will let someone have it that whan it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to an individual first-come allocation idea after the essay has developed providing more copies as its solution."
+    },
+    {
+      "sentence_id": 21,
+      "text": "So, libraries need more than one copy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the group's main recommendation as a clear close to the body discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In conclusion I think that if a book is on a shelf, the book should be taken off if found offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Signals the conclusion and revives the opening removal position, which has not been developed alongside the body’s more-copies argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There fighting for a book and you don't whant that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting detail for the conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The libraries needs more than one copy of a book, so they will not fight over it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the more-copies body argument within a conclusion that began by restating removal, leaving the two positions unreconciled."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If the libraries don't have copies of a book it will create prolums.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the consequence already given in the body and immediately before, weakening the conclusion’s progression."
+    },
+    {
+      "sentence_id": 26,
+      "text": "So, think before yo act.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reader_directed_closure",
+      "reason": "Ends with a direct recommendation to readers, providing a recognizable concluding gesture."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It can be found offensive at time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Adds an unclear, unresolved final thought after the concluding recommendation, weakening closure."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Sincesly,                                                                         @PERSON1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a sign-off but does not resolve the conflicting positions or clarify the conclusion."
+    }
+  ]
+}

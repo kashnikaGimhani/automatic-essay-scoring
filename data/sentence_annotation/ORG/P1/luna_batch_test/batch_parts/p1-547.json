@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, I @CAPS2 that computers has benefits to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and states the essay's central position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First, it gives and teaches you social skills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Introduces the first reason in the sequence developed in the body."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Next, computers can help you learn new things online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Signals the second reason and maintains the announced order."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally, computers also teach you hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Completes the ordered preview of the essay's three reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "In the following you will see why I @CAPS2 computers have its benefits to the society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Bridges the opening position and preview to the forthcoming explanation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First, computers has its benefits to society because it can teach or give you the social skills you need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the first body group by returning to the first previewed reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "On a computer you can interact with others from around the world and make new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-skills group with a supporting example."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Therefore, you can learn about their culture and what they do in their country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the existing social-skills group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also, you can talk and interact with family that does not live with you or is not with you in the moment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the social-skills group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So as you can see, Computers has its benefits because it can teach you social skills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the first reason before the next body group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Next the benefits it has to society is people can learn things online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the second body group in the order established by the preview."
+    },
+    {
+      "sentence_id": 11,
+      "text": "for example, you can learn how to use a computer if you don't already know how.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the online-learning group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Also, you could play online learning games for free or buy a @CAPS3 with more options for learning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the online-learning group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Another example is you can look up recent or past events you want to know about and research it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the online-learning group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So as you can see, Computers benefit society because you can learn all types of things online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the second reason before moving to the third."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Finally, computers how its benefits because it teaches you hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the third body group, fulfilling the final previewed reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "for example, you can find all types of games using hand-eye coordination using the mouse and keyboard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye-coordination group with an example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also if you just want time to go by you can use the computer as entertainment by chatting with other and playing games.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts from hand-eye coordination to general entertainment without clearly connecting that point to the announced reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Believe it or not, you can find boat loads of jobs that uses a computer for any of these",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_digression",
+      "reason": "Introduces jobs as another point in the coordination group without establishing its relationship to that reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "also as you can see computers have its benefits because it teaches you hand-eye coordination and gives you some free-time entertainment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the third group by returning to its stated reason, despite the preceding digression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "In conclusion, computers have its benefits to the social community.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Clearly signals the essay-wide conclusion and restates the central position."
+    },
+    {
+      "sentence_id": 21,
+      "text": "First, it helps you learn your social skills.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a previewed reason as part of the conclusion's recap."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Next, you can learn about any subject online for free if your not the one paying the internet bill finally, it benefits you by teaching you hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "The aside about paying the internet bill interrupts the recap and runs into the final reason without a clear boundary."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So as you can see, I @CAPS2 that computers benefits society in plenty of ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends by reaffirming the central position after the recap."
+    }
+  ]
+}

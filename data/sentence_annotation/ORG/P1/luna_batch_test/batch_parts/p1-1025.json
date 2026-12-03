@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I believe that computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and states the writer’s position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It teaches hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three benefit ideas that the body develops in sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are one of the best technology invention yet to come that benefits society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First off, computers teach hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_body_transition",
+      "reason": "Introduces the first body reason in the order previewed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For instance if you're in a rush to type an amazing long essay you won't have the time to keep looking back at your paper, the keyboard and the screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So you would need to know where these handy-dandy keys are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "However, if would be a lot more trouble if you didn't have any knowledge about computers are where the helpful keys are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point within the hand-eye coordination discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Secondly, people would be able to learn about faraway places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_body_transition",
+      "reason": "Clearly begins the second reason, following the announced sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If somebody wanted to take a nice, relaxing vacation/honeymoon with their beautiful wife they would need to know the weather forecast so they would know what clothes to bring, and how much money they need to bring to visit all the luscious, freshest restaurants, hottest stores in this enormous populated city.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the travel example under the second reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Without a doubt, I would love to take a vacation, but if it's going to cost a fortune I might have to re-consider this amazing trip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail to the vacation example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Lastly, you can talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_body_transition",
+      "reason": "Introduces the third and final body reason, completing the previewed sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "On blistering cold days and you can't go outside, or call them because you don't have phone you can myspace or facebook them as long as you want as long as you have a @NUM1 and only email address that nobody else has.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of communicating online within the third reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now it's time to decide!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the shift from the sequenced body reasons to the conclusion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Do computers have a positive or negative effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Poses a question within the concluding section without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In my opinion computers are great for society and we should keep having them around because they teach hand-eye coordination, and give people the ability to learn about faraway places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Restates the position and recalls two of the reasons developed in the body."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Best of all, you will be able to talk to your friend and family online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Completes the concluding recap by returning to the third previewed benefit."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This is certainly a great form of technology people should have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final endorsement that closes the letter."
+    }
+  ]
+}

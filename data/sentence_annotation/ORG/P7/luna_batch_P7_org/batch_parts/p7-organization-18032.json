@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time when I was little we were going to the dentist in ann- @CAPS1  and the was a lot of traffic and me my sister and my brother were in the car (we ended up waiting for @NUM1 hours)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the childhood dentist trip and traffic-related wait that the following reactions and events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was really unhappy so my mom told me to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the wait to the narrator's unhappiness and the mother's response, developing the central patience situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I didn't know what it meant at the time, but now I know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the childhood episode to the narrator's present understanding, setting up the explanation that follows."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It means to wait and be calm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Supplies the meaning of patience promised by the preceding reflection, completing that idea."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I got to the dentist and sat down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the dentist-trip episode from the earlier traffic wait to arrival at the dentist."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I found out I was late so we had to go back home and do it again tomorrow.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the lateness discovered at the dentist to the consequence of returning home and trying again the next day."
+    }
+  ]
+}

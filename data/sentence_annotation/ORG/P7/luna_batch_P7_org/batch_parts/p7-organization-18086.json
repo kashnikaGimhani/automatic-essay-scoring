@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Time when I was patient was at the doctor appointment I was standing there, calm quiet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor appointment as the initial situation for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When the doctor called, me I wasn�t nervous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the appointment forward from waiting to the doctor calling and describes the narrator's response."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So when the doctor gave me @NUM1 which, @CAPS1 didn�t have at.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural connection beyond the appointment's next event."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then, me and my mom went home happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Moves from the doctor's action to leaving the appointment, completing that episode before the account shifts to home."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Got some hwigese  and watch @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds activities after the stated return home, continuing the account into the home portion of the day."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then , we had some spaghetti and went to had early for school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the home episode with a meal and going to bed, leading toward the following school day."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then, I had a good day in school in the @NUM2 grade when I was in land.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the sequence from preparing for school to the next day's school experience."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then, I went home, do my homework, clean up the house, watch. @CAPS2, eat dinner, then went to led has a early start",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the after-school home routine, extending the account beyond the school-day episode."
+    }
+  ]
+}

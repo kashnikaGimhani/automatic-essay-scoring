@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1, I am writing a letter to discuss the fact that computers have a negitive effect on the average american,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper recipient and establishes the letter's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "here are my reasons people are not spending much time outside, lack of exersize, do not interact with their family as much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews three reasons that the body then takes up in sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Not spending much time can have a big effect on mother nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the first reason but does not itself establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Such as they will begin to care less about our wonderful earth and not care to pollute because if they took the time to go outside instead of running the air conditioner they can save the money and go be with their friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Moves from caring for nature to pollution, air conditioning, saving money, and friends without clearly integrating these points into the reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lack of exersize can be very bad for your health.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly signals the next reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Sitting down all day on the computer is not exersize its lazyness.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When you exersize you feel good about yourself, your adreniline starts going, you can stay fit and you wan't have to worry about being unhealthy if you take yourself away from the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting details within the exercise section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When you do not interact with your family and instead of eating dinner together one persons on the computer and the others are waching @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the family-interaction reason previewed earlier and begins its development."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You might argue with your family a lot and don't you want to have a healthy relationship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family-interaction point without a distinct organizing role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So why don't you encourage your family to sit down at the table and discuss how your day went.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a recommendation within the family section rather than a distinct essay-level transition or conclusion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I stated my reasons why I think computers have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Signals the conclusion and recaps the essay's argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I hope that you agree with my reasons so we can find a way to get everyone their computers and get active.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final appeal that closes the letter."
+    }
+  ]
+}

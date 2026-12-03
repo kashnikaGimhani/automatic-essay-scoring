@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The book called @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The opening names a book but leaves its role or title unresolved before moving into the description."
+    },
+    {
+      "sentence_id": 1,
+      "text": "the book is about a young @CAPS2-@CAPS3 man that starts school at @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_example",
+      "reason": "Begins a book-summary idea that the next sentences develop in sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "While the first few weeks in school he is picked on and made fun of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "progression",
+      "reason": "Advances the summary from the character's school setting to the conflict."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So one day he has join a boxing class, and the wreslting team at his school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "progression",
+      "reason": "Continues the book events by showing the character's response to being picked on."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But at the end of the book he ends up fighting everybody the was bullin him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the sequence of book events with its ending."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I personaly the book should be kept on the self because its a life changing expersance for a young man.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Shifts from the book summary to the writer's position on keeping it available."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For some people this book they will or have even read this book several times, I know I have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Adds the writer's personal experience to develop the claim that the book matters to readers."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I only hope that othere people will like or even love this book as much as I have.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding point about the writer's repeated reading and adds little progression to the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I guess what I am trying to say is you really never know what you are going to like in till us sit there and read it from beganing to the end",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Attempts to conclude but shifts to a general point about reading without resolving the argument for keeping this book in the library."
+    }
+  ]
+}

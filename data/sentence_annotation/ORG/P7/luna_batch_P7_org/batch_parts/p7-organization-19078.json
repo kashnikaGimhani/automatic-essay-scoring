@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I went to get my new phone I had to be patient because my grandma likes to work with a spacific person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the phone goal and why waiting is necessary, which the following events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The man named @CAPS1 who my grandma and me were waiting for finally came to us so we went to the phase I wanted and he talking for long time, but my grandma said if I wasn�t patient I wouldn�t get my new phone that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the awaited person's arrival and lengthy interaction to the grandmother's warning, which motivates the patience challenge."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We make it up to the counter and he�s showing thing about the phone, I want to get out of there so I could look at it myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode to the counter and phone demonstration, showing the challenge continuing after the warning."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Me and my grandma finally leave and I have my new phone with and I like it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the phone-waiting episode with leaving and receiving the phone, fulfilling the earlier goal."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Name one time you were patient and what you were patient for!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the resolved personal episode to an unrelated prompt-like question rather than closing the narrative."
+    }
+  ]
+}

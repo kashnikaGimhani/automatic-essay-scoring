@@ -1,0 +1,232 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@CAPS1 kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Addresses the class before the teacher introduces the microscope activity."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Today @CAPS10 are going to look into our microscopes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the activity that the later waiting and turn-taking develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I will pick your partners.� @CAPS5 @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "The teacher's partner assignment leads into the narrator identifying a partner."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 picked @CAPS2 to be my partner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the narrator's pairing with @CAPS2 before their microscope interaction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I think she is really smart.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an opinion about the partner without a distinct effect on the episode's progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS10 were assigned to microscope",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an unclear assignment detail without a distinct structural connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "� The teacher told us @CAPS10 had to draw everything @CAPS10 see in our notebooks.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why students, including @CAPS2, must spend time drawing before the narrator's turn.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "The teacher told us @CAPS10 had to draw everything @CAPS10 see in our notebooks."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS2 looked into the microscope, and saw blue lines scattered everywhere.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins @CAPS2's turn, which accounts for the narrator's subsequent impatience while waiting."
+    },
+    {
+      "sentence_id": 8,
+      "text": "�@CAPS3, can I see?� I asked.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The narrator's request introduces the wait for a chance to look through the microscope."
+    },
+    {
+      "sentence_id": 9,
+      "text": "�@CAPS4 I have to draw it in my notebook.� @CAPS5 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "@CAPS2's need to draw explains why the narrator cannot yet take a turn."
+    },
+    {
+      "sentence_id": 10,
+      "text": "�@CAPS1, @CAPS17 hurry up.� I @CAPS5, not noticing I was being impatient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator reacting impatiently to the ongoing wait and identifies that reaction as part of the experience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "�@CAPS8, who can accept @PERSON3 in their group? He needs  a partner.� @CAPS5 @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces @PERSON3's need for a partner, prompting @CAPS2's next action and extending the waiting episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2 looked up from the microscope and raised her hand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Responds to the teacher's request and leads to @PERSON3 joining the group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�@CAPS10 can!� @CAPS5 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Confirms @CAPS2's response to the request for a partner, leading to the narrator's complaint."
+    },
+    {
+      "sentence_id": 14,
+      "text": "�@CAPS12! Really @CAPS2?� I complained.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The complaint marks the narrator's negative reaction to @CAPS2 helping @PERSON3."
+    },
+    {
+      "sentence_id": 15,
+      "text": "�@PERSON2, don�t be rude. You know he is new to our @CAPS8.� @CAPS5 @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The teacher's rebuke addresses the complaint and explains why @PERSON3 is being included."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@PERSON3 walked over, got a chair and sat down right in front of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows @PERSON3 joining the group after the teacher's request and @CAPS2's response."
+    },
+    {
+      "sentence_id": 17,
+      "text": "He was patiently waiting for @CAPS2 to draw what she saw in her notebook.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Connects @PERSON3's wait to the drawing requirement established earlier and contrasts with the narrator's impatience."
+    },
+    {
+      "sentence_id": 18,
+      "text": "�@CAPS2, can you go any slower?� I shouted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the narrator's impatience during @CAPS2's drawing and the established wait."
+    },
+    {
+      "sentence_id": 19,
+      "text": "�@CAPS17, can you yell any louder?� she shouted back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "@CAPS2's reply directly follows and responds to the narrator's complaint."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Finally it was @PERSON3�s turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks the end of the drawing-related wait and the start of @PERSON3's turn."
+    },
+    {
+      "sentence_id": 21,
+      "text": "He looked at the microscope and started drawing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the turn announced in the preceding sentence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I tried to peek at @CAPS2�s paper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator continuing to seek access while another person is using the microscope."
+    },
+    {
+      "sentence_id": 23,
+      "text": "She noticed, and I quickly glanced back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects @CAPS2 noticing the narrator's attempt to the narrator's immediate reaction."
+    },
+    {
+      "sentence_id": 24,
+      "text": "�@PERSON2, you really need to @CAPS4 your turn and be patient. @CAPS10 will all get a chance to look through it.� @CAPS2 @CAPS5 to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "@CAPS2's reminder directly addresses the narrator's impatience and reframes waiting as necessary for everyone's turn."
+    },
+    {
+      "sentence_id": 25,
+      "text": "�You�re right. Thanks @CAPS2. I�m sorry I was acting like that.� I @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The narrator accepts the reminder and acknowledges the earlier impatience, changing the response to the wait."
+    },
+    {
+      "sentence_id": 26,
+      "text": "�it�s alright, I act like that too, @CAPS3, maybe @CAPS10 should all sit together at lunch.� @CAPS5 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "@CAPS2's reassurance follows the apology and shifts the interaction toward a friendly invitation."
+    },
+    {
+      "sentence_id": 27,
+      "text": "�That would be cool.� @CAPS5 @PERSON3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "@PERSON3's agreement completes the lunch invitation and provides a connected ending to the group interaction."
+    }
+  ]
+}

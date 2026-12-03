@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when patient was when I went to the glasses place, And I had to get approved to get glass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the glasses visit and approval requirement that the later call and waiting period develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So the next day my grandma call and ask did @PERSON1 get approved and they said �@CAPS1�,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the visit into the next day's approval inquiry, setting up the question about how long the glasses will take."
+    },
+    {
+      "sentence_id": 2,
+      "text": "my grandma asks how long do I have to wait and they said four weeks",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the expected wait that the following account of time passing and the glasses being ready addresses."
+    },
+    {
+      "sentence_id": 3,
+      "text": "so a week went by and they called and said my glasses are done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the stated wait to time passing and the call announcing the glasses are ready."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So the next day we went and got them and that was a time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Completes the glasses episode by showing their collection and connecting the outcome to the opening claim about patience."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@NUM1 years ago on my birthday the only thing I wanted was an I-pad touch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday and the desired gift that the later events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well everybody got to the party we ate cake and ice cream then I opend presants.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the birthday gathering through the party activities to opening presents."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I got @NUM2 but none was the @CAPS1 toach.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shows that opening presents did not fulfill the established wish, creating the problem developed next."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was sad then I opend birthday cards and I got @MONEY1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the disappointment into opening cards and receiving money, which enables the later plan."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I told mom since I didn’t get the @CAPS1 I can go buy it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects not receiving the desired gift and getting money to the plan to buy it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But I had too wait till everybody was gone to go get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the delay before buying the gift, setting up the later account of waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "and @NUM3 hours of being patient I finally went and got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier plan after the stated wait by showing that the narrator finally got the gift."
+    }
+  ]
+}

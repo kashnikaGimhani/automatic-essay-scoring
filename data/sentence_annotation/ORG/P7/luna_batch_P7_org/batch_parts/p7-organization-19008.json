@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is when you wait for something with out complaining.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct organizing relationship for the events that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A time I was patient is when I was @NUM1 years old.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a personal patience experience that the following ride and waiting details develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was about @NUM2 that day but the winds were picking up just a little.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides circumstances for the episode without establishing a distinct connection to its later development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was being patient si icould go into a ride in @LOCATION1 adventures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the goal of getting on a ride and connects patience to the action that follows."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was shimbering timbers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Identifies the ride introduced in the preceding sentence, clarifying the goal of the waiting episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The line was very and when I mean very I mean long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes that the ride involved a long line, explaining why patience was needed."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It took me about a half of hour to get on ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the first ride episode from waiting in a long line to getting on the ride."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another ride I waited for was the @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces another ride as a related example within the account of waiting for rides."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But that one was shorter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Contrasts the second ride's wait with the previously described long wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It only took about @NUM3 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Specifies the shorter wait introduced in the preceding sentence and develops the comparison."
+    },
+    {
+      "sentence_id": 10,
+      "text": "All these  rides have to show patiene because if I didn�t show patience I wouldn�t be riding the good rides.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Gathers the preceding ride examples under the shared idea that patience made riding them possible."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The last one is when I was @NUM4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a final ride example, connecting the upcoming episode to the preceding group of ride experiences."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I wanted to ride the thunder hawk and the line took like for a whole hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the ride goal and its long wait, developing the final example introduced just before."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I played my nintendo as while I was waiting so it could be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds an activity during the established wait and connects it to maintaining patience."
+    },
+    {
+      "sentence_id": 14,
+      "text": "An hour later I got to ride that ride all because of patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the final ride episode by showing the wait ended and linking the outcome back to patience."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a person named @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the protagonist whose goal and experience are developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He wanted a video game for his @CAPS1- box @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the game as the goal that motivates the subsequent financial obstacles and waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But, his dad just got laid-off and his mom had a low-paying job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the family's financial difficulty that explains why the goal cannot be reached immediately."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Since they had very little money, he couldn�t buy the game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the family's circumstances to the inability to buy the game, advancing the established obstacle."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A few months later, his dad finally found a job at @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances time and introduces a change in the family's circumstances before the next update on the goal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But, @PERSON1 still didn�t have enough money for the game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows that the job did not yet resolve the established obstacle, extending the wait toward the later resolution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A few more months passed, @PERSON1 finally had enough for the game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Moves the timeline forward and resolves the earlier money obstacle, preparing for the purchase."
+    },
+    {
+      "sentence_id": 7,
+      "text": "His mom took him to the store to buy it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Fulfills the established goal by moving from having enough money to going to buy the game."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He was very excited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the store trip but does not establish a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He ended up loving the game very much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the goal sequence with the outcome of obtaining and enjoying the game."
+    }
+  ]
+}

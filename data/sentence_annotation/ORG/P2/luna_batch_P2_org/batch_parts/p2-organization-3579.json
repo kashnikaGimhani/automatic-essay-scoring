@@ -1,0 +1,252 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In our public libraries we can find books that are related to slavery, drugs, gangs, prostitution and violence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens by identifying the kinds of materials at issue in the public-library argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Theses books all have history in them of our past.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the historical-preservation reason that the following sentences develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We cannot, as a society, forget our past because as many historains say, history repeats its self.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the historical reason without a distinct additional organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If we start censoring our libraries then all that history will be forgoten, and/or lost.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_completion",
+      "reason": "Connects censorship directly to the loss of history, completing the opening reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Libraries can help us in many different ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Signals a new body reason about the benefits and uses of libraries."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They help us with school projects, bussiness projects, and libraries better our knoweldge as a person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of library benefits without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You cannot go censoring the libraries just because someone finds a book offesive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the position within the body but does not distinctly connect or organize the surrounding reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The stories of slavory are still taken offensively amoug people @DATE1, but if we start taking stories about people who have been enslaved and hide them from the poeple, we will slip back into that terrible past.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_developed_reason",
+      "reason": "Returns to the earlier history argument and applies it to the specific example of slavery."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There are gang stories of terrifying people, such as @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_example_opening",
+      "reason": "Introduces a separate example group about gang-related material."
+    },
+    {
+      "sentence_id": 9,
+      "text": "He killed many people, destroyed many shops and probably even sold a lot of drugs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives details about the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We need history to show our weakness as a nation and not hide because of this weakness but thrive on it to better our cities, better our police training, and most importantly, better the next generation of kids to be raised better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_synthesis",
+      "reason": "Connects the gang example back to preserving history and explains the purpose of learning from it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There is more than just books at the public library, there are movies and documentaries of our nation and the @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens a new body group extending the discussion from books to movies and documentaries."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Movies that talk about @CAPS3 @CAPS4 @NUM1 and @CAPS3 @CAPS4 @NUM2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Begins a movie example but leaves it as an unfinished fragment, weakening the development of this group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "These types of movies can show how horrifying @CAPS4 really is and how cruel people can get.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the purpose of the movie examples without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "During @CAPS3 @CAPS4 @NUM2, there was the @CAPS9 where six million jews lost their lives because one person, @PERSON2, did not like them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie section with a historical example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People made movies like those to show the @CAPS3 how devestating man can be but people have made movies on amazing discoveries and amazing places.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_shift",
+      "reason": "Shifts from movies depicting atrocities to discoveries and places without developing how this contrasting material fits the censorship argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "For example @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an example without explaining its relationship to the preceding contrast or the argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "One of the greatest findings amoug the @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Adds another incomplete example, leaving the movie-and-discovery discussion structurally unfinished."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Music can also be a good way to better ones self.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves to music as a new topic without connecting this claim to the preceding movie discussion or explaining its role in the censorship argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "If you play an instrument and you need music to play to, why not go to the library to get some?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music topic with a practical example."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You dont have to worry about payin for a @MONEY1 cd and you can use it until your done with it then return.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related practical detail to the music discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Then with how advanced our technokwledge is, people can get cd's to burn on to a computer and put on their ipod or @NUM4 player.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the music-access discussion with another related detail."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Plus the library is a good place to just go look for music you like.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_argument_integration",
+      "reason": "Concludes the music-access group with a general library benefit, but does not reconnect that group to the essay's censorship argument."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So, should there be censorship in our libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a return to the central question and begins the essay's conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "NO!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "direct_answer",
+      "reason": "Gives a clear answer to the question immediately before it."
+    },
+    {
+      "sentence_id": 25,
+      "text": "There should not and the key reason as to why is because it is history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Restates the position and summarizes the essay's principal reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "History of our country, history of our @CAPS3, and history of sad and hard times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Elaborates the concluding summary by naming the kinds of history at stake."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Instead of censoring our youth of @DATE1 from history we need to set age limits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_and_solution",
+      "reason": "Introduces a qualification that advances the conclusion from opposing censorship to proposing age limits."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Young people of a certain age can not read certain books unless they are with a parent or gaurdian.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the proposed age-limit approach would work."
+    },
+    {
+      "sentence_id": 29,
+      "text": "That is one simple way to keep our kids from readin to mature thing but still able to get the history he/she needs because as historains always say, history repeats its self and as a growing nation, we need to better ourselves in every way possible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_completion",
+      "reason": "Connects the proposed restriction to continued access to history and restates why that access matters."
+    },
+    {
+      "sentence_id": 30,
+      "text": "The answer to that is through our history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends by returning to the essay's central historical rationale, providing closure."
+    }
+  ]
+}

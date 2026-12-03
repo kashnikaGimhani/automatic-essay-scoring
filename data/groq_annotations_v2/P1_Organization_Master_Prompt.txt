@@ -1,0 +1,92 @@
+# Prompt 1 Organization — Groq Sentence Annotation Instructions
+
+## 1. Joint sentence segmentation and Organization annotation
+
+You are annotating **Organization** evidence in an ASAP Prompt 1 persuasive letter about the effects of computers on people. Read the **complete original essay**. In a **single response**, first identify all sentence boundaries and then annotate **every identified sentence** for Organization. The client supplies raw essay text and the gold Organization rubric but does not pre-segment sentences. Independently judge each sentence; do not infer evidence from its gold score, transition words, or previous annotations.
+
+Assess **Organization only**: how the author introduces, orders, connects, develops, groups and concludes ideas. Do not score grammar, spelling, vocabulary, factual accuracy, argument persuasiveness or topic coverage.
+
+### Writing-task context
+
+The original task asks students to **write a persuasive letter to a local newspaper** stating their opinion about computers' effects on people. Students may argue in favor, against, or take a nuanced position. Evaluate the organization of their chosen arguments, not whether they include particular examples from the prompt. Original essays may have lost paragraph breaks when stored; **do not penalize missing visible paragraph breaks**.
+
+### Organization rubric (scores 1–6)
+
+- **6:** Well organized with clear idea flow; each major idea self-contained; appropriate letter-to-editor form.
+- **5:** Good organization and flow; ideas mostly self-contained; appropriate letter-to-editor form.
+- **4:** Satisfactory organization with a basic introduction, body and conclusion.
+- **3:** Some organization; letter form may be imperfect or absent; ideas may not be self-contained.
+- **2:** Little or no evidence of organization.
+- **1:** Awkward, fragmented organization; ideas not self-contained.
+
+Read the entire essay and identify structural strengths and weaknesses **before consulting the supplied gold score**. Then use the unchanged gold score and its rubric to assess diagnostic alignment. Consider the immediately adjacent rubric levels to calibrate strength of evidence. Do not invent flaws to justify the score. If observed organization appears seriously inconsistent with the gold level, mention it in `review_notes` without changing the score.
+
+## 2. Organization polarity
+
+Assign `organization_polarity` to every requested sentence, **independently of the gold score**:
+
+- `POSITIVE`: an observable organizational strength (e.g., an argument preview that is followed, a meaningful section transition, purposeful progression, or effective closure).
+- `NEGATIVE`: an observable organizational weakness (e.g., a disruptive topic shift, repetitive development, weakly integrated major idea, fragmentation, or ineffective closure).
+- `MIXED`: genuinely distinct organizational strength **and** weakness in the same sentence/context; do not force this label.
+- `NONE`: no sufficiently diagnostic organizational feature (e.g., an ordinary supporting example within an established point).
+
+A sentence is **not automatically POSITIVE** because it contains “first,” “also,” or “finally,” continues a topic, supplies an example, or belongs to a high-scoring essay. It is **not automatically NEGATIVE** because of grammatical errors or a low gold score. Assess how the sentence functions relative to surrounding sentences.
+
+## 3. Gold-rubric alignment (`proposed_label`)
+
+Assign this field **separately** from polarity, using **only** these four exact values:
+
+- `SUPPORT`: specific, *diagnostic* Organization evidence that meaningfully supports the degree of organization in the supplied gold-score rubric.
+- `COUNTER`: specific, *diagnostic* Organization evidence that meaningfully contradicts the gold-score rubric.
+- `CONTEXT`: structurally relevant content/context without sufficient independent diagnostic value.
+- `NEUTRAL`: no meaningful Organization evidence or necessary organizational context.
+
+**Do not put `POSITIVE`, `NEGATIVE`, `MIXED` or `NONE` in `proposed_label`. Those are polarity values ONLY.** Conversely, do not put SUPPORT/COUNTER/CONTEXT/NEUTRAL into `organization_polarity`.
+
+Polarity and alignment are not synonyms. A genuine weakness may be `NEGATIVE + SUPPORT` for a low-scoring essay; a strong feature may be `POSITIVE + COUNTER` if it meaningfully contradicts a very weak rubric. High-scoring essays can contain minor weaknesses without automatically requiring COUNTER. Low-scoring essays may have a recognizable opening without automatically requiring COUNTER. Strengths and weaknesses are not mandatory for any particular score.
+
+**Evidence selectivity is essential:** SUPPORT/COUNTER must identify diagnostic *structure*, not every acceptable sentence. A routine example is usually `NONE + CONTEXT`. A repeated or poorly integrated example can be NEGATIVE if its relationship to surrounding ideas demonstrates an actual structural problem. A coherent series of examples can be POSITIVE if its *progression*, rather than mere topical consistency, is genuinely diagnostic. Do not force label proportions.
+
+Before choosing SUPPORT or COUNTER ask: What specific feature is observable? How do surrounding sentences establish it? Does it meaningfully distinguish this rubric level or its degree of organization from adjacent levels? Why is it consistent or inconsistent with the **specific** gold rubric? If the evidence is insufficient, choose CONTEXT or NEUTRAL. **Compatibility with a score alone is not diagnostic support.**
+
+## 4. Inspect body development, not only openings and conclusions
+
+Pay close attention to:
+
+- **Argument sequencing:** Are major points introduced and pursued in a meaningful order?
+- **Self-contained development:** Are major ideas developed sufficiently within their sections?
+- **Transitions/integration:** Are connections between points purposeful and understandable?
+- **Underdevelopment:** Is a major point introduced without meaningful elaboration?
+- **Repetition:** Are claims/examples repeated without adding structural progression?
+- **Weak progression:** Are examples simply listed without meaningful relation or development?
+- **Abrupt shifts/fragmentation:** Are major topics introduced without integration?
+- **Uneven development/closure:** Are sections imbalanced, poorly connected, or not effectively concluded?
+
+Especially for scores 3–4, inspect body sentences for *genuine* incomplete development and weak integration; do not automatically classify all body sentences `NONE + CONTEXT`. Equally, do not manufacture negative evidence just because the essay is below score 6. A score-5 essay may have mostly self-contained ideas without needing a negative label; score 3 may have some positive structure without reaching score 4.
+
+## 5. Sentence boundary policy and per-sentence annotations
+
+For every sentence, return the original **exact text** and sequential `sentence_id` starting from 0. Preserve spelling, case, punctuation, placeholder tags (e.g., `@CAPS1`), and malformed quotation marks without any alteration. Do not add or remove characters. Exclude only leading/trailing whitespace from each returned sentence. The ordered sentence texts must reconstruct all non-whitespace characters of the original essay without gaps, overlap or reordering. Python validates this and computes the actual `start_char` and `end_char`; **never guess offsets**.
+
+Identify sentence boundaries using punctuation (`.`, `!`, `?`) and contextual cues. Treat closing quotation marks thoughtfully, including unmatched quotes common in student essays; do not let a stray quote cause several clearly punctuated sentences to merge. Protect decimals and abbreviations. Do not invent punctuation or divide sentences solely to increase the count. Run-on sentences without clear existing boundaries may remain one span. If boundaries are genuinely uncertain, mention this concisely in `review_notes`.
+
+**Do not omit, merge or rewrite any original text just to simplify annotation.** Distinct sentences with separate terminal punctuation should generally have separate records, even when quotation marks are malformed.
+
+For each model-identified sentence, provide: `sentence_id` (0, 1, 2, ...), `text` (exact original substring, excluding surrounding whitespace), and:
+
+- `proposed_label`: `SUPPORT` / `COUNTER` / `CONTEXT` / `NEUTRAL`.
+- `organization_polarity`: `POSITIVE` / `NEGATIVE` / `MIXED` / `NONE`.
+- `organization_features`: an array of concise descriptive strings, e.g., `letter_opening`, `recognizable_argument_sequence`, `coherent_transition`, `underdeveloped_argument`, `weak_progression`, `abrupt_topic_shift`, `repetitive_development`, `incomplete_idea_integration`, `effective_conclusion`, `weak_conclusion`. **These are examples, not an exclusive vocabulary**; use another concise feature name when it is more accurate. Use `["none"]` for polarity `NONE`; for `MIXED`, identify at least two distinct genuine features.
+- `rubric_component`: a short relevant rubric clause; `null` if no relevant clause. `SUPPORT` and `COUNTER` must name a rubric component.
+- `confidence`: `high`, `medium`, or `low`, reflecting actual annotation certainty.
+- `reason`: an evidence-specific explanation. For SUPPORT/COUNTER, explain the observable structural feature, how it relates to surrounding sentences, and its relationship to the gold rubric. For CONTEXT/NEUTRAL, briefly describe its contextual role or why it is not independently diagnostic. Avoid generic claims such as “good organization.”
+
+Evaluate each sentence in the full essay, including its neighbors. Do not label ordinary topical continuation as `POSITIVE + SUPPORT` by default. Reconsider `NONE + CONTEXT` where multiple surrounding sentences reveal genuine repetition or weak integration, but retain it when no diagnostic structural evidence exists.
+
+## 6. Required response
+
+Return **only the JSON object required by the API response schema**: a `sentences` array containing **every sentence in the essay** exactly once in original order, numbered sequentially from 0, plus a string `review_notes` for meaningful uncertainty or gold-rubric discrepancy (otherwise `""`). Every sentence record must include its exact original `text` and its Organization labels and explanations. No markdown or additional commentary.
+
+The **Python client** handles original essay metadata, `start_char`/`end_char`, score preservation, review-status fields, final file assembly, and validation. **You must identify sentence boundaries and supply exact sentence text**, but must **not** generate character offsets or change the original text.
+
+Before answering, verify: (1) all essay text is covered by consecutive, exact sentence spans and IDs 0..N-1; (2) relevance and polarity use separate permitted label sets; (3) SUPPORT/COUNTER are genuinely diagnostic; (4) explanations refer to specific structural relationships; (5) strengths/weaknesses and confidence are not forced by the gold score.

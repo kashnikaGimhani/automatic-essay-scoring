@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patent when I was waiting for a chance to go to cicago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the wait for a chance to visit Chicago, which the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I really wanted to go see the windy city because my mom went to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the desire behind the established wait by connecting it to the mother's visit."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I tried to forget about it until I went.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces an effort to manage the wait, developed by the next sentence's account of how well it worked."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It kind of worked but once in awhile it came back to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the partial result of trying to forget and the recurring desire that complicates the wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Although I did stay patient and I didn�t bug my parents about it once.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the recurring desire to the choice not to bother the parents, showing continued patience despite it."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It took a few years, but I keept my patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait across several years and maintains the thread of patience established earlier."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sometimes I even forgot I forgot about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief thought about forgetting without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I just lived every day as if I didn�t care about @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops how the narrator managed the extended wait introduced earlier."
+    },
+    {
+      "sentence_id": 8,
+      "text": "No mater how tempting it was seing @CAPS1 or @CAPS2 hawks game on I kept my cool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds a specific temptation and connects it to the narrator's continued self-control during the wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then it happened @MONTH1 @DATE1, imagen that it was @NUM1 and I was still patient!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The shift to “Then it happened” fulfills the earlier expectation of eventually going, after the long wait."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So, to put it in a nut shell no mater how long it took, I would be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Draws a concluding reflection from the prolonged wait and its eventual fulfillment."
+    }
+  ]
+}

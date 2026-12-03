@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @LOCATION1, minute man, people are complaining.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens in letter form and introduces the topic of complaints about computers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They are complaining about how computers interfer with their family and life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the opening topic without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But it teaches adults and kids new things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Shifts from the complaint to the writer's opposing position and begins the benefits discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Being on the computer is an exeperince.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a general claim within the benefits discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You can almost search anything on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting detail about computer use."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can learn history or about the present time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of what can be learned."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Like one time I was searching (@CAPS1.com) on how to fix a playstation @NUM1 controller.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the learning discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I found out how to do it and it worked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example without a distinct larger organizational role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "While you are on the computer you can interact with friends, find out about the weather, and find out if you have any homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists further computer uses but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The computer also teaches you how to do different stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another benefit within the ongoing discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Like this one time I learned to do a hardflip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of the preceding claim."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also computer's can help you with your homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another benefit to the discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Like if you have science homework and you're trying to figure a word out you can search it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the homework benefit with an example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Or if you're looking for a book for @LOCATION2 you can search websites for good books or ask a friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the homework and book-search discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The computer helps many different people in many different ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Broadly summarizes the preceding examples of computer benefits."
+    },
+    {
+      "sentence_id": 15,
+      "text": "And you know how people say computers are bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Signals a shift from listing benefits to addressing criticism before the ending."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If you have a t.v. for game system its like having a computer, right?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a claim in response to criticism without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But don't go kill your self looking for a cheap one.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Abruptly introduces a cheap-computer aside that interrupts the response and does not connect clearly to the final recommendation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "But I do suggest that everyone should have a computer, they are helpful and fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends with a direct recommendation that restates the writer's position."
+    }
+  ]
+}

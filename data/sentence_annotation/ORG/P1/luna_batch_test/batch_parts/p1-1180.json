@@ -1,0 +1,252 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter-style salutation to establish the intended format and audience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Get off that computer it is @TIME1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the anecdote but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But mom I don�t want to im in the middle of a game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening anecdote."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Does that conbersation sound familiar?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_to_topic_transition",
+      "reason": "Connects the opening exchange to the broader issue being discussed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Of course it does.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief response within the opening."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Every kid likes to play on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "However, noticing your kid being on the computer @NUM1 is not a good thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the essay's concern, but the claim itself does not provide a distinct structural anchor."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In this matter experts are definatley @PERCENT1 right because kids and adults are spending too much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_main_reason",
+      "reason": "States the writer's position and establishes the central reason developed in the body."
+    },
+    {
+      "sentence_id": 8,
+      "text": "These people can do other things like excersising more, enjoying nature, and interacting with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three alternatives that organize the following body sections."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Spending too much time on the computer is not healthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the central claim without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "On the other hand, if someone kicks you of the computer you can always get that six pack you wanted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_first_reason",
+      "reason": "Shifts from the general concern to the first previewed alternative, exercise."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There are three main things that can get you in shape.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces details within the exercise discussion, not a distinct essay-level organizing anchor."
+    },
+    {
+      "sentence_id": 12,
+      "text": "First, taking a light run every night on your community track can get your legs from being fatigued every time you walk up the stairs to having your legs be firm and able to run lap after lap just for a warm up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_body_development",
+      "reason": "Develops the first exercise example in a sequence signaled by “First.”"
+    },
+    {
+      "sentence_id": 13,
+      "text": "Every years my dad takes me to the track in @DATE1 and times me for @NUM2 and @NUM3 yard dash, the @NUM4 meter, and the mile.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example within the running discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Between the months I train all the way up to @DATE2 then my dad does another assment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I do this training because I play baseball.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the personal example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Weight lifting is another way to get in shape.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related exercise detail within the existing exercise group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some basic excersises are bench pressing, squating, and dumbell curles.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the weight-lifting discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There are more challenging excersise but I won't go into that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly limits the detail without disrupting the essay's progression."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Once you feel like your in shape, take all of that trainign and put it into a sport.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a related application of the exercise idea."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Excersising is not the only thing you can do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_next_reason",
+      "reason": "Signals a shift from exercise to another alternative, following the previewed sequence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Enjoying nature is another option.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly opens the next previewed reason, enjoying nature."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Just go outside if someone kicks you off your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides advice within the nature section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Absoarb everything about the nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature discussion with a detail."
+    },
+    {
+      "sentence_id": 24,
+      "text": "From the squirrls to the tress.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the nature discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If you are in the winter enjoy the snow instedid of being inside @NUM1 playing computer games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a seasonal example within the nature section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "But, if that doesn't work out for you then hangout with your family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_final_reason",
+      "reason": "Moves from the nature option to the final previewed alternative, family time."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Hanging out with your family can be thing you can do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the family-time suggestion within its section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Gather your family and plan a trip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides advice within the family-time discussion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "You can go to a baseball game, park, or movies anything that will get you away from that computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the family-time discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "That is my opinion why I think people should get excersise, enjoy nature, and spend time with their families insted of being on the computer @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Closes by restating the position and recapping the three alternatives previewed and developed in the body."
+    }
+  ]
+}

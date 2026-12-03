@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @ORGANIZATION1 has an essay due on plants for science tomorrow.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and begins with a concrete example that introduces the computer-access issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She was absent @DATE1 and didn't know about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the opening example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If she had a computer, she could go on to the website and check, but she doesn't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example about missing access to information."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The town took them away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the opening scenario."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another student, @LOCATION1, is working on the same essay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example detail without establishing a new organized section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Her handwriting is terrible so her teacher will not be able to score it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second example rather than serving as a structural anchor."
+    },
+    {
+      "sentence_id": 6,
+      "text": "What are they to do?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_to_position_transition",
+      "reason": "Closes the opening scenario with a question before the letter shifts to its general position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Although many some say that computers are not good for society, most know that life without computers would be a disaster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position and provides a clear basis for the body arguments."
+    },
+    {
+      "sentence_id": 8,
+      "text": "New @CAPS1 is currently thinking about taking away computers in our town.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contextualizes_argument",
+      "reason": "Connects the general position to the local issue raised in the letter."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This would be a big problem for everybody involved.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim about the issue without a distinct organizational role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "One reason is that people need it to get information from search engines like \"google\" and \"yahoo\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Clearly introduces the first body reason, access to information."
+    },
+    {
+      "sentence_id": 11,
+      "text": "They also use the internet for communication like \"facebook\" and \"aim\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Mentions communication before the essay develops it as a separate reason later."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Taking away computers would drastically impact every day life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Society computers to get information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief claim within the information section, without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I know that whenever I don't know something I just look it up online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the information reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If I didn't have this resource, my homework would not be as detailed as it is with the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the information example without a distinct structural role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Another example is that public look up information about the world on my computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the information section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When many heard about earthquake in @LOCATION2, they could pull up information within seconds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding example about looking up information."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This led to many bake sales and fund raisers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the earthquake example without clarifying a larger structural relationship."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Lastly, when kids miss their favorite @CAPS2 shows one day, they can just look it up the next day to get caught up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the information reason; the sequencing word alone does not create a distinct structural contribution."
+    },
+    {
+      "sentence_id": 20,
+      "text": "This is a big part of teenager life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds commentary within the information section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Society needs computers in order to look up crucial information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Summarizes the information reason before the essay moves to communication."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Many people also use the internet for communication purposes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Clearly opens a separate body section on communication."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I know that in my family \"e-mail\" is what makes it all work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the communication section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My mom makes all her plans by email and sometimes even e-mails herself from work to remember things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the family email example."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Without it, our family would not be able to function.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the local email example, not the essay or major idea group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Another mode of communication is \"facebook\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the communication section."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Any time my friends and I have a question about anything anything that happened that day.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_example_integration",
+      "reason": "Leaves the Facebook example's setup unresolved as a standalone span before moving to what the friends do."
+    },
+    {
+      "sentence_id": 28,
+      "text": "We will ask each other on this website.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the Facebook example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It is safe and saves all the trouble of calling on the phone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail to the communication example."
+    },
+    {
+      "sentence_id": 30,
+      "text": "A final example is \"aim\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the communication section."
+    },
+    {
+      "sentence_id": 31,
+      "text": "This is a messaging tool that lets you talk instantly with friends and even see them with \"video-chatting\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the AIM example."
+    },
+    {
+      "sentence_id": 32,
+      "text": "My friends and I would not be able to show each others outfits and other items without \"aim\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific detail to the AIM example."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Teenagers as well as adults need to communicate through computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Summarizes the communication section before the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 34,
+      "text": "In conclusion, society needs computers in order to look up info, as well as talk with friends and co workers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals closure and brings the two main body reasons together."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Do not even think about",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_closure",
+      "reason": "The letter ends on an unfinished thought after its conclusion, disrupting the sense of closure."
+    }
+  ]
+}

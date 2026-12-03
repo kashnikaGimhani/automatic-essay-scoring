@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that there should be a little censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear, qualified position that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are some books out there that could be a little offensive and cause some problems, but I also believe that even if a book is insulting you shouldn't be able to hide it from others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_qualification",
+      "reason": "Develops the opening by acknowledging the concern while clarifying the limit the writer places on censorship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are some books that have some pretty nasty stuff in them that you could find in a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the concern about offensive material as a distinct body idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Since a library is public lots of people go in to get books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Connects the public nature of libraries to the concern introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What is to stop a kid to getting to one of these books, or movies you can find in libraries?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a supporting concern within the existing idea group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Do you really want a child to check something out that has violence, horrible language, and sexual innuedo?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the child-access concern without changing the organization."
+    },
+    {
+      "sentence_id": 6,
+      "text": "What can you do about this problem?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "problem_solution_transition",
+      "reason": "Closes the concern about children's access and signals a move to possible responses."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You could censorship the books and hide them from the public, but that would cause another problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Introduces censorship as a possible response and connects it to the next idea by noting its drawback."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The idea of censorship might sound ok, but really it's not the right thing to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_pivot",
+      "reason": "Clearly pivots from the possible response to the writer's objection to censorship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Hiding things from the public just because it might have some bad things in it is a little over the top.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States support for the objection without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If you are an adult and your in the mood to read something with a little violence in it you'd have to go somewhere else because someone just took that book away because it had some swear words that they don't find appropriate in books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the objection to censorship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Censorship would just make it harder for adults to find some books that they would want to read.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the adult-access consequence already developed in the previous sentence rather than advancing the argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So what do you do if there is an offensive book on the shelf?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_transition",
+      "reason": "Returns to the central problem and signals a move from objections to a proposed alternative."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Do you just leave it there, or take it away so no one can read it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Frames the choice underlying the proposed solution without a separate organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You could just put age restrictions on the books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_introduction",
+      "reason": "Introduces a distinct compromise solution that responds to the preceding choice."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If someone underage wanted to check out the book, they would have to get permission from their parent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_development",
+      "reason": "Explains how the age-restriction proposal would work, developing the solution introduced just before it."
+    },
+    {
+      "sentence_id": 16,
+      "text": "That way the book can stay on the shelf and be read by anyone",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the solution group by stating how it preserves access while applying the proposed restriction."
+    }
+  ]
+}

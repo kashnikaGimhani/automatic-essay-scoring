@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, @CAPS2 people are now using computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses a newspaper salutation and introduces the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "However, everyone is entitled to their own opinion about them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides context without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some people don't like them, and then there's people like me who do like them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_setup",
+      "reason": "Sets up the differing views before the writer develops a supportive case."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers can let you communicate faster, you can play all sorts of games for @CAPS3, and it provides information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews communication, games, and information as the main body topics."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Nine out of ten people love what computers can do for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct organizing role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Unlike sending and writing letters to people, instant messaging is a much faster and easier way to talk to another person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_development",
+      "reason": "Begins developing the previewed communication reason with a focused example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sending and receiving letters can take days or weeks, on the other hand, instant messaging takes only a few seconds!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail within the communication discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Even better, it's @CAPS3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief supporting detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Instant messaging is not the only way you can communicate with friends or family, there is also video chat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Extends the communication group by introducing a second communication method."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Video chat is just like talking on the phone but you can also see the person you're talking to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the video-chat example within the existing group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You can be talking on video chat with someone from another country, and guess what?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the video-chat example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It's also @CAPS3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the video-chat example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "When you make long distant calls, it can be very costly, but video chat won't cost a penny out of your pockets!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further support within the communication group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Not only is a computer good for communication, but you can also play fun and entertaining games!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the developed communication reason to the next previewed reason, games."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Everyone enjoys playing games, whether you're one or eighty-two.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the games discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There are @CAPS2 websites on the internet and among them there are game sites.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail within the games discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Most game sites have virtual games that you can play online for @CAPS3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the games topic with an example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "There's one player, two player, and party .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists game types within the existing games group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This means you could play alone, with a friend, or the whole family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the game types without a distinct essay-level organizational role."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Everyone on in and have a time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief statement within the games discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Also, computers could be for fun and your used for work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a move from the games reason toward the previewed information/work reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The @CAPS2 information.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces the information topic as a disconnected fragment, interrupting the transition into that reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It's like your own personal library at home at a touch of a finger!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_development",
+      "reason": "Develops the information reason after its introduction."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Either you're doing research on a project, , or just want to be informed, the internet can help you with any subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the information discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "All you have to do is search the topic you need whether it's cooking a certain dish, learning about space, trying to spell a word, or anything you can think of, and it'll all be there for you, and once again, for @CAPS3!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the information examples without a distinct structural function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "In conclusion, computers are useful for @CAPS2 things and these are just a few examples.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a conclusion and recaps the essay's examples."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I hope you think of computers the way I, and millions of other people, do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Closes with a direct appeal to the newspaper's readers."
+    },
+    {
+      "sentence_id": 27,
+      "text": "As you can see, computers impoved the lives of @CAPS2 human beings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position at the end without a distinct additional structural function."
+    }
+  ]
+}

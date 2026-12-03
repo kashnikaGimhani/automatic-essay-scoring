@@ -1,0 +1,69 @@
+{
+  "annotation_order": 582,
+  "essay_id": 18375,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 8,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 8}",
+  "essay_text": "A time when I had to be patient was my @NUM1 birthday. Why because I was wait for my phone and mom cep telling that I was going to get it on the frist of @DATE1. But I still didn�t belive her and guess what my last present was my brand new cell phone& a case now that is wat I call pacent.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I had to be patient was my @NUM1 birthday.",
+      "start_char": 0,
+      "end_char": 54,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday as the patience episode developed through waiting for a phone.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Why because I was wait for my phone and mom cep telling that I was going to get it on the frist of @DATE1.",
+      "start_char": 55,
+      "end_char": 161,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains what the narrator awaits and the mother's promised date, setting up the later outcome.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "But I still didn�t belive her and guess what my last present was my brand new cell phone& a case now that is wat I call pacent.",
+      "start_char": 162,
+      "end_char": 289,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier expectation of receiving a phone and closes the episode by connecting the gift to the narrator's patience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

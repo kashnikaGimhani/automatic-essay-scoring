@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I @DATE1, my family took a trip to @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip that leads into the airport waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "After @CAPS3 got to the airport @CAPS3 had to wait a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central waiting situation developed through the flight delay and the family's actions."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So  there @CAPS3 are on the airport, about to leave to go to @LOCATION1 when are flight is delayed because a early morning thunderstorm rolled in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the family must wait: a thunderstorm delays the flight they were about to take."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS6 took forever, every minute seemed like an hour, @CAPS1 after  half an hour I asked for some money to get some breakfast but of course my mom said, �@CAPS2.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the delay through its duration and a distinct attempt to get breakfast during the wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was about to lose @CAPS6 when this guy came over the speaker, �@CAPS3 will have to delay the flight to @LOCATION2, @LOCATION3 a little longer.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode with an announcement that extends the delay and explains the narrator's frustration."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS4 when I rember that I have a @CAPS5 in my bag and I go to turn @CAPS6 on and @CAPS6�s dead.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the prolonged wait to an attempt to use something in the bag for distraction, then establishes that it fails."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then after an hour the storm stopped and @CAPS3 were able to board the plane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the delay caused by the storm and completes the established goal of boarding the plane."
+    },
+    {
+      "sentence_id": 7,
+      "text": "From that day I found out I�m not a pacient person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the narrator's patience after the waiting experience, giving the episode a connected closing."
+    }
+  ]
+}

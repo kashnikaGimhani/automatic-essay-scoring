@@ -1,0 +1,82 @@
+{
+  "annotation_order": 147,
+  "essay_id": 21301,
+  "gold_score": 4,
+  "prompt_id": 8,
+  "trait": "organization",
+  "essay_set": 8,
+  "overall": 21,
+  "content": 4,
+  "organization": 4,
+  "word_choice": 5,
+  "sentence_fluency": 5,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": 4,
+  "target": "{'content': 4.0, 'organization': 4.0, 'word_choice': 5.0, 'sentence_fluency': 5.0, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': 4.0, 'overall': 21}",
+  "essay_text": "I was selling some cookie dough for school and i waent to this olderly guys house. I went through the hole deal of raising money for my school and he said he was not interested. After that we got to talking i started making him laugh and eventaully he said \"you make me laugh i like that i will buy some\". I think that the laughter pklayed a key roll in him buying the cookie dough.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was selling some cookie dough for school and i waent to this olderly guys house.",
+      "start_char": 0,
+      "end_char": 82,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the fundraising situation and setting that the subsequent encounter develops.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I went through the hole deal of raising money for my school and he said he was not interested.",
+      "start_char": 83,
+      "end_char": 177,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the man's initial refusal, setting up the change in his response after they talk.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "After that we got to talking i started making him laugh and eventaully he said \"you make me laugh i like that i will buy some\".",
+      "start_char": 178,
+      "end_char": 305,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Connects their conversation and laughter to the man's reversal from refusing to buying.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think that the laughter pklayed a key roll in him buying the cookie dough.",
+      "start_char": 306,
+      "end_char": 382,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the causal link between laughter and the purchase that the man's quoted response has just made explicit.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

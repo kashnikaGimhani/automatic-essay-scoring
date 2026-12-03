@@ -1,0 +1,240 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some people ask, '@CAPS1 books should be censored from libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens by framing the central censorship issue for the essay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "' @CAPS2 are always parents who think that the libraries have books that are inappropriate for their kids, so they speak out against the library and tell them to censor or remove the books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_context",
+      "reason": "Develops the opening by identifying the concern behind calls for censorship.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS2 are always parents who think that the libraries have books that are inappropriate for their kids, so they speak out against the library and tell them to censor or remove the books."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that in order for a library to censor or remove books, magazines, movies, music, etc., it depends on @CAPS1 the subject matter of those things are about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_thesis",
+      "reason": "States the essay's qualified position and sets up the subject-based discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It's also the parent's job to monitor @CAPS1 their kids read, listen to, or watch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces parental responsibility as a distinct reason supporting the position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2's no reason for a library to censor and take away books because one or two parents complain that it's inappropriate, when the parent can just pull their kids away from the book or movie and move on to something else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-responsibility reason without a separate structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It's not the libraries job to watch kids and make sure they don't read, listen to, or watch anything bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the established parental-responsibility argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It's the parent's job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Briefly closes and reinforces the parental-responsibility idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Katherine Paterson, an author, had a good point, also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a shift from parental responsibility to a distinct argument about differing views."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She said that if she has the right to take books off the shelf, then so does everyone else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the first part of the cited argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If everyone else starts taking books off the shelf, we have no books left.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the cited argument's claim about the consequence of widespread removal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Everyone has a different view of books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_synthesis",
+      "reason": "States the general principle that connects the cited argument to the following examples."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS1 one person thinks is bad, another @MONTH1 not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the differing-views point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It goes the other way, too: @CAPS1 one person thinks is good, another @MONTH1 think is bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the same differing-views example in reverse, repeating the point without advancing the argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "On the subject of movies, @CAPS2 are some that should be censored, like the movies containing extreme violence or gore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Clearly opens a new media-specific idea group and gives its organizing criterion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I remember going to the library when I was a kid, and I wanted to check out a @CAPS3 movie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the movie discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I couldn't check it out because I wasn't at least @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example by describing the restriction."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I though it was ridiculous because it was only a @CAPS3 movie, and it was harmless.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the anecdote's point about the restriction without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "With magazines and music, it depends on the subject matter of those as well.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a move to the remaining media types and reconnects them to the essay's subject-based criterion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Some magazines contain inappropriate pictures and articles for young kids, and it's those things that should be kept away from the kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine portion of the new idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They don't neccessarily need to be censored or taken away, just kept in another section for teens and adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_solution",
+      "reason": "Completes the magazine discussion with a specific alternative to removal."
+    },
+    {
+      "sentence_id": 20,
+      "text": "The music poses a problem, though.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_shift",
+      "reason": "Marks a distinct shift from magazines to the music portion of the discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "A lot of the music these days can be very inappropriate, especially rap music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces supporting detail within the music discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Music that sends negative messages and contains a lot of cursing in the lyrics should be censored, in my opinion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the music-specific claim within the established idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "It doesn't belong in a library environment where young kids are roaming around and where they're influenced by it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the music argument by connecting its claim to the library setting."
+    },
+    {
+      "sentence_id": 24,
+      "text": "In conclusion, books, music, movies, and magazines should or should not be censored or removed based on the subject.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and summarizes the essay's subject-based position across media."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It just depends on @CAPS1 the subject is about and how inappropriate it is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_restatement",
+      "reason": "Restates the criterion that frames the essay's position."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@CAPS1 one parent thinks is bad, another @MONTH1 not.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_argument",
+      "reason": "Reintroduces the earlier differing-views point in the conclusion without integrating it into the subject-based summary."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Overall, I think that books, music, movies, and magzines shouldn't be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_position",
+      "reason": "States the essay's overall position as a concluding claim."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Parents can just decide @CAPS1 they want their kid(s) to read, watch, or listen to",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_closure",
+      "reason": "Begins a final supporting point but ends mid-thought, leaving the essay's closing idea incomplete."
+    }
+  ]
+}

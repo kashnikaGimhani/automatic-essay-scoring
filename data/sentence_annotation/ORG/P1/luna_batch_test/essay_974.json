@@ -1,0 +1,69 @@
+{
+  "annotation_order": 582,
+  "essay_id": 974,
+  "gold_score": 1,
+  "prompt_id": 1,
+  "trait": "organization",
+  "essay_set": 1,
+  "overall": 2,
+  "content": 1,
+  "organization": 1,
+  "word_choice": 1,
+  "sentence_fluency": 1,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 1.0, 'word_choice': 1.0, 'sentence_fluency': 1.0, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': nan, 'overall': 2}",
+  "essay_text": "What compters stop you from doing is your homework in school. But when you do something on the computer your not soposes to do, you get stuck on a website you can't get off your screen. So what I'm trying to say is to don't stay on the computer than just @NUM1 min.",
+  "genre": "Persuasive letter to a local newspaper",
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative Organization evidence aligned with the gold score; CONTEXT marks sentences without distinct structural evidence and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "What compters stop you from doing is your homework in school.",
+      "start_char": 0,
+      "end_char": 61,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "initial_reason",
+      "reason": "Opens with a recognizable concern about computers, establishing an initial direction for the argument.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "But when you do something on the computer your not soposes to do, you get stuck on a website you can't get off your screen.",
+      "start_char": 62,
+      "end_char": 185,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Shifts from homework to getting stuck on an inappropriate website without clearly connecting that concern to the opening reason.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "So what I'm trying to say is to don't stay on the computer than just @NUM1 min.",
+      "start_char": 186,
+      "end_char": 265,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Signals a concluding recommendation, though the essay does not clearly integrate it with the separate concerns above.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

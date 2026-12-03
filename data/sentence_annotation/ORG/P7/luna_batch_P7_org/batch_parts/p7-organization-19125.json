@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient is last year when my dad took me hunting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the hunting trip and patience as the experience developed in the following events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It all began when we woke up at @NUM1 in the morning got dressed and left to go get in are deer blind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the trip chronologically, leading into the events at the deer blind."
+    },
+    {
+      "sentence_id": 2,
+      "text": "As soon as we got there we heard a lot of gun shots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the arrival at the blind into the sounds they encountered while there."
+    },
+    {
+      "sentence_id": 3,
+      "text": "From shot guns, rifles and even black powder.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the gunshots without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We waited all day until it was dark again then we packed up and we left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the day at the blind through a prolonged wait to the departure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Me and my dad didn�t see anything that whole day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Gives the outcome of the day's wait, connecting the duration to the unsuccessful hunt."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That is a story about how I am patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by connecting the hunting episode back to the essay's stated focus on patience."
+    }
+  ]
+}

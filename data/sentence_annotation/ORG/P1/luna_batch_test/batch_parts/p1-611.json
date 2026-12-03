@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I have @NUM1 reasons why computers effects have on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_preview",
+      "reason": "Opens in letter form and signals an ordered set of reasons for the discussion."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First, computers are not good for your eyes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason",
+      "reason": "Introduces the first reason in the order announced in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Second, the reason why people get on computers a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names a topic for a later reason but does not clearly establish how it is organized."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Third, there are so much games and places to go like myspace, facebook and even twitter and much more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a preview detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Keep on reading so I could tell you all about my three reasons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Invites the reader to continue but does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First of all, computers are not good for your eyes because computers are like @CAPS3's is the something but not really because computer as more information and @CAPS3 dont really got so much information you could browse for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_development",
+      "reason": "Returns to and begins developing the first reason introduced in the preview."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My second reason is that the more people be on computers the more blind they could get just for being on the computers for a hour or more.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason_groups",
+      "reason": "Develops blindness after the first reason already focused on eye harm, scattering closely related points across purportedly separate reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Third, some people dont even dare if they be on ocmputer they wont they might think that just becaus ethey wear gasses they wont get blinder but they are wrong they will get more blinder.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the eye-related discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "As you reading you will find out my second reason fro being to much in the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "After the discussion has shifted to a point labeled third, it returns to the second reason and interrupts the apparent progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My second reason, is that why people get in computers alot well peopel get on computers just to their or do their taxes but that is not good because just because your doing your bills or your taxes you  to alot of information that people in other countries or state could get without you knowing , second is that people or get on computers to pay their bills or do their taxes they also get on the computer to maybe order something or buy a ticket to fly to a place they want to go like a vacation place or a business trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Explicitly opens the second reason group and develops examples related to computer use and privacy."
+    },
+    {
+      "sentence_id": 10,
+      "text": "my third reason is that they not only buy or order things but thet get in websites that will make their lives better like meeting soembody special or something else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_transition",
+      "reason": "Signals a move from the second reason group to a separately identified third reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "As you keep reading you will find out my third reason for being to much and so long in the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Previews the next discussion but does not add a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My third reason, is that their are alot of activities to do in the computer for a example myspace, facebook and twitter are the most popular website that people get in just to meet new people and talk to old friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_development",
+      "reason": "Fulfills the announced third reason with a focused discussion of online activities."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In conclusion, people should not be on computer too much because of their health and their privacy and also to be sure not to meet strange people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Uses a clear concluding signal and brings the letter's reasons together in a final position."
+    }
+  ]
+}

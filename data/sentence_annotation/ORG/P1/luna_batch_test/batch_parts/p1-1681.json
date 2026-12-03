@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @CAPS1 town.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Salutation alone does not establish the essay's organization."
+    },
+    {
+      "sentence_id": 1,
+      "text": "As you know it computers are a part of our lives, but is it positive or negitive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Opens by framing the issue the letter will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can be a great thing it can show you different parts of the world and breaking news, it can deside your next vacation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops examples within the positive discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It could help you talk to famile and friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the positive discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What would are lives be without them?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_counterpoint",
+      "reason": "Rhetorically pivots from benefits toward the discussion of computers' drawbacks."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Well are lives without computers can be bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the shift to the negative side."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers do have negitive sides to like spending lots of maney for one all the times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "negative_reason_introduction",
+      "reason": "Introduces the essay's discussion of drawbacks and begins a distinct reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "It needs to be fixed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "The unclear reference to what needs fixing interrupts the development of the spending-cost point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People can use the computer to much and they want exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces excessive computer use as a separate drawback after the cost point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That can lead to fatness.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the consequence of the excessive-use point."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also you can waist lots of energy to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the negative discussion without a distinct organizing role."
+    },
+    {
+      "sentence_id": 11,
+      "text": "A bad part about the internet is chat rooms, if you talk to the wrong people then you can be in trouble.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces chat-room dangers after the health-related drawbacks, without connecting them to that developing reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Overall computers are a key part of our and they can help deside with our next @DATE1 breack trip and they can use by making us fat.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Attempts a conclusion but combines a benefit and a drawback without coherently summarizing the preceding discussion."
+    }
+  ]
+}

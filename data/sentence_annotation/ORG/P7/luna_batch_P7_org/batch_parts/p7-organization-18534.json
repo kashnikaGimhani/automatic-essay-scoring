@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time my friend told me to read this book, so l borrowed it from her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the book that frames the story and leads into the events being described."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The name of the book is called �The @CAPS1 @CAPS2�.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the book but does not establish a distinct connection among the later events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It�s also a tv show on the @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the book without changing the progression of the story."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was reading the books and one of the main characters named @PERSON2, brother of @PERSON1 are vampires.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the characters and circumstance that the following events develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They turned into a @CAPS1 because of a girl named @PERSON3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the characters’ situation by explaining how they became vampires."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERSON2 and @PERSON1 died because they were trying to save @PERSON3, or so everyone thought.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the apparent outcome of their attempt to save @PERSON3, setting up the later revelation that they survived."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON3 gave them enough blood so they wouldn�t die, they would become a @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the brothers did not die, clarifying the preceding account of their apparent deaths."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They thought @PERSON3 was in the tume because that was were everyone was taking the vampires because the town found out there was vampires there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the belief that @PERSON3 was in the tomb to the town’s discovery and the vampires’ removal there."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERSON2 came back after @NUM1 years searching for something to help get @PERSON3 out of the tume, I think that is patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Advances the story to @PERSON2’s return after years of searching and explicitly connects that effort to the essay’s patience theme."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Waiting for @NUM1 years trying to find something to help get your true love out of trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Recasts the preceding search as an example of patience, linking the character’s event to the central idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He waited a long time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the long wait already established in the return-after-years and search sentences without adding a new stage or connection."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I believe patience is waiting a long time to do something and you don�t complain while doing it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes with a definition of patience that reflects the long wait and effort described in the story."
+    }
+  ]
+}

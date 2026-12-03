@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "The isolated topic word does not establish a meaningful opening or connect to a developed idea."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First of all.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_sequence_signal",
+      "reason": "This standalone sequence marker announces an ordered reason but leaves the first idea disconnected from the signal."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I strongly beleave that people should not use computers all the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "stated_position",
+      "reason": "States the letter's central position and gives the following discussion a recognizable direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Staying up to late, like on a school day and your tired.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_idea_group",
+      "reason": "Introduces a concern about staying up but remains an isolated fragment rather than a developed part of the reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Your eyes look at black & white words that can make your tired, forcing to stay up, and drinking red bull monster, or any other energy drink when your not suppose to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details to the first concern without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Second of all, almost the hole school use's the labtops, and the computers like @PERCENT1 use's them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_marker",
+      "reason": "Uses a second-reason marker to establish a recognizable sequence after the first concern."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The othe <@PERCENT2@NUM1> is students and adults write on paper, and that has good hand and combination.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_grouping",
+      "reason": "Shifts from the preceding computer-use point to paper without clearly establishing how the new comparison fits the reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "the @PERCENT1 is like all people go online, facebook, youtube, games, and google.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Returns to online computer use after the paper comparison, interrupting the second reason's progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The @PERCENT2 is all people use to write on their paper, and doodle on the back round.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "scattered_related_ideas",
+      "reason": "Returns to the paper point after the online-use examples, scattering the comparison rather than grouping its sides together."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Third of all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_marker",
+      "reason": "Signals a third reason and gives the essay a recognizable, if basic, sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In other state's people don't have enternet service, or they can't use computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Introduces a distinct third concern following the preceding reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "People have to write their work on a piece of paper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about limited computer access without a separate structural role."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some kids, youngadults, adults, and students sometimes have bad hand writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the paper-writing point."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I think all people should not have a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_restated_at_ending",
+      "reason": "Returns to the opening position as a basic closing statement."
+    }
+  ]
+}

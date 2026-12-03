@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "They should be aloud to be removed because some books are offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens with a position on removing offensive books, establishing the essay's central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Even if they are offensive they can teach young teenagers about their past.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_position_shift",
+      "reason": "Counters the opening's case for removal with a case for keeping the books, without clarifying how the opposing positions fit together."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The books could be about the kkk or the @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of books without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some young teens like to read books like this so they can learn and see what people went threw.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the educational point with a reason but does not independently change the organization."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The books could be a school assignment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the educational argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The way i see it is if your teenage child is interested in the history or the violence of the past you should allow them to read what they want.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves from arguing that books can teach to allowing children to read what they want, further complicating the essay's position on removal."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Some book such as @CAPS1 @CAPS2 @CAPS3 and @CAPS1 @CAPS2 @CAPS6 are great to read for school assignments.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples for the school-assignment point."
+    },
+    {
+      "sentence_id": 7,
+      "text": "These @CAPS6 book's are very helpful to read because you can learn about your history and about the wars at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the educational explanation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I think if your child checks a book out from the library he or she should return it in a week.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Abruptly shifts from whether offensive books should be available to rules about returning borrowed books."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The library should give the child a certain amount of time to return the book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the preceding return-time recommendation without advancing it, stalling the argument's progression."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If the child dose not return the book in that amount of time they should charge them for every day it is late.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the book-return policy with a consequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If the book is damaged they shud charge who ever checked that book out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related library policy detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The book shud be in the condition it was in when it left so other people can check it out after its returned.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding damage policy without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "the library should keep certain books at the library such as the bible and collage books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces which materials should stay in the library amid rules about overdue or damaged books, without connecting this new restriction to that policy group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The libary should allow @CAPS6 books to each person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a distinct limit on how many books a person may borrow, establishing a new policy point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Instead of three or four this would keep books on the shelfs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the proposed borrowing limit."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It would also keep people from loosing books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related benefit of the proposed limit."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I think people under twenty @CAPS3 should not be aloud to check out movies or music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from limits on borrowing books to an age restriction on movies and music without explaining how the new restriction relates to the prior policy."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I think they should have to show i.d. to prove there over twenty @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an enforcement detail for the age restriction."
+    },
+    {
+      "sentence_id": 19,
+      "text": "there should be more rules then just being quit in the library they should make people start keeping books at the library and only allow them to take home @CAPS3 or @CAPS6 books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Broadly restates restrictions on taking books home after the essay has already proposed book limits and other checkout rules, without clarifying how these policies fit together."
+    },
+    {
+      "sentence_id": 20,
+      "text": "For instance i check out @CAPS3 book every week and return the @CAPS3 i checked out the same day i go to get a new @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The personal example concerns a frequent return routine but does not clearly support the preceding restriction on which books people may take home."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I only check out the book i really want to read and i read it and return it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The magazines should never be checked out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends with a new, unsupported restriction on magazines rather than resolving the essay's earlier position or policy groups."
+    }
+  ]
+}

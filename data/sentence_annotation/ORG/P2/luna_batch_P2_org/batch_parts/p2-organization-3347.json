@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship in the world is getting worse everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing censorship as the essay's subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Many people believe that some material is unsuitable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the issue without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that if it is unsuitable for others does not make it unsuitable for some.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Introduces the writer's position that judgments about suitability differ."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe people have the right to read,watch, or listen to what they want as long as it is not breaking any laws.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the position with a qualification but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I am torn on this topic because I am against censorship, but I am also for it when laws are being broken.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_thesis",
+      "reason": "Clarifies the essay's qualified stance, setting up both opposition to censorship and its exception."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I believe that people should have the right to read whatever they want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the first body group by developing the freedom-to-read side of the stated position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Granted, some people read very incriminating books that could get them in a lot of trouble, but not everyone should be punished for another persons mistake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a qualification and response within the freedom-to-read argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Sometimes you hear about terrorist groups and other illegal groups, but usually they do not market to everyday people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example relevant to the preceding qualification without a separate structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I think that when it becomes a threat to the @LOCATION1 they should remove material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position_development",
+      "reason": "States the exception to the freedom-to-read argument, fulfilling the essay's opening qualification."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Another simple fact is that the constitution @LOCATION1 that we have the freedom of @CAPS1, which basically means we @MONTH1 print and read whatever we want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Signals and begins a distinct constitutional-freedom reason for opposing censorship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Many people depend on the constitution to make their lives seem safer and sometimes there is a book,article, movie, or a song that goes beyond our limits.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the constitutional discussion with examples, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I believe that some people use materials wrongly sometimes to get ahead and to make a name for themselves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related observation about misuse of materials without distinctly advancing or disrupting the structure."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I just think that people should write for the pure joy of it, not to persuade people to do something bad,or give bad thoughts or ideas.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves from constitutional freedom and misuse of materials to how people ought to write, without connecting that prescription to the preceding reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The government has the right to control what we partake in, but does that seem fair?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Introduces the government-control issue that the following sentences directly challenge."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I understand thier logic behind this matter, but just because it has offensive matter does not mean they should remove it from society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Connects the government-control question to the writer's response against removing offensive material."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I believe that if people want to experience it they should be able to without wondering if it will gone the next day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support to the response without a distinct structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If people do not agree with this 'offensive' matter, then they should not take part in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response by offering an alternative to removal."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is a true enough statement that it just makes you wonder about their logic.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to questioning the opposing side's logic immediately after the response has already addressed it, without advancing the argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So, does the government have the right to say what we can and cannot read?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals the essay's concluding return to its central question."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I don't believe so, but that is my opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_position",
+      "reason": "Directly answers the central question and restates the writer's position as part of the conclusion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I believe that people should read whatever they so choose to and should not think they are breaking laws for some 'offensive' material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position in support of the conclusion without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Freedom of the @CAPS1 is what people have to look up to for the government, but how are people supposed to feel secure when they are reading a book, watching a movie, or listening to music that @MONTH1 be assumed 'offensive'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_connection",
+      "reason": "Returns to the constitutional-freedom idea and closes by connecting it to the essay's concern about offensive materials."
+    }
+  ]
+}

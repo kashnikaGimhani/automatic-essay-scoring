@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I am here to tell you the negative effect on people because of computer usage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses the letter salutation and states the essay's position, setting up the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "How would you react if you didn't have the time to exercise, enjoy nature or spend time with family and friends?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question supporting the claim, but it does not independently organize the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well some people don't notice that they are losing the time to do that stuff due to using the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "No time to exercise?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the first of the essay's distinct reason groups, focusing on exercise."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What does that mean?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the exercise discussion, without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I can see these questions flying through heads of great people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the rhetorical setup within the existing exercise group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "No time to exercise means exactly what it sounds like, which is, since people every day are wasting their time on the computer playing games, chatting with people, ect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the exercise concern within its established idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They don't get to do what they really want to do which is most of the time exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim to the exercise group without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "What about nature?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a move from the exercise reason to the next reason, enjoyment of nature."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Are you a person who likes to enjoy nature?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question within the nature section, not a separate organizational anchor."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I know I do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief personal response that does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Since time flys when people are on the computer, which sometimes they don't realize, they would probaly be thinking I never got to go outside and go for a walk through the forest and enjoy the nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the nature reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Well @CAPS1'll do that sometimes, but the truth is when people say stuff like that, it doesn't help to motivate themselves, its basically saying I'll go for a nature walk tomorrow and if that doesn't happen I'll just have to do it the next day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature argument rather than introducing a separate organizational move."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Odds are that the person saying that won't actually go for a walk they will thinks its going to be okay and they will just keep pulling it off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the nature example within the same idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "What ever happened to spending time with family and friends?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the third distinct reason, following the exercise and nature discussions."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Oh I know, I know, all of family and friend time was wasted into being on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the family-and-friends reason without a distinct organizing role."
+    },
+    {
+      "sentence_id": 16,
+      "text": "people don't realize that since their time is being wasted into the computer and that they don't even have time to sit down talk to their family, have fun, go out with friends to catch a movie or something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples developing the family-and-friends reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "As you have heard, more and more people are using computers, which I believe has a negative effect on them because they don't have time for exercising, enjoying nature, talking with family and friends ect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_transition",
+      "reason": "Signals a concluding recap and gathers the three previously developed reasons."
+    },
+    {
+      "sentence_id": 18,
+      "text": "All of the time being spent on the computer is replacing the time for that stuff, and its not a good thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the argument in the concluding section without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Computers have a negative effect on people and I say we should find a way to cut down computer time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes the letter by reaffirming the position and ending with a recommendation."
+    }
+  ]
+}

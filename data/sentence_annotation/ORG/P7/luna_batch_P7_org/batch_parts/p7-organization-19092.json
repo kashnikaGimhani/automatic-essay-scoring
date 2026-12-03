@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My story of when I was patient was when me and my family were going to the monster jam.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the family trip that the following account develops through delays and waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was one of the most exciting things of my life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an emotional description of the trip without establishing a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But the trip there was almost @NUM1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the difficult trip as a contrast to the excitement, setting up the delays that follow."
+    },
+    {
+      "sentence_id": 3,
+      "text": "then it took half an hour to find a place to park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the trip's difficulty with the first specific delay before the later waits."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then eleast @NUM2 minutes for my moms friends to show up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a subsequent wait after parking, extending the sequence of delays."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And finally an hour in line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the sequence with another wait, marked as a later stage by “finally.”"
+    },
+    {
+      "sentence_id": 6,
+      "text": "Last but not leas @NUM3 minutes to find our seat!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds the search for seats after the line, completing the account of successive delays."
+    },
+    {
+      "sentence_id": 7,
+      "text": "thank you for listening to  my report about patience and sitting through it!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the report by reconnecting the audience's act of sitting through it to the patience theme."
+    }
+  ]
+}

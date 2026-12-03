@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you think computers effect people's society?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens the letter by addressing readers with a question."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers help people of age first, computers let you chat with friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a benefit but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also, computers let you learn a lot about history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim to the list without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finally, computer is a great way to keep busy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Completes the opening list of benefits that the body later develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First computer is a great way to chat with friend that you havent spoke to in a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_body_reason",
+      "reason": "Begins the first body group by developing the previewed chat benefit."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also, it helps you meet new friends and to keep in touch with them in the long run.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another detail within the chat-benefit group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Finally the computer technologies is outstanding cause it allows you to chat with family memebers across state through video chat or even websites such as myspace, facebook and twitter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the chat-benefit group with examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Secondly, @ORGANIZATION1 is a great way to learn about history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_body_reason",
+      "reason": "Signals and begins the second body group, matching the previewed history benefit."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can find history on almost everything from the past to the present.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the history group with a supporting detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You can learn history about famous people places and events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the history group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That why I think the computer technologie is so outstanding",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Closes the history discussion with a brief evaluative wrap-up before moving to the next reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "what you think will happen if we didnt have today?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_progression",
+      "reason": "The rhetorical question interrupts the history-group wrap-up and does not connect clearly to the next reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Finally, computer is a great way to keep busy because you take the time looking up information for school projects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_body_reason",
+      "reason": "Begins the final body group, fulfilling the previewed benefit of keeping busy."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Also, you can spent your spare time playing games that help you learn or even book flight ticket for vacation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the keep-busy group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finally, the technologie is here for a reason so we should use it for anything like getting up with friends or jus going on to look up information on anything you need to find out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "After the keep-busy group, it returns to chatting and information-seeking, scattering earlier benefits instead of completing the current reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In conclusion, I just told you why computer technologie is good to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Clearly signals the essay's closing section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "First, it lets you friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_of_reasons",
+      "reason": "Begins a closing recap by returning to the first body reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also, computers let you learn a lot about history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a recap detail without a distinct structural function beyond the established list."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Finally, computer is a great way to keep busy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_of_reasons",
+      "reason": "Completes the closing recap of the three previewed reasons."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Now I just told you why @ORGANIZATION1 technologie is a good thing to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Reaffirms that the discussion is complete and reinforces the conclusion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I hope agree with my point of view.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final reader-directed closing for the persuasive letter."
+    }
+  ]
+}

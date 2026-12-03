@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should materials in libraries be censored?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the central question that the essay answers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "No, i dont think that stuff in libraries should be censored or taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Directly answers the opening question and establishes the essay’s position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If something is offensive to someone then that person doesnt need to look at that material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "People should have the right to get whatever they want from the library and if someone doesnl't like the materials they have then thats too bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the opening position as an argument about access and differing reactions."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What if kids get bad stuff off the shelf ?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_introduction",
+      "reason": "Introduces a distinct concern that the next sentence addresses."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If a kid were to get something bad or innapropriate for themselevs the libraries wont let them check it out so it is fine, and the parents should be watching the kids get.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The response starts addressing the child-safety concern but ends with an unfinished thought, leaving that part of the argument unresolved."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I go to the library all the time and I have never seen anything thing that is innapropriate and i don't know anyone who has ever told me they have found something offensive in a library, because I think the libraries know what people want and what people dont want there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Shifts from child access to a distinct experience-based point about libraries’ selection of materials."
+    },
+    {
+      "sentence_id": 7,
+      "text": "and it's not right to take something off the shelfs if a few people dont like it because im sure other people like it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the access-and-differing-reactions reason already made in sentence 3 without clearly advancing it."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But if there is something very offensive that everbody thinks is bad than you can remove but you can't remove material every single time someone complains it is offensive because then there probally wouldn't be anything left in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_and_development",
+      "reason": "Adds a qualified exception and then distinguishes it from routine removal, advancing the argument beyond the preceding general claim."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So I dont think anything should be removed from shelves just because some people find it offensive because im sure just as many people don't find it offensive and it would be wrong to take it from those people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the central position after the body’s reasons and qualification."
+    }
+  ]
+}

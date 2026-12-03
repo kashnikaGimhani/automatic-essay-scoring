@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2 @CAPS3:     @CAPS4 I am @PERSON1 and I have heard there has been a discussion about different things in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_introduction",
+      "reason": "Addresses a newspaper audience and introduces the discussion that the response will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And I would like to let you know what I think about the whole situation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "purposeful_transition",
+      "reason": "Signals that the writer will present a position on the issue introduced in the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are many things like books, music, movies, magazines, etc. that people believe aren't appropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the kinds of materials under discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Many people have differnt opinions then other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general observation about differing opinions."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Everyone had a differnt point of view and sees things differently.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding sentence's point about differing opinions without advancing the introduction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Ecspecially when it comes to what is appropriate for kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context about the subject of disagreement."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I believe if a child comes home with a book, movies, etc. and their parent does not approve the parent should go and tell the librarian about why she thinks it isn't appropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces a distinct proposed process for addressing a parent's objection, beginning the body argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The librarian should listen to the parent and then take a look at it for herself and see what she thinks about it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "process_development",
+      "reason": "Develops the proposed process by specifying the librarian's next step."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And if she finds it not approprite then she has the right to take it off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conditional_completion",
+      "reason": "Completes the first process with an outcome conditional on the librarian's judgment."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If the parent comes in and talks to the librarian about why something is not apropriate and the librarian believes it is alright then maybe she needs to just put the book, movie, etc. in a different area of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_case",
+      "reason": "Continues the decision process by presenting a distinct alternative when the librarian disagrees with the objection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Like if a little kid finds a book and the parent says its inappropriate the librarian could take that book out of the little kid section, and maybe put it in a older kid area.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_development",
+      "reason": "Makes the preceding alternative concrete with an example of age-based placement."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I have actaully had an experience with this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_transition",
+      "reason": "Signals a relevant personal example that develops the library-placement proposal."
+    },
+    {
+      "sentence_id": 12,
+      "text": "At my old school adults were always complaining about books they didn't think were appropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_setup",
+      "reason": "Establishes the situation for the experience that follows."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When the librarian told us, we were upset because us girls loved to read those books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction within the anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The librarian at the time thought they were appropriate and really didn't want to take them out of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_conflict",
+      "reason": "Clarifies the librarian's position, setting up the solution in the next sentences."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So she had a great idea.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_transition",
+      "reason": "Connects the conflict in the anecdote to the librarian's response."
+    },
+    {
+      "sentence_id": 16,
+      "text": "She took those books, the ones people were complaining about, and put them on their own special shelf behind her desk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_resolution",
+      "reason": "States the practical solution that resolves the anecdote's conflict."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If you wanted one of those books you had to talk to your parent or bring a note in saying that you were allowed to read the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_explanation",
+      "reason": "Explains how the special-shelf arrangement worked, developing the proposed solution."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It was a really good idea, because if your parent wouldn't allow you to read them you weren't tempted to get one, and wouldnt even see them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains a benefit of the arrangement without a separate structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And the people who were allowed and wanted to read them still could with no problem at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_closure",
+      "reason": "Completes the example by showing how the arrangement also served readers who were permitted to access the books."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Another idea I have is if you see a younger kid by older people books, movies, etc. go talk to them about why they are over there and, tell them that, that's not their age level material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Clearly introduces a separate, related recommendation about guiding younger library users."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Try to direct them over to their age level area, and try to find them a book, movie, etc they @MONTH1 be interested in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation_development",
+      "reason": "Completes the recommendation with a concrete next step for helping the younger reader."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I believe that everyone has different opinions but just because one person complains it doesn't mean it has to ruin it for everyone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_position",
+      "reason": "Returns to the issue of differing opinions and states the writer's qualified position as the conclusion begins."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Just because one person doesn't like it doesn't mean everyone else does too.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the immediately preceding point about one person's objection without adding a new concluding step."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I think censorship should somewhat be in libraries, but not to the extreme.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "States the essay's central qualified position explicitly in the conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "There should be many different topics in libraries so everyone enjoyes the stuff there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_implication",
+      "reason": "Connects the qualified position to the outcome the writer wants libraries to provide."
+    },
+    {
+      "sentence_id": 26,
+      "text": "There should be action,adventure, humor, love, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of library topics without a distinct organizational function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Talk to people and see what they like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Offers a brief practical recommendation that follows from the conclusion's emphasis on different preferences."
+    },
+    {
+      "sentence_id": 28,
+      "text": "And just because one person complains, dont take it out right away because to another person they might love it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_restatement",
+      "reason": "Closes the argument by restating the qualified objection to removing materials immediately."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Thank you for taking your time to read my opinion, and I hope I helped",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_closure",
+      "reason": "Provides a courteous closing directed to the reader of the public argument."
+    }
+  ]
+}

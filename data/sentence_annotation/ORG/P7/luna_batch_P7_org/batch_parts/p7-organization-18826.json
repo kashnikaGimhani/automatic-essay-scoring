@@ -1,0 +1,160 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There have only been a few times in my life where I really had to be patient, but the I can remember the most was when I was at the @LOCATION1 airport.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the airport experience as the central episode that the following events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My parents and I were waiting at our terminal, for our flight to @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the flight and waiting situation that the subsequent delays affect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS2�d been waiting about @NUM1 minutes when @CAPS2 heard an announcement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the established wait forward to the first announcement that explains the disruption."
+    },
+    {
+      "sentence_id": 3,
+      "text": "�@CAPS1 has gone wrong with the plane but @CAPS5 should be fixed in about an hour.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the flight is delayed and gives the initial expected duration that later announcements revise."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 eventually found out that the back door had been slammed too hard, which broke one of the parts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Supplies the cause of the plane problem announced in the preceding sentence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They needed a new part so the emergency slide would work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies why replacing the broken part is necessary before the flight can proceed."
+    },
+    {
+      "sentence_id": 6,
+      "text": "An hour of waiting sounded okay.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the initial one-hour estimate to the narrator's expectation before the delay worsens."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But @CAPS6 there was another announcement �I�m sorry, but @CAPS2 cannot get the part right away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces a new announcement that changes the earlier expectation of a short wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The wait will be a minimum of @NUM2 hours.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Establishes the longer delay that leads into the narrator's reaction and the passing hours."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS3 sounded worse, but I kept calm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the increased wait to the narrator's response, developing the patience theme within the episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mom was well freaking out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the delay without a distinct effect on the episode's progression."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Three hours had passed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the prolonged wait after the revised estimate and advances the episode through time."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS6 four.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the preceding time marker, emphasizing that the wait continues."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS6 @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the sequence of elapsed hours before the next major update."
+    },
+    {
+      "sentence_id": 14,
+      "text": "My laptop and my iPod ran out of power so I was just fiddling with my fingers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows a consequence of the extended wait and moves the account from elapsed time to coping with boredom."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS6 @CAPS2 heard �@CAPS5 turns out @CAPS2 cannot get the part until tomorrow morning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The next announcement further changes the expectation, extending the delay overnight."
+    },
+    {
+      "sentence_id": 16,
+      "text": "� @CAPS6 a big �ughhh� swept accrcoss the terminal.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the terminal's reaction to the overnight delay announced immediately before.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS6 a big �ughhh� swept accrcoss the terminal."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But luckily, @CAPS2 received a free night at a hotel until the flight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_resolution",
+      "reason": "Provides a practical outcome to the overnight wait and shifts the episode toward its resolution."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The wait was exhausting, but @CAPS2 all had patience, so @CAPS2 got through @CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the prolonged wait and connects the family's patience to getting through the experience."
+    }
+  ]
+}

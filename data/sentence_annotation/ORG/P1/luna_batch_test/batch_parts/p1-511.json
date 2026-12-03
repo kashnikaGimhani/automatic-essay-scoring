@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I think a computer is not something bad for you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form and states the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A computer can help you do many things @CAPS1 could help you learn, chat with friends, and @CAPS1 can entertain you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews several reasons that organize the body’s discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "A computer can get you sucessful in life @CAPS1 helps you learn a lot of things such as computer engineering.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the learning reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computer engineering is a job that pays you good money to fix computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the learning and computer-engineering discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS1 is very challenging at first, but when you look @CAPS1 up on search websites you'll find all your answers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the computer-engineering discussion with an example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Chatting is the number one thing kids, adults , and teenagers do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Moves from the learning discussion to another previewed reason, chatting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS1 is good and bad in a way, @CAPS1 is good because because your phone bill wont be that high up so you save minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_grouping",
+      "reason": "Introduces a good-and-bad grouping and begins developing its positive side."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 is bad because @CAPS1 can also ruin your eyes just remeber dont get to close to the screen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "paired_subtopic_development",
+      "reason": "Follows the preceding positive side with the announced negative side of the same topic."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The computer is all about fun, you have millions of websites you can go on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift to the entertainment reason previewed earlier."
+    },
+    {
+      "sentence_id": 9,
+      "text": "To have fun for example @CAPS2.com, @LOCATION1, and @CAPS3.com those are the three main ones I go on they are so fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples within the entertainment discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They have tons of games for kids and for adults too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the entertainment discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I Have proven my point that computers are not bad for you because they can help you learn, they lower your phone bill, and its also very fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Recaps the main reasons and signals a conclusion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Yes I know they might take exercise time away, or hurt your eyes but who cares just make up a time limit so you have time to exercise.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_restart",
+      "reason": "After claiming the point is proven, restarts the argument with a response to counterarguments, weakening closure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Do not get to close to the screen because @CAPS1 can hurt your eyes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related caution after the counterargument response; no distinct organizational effect beyond the preceding restart."
+    }
+  ]
+}

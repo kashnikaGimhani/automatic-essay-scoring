@@ -1,0 +1,328 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "\"Laughter is the shortest distance between two people.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Introduces a relationship-centered idea that frames the friendship narrative."
+    },
+    {
+      "sentence_id": 1,
+      "text": "  @CAPS1 best friend @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the central relationship that the subsequent examples develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": " Wow!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An exclamation without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": " All those great times last @DATE1 and all the ones to come.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General reflection on the friendship without advancing a specific organizing relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": " Some people think were weird but if you knew us you would understand.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general comment about the friends, not a distinct structural anchor."
+    },
+    {
+      "sentence_id": 5,
+      "text": " Sometimes people say, \"I'm going to die laughing.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a general saying but does not meaningfully organize the events that follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": " @CAPS2 i know I am because of @PERSON1, she knows how to always make me laugh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the friend's role without establishing a distinct transition or development."
+    },
+    {
+      "sentence_id": 7,
+      "text": " If I had to count how many times we've laughed about or done together i could there isn't enough time or numbers to tell you how many times.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Broadly summarizes the friendship but does not give the narrative a specific structural direction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "  First of all, this friendship started the @DATE1, and now we are in sophomore @DATE1 of high school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Sets out the friendship's duration and establishes a time frame before the examples."
+    },
+    {
+      "sentence_id": 9,
+      "text": " We've been friends for one @DATE1 and eleven months and six days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a duration detail to the preceding time frame without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": " We are the best of best of friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the relationship without adding a new organizing function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "  So last @DATE1 when we were learning the cheers for football season, all most every-time we got done with a cheer, @PERSON1 @PERSON1 and I would say, \"@CAPS3-in @CAPS4.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a specific shared cheer ritual that becomes the focus of this episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": " That was our saying, and we always did it @DATE1 and after the football or basketball games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "well_placed_detail",
+      "reason": "Clarifies the saying's recurring role and where it fits in the friends' routine."
+    },
+    {
+      "sentence_id": 13,
+      "text": " We called it our @CAPS3-in @CAPS4 style or for short our slogan.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Renames the ritual without adding a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 14,
+      "text": " We would be having a blast and laughing for hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary elaboration within the cheer episode."
+    },
+    {
+      "sentence_id": 15,
+      "text": "  \"@CAPS5 turn, @CAPS6 turn,\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A quoted phrase that functions as part of the following episode rather than a separate structural anchor."
+    },
+    {
+      "sentence_id": 16,
+      "text": " In @DATE2 we were on our way to state for cheer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and occasion for a new, developed car-ride episode."
+    },
+    {
+      "sentence_id": 17,
+      "text": " On the car ride up to @LOCATION1, every-time we took a corner we would say what corner it was and do a motion with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Explains the repeated corner routine that organizes the car-ride events."
+    },
+    {
+      "sentence_id": 18,
+      "text": " Oh @CAPS1 goodness we laughed and we had a blast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the friends' reaction without a distinct sequencing or connective effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": " After the @CAPS6 and @CAPS5 turns, there was another motion we called the monkey and we would act like monkeys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the corner motions to a further shared routine in the same episode."
+    },
+    {
+      "sentence_id": 20,
+      "text": " It was so much fun we laughed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Brief reaction to the activity without a distinct organizational function."
+    },
+    {
+      "sentence_id": 21,
+      "text": " We also laughed so hard that we were crying and we had to go pee so bad, it was almost really bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an outcome of the car-ride fun but does not independently shape the sequence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "That was one of many car rides that was amazing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_integration",
+      "reason": "Frames the described ride as one instance of a recurring shared experience.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " That was one of many car rides that was amazing."
+    },
+    {
+      "sentence_id": 23,
+      "text": "  On the other hand, @PERSON1 @PERSON1 and I, cheer together, we have sleepovers, @CAPS2 i should say that we do everything together.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the developed car-ride episode to a broad list of activities without connecting those activities to the episode."
+    },
+    {
+      "sentence_id": 24,
+      "text": " She is @CAPS1 cheer sister and will always be, also she is @CAPS1 best friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the friendship description without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I would do anything for her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general statement of affection, not a distinct organizing anchor."
+    },
+    {
+      "sentence_id": 26,
+      "text": " I love @PERSON1 @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An affectionate statement without a distinct structural function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "  In addition, to the we do everything together.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragmentary transition into the next example; it does not itself establish a clear organizational relationship."
+    },
+    {
+      "sentence_id": 28,
+      "text": " When @PERSON1 is over at @CAPS1 house I always have to make sure I make sandwiches and orange juice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces a recurring sandwich-and-juice routine that the following account explains."
+    },
+    {
+      "sentence_id": 29,
+      "text": " Because this one time we stayed up past midnight and we were hungry so i went and made all of that and @PERSON1 loved it so now i have to make sure i have some for her when she comes over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the original late-night snack led to the recurring preparation described in the prior sentence."
+    },
+    {
+      "sentence_id": 30,
+      "text": " Now we always talk about the becomes of the sandwich habit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Returns to the established sandwich routine and shows its continuing consequence."
+    },
+    {
+      "sentence_id": 31,
+      "text": "b we laugh about it all the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief reaction to the sandwich habit without a distinct structural role."
+    },
+    {
+      "sentence_id": 32,
+      "text": "  Finally, @PERSON1 @PERSON1 and I are going to be together forever, because i don't know what i would do with out @CAPS1 sister.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals the concluding reflection and relates the friendship's future to the writer's dependence on her friend."
+    },
+    {
+      "sentence_id": 33,
+      "text": " I would not be the person who I am today with out her",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reflection on the friendship but does not make a distinct structural move beyond the preceding conclusion."
+    },
+    {
+      "sentence_id": 34,
+      "text": " she and everything to me",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An unclear continuation whose organizational role cannot be established confidently."
+    },
+    {
+      "sentence_id": 35,
+      "text": " we laugh even when we want to cry",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general statement about the friendship, without a clear link that develops the preceding reflection."
+    },
+    {
+      "sentence_id": 36,
+      "text": " she is everthing to me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the immediately preceding claim that the friend is central to the writer's life without developing it."
+    },
+    {
+      "sentence_id": 37,
+      "text": " You could say we have a perfect freindship of all time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Reasserts the friendship's perfection after the conclusion has already expressed its importance."
+    },
+    {
+      "sentence_id": 38,
+      "text": " @CAPS1 bestfriend is @CAPS1 sister",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the established best-friend and sister characterization in the closing passage."
+    },
+    {
+      "sentence_id": 39,
+      "text": " I love you @PERSON1, thanks for alays having @CAPS1 back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A personal sign-off that closes the letter-like address without adding a separate organizational relationship."
+    }
+  ]
+}

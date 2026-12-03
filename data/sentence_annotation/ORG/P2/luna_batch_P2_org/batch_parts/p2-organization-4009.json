@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The @CAPS1 @CAPS2 I @CAPS3 The @CAPS4 @CAPS5           @CAPS6 short is about my @CAPS1 @CAPS2 watching the movie antolgy horror of @CAPS7 with @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_introduction",
+      "reason": "The opening is fragmented and does not establish a clear direction for the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I admit i was scared out of my mind then i got over it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The personal anecdote shifts to a reaction but is not connected to a clear argument about the essay topic."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then after a few times you get use to it I did.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument",
+      "reason": "This continues the anecdote without developing or resolving its relationship to a position on censorship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That's it for @CAPS6 assighnment",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "It ends the response abruptly without completing an argument or connecting the anecdote to a conclusion."
+    }
+  ]
+}

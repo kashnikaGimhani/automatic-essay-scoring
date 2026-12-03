@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day there was a man who was not patient at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the man's impatience, establishing the starting point for the change developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He thougt that everything he wanted would come to him right a way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Explains the expectation behind his impatience, which the later delay challenges."
+    },
+    {
+      "sentence_id": 2,
+      "text": "His name was @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the man without adding a distinct connection or stage to the narrative."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@PERSON1 soon reliesed that not everything came right when he wanted it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows his realization that challenges the expectation established earlier and leads into his reaction to the house."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So he got really mad when he saw a house for sale, it was a really nice house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the narrative from his realization to a specific situation that prompts his anger about having to wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But the people living in the house weren�t done moving everything out of the house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the obstacle that explains why he cannot move into the house immediately."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then he discovered that patience is key and that when it�s time to move in he will.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects the moving delay to his new understanding and intention to wait until the appropriate time."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So from that point on he was always patient for the rest of his life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the change introduced by his realization by describing his patience afterward."
+    }
+  ]
+}

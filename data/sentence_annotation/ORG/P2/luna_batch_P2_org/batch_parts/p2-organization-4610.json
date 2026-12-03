@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The problem in this situation is that, some people feel like some things shouldn't be in the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the dispute about whether materials belong in the library."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I don't believe that some things that are on the library shelfs should be taken off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's position after introducing the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that because everyone has a different kinda of 'offensive' for their families.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Connects the position to a distinct reason about differing family standards."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One family might be okay with their child watching certain movie, listening to different kinds of usic, and reading differnt genre's of books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples that develop the family-standards reason without a separate organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you took them off then people wouldn't be able to express things the way they want to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_reason",
+      "reason": "Introduces a related but distinct consequence of removing materials, advancing the argument beyond differing family standards."
+    },
+    {
+      "sentence_id": 5,
+      "text": "PLus the library would lose service because people would being to realize that some particular library(s) have restrictions on stuff that they have on their shelfs, so they wouldn't want to go there if they're going to be let down on something that their looking for",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_development",
+      "reason": "Adds a further consequence and links restrictions to reduced library use, extending the argument."
+    }
+  ]
+}

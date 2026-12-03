@@ -1,0 +1,308 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, In my opinion, computers definetely have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a newspaper salutation and establishes the letter's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People who use computers often spend less time exercising.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim within the first reason group."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I mean, who would give up their chatrooms and games to get in shape?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise claim with an example."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I remember when i was a little girl - about @NUM1 years old, and i always wanted to be on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the exercise discussion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I soon got chubby and gained about @NUM2 lbs!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I quickly realized the computer is a tool used only when necessary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "because it shortens activity time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation to the preceding claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "A survey done by the @ORGANIZATION2 (@CAPS1) showed that @PERCENT1 of @CAPS4 between ages @NUM3 are overweight because of their computer use.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting information for the exercise and weight argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Famous singer @PERSON2 says.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting quotation, with no distinct organizational effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "\"I keep going and losing weight because of computers!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a quotation within the first reason group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I will gain weight and then run it off and ignore the computer for a week.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting quotation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I know you might be thinking that computers dont make you obese if you use it sparingly, but research has proven that more than @NUM4 mins a day can make you gain fat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a counterpoint and response within the weight argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Clearly, computers are to blame for our society's weight problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes and closes the first reason group before the essay moves to nature."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Have you ever really seen nature's beauty?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens a distinct second reason group about people's connection to nature."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People who use computers don't!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the nature group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I mean, people are too busy looking up things on the web that nobody can truly appreciate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the nature-related claim."
+    },
+    {
+      "sentence_id": 16,
+      "text": "the outside world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds to the preceding idea without a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I remember when i watched the movie @CAPS2 last week, I thought to myself, \"@CAPS3, nature is amazing, why didn't I notice before?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the nature group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I already know the answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Leads into further support for the same nature argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Computer,",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The isolated word interrupts the nature discussion before the survey and quotation resume it."
+    },
+    {
+      "sentence_id": 20,
+      "text": "A survey conducted by @NUM5 grade @ORGANIZATION1, @PERSON1 showed that @NUM6 out of @NUM7 @CAPS4 have never noticed the blooming flowers or the smell of fresh rain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting information for the nature argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Famous physician, @PERSON4, \"@CAPS4 that dont see nature for its true beauty often can't grow up normally.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a supporting quotation within the nature group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "People were supposed to be naked to nature, but over the years, technology has diminished that connection.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting quotation."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I know you @MONTH1 that that @CAPS4 see enough of nature even with computers but more than often.,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents a counterpoint and response within the nature argument."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS4 dont pay attention to nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They are too busy with computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the nature argument."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Obviously, nature is ignored by society because of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the nature reason group before introducing family relationships."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Familes grow more and more detached every time a child or even adult uses a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the third major reason, shifting to family and social detachment."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I mean, every time you hit that on switch, you and the computer become attached.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about detachment within the third reason group."
+    },
+    {
+      "sentence_id": 29,
+      "text": "You can't focus on the people around you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the family and social effects claim."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I remember when my sister @PERSON5 was in @NUM5 grade, she never took her eyes off the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal example within the family group."
+    },
+    {
+      "sentence_id": 31,
+      "text": "She would play solitore and instant message her friends all the time and she then completely disconnected with the family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example."
+    },
+    {
+      "sentence_id": 32,
+      "text": "A test done by @ORGANIZATION3 showed that teens will rebel @NUM9 times more than usual with the aid of a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies additional support within the family and social effects group."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Famous talk-show host, @PERSON3 says, \"@CAPS4 shouldn't use computer, they will get detached from friends and family.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting quotation to the existing reason group."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I know you're thinking @CAPS4 dont get detached, but they di.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents a counterpoint and response within the same group."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Clearly @CAPS4 seperate from their friends and family because of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the third reason's conclusion before the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 36,
+      "text": "In conclusion, any far minded person can tell that computers have a negative effect on people because they consume exercise time, make @CAPS4 forget about nature, and seperate family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "synthesis_and_closure",
+      "reason": "Signals the conclusion and gathers the three previously developed reasons."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Therefore, I urge you to not use computers!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Ends with a direct appeal to readers, completing the persuasive letter."
+    }
+  ]
+}

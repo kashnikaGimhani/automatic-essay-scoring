@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that people are able to romove as books, music, movies, magazines, and other thigs that they need to use.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_opening_position",
+      "reason": "The opening lists materials and says people need to use them, but does not establish a clear position about removing offensive materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are many people who need that because of their knowledges.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_opening_claim",
+      "reason": "This repeats the need claim without clarifying the position or connecting it to a distinct reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First, we sould be allow to use the things such as books from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces the first body point about access to materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Everyone is allowed to get such as books from the shelves which mean any other person's books or library's.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poorly_grouped_reason",
+      "reason": "Shifts from the first point about access to an unclear claim about whose books are allowed, without developing the reason coherently."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They take that because they need to use and they thought that could be helpful to their work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting explanation to the access point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Another important reason is that we don't have enough memories to use in the many situations.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Announces a new reason about insufficient memories, which is not clearly connected to the preceding access argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There are many serious problems and also suddenly accidents in real-life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_integration",
+      "reason": "Introduces problems and accidents as support, but their relationship to the stated memory reason remains unclear."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We don't have enough memories to slove that real situations.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding memory claim without advancing or clarifying the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "That's why we are allowed to take off a book from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_connection",
+      "reason": "Concludes the memory discussion with permission to take a book, a conclusion not established by the preceding claims."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Most important reason is that the people are want to know many knowledges.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Signals and introduces a further body reason about people seeking knowledge."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I think that is the people's desire to know everything and be smarter than other people or competitions.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the knowledge-seeking reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So, they need many things for their knowledges and take that from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier need-and-access point, overlapping the first reason rather than keeping the knowledge reason distinct."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In conclusion, things such as books and magazines are allowed to take from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals an ending and restates the essay's position about access to materials."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then, the knowledges from the books and magazines spread to many people who need",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_extension",
+      "reason": "Adds a final consequence of access to books, extending the closing idea."
+    }
+  ]
+}

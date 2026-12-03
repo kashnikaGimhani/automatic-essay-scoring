@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Did you know that libraries contain books, movies, music, magazines, etc.?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens by engaging readers and introducing libraries as the subject."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Yes !",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The isolated reply interrupts the opening without advancing its setup or argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They have it all, if you ever need something for research or a project just go there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds information about library resources without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But if there is something that you do not like, just keep going.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Introduces the walk-away advice before the position is stated, then that same point is repeated in the body and conclusion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I do not think that the books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "Clearly states the essay’s position and gives the following argument a direction."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think that if it is something that offends you then you should just keep going.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated position with advice, but does not create a distinct structural connection or disruption."
+    },
+    {
+      "sentence_id": 6,
+      "text": "That 'something' that might offend you, could be helpful to others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting reason for the position without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So, now you know if you ever see something that you don't like in the library just walk away.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Signals a concluding takeaway but repeats the earlier walk-away advice rather than advancing or synthesizing the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It could be helpful to you and others.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reiterates the prior point that offensive material may help others, repeating an already stated reason in the conclusion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If things offend you, how would the next person learn?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical illustration of the argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They won't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding rhetorical question but does not independently alter the essay’s organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Don't only think about your self, think about others in the situation also.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends with a concluding appeal that sums up the essay’s consideration of others."
+    }
+  ]
+}

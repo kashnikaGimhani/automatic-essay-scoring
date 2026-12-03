@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper I disagree because people should just enjoying spending time with famimely and not on the computer  doing nothing do you agree with me so far?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper and states a position, establishing the letter's opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Frist of being if you wast all you're time being of the computer there is nothing there is nothing you can get done as I have notice many shildren are on computer every right after school playing on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Begins a first reason about time spent on computers and starts the body development."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For example my cosiun is on the computer evryday doing  but wasting his time",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the existing reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "are you still with me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An audience question that does not meaningfully advance or organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Secondly children should be studying on the computer not playing video games and going in website that are not allowed more then @NUM1 do students and children are on the internet palying video games and doing something the is done everyday",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a second reason and develops the related concern about children playing games online."
+    },
+    {
+      "sentence_id": 5,
+      "text": "also I have seen many kids playing games on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the current reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Thirdly student will never learn nothing if they wast there time because computer is for studing and many students don't have there time wisely as they should also many student should be useing comput only sometimes not everyday I have notice that so many students don't learn from compu for because they are not studing tests mre then @PERCENT1 stundent fail classes because of computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces a third reason, continuing the recognizable sequence of body points about computer use."
+    },
+    {
+      "sentence_id": 7,
+      "text": "First of people should be spending time with  and friends because they are teh most important people aroun ud not computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Restarts the sequence with a new family-and-friends argument after the earlier numbered computer-use reasons, without connecting the two groups."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Are still with me?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An audience question that does not provide a clear organizational connection or closure."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Secondly friends are the most important people I ever had because they care about and love you like you're ther families but what if you just wast youre on computer how are you know all your friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Continues the newly introduced family-and-friends group with a related point about friends."
+    },
+    {
+      "sentence_id": 10,
+      "text": "For example m allways on comput never goes to see her friemds amd her friends to to here because she never cares about their only computer",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the friends argument without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "do god get what im saying here.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An audience question does not meaningfully organize the argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Thirdly family is also important then just being on the computer because they care about you have to at lease spend sometime with family for example many families stop spending time with each othe because computer is important to them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Returns to family as a related subtopic within the family-and-friends argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Lastly help you're community is goal because you make you\\re city look you don't want it he be massy also many people quit help with commicity servic around the neighbor for example I have see  trash on grounds and because they dont care.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces community help as another major reason without integrating it with the preceding argument about family and friends."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Finally going out doing sports and starting fit is very important.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_new_reason",
+      "reason": "Introduces another major reason after the community point, extending the sequence of shifts rather than closing the argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "First of playing sports is far and youve health but people never play sports anymore just because computer for example @NUM2 people stop playing sports, secondly going to is very import because is good.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_ending",
+      "reason": "Begins to develop the final sports reason and announces a second point, but ends without completing that progression or providing closure."
+    }
+  ]
+}

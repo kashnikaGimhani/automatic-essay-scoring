@@ -1,0 +1,260 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On @DATE1, I had a mission trip meeting in @LOCATION2, @LOCATION1 at @NUM1 o'clock in the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the time and purpose of the outing that the later sequence develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS11 friend @PERSON2 decided he would go with me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a participant without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I had @CAPS11 grandpa pick us up from the house and take us to @LOCATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary transport detail within the established setup."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When we got to the church I went to @CAPS11 meeting till @NUM2 o'clock, then went to bible study.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports routine activities in the day’s sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was tired and ready to go home by then.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary reaction before the next event."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Come to realize @CAPS11 grandpa is know where to be found, he apperently left to go home and @CAPS11 mom, grandma and @CAPS11 sister @CAPS3 had just got there to pick us up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Changes the expected pickup arrangement and redirects the outing into the events that follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I had just been informed that there was a parent meeting for the students going on the mission trip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background to the meeting without a separate organizing effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "After the meeting we went to @PERSON1 craft store.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a chronological transition to the next location."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When we got there me and @PERSON2 went over to @CAPS1 @CAPS2, while @CAPS11 mom, grandma, and @CAPS3 stayed in @LOCATION3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Locates the participants within the store scene."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I bought me and @CAPS11 mom a pair of comfortable slippers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary action within the store episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "then we went back into @PERSON1 to brag about the slippers to @CAPS11 mom and grandma.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the episode without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That was a bad idea, @CAPS11 grandma decided she needed a pair for herself, so she walked over to @CAPS1 @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Connects showing off the slippers to the new delay that drives the following sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She was taking forever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly describes the ongoing wait."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I told her that if she stopped looking at stuff we would go to @CAPS6, get a sandwhich, and come back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the decision to leave temporarily and establishes the plan whose consequences follow."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So we did.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports carrying out the stated plan."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When we got to @CAPS6 @PERSON2 was in a bad mood because he was ready to go home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a reaction during the planned stop."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We ordered our sandwhichs and went back to @CAPS1 @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next routine actions in the sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "She finally found herself a pair of slippers, after looking for an hour and a half.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Completes the prolonged shopping episode before the story moves toward the expected trip home."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Everyone gets in the car, and we think were going home when all of a sudden grandma shouts out \"were going to @LOCATION5's, I want a bowl of chili\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Sets up an expectation of going home and overturns it with another stop, extending the sequence of delays."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Our reaction was \"@CAPS10, @CAPS11 gosh\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group’s immediate reaction."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We couldn't let her be hungry, so we had to stop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the unexpected chili stop becomes the next event."
+    },
+    {
+      "sentence_id": 21,
+      "text": "after getting her chili she says \"I need to go into @ORGANIZATION1\", @CAPS10 boy was that a mistake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces another unplanned stop and signals the next major delay."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We were in @ORGANIZATION1 forever in a day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the duration of the stop already introduced."
+    },
+    {
+      "sentence_id": 23,
+      "text": "After we got back in the car from @ORGANIZATION1 I sat in the backseat in the middle of @CAPS3 and @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reestablishes the setting after the stop."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I told @PERSON2 not to forget to show @CAPS11 mom an important piece of mail he had when we got home, and his response was \"@CAPS10 ya!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces the prospect of still needing to get home and sets up the response that triggers the laughter."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If we ever get home\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Completes the response by tying the repeated delays to the joke that prompts the narrator’s laughter."
+    },
+    {
+      "sentence_id": 26,
+      "text": "All I could do was laugh.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Delivers the laughter payoff to the preceding comment about the delays."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I was being video taped by @PERSON2 and @CAPS11 mom kept looking back at me to see if I was ok.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds reactions and circumstances during the laughter."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I just couldn't stop laughing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the laughter without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I laughed so hard I was crying, I lost all @CAPS11 breath, and @CAPS11 face was as red as a cherry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the physical intensity of the laughter."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I laughed without a break from @ORGANIZATION1 to @LOCATION4 road.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the duration of the laughter during the trip."
+    },
+    {
+      "sentence_id": 31,
+      "text": "When I eventually fell asleep.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Ends on an unfinished dependent clause, leaving the final event and the narrative’s closure undeveloped."
+    }
+  ]
+}

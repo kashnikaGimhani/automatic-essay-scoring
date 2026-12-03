@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "��@CAPS1�� my name is @CAPS2 ?? and this is a story about the time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience story that the following fair episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Once when I was eight years old my mom said that she would take me to the fair that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned fair visit that motivates the subsequent trip and ride."
+    },
+    {
+      "sentence_id": 2,
+      "text": "so after lunch we went to the rain",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the planned outing forward from the announcement to the trip."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I wanted to ride the biggest ride there so we had to wait in line for it ??",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the desire to ride with the need to wait, establishing the central challenge."
+    },
+    {
+      "sentence_id": 4,
+      "text": "line was very long so I had to be patient to get on the ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the long line makes patience necessary to reach the ride."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I did not want to wait in line so half of the time in line I was complaining but ??the line was not that long and l have to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting challenge through complaining and a contrasting recognition that patience is needed."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I am glad I was patient because the ride was?? Of fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the earlier wait for the ride to its enjoyable outcome and affirms the patience episode."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That day l walked that was good to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a distinct connection to the ride or waiting sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I told my ?? I will never be unpatient again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the experience by stating a future intention to be patient."
+    },
+    {
+      "sentence_id": 9,
+      "text": "That was the story??",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals the end of the account after its outcome and reflection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The time l had to be patient at their??",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Begins another summary of the patience story after it has already been closed, without completing or developing that recap."
+    }
+  ]
+}

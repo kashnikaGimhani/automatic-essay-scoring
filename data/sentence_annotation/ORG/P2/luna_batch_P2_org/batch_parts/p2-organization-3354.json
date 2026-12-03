@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I dont believe that it should matter what books are in a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Opens with a clear position that frames the essay's argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If you think a book would be offensive to you, dont read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the essay's central reason for opposing removal of books."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you were to read a book with opinions about a cirtian race or religion, just keep your opinion to yourself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim but does not distinctly organize or redirect the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Most people make a big deal about cirtian things to get attention.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an additional claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If a library was split up into sections about topics and such, it would help a lot, and it would be a quicker way to get your books and get out to make room for others.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from the position on censorship to library organization and convenience, interrupting the argument's progression."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I honestly have not seen a @CAPS1 in a school library, but its probly because I did not spend much time lookin for it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a personal observation whose connection to the preceding library-sections idea or the censorship argument remains unclear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And if there isnt one, its probly because someone complained about it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "speculative_digression",
+      "reason": "Continues the disconnected observation with speculation rather than developing a clear reason in the main argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If you are religious, you should have the right to be able to read what you want.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Returns to the censorship position after the intervening library discussion without connecting that discussion to this reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Theres all kinds of weird books in the library, and a lot of people just look at them for the fun of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting observation within the current topic but does not distinctly organize the idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I dont know why some people have so many problems with certian things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related opinion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Like I said before, if you dont like it, dont read it",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_repetition",
+      "reason": "Returns to the opening reason without advancing it, so the ending repeats rather than developing or completing the argument."
+    }
+  ]
+}

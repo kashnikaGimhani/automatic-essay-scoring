@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Certain books, magazines or even music contains mature or graphic nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the subject of mature materials as the opening idea."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The music will always have ratings, just like movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They dont need to be deleted from a library unless it is an elementary school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the qualified position that guides the following discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Most language arts are sorted through out the library in an orderly fashion, so the younger children will only purchase there age level books, or art of choice.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the age-based access claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Music always contains warnings for the rating of the book.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the rating point from sentence 1 without advancing the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "a child should never murchase a mature level book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim within the age-access discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "books, movies, and music are all the same.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Recasts the earlier comparison of music and movies as a new point, blurring the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "they are made for certain types of audiance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about different audiences without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If a movie is rated @CAPS1, then it is made for eighteen or older audiance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the discussion of audience ratings."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They are situated throughout the library for children, adults, and teens.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail about where materials are placed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The children just need to stay in there own age levels.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the age-level access point already made in sentences 3 and 5 without developing it."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If there is a mature or graphic book in a childrens library then that should cause conflict.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_idea_group",
+      "reason": "Introduces a distinct case that leads into the discussion of parental concerns and public libraries."
+    },
+    {
+      "sentence_id": 12,
+      "text": "any parent would agree with that statement.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support to the immediately preceding claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The only way these mature arts can be shared without conflict is through public libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_resolution",
+      "reason": "Connects the conflict claim to a proposed solution, advancing the final idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "public libraries that are divided to connect with all age groups",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_closure",
+      "reason": "Ends with an unfinished fragment that leaves the proposed public-library solution unresolved."
+    }
+  ]
+}

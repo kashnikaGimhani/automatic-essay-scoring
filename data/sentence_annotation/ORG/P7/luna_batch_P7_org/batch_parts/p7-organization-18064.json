@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the story’s central idea, developed through the later wait for the package."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was @NUM1 yrs old when I got a as.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the narrator’s age and the anticipated item that motivates the story’s events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I ordered it online and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Sets up the online order and waiting that the later deliveries and reactions develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@NUM2 days went by and still nothing, a week went by and a ups truck stopped at our house dropped off the package and left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial wait to a delivery, advancing the established package episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was so happy that I didn�t even noticed that it was for ma mom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the delivery to the narrator’s mistaken expectation, setting up the discovery that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I opened it to find pampered chef stuff in it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the mistaken-delivery setup by revealing what was inside the package."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was really angry!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the reaction to finding the wrong item, motivating the subsequent account of more waiting."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@NUM3 weeks went by and� nothing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the waiting after the mistaken delivery and leads into the narrator’s continued uncertainty."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was upset that I didn�t really didn�t know it I was gonna get about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses uncertainty during the established wait, but does not clearly add a distinct structural connection or change."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But a ups truck came and didn�t see it and guess what in the package was my as!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Returns to the delivery thread and reveals that the anticipated item has arrived after the earlier mistaken package."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I didn�t even realize it till @DATE1 I was so happy that I got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the reveal with the narrator’s recognition and reaction, developing the delivery episode toward its outcome."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That I forgot to order a game with it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the order, but its relationship to the preceding realization is not clear enough to establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 12,
+      "text": "And that was the time I was patient see ya.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by identifying the preceding waiting episode as the time the narrator was patient."
+    }
+  ]
+}

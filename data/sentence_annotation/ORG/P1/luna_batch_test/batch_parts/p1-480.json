@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you really think computers have a positive affect?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An opening question, but it does not establish the essay's position or organize its ideas."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Don't you think way to many people are on their computer to long?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Another opening question without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You want me to write an to my local newspaper about what I think on the effects they give people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Mentions the letter topic but does not clearly establish an organizing structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think they have a horrible effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_introduction",
+      "reason": "States the writer's position before the body reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 people are on the computer doing something it can give them headachs, eye sales but if they were outside they would be exerssing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting claims and details without a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "One of the reasons f think computers have a bad effect on people is addictions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Clearly introduces addiction as a body reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Their are many things people @MONTH1 get addicted to life facebook, myspace, formspring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the addiction idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "another example, @CAPS2 my sister gets home first thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_transition",
+      "reason": "Signals another example within the previously introduced addiction reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She does is go on facebook, forming and youtube.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding example without a separate organizational role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My second reason who f think computers have terrible effect is because eye damage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a move from addiction to a distinct second reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS2 your staring at a computer screen for so long you don't notice but your eyes are getting damage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the eye-damage reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS2 f was in sixth grade I needed glasses because I was addicted to computer for so long and my eyes got damaged.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a personal example within the eye-damage idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My first reason @CAPS1 I think computers have terrible effect on people is because its a waste of time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_reason_order",
+      "reason": "Introduces a labeled first reason only after the essay has developed its second reason, disrupting the announced order."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS2 your at home on the computer and it's sum out you should be outside with friends, family, or even just a talking a walk, and it's also a waste of time because @CAPS2 your on computer you could also be instead.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the waste-of-time reason with examples and explanation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You might think they have positive effect yes, but they damage your body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a counterpoint and response within the argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "these are the reason @CAPS1 I think computers have a bad effect on people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals a concluding recap, but the essay then resumes with recommendations and further claims."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Instead of being on the computer join a sports club.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a recommendation after the stated recap."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Now is the time to take action but making more clubs or activities to people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related recommendation without a distinct organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "the issue is people was to much time on computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_conclusion",
+      "reason": "Returns to a broad issue statement after the recommendations, interrupting the attempted closing progression."
+    },
+    {
+      "sentence_id": 19,
+      "text": "these are my reasons @CAPS1 computers have terrible effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Restates the overall position and signals a final conclusion."
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should we censor books in libraries?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "Frames the central question that the essay answers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Katherine Paterson, an author, once said, 'All of us can think of a book that we hope none of our children or any other children have taken off the shelf. But if I have the right to remove that book from the shelf - that work I abhor - then you also have exactly the same right and so does everyone else. And then we have no books left on the shelf for any of us.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the cited statement but does not independently organize the essay's ideas."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 provides a very valid point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_opening_to_position",
+      "reason": "Explicitly links the opening quotation to the essay's argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If we start taking off book that we find offensive, there will be none left.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the position with a claim but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Books are meant to provide information and insight into someone's life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an argument-related claim without a distinct organizational role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If we take away that book, it would be like saying that person's idea did not matter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The main reasons why we should not show censorship in libraries are a loss of insight, books, and personal creativity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main reasons that organize the body of the essay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Books provide insight into the author's life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Opens the first body section by developing the previewed insight reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also the things that are happening in history affect the author's tone or style, like @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the insight section without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "During his lifetime, @CAPS2 was ruled by kings, so if he wanted to be successful, he had to appease the @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the current idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It also helped appeasing the @LOCATION1 since he was sponsoring @ORGANIZATION1's plays.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without independently changing the structure."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another example of an author influenced by his time and upbringing would be @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_grouping",
+      "reason": "Clearly signals a second example within the established author-influence idea."
+    },
+    {
+      "sentence_id": 12,
+      "text": "He was alive during the middle ages, and he constantly saw oppressive things like serfs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background for the second example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When he wrote his tales, he made the high class people sort of mean while he made the lower caste people on the humbler side.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second example within its idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS3 was not afraid to displease the @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If we start taking off books from shelves in a library that we think are offensive then soon there would not be any as Katherine Paterson said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_reason",
+      "reason": "Returns from the author examples to the broader censorship argument and introduces the next body section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Where one might find information, another might find it highly offensive and vice versa.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the differing-perspectives argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Every book would have someone say it was offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding claim about differing opinions."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It might be the context or the tone or even the person who wrote it; it does not matter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds possible sources of offense within the same argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Sometimes the books that are the most informative are the ones that are offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the section."
+    },
+    {
+      "sentence_id": 20,
+      "text": "However sometimes it is good to have offensive things in books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_shift",
+      "reason": "Signals a shift from disagreement about offense to the benefits offensive content may provide."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It builds the tone and mood of the story or character.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the benefit introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It might create a certain image.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the same benefit."
+    },
+    {
+      "sentence_id": 23,
+      "text": "It also teaches us not to what these people are doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of potential benefits."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The books sometimes show us a depressing ending of a person who lived a vulgar or criminal life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting detail within the benefits section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "These stories teaches us life lessons.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the point of the preceding example but does not distinctly structure the essay."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Yes sometimes I read a book that I find offensive, but I have learned that if I do not like does not mean someone else does not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces personal experience that supports the current argument."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It would not be fair then to take off a book that someone might have learned something from just because you do not like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Draws an argument-related implication from the personal experience."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I am sorry, the world does not revolve solely around you and me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the point about differing preferences without a distinct organizational role."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It revolves us as a whole, and if someones starts taking off books, who is to stop someone else from doing the same.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the fairness argument but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 30,
+      "text": "It would not be fair.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reiterates the preceding fairness claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Finally, if we started taking off books, it would start influencing kids in thinking it was okay to throw away someone's creativity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_opening",
+      "reason": "Signals the final previewed reason, moving the body to the creativity argument."
+    },
+    {
+      "sentence_id": 32,
+      "text": "It also make them think that there ideas would not matter and no one would be able to appreciate them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the creativity argument introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I for one do not like doing things, if they might offend someone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal qualification within the creativity section."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I could not imagine what it would be like in that type of society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the local reflection but does not distinctly resolve the essay's larger structure."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Books are important to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Begins the concluding section by returning to the essay's central subject."
+    },
+    {
+      "sentence_id": 36,
+      "text": "They teach us about events or people who were before our time or problems some people experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a supporting benefit as part of the conclusion."
+    },
+    {
+      "sentence_id": 37,
+      "text": "It is important to be aware of what is going on around you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concluding point about the value of awareness."
+    },
+    {
+      "sentence_id": 38,
+      "text": "I grew up ignorant of big problems that were occuring in society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces personal experience supporting the concluding point."
+    },
+    {
+      "sentence_id": 39,
+      "text": "My parents tried to shield me from the bad news and creeps in society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background to the personal experience."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Reading books is what opened my eyes to what life is really like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the personal experience to the essay's claim about books."
+    },
+    {
+      "sentence_id": 41,
+      "text": "So taking off books from shelves would have hindered the process of me growing up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Draws an implication from the experience for the censorship position."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I would still be that ignorant little child thinking that life ends in a happily ever after.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal illustration of the preceding implication."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Unfortunatley most do not, but there are some that have a happy life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the preceding observation without changing the essay's organization."
+    },
+    {
+      "sentence_id": 44,
+      "text": "That is what books are for, to teach people about other people's experiences, the good and the bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_synthesis",
+      "reason": "Synthesizes the personal example into a general statement of books' purpose."
+    },
+    {
+      "sentence_id": 45,
+      "text": "So @PERSON2 was wise in her observation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_opening",
+      "reason": "Returns to the opening quotation and reinforces the essay's framing as it closes."
+    },
+    {
+      "sentence_id": 46,
+      "text": "Who is to stop someone from taking off books once this processes has started?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends with a rhetorical question that restates the central concern and provides closure."
+    }
+  ]
+}

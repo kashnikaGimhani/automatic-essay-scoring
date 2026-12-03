@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "On @DATE1 it was my birthday I was just turning @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday occasion and the narrator’s age, framing the party episode that follows."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was so happy!!!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction to the birthday without creating a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well while I was being happy and my big sisters were getting thing together for my party my mom was at work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Sets up the party preparations and the mother’s absence, which leads into the later explanation that she must pick up the cake."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We had everything at the party thing such as juice, pop, food, candy, chips, icecream, but no cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the missing cake as the central problem that the next sentence explains and the later waiting episode resolves."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My mom was suppose to pick it up when she got of work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the cake is absent and establishes the anticipated event that is delayed."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then it was time to open the gifts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the party forward while the expected cake pickup has not yet occurred."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After we opened all my gifts, it was time for cake and icecream.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the gift-opening stage to the later cake occasion, bringing the earlier expectation to the foreground."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We had the icecream but no cake, but I didn�t cry and scream like a baby, my sister did but she was still @NUM2 and I was @NUM1 and I had to act as a @NUM1 year old.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the expected cake is still missing and develops the narrator’s patient response, including the age-based reason for behaving calmly."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My mom called and told us she was running a little late and she would be here after she get my cake.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies the delay and renews the expectation that the mother will return with the cake."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When my mom got home we cut the cake and when I took the first bite I said to myself it was worth the wait!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation of the cake’s arrival and completes the waiting episode with the first bite."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was happy I waited like a big kid, but I was even more happier I was @NUM1!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the patience shown during the delay and connects it to the age-based motivation introduced earlier."
+    }
+  ]
+}

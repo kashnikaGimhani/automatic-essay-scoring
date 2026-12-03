@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, more and more people are getting hooked on computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the essay's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am here to say that computers are not the best way to benefit our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that organizes the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First off, most @CAPS1 are spending less time with friends/family and more time looking through a screen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first reason, later developed in its own section."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also, it would be so much better for our bodies and minds to go out and enjoy nature instead.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Adds a distinct second reason to the essay's preview."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, you can get addicted to the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the preview with the third reason, which is developed later."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So here are my reasons why computers do not benifit our society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the purpose of the reasons without adding a distinct structural contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My first reason includes friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the first body section and returns to the first previewed reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "more and more people are neglecting to spend time with their loved ones to get to the next level on '@CAPS2 wars.'",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the friends-and-family reason with a supporting example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 this really how we want our future generations growing up, looking blankly at computer screens?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical question within the existing reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I know I don't want that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the point within the friends-and-family discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I lknow this from personal experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting personal example within the same idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "When I was young, I visited my cousin @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the personal example."
+    },
+    {
+      "sentence_id": 12,
+      "text": "All I would get to see of him was a quick '@CAPS4', but then held escape to his room to continue clicking angry on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail in the personal example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The point @CAPS3 you can't replace family and friends with a computer screen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the personal example back to the section's central point."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It's not right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds emphasis but does not create a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 15,
+      "text": "My next argument against computers @CAPS3 about our bodies and minds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift to the second previewed reason and starts a new body section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The best way to take care of those things @CAPS3 nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature reason introduced by the section opening."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Unfortunately most @CAPS1 aren't getting outside for a wack of exercise due to computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim within the nature section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In fact almost @NUM1 @CAPS1 say they spend more time on the computer than anywhere else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail supporting the existing claim."
+    },
+    {
+      "sentence_id": 19,
+      "text": "This @CAPS3 not a good way to spend time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the preceding detail within the same argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "We need to solve this issue before more @CAPS1 make the switch from nature to computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature argument with a call to address the issue."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Fresh air, trees and birds are much better than a screen, a couple clicks, and the hum of a machine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Ends the nature section with a clear contrast that reinforces its main point."
+    },
+    {
+      "sentence_id": 22,
+      "text": "My third and final reason @CAPS3 about addiction.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Opens the final body section and returns to the last previewed reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So many people are getting adicted to the things they are finding on their computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the addiction reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Addiction @CAPS3 a very sericuse matter that we need to fix.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds explanation within the addiction section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "All of this @CAPS3 pointing to lazyness too from lack of intrest to anything else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the addiction discussion with a related claim."
+    },
+    {
+      "sentence_id": 26,
+      "text": "I know this from personal experience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting example within the section."
+    },
+    {
+      "sentence_id": 27,
+      "text": "When my brother first got his computer he literally locked himself in his room for days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up the personal example about addiction."
+    },
+    {
+      "sentence_id": 28,
+      "text": "All he did for almost a week was socialize and beat his personal best score on a game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail in the personal example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "This @CAPS3 not the way to be treating a device.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the example with an evaluative point about the device's use."
+    },
+    {
+      "sentence_id": 30,
+      "text": "So, as I know you can all see computers don't have a positive impact on our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay-wide conclusion and restates the main position."
+    },
+    {
+      "sentence_id": 31,
+      "text": "First of all computer @CAPS3 over ruling family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the first body reason as part of the conclusion."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Also, nature @CAPS3 becoming less and less of a priority with the computer in mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Recaps the second body reason in the conclusion."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Lastly it's becoming a worldwide addiction.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Completes the conclusion's recap of the previewed reasons."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Thank you for deeply considering all the arguments that I have to offer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional letter closing after the conclusion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "I know it majorly helps people keep in touch globaly, but there are other ways to do it, such as mail.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_closure_addition",
+      "reason": "Adds a new concession and alternative after the letter's thank-you closing, reopening the argument after closure."
+    }
+  ]
+}

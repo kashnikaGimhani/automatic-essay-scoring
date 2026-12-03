@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I went in the @CAPS1 and I had to sit in the visiting room/ area for about @NUM1 min- @NUM2 mins.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the visit and initial waiting period that the later stages develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I really didn�t care, because I had to go to school after I was done",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives a reason for the narrator’s attitude toward the initial wait, linking the visit to the later school plans."
+    },
+    {
+      "sentence_id": 2,
+      "text": "you could tell any me in was not very happy because your only sapose to be waiting for @NUM3 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds an expectation about the waiting time and dissatisfaction, developing the pressure surrounding the initial wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I finally got in and went to sit in the chair and they took my rubber bands off and I had to sit there and wait for about @NUM4 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the visit from waiting to entering the treatment room and then to a second, more specific wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was still being patient, because I didn�t want to go to school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator’s patience during the second wait to the stated school-related reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I don�t like coming in the middle of class, because everybody stares at you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the school-related concern raised in the preceding sentence, clarifying why the narrator does not want to arrive during class."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The doctor finaly came to check on me then I got different color rubber bands on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "The doctor’s arrival ends the wait and leads directly to the treatment outcome."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also the doctor  came to see me and see if my bracese were all right.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats the doctor’s check after the doctor has already arrived and the narrator has received new rubber bands, without establishing a distinct later visit or stage."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I finaly got out of the @CAPS1 oficce and it was about @NUM5 so I got to go home and I was happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the visit by connecting leaving the office with going home and the narrator’s happiness."
+    }
+  ]
+}

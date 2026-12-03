@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There was a new restaurant opening in town!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the new restaurant that motivates the family's visit."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He really wanted to go so his family went.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects his desire to visit the restaurant with the family's decision to go."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It had opened @NUM1 minutes ago.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds timing detail without establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They didn�t think there was going to be a line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes their expectation, which the queue they encounter soon contradicts."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They got there and they didn�t see any cars in the drive thru.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances their arrival and briefly supports their expectation that there is no line."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They went through the drive through which started at the back of the restaurant.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Explains how they entered the drive-through, setting up their discovery of the cars ahead."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then they say about @NUM2 cars.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the cars they encounter after entering the drive-through, developing the unexpected line."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He was really mad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows his reaction to the cars, leading into the family's consideration of leaving."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They were about to leave and then there were @NUM3 cars behind them, so they stayed in line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects their near-departure and the cars behind them to their decision to remain in line."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Since it was a new restraunt everyone was picking their food very slowely.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the restaurant's newness to the slow ordering that prolongs the wait."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They where also making the food very slowely.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds slow food preparation as a further stage prolonging the established wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then people started yelling, �@CAPS1 up,� they where also honking their horns but he was the only who wasn�t honking his horn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects other customers' impatience with his contrasting choice not to honk, developing the patience thread."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They where waiting for @NUM2 minutes and @NUM1 had gone @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the waiting episode by marking its duration and the passage of time."
+    },
+    {
+      "sentence_id": 13,
+      "text": "He was starving and he still was being very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows his patience continuing despite hunger, developing the established difficulty of the wait."
+    },
+    {
+      "sentence_id": 14,
+      "text": "He usually is not patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "character_development",
+      "reason": "Contrasts his usual behavior with his patience during this wait."
+    },
+    {
+      "sentence_id": 15,
+      "text": "He was very excited to eat at the new restraunt.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates his interest in eating there without a distinct new connection at this point in the episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When it was his turn the cashier said, �@CAPS2 you for being very patient.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_narrative_thread",
+      "reason": "The turn and cashier's thanks fulfill the waiting episode and recognize the patience developed earlier."
+    },
+    {
+      "sentence_id": 17,
+      "text": "@CAPS3 the time they got their food it took @NUM6 hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the sequence from the cashier interaction to receiving the food after the long wait."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The food wasn�t even good!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the outcome of the meal after the family finally receives their food."
+    },
+    {
+      "sentence_id": 19,
+      "text": "He showed a lot of patience that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Summarizes the patience demonstrated throughout the waiting episode."
+    },
+    {
+      "sentence_id": 20,
+      "text": "He didn�t honk his car horn and he wasn�t yelling.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats his not honking, already established alongside other customers' honking, without adding a new stage."
+    },
+    {
+      "sentence_id": 21,
+      "text": "He had stayed in the car @NUM6 hour and he was starving.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Reiterates the long wait and his hunger, already established before the food arrived, rather than advancing the reflection."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It is a great thing to have patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account with a lesson connected to his patience during the wait."
+    }
+  ]
+}

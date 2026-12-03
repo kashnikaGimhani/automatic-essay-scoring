@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that only if there is real offensive stuff then it should be censored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States a qualified position that gives the essay a clear starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is wrong to make fun of or joke about people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct reason for the position, focused on mocking people."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Mocking a dissability like there have been  movies made doing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins an example but leaves the thought structurally unfinished before the next sentence restarts it."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well actually, there is a movie I've seen before called The @CAPS1 and its a guy that made fun of a special olympic team, then lied about having a dissability to get money for racing and beating the team in races when he was totally fine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_development",
+      "reason": "Develops the preceding point about mocking disability with a specific, connected example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That would be something that I myself would want to take off shelves because there is no reason to mock a dissability.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Connects the example back to the censorship position and completes this idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I wouldn't know who decides what goes on shelves and what does not so maybe depending on what the offensive information is tells them something shouldnt be brought out",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from the example to who decides what is removed, then ends without resolving how that decision relates to the earlier argument."
+    }
+  ]
+}

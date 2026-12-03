@@ -1,0 +1,244 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, I am writing a letter to you today because I have herd a complaint that and more people are using computers and getting less exsercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and introduces the concern that the body addresses."
+    },
+    {
+      "sentence_id": 1,
+      "text": "These experts that are concerned also say people need to enjoy nature, and interact with family and friends more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the experts’ concerns without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "These experts @MONTH1 be smart but they are wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position in response to the concern introduced at the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I am going to tell you how they are wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals that the body will give reasons supporting the stated position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "My first example is that people that go on the computer alot still exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Identifies the first reason in an announced sequence of examples."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Take twitter as a example.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the first reason without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The football player ocho-cinco \"tweets\" all the time but that doesn't mean he doesn't get exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail supporting the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There are plenty of sports players that are on twitter and they are fit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting detail within the same reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Most of the kids in my grade including me have a facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related personal example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Most of the kids are fit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the personal example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Just because they are on the computer alot doesn't mean they can't exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Restates the first reason as a local conclusion before the next signposted reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "My second example is the effect of the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Marks the next body idea in the sequence announced by the writer."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Students use the computer for a lot of things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces detail about computer use within the second idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We use wikipedia for are projects and research a person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of computer use within the existing idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some schools know a day almost depend on computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim about schools’ reliance on computers."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I rember when I lived in country we never had to reely type anything unless it was a project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal comparison that develops the school-computer topic."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When I moved to @CAPS3 I am always typing something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal comparison with a related detail."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Even a rough draft they want me to type.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the account of increased typing."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In couentry I would write out my final draft.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the earlier comparison as part of the same personal account."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I have to use the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the personal example without a distinct essay-level structural role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Schools also are teaching us about the computer @CAPS4 as we learn more and more things on the computer we are on the computer more and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the second idea group with a related point about school and computer use."
+    },
+    {
+      "sentence_id": 21,
+      "text": "When someone.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Ends an unfinished setup as a separate sentence, interrupting the account of how new websites are shared."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Finds out a new website there going to tell there friends and there going to pass it on and @CAPS4 on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Continues the broken setup with an unclear connection to the preceding school-focused examples, disrupting the second group’s progression."
+    },
+    {
+      "sentence_id": 23,
+      "text": "My third example is how the experts say that people are spending to much time on the computer and less time interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signpost",
+      "reason": "Clearly marks the third reason and returns to the concern introduced in the opening."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My grandpa, aunt, other family members have a facebook account.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a personal example within the third reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "That means I can still interact with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the personal example within the existing idea group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The people that are the computer alot that are adults probably don't have family over every night and probably go out with friends evey once in a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim within the discussion of computer use and social interaction."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Computers also benefit Society for buisness people they might have to a powerpoint and they have a computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Introduces a business benefit unrelated to the third example’s focus on family and friends, shifting away before that idea is resolved."
+    },
+    {
+      "sentence_id": 28,
+      "text": "When experts say we need to enjoy nature, interact with family and friends, and do more excising they might be right but we can do all these things but we can also still go on the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the experts’ concerns and summarizes the writer’s position as a closing statement."
+    },
+    {
+      "sentence_id": 29,
+      "text": "If you take a survey in @CAPS3 to see how many people are on the computer almost everyday and then you ask them how many of them exercise you would see that you can do both.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "After the position has been summarized as a conclusion, this introduces a new hypothetical survey and restarts the argument rather than completing the ending."
+    }
+  ]
+}

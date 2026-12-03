@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Should there be computers in are society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens the letter by framing the topic as a question for the reader."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Yes, there should computer are good things and are good help.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Answers the opening question and establishes the writer's position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I can give you @NUM1 good reasons why.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_reasons",
+      "reason": "Signals that the body will develop a set of reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Paying bills, facebook, and research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Names the three reasons that the following body sections develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "This is why computers are good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My first reason why computers are good is because people need to pay bills its easier to pay your bills online then to do all the paper work, and it makes it faster for people and computers are really good for them thats why we need computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Begins the first body section and develops the previewed bill-paying reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "My second reason why we need computers is because people have facebook.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_transition",
+      "reason": "Clearly moves to the second reason in the announced sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And thats a good way to talk to friends, and get new friends and its fun to have facebook and just interact with people and why computers are good in society.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the Facebook reason within the existing idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My thrid reason why we should have computers in are society is because research and need to get info from and an computer is really good help for that, there great help for research like an specific topic the computer has all that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_transition",
+      "reason": "Introduces the third previewed reason and continues the recognizable sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "In conclusion having computers is really good because of paying your bills, facebook, and research, so people need computers so I told you all good things about computers can you tell me yours!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Signals closure and recaps the three reasons from the preview."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My say would be no.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the writer’s position at the outset, providing a basic opening for the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "becuse all that was history, say you hade like a kkk thing or anything like that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea_development",
+      "reason": "Introduces a historical example but leaves its connection to the position unclear before moving to another example."
+    },
+    {
+      "sentence_id": 2,
+      "text": "say you had a wighting aport but need the information for that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts to needing information for a report without clearly resolving or linking the preceding historical example."
+    },
+    {
+      "sentence_id": 3,
+      "text": "you would need information for that and that information would have notes,dates and other thing",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the need for information from the previous sentence, with only a brief list added, so the argument’s progression stalls."
+    }
+  ]
+}

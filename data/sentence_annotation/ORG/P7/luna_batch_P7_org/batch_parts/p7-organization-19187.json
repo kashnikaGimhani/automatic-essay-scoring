@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "At time I wsa very patient when I had to do a project on birds, which included a life size scale model.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the bird project and model that the subsequent difficulties and efforts develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "On the model I had to glue parts on everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the repeated model-building work that leads into the problem of the glue taking time to dry."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But the glue took @NUM1 hours to dry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why completing the model required waiting and connects the building process to the need to redo it."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So I had to redo it three times, which made it a @NUM2 day project instead of a seven.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows how the glue problem led to repeated work and an extended project."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I worked harder then @ORGANIZATION1, but I kept braking my wonderful creation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Connects continued effort to the recurring setbacks that lead into the broken wings and repair."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The wings would break, and I patiently had to glue them back on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the setback-and-repair pattern, giving a concrete stage in the effort described earlier."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I finally completed it, though it took way longer than I wanted to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the project introduced at the start after the delays and repeated repairs."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I used paintence, carefulness, and steady hand to finally succeed!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by connecting the completed project to the patience and careful effort developed throughout."
+    }
+  ]
+}

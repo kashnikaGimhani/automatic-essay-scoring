@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was at my house when it was my turn to play the game I had wait a while so went to my friends last of sitting and watching",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the turn-taking situation and waiting that the following actions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am never patient when theres food involved",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the game-waiting episode to impatience about food, leaving the initial episode without further development."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I don�t like to wait for my food",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the food-related idea without a distinct new structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "it sucks when I have to wait.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the dislike of waiting already expressed in the previous sentence, without developing the food example further."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I don�t know any other time I was patient",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Returns from the food example to the earlier claim about being patient and frames it as the only recalled instance."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I don�t like to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general opinion at the end without a distinct connection that develops or resolves the earlier episode."
+    }
+  ]
+}

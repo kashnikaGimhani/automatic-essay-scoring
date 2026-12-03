@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is about a story I was patient",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic, but does not establish a distinct relationship among events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was on an @LOCATION1 �@LOCATION1, so this is what happen on the @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting for the waiting experience developed in the following account."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was standing in line on ordered some sausages, eggs, pancakes atia syrup, has browns and orange jucie and take my cool derille sitting a man with a steak for his head and order something and sits down, and I get mad a little the I�m still patient okay but then I�m really mad because geating steak head get�s his before mine and walked in here first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the wait into impatience by connecting the other man's being served first with the narrator's growing anger."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So then I cool down because a nice cute girl walks in order�s and comes and sit�s down where I were sitting then a old think there goding and hip, they and they order sit down. Finally, the girl and I finally get a food and show the old people hip is we challenged them to surf contest but the main in to sit and wait and be patient even through it @NUM1 in the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the narrator calming down as others arrive to finally getting food, then revisits the central idea of waiting patiently."
+    }
+  ]
+}

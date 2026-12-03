@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@DATE2 @CAPS1 @CAPS2 was a warm day, and @CAPS3 and I were on our way to my family reunion, in @ORGANIZATION1, @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the travel situation and destination that frame the subsequent incidents."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Our car was crammed, and with my mom, grandma, cousin, and us two girls, @CAPS2 got really hot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the heat and cramped conditions that prepare for the rest-stop episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS2 was about the @NUM1 of @DATE1, in @DATE3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies additional background without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I swear I thought we were all going to die in that car!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses a reaction to the established heat without changing the event structure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We had the air conditioning on, but @CAPS2 didn't help much, I was in the middle of my cousin, @CAPS4, and @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds scene details about the car ride without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We finally got to a rest stop, and we all kinda stumbled out of the car.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the travel setup into the rest-stop episode where the heat leads to the fountain incident."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS3 wanted to go get a drink, so I followed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the heat to the decision to visit the fountain, setting up the central mishap."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I'm pretty sure we were getting weird looks from all the people around us at this point.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a passing observation within the scene without a distinct structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was in my @LOCATION1 @CAPS6's, and @CAPS3 was in @CAPS8 @CAPS9.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary descriptive detail that does not shape the event sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS2 felt like @CAPS2 had taken @NUM2 minutes to just walk to the drinking fountain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the heat within the setup without establishing a distinct organizing relationship."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS2 was really that hot.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the heat already emphasized in the preceding description without advancing the setup."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I opened a cliff bar, while @CAPS3 was getting a drink.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Places the characters at the fountain immediately before the incident, but is ordinary scene action."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That is when I heard her scream.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the sudden incident that changes the scene from routine fountain activity to the comic mishap."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Of course, I busted up laughing, even though I didn't know what had happened.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction within the unfolding incident without a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS3 turned around, and that laughter, turned to hysterical screaming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the incident by shifting the narrator's laughter into the friend's reaction."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The mouth thing on the fountain had been turned towards you when you drink, so @CAPS3 was drenched.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the cause of the screaming and resolves the uncertainty about what happened."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I sarcastically said, \"@CAPS12, you won't be hot for a while now will ya?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue responds to the mishap but does not add a distinct structural link."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We both laughed, and she chased me, trying to get me soaked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the immediate scene with a reaction and action, without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Sometimes, all you can do is laugh together.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Generalizes the shared laughter and provides a thematic bridge to the later reunion incident."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Later that day, when we finally reached the family reunion, they had a pool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Clearly shifts to a later episode at the destination established in the opening."
+    },
+    {
+      "sentence_id": 20,
+      "text": "She tried to push me in, but I took her with me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the pool episode into a reciprocal outcome that parallels the earlier playful incident."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Everyone was laughing at that point.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the group's reaction without a distinct structural effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I don't think I have ever laughed so hard, than I did last @DATE2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Reflects on the shared laughter after both incidents, linking them to the opening time reference."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Those were good times.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Provides a brief closing reflection that rounds off the recollection."
+    }
+  ]
+}

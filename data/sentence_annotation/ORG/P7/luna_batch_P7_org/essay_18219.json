@@ -1,0 +1,116 @@
+{
+  "annotation_order": 421,
+  "essay_id": 18219,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 7,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 7}",
+  "essay_text": "I was patient the my game it take to long got my so I got so my puch my big tr because. Was make me mad then my mom had come up with she hint I ean down the stilts got mom money she buy me trall my huse she take the her way I patient now the end. I�m patient to go lunch I got @NUM1 b lunch so I got @NUM2 huse to go to lunch so don�t take bep for some guess now @NUM3 hours I�ll lunch I�m mad to ??? it @NUM4 till lunch now when is doing the test so forgot to ask for some gam over it is @NUM5 we go to lunch it @NUM6 we got to lunch now heard line I got he patient for ??? She me we she made my sleb so good ate I�ll of it then dinck my milk then we tried to be patient for ??? my taken mis greetees I was happy than ever.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient the my game it take to long got my so I got so my puch my big tr because.",
+      "start_char": 0,
+      "end_char": 87,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the game-related difficulty that the following sentence develops through the speaker's reaction and their mother's help.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Was make me mad then my mom had come up with she hint I ean down the stilts got mom money she buy me trall my huse she take the her way I patient now the end.",
+      "start_char": 88,
+      "end_char": 246,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the game episode from frustration to the mother's involvement and a stated resolution.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "I�m patient to go lunch",
+      "start_char": 247,
+      "end_char": 270,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a new lunch-waiting episode, developing the essay's broader focus on patience beyond the earlier game episode.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "I got @NUM1 b lunch so I got @NUM2 huse to go to lunch so don�t take bep for some guess now @NUM3 hours I�ll lunch I�m mad to ??? it @NUM4 till lunch now when is doing the test so forgot to ask for some gam over it is @NUM5 we go to lunch it @NUM6 we got to lunch now heard line I got he patient for ???",
+      "start_char": 271,
+      "end_char": 574,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The text appears to continue the lunch episode, but its unclear relationships do not establish a distinct structural strength or weakness.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I got @NUM1 b lunch so I got @NUM2 huse to go to lunch so don�t take bep for some guess now @NUM3 hours I’ll lunch I’m mad to ??? it @NUM4 till lunch now when is doing the test so forgot to ask for some gam over it is @NUM5 we go to lunch it @NUM6 we got to lunch now heard line I got he patient for ???"
+    },
+    {
+      "sentence_id": 4,
+      "text": "She me we she made my sleb so good ate I�ll of it then dinck my milk then we tried to be patient for ??? my taken mis greetees",
+      "start_char": 575,
+      "end_char": 701,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This appears to continue the lunch episode, but the relationship between these actions and the preceding wait is not clear enough to establish a distinct structural effect.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "She me we she made my sleb so good ate I’ll of it then dinck my milk then we tried to be patient for ??? my taken mis greetees"
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was happy than ever.",
+      "start_char": 702,
+      "end_char": 724,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the lunch episode with a final reaction, following the preceding waiting and eating events.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

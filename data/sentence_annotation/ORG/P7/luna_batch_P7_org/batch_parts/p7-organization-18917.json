@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever waited for something that seemed so @CAPS1 away, that seemed to take so @CAPS2 to get there, but in the end, it all paid off?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a long wait that is framed as worthwhile, setting up the test-day experience and its outcome."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I have, just @DATE1 I took the @CAPS3.A.T to get into the @CAPS4 @CAPS5 @CAPS6 @CAPS7, also know as @CAPS8, (@NUM1-@CAPS9)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies the specific test experience that develops the opening idea about waiting for something worthwhile."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had to wake up at @NUM2 am, on a @DATE2, to get ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the test-day sequence with getting ready before traveling to the test."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to beat @ORGANIZATION1 at @NUM3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the preparation sequence by giving the next timed challenge before arrival."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I got there, I had to wait in line for @NUM4 minutes to find out what room I would be taking the test in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from arrival to a specific wait that leads into taking the test."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It took @CAPS10 @CAPS11 to take the test!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the episode from waiting to the lengthy test itself."
+    },
+    {
+      "sentence_id": 6,
+      "text": "With three breaks!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the test duration without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "However, when I was done and exited my room engulfed in the crowd of about @NUM5 other kids taking the test, I met my mom who gave me encouraging smiles and big hugs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Marks finishing the test and connects the crowded exit to reuniting with the narrator's mother."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Since my three best friends also took the, we all got solo way afterwards and roamed the campus.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the friends' participation in the test to their shared activity afterward, extending the test-day episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It turned out to be a great day!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the sequence by evaluating the day that followed the long wait and test."
+    }
+  ]
+}

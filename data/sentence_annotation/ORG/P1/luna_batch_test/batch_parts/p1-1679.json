@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear society, @CAPS1't you all have some kind of computer at home?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses a direct address and opening question to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Work?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief follow-up question without a distinct organizational role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "What if we took you computer away?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions but does not add a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "How would you work?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the opening question sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These are all esential questions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_transition",
+      "reason": "Closes the series of opening questions and leads into the essay's position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The computers of our time help us with what we do everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_body_setup",
+      "reason": "States the central claim that frames the reasons that follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "First of all they teach hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Introduces the first reason in an explicitly ordered set."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Secondly they give us the ability to learn and communicate with the far away places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Advances the opening list of reasons with a clear second point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Lastly, They allow people to communicate quickly by an email or an @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason",
+      "reason": "Completes the opening sequence of reasons and signals its final point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If those experts took our computers, @CAPS6 about what would happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_body",
+      "reason": "Shifts from the initial list of benefits to considering what losing computers would mean."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@PERCENT1 of americans have a computer or a cellphone with internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting statistic without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "These people have hane-eye coordination, therefore they use technology alot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops a claim within the current idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "People who use computers at work can multi-task.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Secondly the modern computer lis a huge necessity.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_numbered_progression",
+      "reason": "Signals a second point without a clear relationship to the preceding coordination and work claims, disrupting the essay's progression."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Thirdly, The people who are still in school have to write papers, do reports, but with-out computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_sequence_signal",
+      "reason": "Introduces a third point after a second point that does not establish a clear sequence of reasons, leaving the numbered progression poorly grouped."
+    },
+    {
+      "sentence_id": 15,
+      "text": "How will they accomplish that?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that continues the school-related point."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS6 about what society would be like.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_example_group",
+      "reason": "Introduces a new imagined-society discussion after the school-related point."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Picture it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief prompt within the newly introduced discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Facebook, @CAPS3, @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "These are all websites that have chats where people can communicate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding examples within the same idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Take it away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the imagined-removal scenario."
+    },
+    {
+      "sentence_id": 21,
+      "text": "See what happens.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same scenario without a distinct organizational function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "We only have the telephone what if we @CAPS1't know some ones cellphone number?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication example within the current idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "can't go on a computer that isn't there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding thought rather than marking a distinct organizational shift."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Take all of that into consideration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the imagined-removal discussion before returning to the practical benefits of computers."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Maybe the computer prevents us from face-to-face communication, but it's a common necessity.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_and_rebuttal",
+      "reason": "Connects a concession to the essay's central position, advancing the argument."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We need to be able to ask someone a quick question.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support for the communication point."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Cellphones and calling aren't as quick as on @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related comparison within the communication idea group."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Do you really want to be the one to take it away?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "appeal_before_closing",
+      "reason": "Returns to the removal scenario as a persuasive bridge toward the ending."
+    },
+    {
+      "sentence_id": 29,
+      "text": "@CAPS6, @CAPS6 about what your to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Take this letter into consideration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_signal",
+      "reason": "Signals a move toward the letter's conclusion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "what are you to do?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question that continues the closing appeal."
+    },
+    {
+      "sentence_id": 32,
+      "text": "These computers, help with everyday life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_claim",
+      "reason": "Restates the central claim as the essay moves into its final summary."
+    },
+    {
+      "sentence_id": 33,
+      "text": "From school to work to just fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists areas of computer use within the summary."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Computers help teach hand-eye coordination, give people the ability to learn about people and far away places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary",
+      "reason": "Recaps reasons introduced earlier, helping gather the essay's main points near the end."
+    },
+    {
+      "sentence_id": 35,
+      "text": "thirdly they allow people to communicate, so go ahead, take it away, but see what happens when you do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the communication reason and ends with a final appeal, providing closure."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patient is very hard when your waiting for something you want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central idea of waiting being difficult, which the following sentences illustrate and explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Very hard when your waiting in a line that is very loud or when you order something on the internet and you have to wait only two or three days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Develops the initial claim with two examples of situations in which waiting is difficult."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If your not a patient person that cant wait for the simplest thing that will only take a while then your a very impatient person that cant wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Moves from the examples of difficult waiting to a general explanation of what impatience means."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If you are a impatient person then you are selfish, mad, and evidently not patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the prior sentence’s characterization of someone as impatient and unable to wait, returning to the same judgment rather than advancing the explanation."
+    }
+  ]
+}

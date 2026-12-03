@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship in the libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_opening",
+      "reason": "Names the essay's subject and gives the response a clear starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Do you think that we should be able to take movies, magizens, and books off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the central censorship question for readers before the writer states a position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "There are many different arguments about this subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General setup that does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I believe if they put the books, movies, and other stuff on the shelf than it should be able to be read by children and others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position and begins the essay's main argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They need tho learn about everything thats out there in this world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated position with a supporting claim but has no distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "because if they don't learn about this now than they will never know about all of this when they get older.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim about learning without creating a separate structural move."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I think that it is cridical for our youth to know about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the same rationale without substantially advancing or regrouping the argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Some people @MONTH1 say that we are two young to be looking at that stuff but the younger you find out about it the better of you will be when you get older.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_and_response",
+      "reason": "Introduces an opposing view and responds to it, giving the body a recognizable argumentative progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So that is my input on the situation.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals a closing after the position and supporting discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "the younger you are you can learn more about the stuff",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_post_closure",
+      "reason": "After the stated closing, it reopens the same learning rationale without adding a new development, weakening closure."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The computers are cool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States an opinion but does not establish a distinct organizing structure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Do you now I werpsite is @NUM1.com.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces an unclear, disconnected idea without developing the opening opinion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We nede to time the lemt lo-menteno it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another unclear idea with no identifiable connection to the preceding statement."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I love the compueters.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Returns to a general computer opinion after disconnected material without connecting or developing it."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We nede @NUM2 make a computers are grene compurers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a new, unclear proposal without integrating it with the preceding opinion or the other ideas."
+    }
+  ]
+}

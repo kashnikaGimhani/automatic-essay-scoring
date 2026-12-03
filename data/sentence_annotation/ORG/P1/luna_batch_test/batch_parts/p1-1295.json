@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "More and more people use computers, they love computers for place that are far or the news.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces computers and related details without a distinct organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are good for everyone in this world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim but does not establish a clear connection or progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Know one can live with out computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces an absolute claim without integrating it with the surrounding ideas."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There's others dat don't like computer for nothing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Introduces an opposing viewpoint, but the next sentence shifts to a social benefit rather than developing that viewpoint."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I know that there's family or friends that be having computers they write each others like in myspace u could have friend from everywhere or family's.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_integration",
+      "reason": "Combines several related claims without clearly connecting them to the preceding opposing viewpoint or organizing their relationship."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But computers are spending to many times on their computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents another computer-related claim without a distinct organizational contribution."
+    }
+  ]
+}

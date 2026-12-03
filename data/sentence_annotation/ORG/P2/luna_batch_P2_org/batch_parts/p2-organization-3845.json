@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that if it is a problem for others and not all why can't we just seperate the things in sections.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_proposal",
+      "reason": "Opens with a proposed way to handle disagreement, establishing the essay’s central direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That way there would be no problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a consequence of the proposal without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I mean, why change something if only a few people doesn't like something?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_argument",
+      "reason": "Recasts the opening’s point about accommodating disagreement without advancing or organizing a distinct reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Thats only goning to lead to a big conflict.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the opening claim that disagreement causes problems, repeating it without further development."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Think about if we were to tr and give everyone what they want, @CAPS1 would that work out not good at all.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts to the separate idea of giving everyone what they want, but does not clearly connect that hypothetical to the proposed solution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So you should just limiy thing dow and put them in setions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_returns_to_proposal",
+      "reason": "Closes by returning to the opening proposal to put things in sections."
+    }
+  ]
+}

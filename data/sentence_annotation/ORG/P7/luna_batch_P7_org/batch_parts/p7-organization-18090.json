@@ -1,0 +1,252 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I was patience was when I was @NUM1 years old",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode, which the following dentist visit develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "when I was @NUM1 years old my mom said I had to go to the dentist @DATE2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the upcoming dentist visit that motivates the episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "it was @DATE1 so @DATE2",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats date information without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "it was @DATE1 so @DATE2",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding date statement without advancing the dentist-visit sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "my mom waked me up",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the stated appointment to the morning preparation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "then I said yes I�m going to sleep",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the speaker's reluctance to get up, setting up the mother's response."
+    },
+    {
+      "sentence_id": 6,
+      "text": "she said wake up its time for you to go to the dentist",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mother's reminder of the appointment to the speaker's next reaction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I popped up in and started screaming",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the morning exchange into the speaker's reaction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "she was like be quiet because other people in this house is tring to go to sleep",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's explanation gives a reason for the speaker to quiet down."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I said ok mom",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the speaker accepting the request before getting dressed."
+    },
+    {
+      "sentence_id": 10,
+      "text": "she was like go grab you some clothes",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the preparation toward getting dressed for the visit."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I like ok",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine acknowledgment that does not add a distinct structural connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "so when we had both put on some clothes I was just saying stuff",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Transitions from getting dressed to the speaker's anticipation of the visit."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I was like I�m going to the dentist to get some stickers",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces the hoped-for stickers, an expectation fulfilled after the appointment."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I just keep saying that",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reiterates the speaker's anticipation without distinctly redirecting or weakening the episode's progression."
+    },
+    {
+      "sentence_id": 15,
+      "text": "so when she pulled up in she parking bf I stopped in and said we here",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from anticipation to arriving at the dentist."
+    },
+    {
+      "sentence_id": 16,
+      "text": "then she parked the car",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary action within the established arrival sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I opened the door in then she parked the car.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats that the car was parked after the arrival sequence already stated it, creating an unclear repeated order."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I opened the door in then my mom signed us in then we sat down it was a lot of people there",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops arrival into check-in and waiting, setting up the later call."
+    },
+    {
+      "sentence_id": 19,
+      "text": "so when we sat down @NUM3 mins later they called us",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the waiting-room stage to being called for the appointment."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I was about to yell but then they came",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Connects the speaker's near outburst to the call that ends the wait."
+    },
+    {
+      "sentence_id": 21,
+      "text": "so the dentist lady took me to the room in told me to lift my head up for she can put the thing on the",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from being called to the treatment room and preparation for the procedure."
+    },
+    {
+      "sentence_id": 22,
+      "text": "so the move doctor came in he was like we are about to clean your teeth.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues the treatment sequence by introducing the cleaning."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I was crying cause I thought it was gonna hurt",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the speaker's crying with fear of the procedure."
+    },
+    {
+      "sentence_id": 24,
+      "text": "so I was crying talking about its gonna hurt",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the crying and fear from the preceding sentence without advancing the treatment sequence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "so they put the thing on my teeth they said set it don�t hurt",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the speaker's fear to the procedure and reassurance."
+    },
+    {
+      "sentence_id": 26,
+      "text": "then they was done @NUM4 mins later",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Completes the procedure stage after the treatment begins."
+    },
+    {
+      "sentence_id": 27,
+      "text": "so the female lady dentist was like you pick @NUM5 tickers",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation of receiving stickers after the visit."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I was so happy because I finally got some stickers",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Confirms the earlier sticker expectation and connects it to the speaker's reaction."
+    },
+    {
+      "sentence_id": 29,
+      "text": "so when we left we got in the car on then I went to sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Carries the episode from receiving stickers through leaving and returning to sleep."
+    },
+    {
+      "sentence_id": 30,
+      "text": "that was the day I was patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Explicitly closes by linking the completed dentist episode back to the opening patience topic."
+    }
+  ]
+}

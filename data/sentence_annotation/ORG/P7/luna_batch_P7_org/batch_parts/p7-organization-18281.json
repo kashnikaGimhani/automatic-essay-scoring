@@ -1,0 +1,192 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There goes another @NUM1 minutes wasted!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces frustration about waiting, but its connection to the later lunch episode is not distinct by itself."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I knew I should of got here earlier!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the opening frustration without establishing a distinct stage in the later episode."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Ulg!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief reaction that does not change the progression or connect events."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So many people and so little time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds urgency to the opening but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Have you ever had to wait @CAPS1 for food?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces waiting for food as the central situation developed in the lunch episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Three days ago, l though that l should stop at my locker before going to lunch - @CAPS2 @CAPS3!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Sets up the locker stop that explains why the narrator is delayed before lunch."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I slammed my grey coated locker and ran for the cafeteria.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the locker stop to the narrator's effort to reach the cafeteria."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I sped past a sea of seventh graders urging to get to lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the rush to lunch and leads into joining the food line."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I grabbed a tan plate and waited for my @CAPS8 patty, \"what's the hold up?\" I thought.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the wait for food and the narrator's question, which the later search for food develops."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I @CAPS7 reached my destination, @CAPS6 the food was at!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait into reaching the food area, setting up the discovery that the food is unavailable."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I reached out and - wait @CAPS6's the food?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Changes the anticipated serving into a realization that the food is not there."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The food trays were @CAPS4 @CAPS5!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the missing food and motivates the narrator's continued waiting and reaction."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The aroma of pizza enticed my sense and made my poor little stomach growl with anger!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds sensory detail during the established wait without creating a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I angerly paced, \"@CAPS6 is the food?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the response to the food delay before the lunch lady explains the next complication."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS7, a lunch lady announced that she would have to make @CAPS8 @CAPS9 on a sub bun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Provides the explanation for the delay and leads to the narrator's decision to change lines."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I bailed to the other line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a change in strategy in response to the announced delay."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I gripped tongs with disappointment and put chips and cheese on my plate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the narrator acting on the decision to use the other line and getting food."
+    },
+    {
+      "sentence_id": 17,
+      "text": "At least l had some food!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the food obtained in the other line to a partial resolution of the earlier wait."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I plopped down at my table and another lunch lady came up to me and gave a soft, squishy, warm @CAPS10 @CAPS11 for @CAPS12!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds a later encounter and gift after the narrator has found food, advancing the episode toward its reward."
+    },
+    {
+      "sentence_id": 19,
+      "text": "She thanked me for my patience .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the lunch lady's gift to the patience that frames the narrative."
+    },
+    {
+      "sentence_id": 20,
+      "text": "\" l got a cookie!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Identifies the reward introduced in the preceding encounter and completes that event.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "l got a cookie!"
+    },
+    {
+      "sentence_id": 21,
+      "text": "A warm, delicious, @CAPS11\" I thought.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief thought about the cookie without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Sometimes waiting can get irritating but sometime you @MONTH1 get rewarded!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Reflects on the irritation and reward developed in the episode, bringing the narrative to a thematic close."
+    }
+  ]
+}

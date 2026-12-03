@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patience when I had to wait in line for @NUM1 hours just to ride ???.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long wait and anticipated ride that the following sentences develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Then I got on it took off @NUM2 miles pa hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from waiting to boarding and the ride taking off."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was stuck to it for five minutes then it went down ??? @NUM2 miles pa hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the ride from being stuck on it to its descent."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I got off and rode it miles cum force and I was faced to it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the ride episode from the descent to getting off and describing the experience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The drop is ??? .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a description of the drop without establishing a distinct connection or new stage."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The ride was @NUM1 minutes long ??? @NUM5 people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies details about the ride and people without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I went on the powa hour it was sence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another ride experience within the established outing."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My ??? was the reply it was fun to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear statement does not establish a reliable structural connection or disruption."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I came home as it was in the @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Brings the outing toward a close by placing the return home after the ride experiences."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I woke up and ate breakfast.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Shifts from returning home to waking and eating without clarifying how this later event connects to the outing."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The whole time is waied patience in everyone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the patience theme and frames the preceding experience as a concluding reflection."
+    }
+  ]
+}

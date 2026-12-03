@@ -1,0 +1,284 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, @CAPS1 has come to my attention that computers have positive and negative effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and introduces the essay's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In the past their have been more negative effects on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "In a survey taken in @CAPS2 magazines @CAPS1 should that @PERCENT1 of people, have negative effects with computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting information within the introduction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Inmy opinion, I think comuters have a negative effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that organizes the body reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First, people are not interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces the first body reason in the essay's ordered set."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 is very important to have interactions with people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When on the computer your not really interacting with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You just sit there staring at a screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In a survey taken at @CAPS3 @CAPS4 @CAPS1 should that @PERCENT2 of people are on computer and not interacting with the people around them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence to the ongoing first reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Parents don't se etheir kids as much because they are always on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues developing the first reason with a related detail."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Parents would love to see their kids move.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the family-interaction discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Interacting with their family and friends will be healthy to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Computers take the away fromhanging out with family and friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the first reason but does not mark a new structural move."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Secondly, people don't get to enjoy nature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the second distinct reason in the announced progression."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People on computer might go outside because they are involved with the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the nature reason with a supporting claim."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Stay in one room doing the thing for books for a @CAPS5 in a while people need fresh air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details within the nature discussion; no distinct structural disruption is clear."
+    },
+    {
+      "sentence_id": 16,
+      "text": "too but learning about nature is more nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An unclear continuation within the nature discussion, but not a distinct structural shift."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If you dont enjoy nature you dont know what is going on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the nature reason with an explanation."
+    },
+    {
+      "sentence_id": 18,
+      "text": "NAture is all around us and why would you miss out on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding thought within the nature reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "in a survey taken in a local magazine @CAPS1 should that @PERCENT2 of people are on computer and.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_supporting_point",
+      "reason": "Introduces survey evidence but leaves its claim unfinished, interrupting the nature argument's progression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "While people enjoy computer, nature.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The fragment after the survey does not complete or integrate its point before the essay shifts to exercise."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Lastly, people are spending too much time on their computers and less time exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the third reason and completes the essay's ordered progression."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Exercise is important for the mind and body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Our bodies need to stay healthy and fit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the exercise discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The lack of exercise is increasing fast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The more people get computers the people exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the exercise reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "America is over weight already to join the People on computers most just long to become over weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers further details in the exercise discussion; the wording alone does not establish a separate organizational disruption."
+    },
+    {
+      "sentence_id": 27,
+      "text": "People rather play on computer that got exercise for a healthy body.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues developing the exercise reason."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Dr. @DR1 a local doctor, has seen more people become over weight and not exercise as much as they used to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting information within the exercise reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "He says computers do not provide exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting information in the exercise group."
+    },
+    {
+      "sentence_id": 30,
+      "text": "He recommends that people use their computers less computers are doing more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a recommendation within the exercise discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "In conclusion, I think computer negative effect on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_signal",
+      "reason": "Signals the essay's closing section and returns to the overall position."
+    },
+    {
+      "sentence_id": 32,
+      "text": "My three reasons are that people are not interacting with friends and family, not enjoying nature and getting less exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_closure",
+      "reason": "Recaps the three body reasons and ties the conclusion back to the essay's progression."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I you to be in of negative effects on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attempts a final appeal but has no distinct organizational function beyond the established conclusion."
+    },
+    {
+      "sentence_id": 34,
+      "text": "@CAPS1's important decision is up to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final audience-directed closing to the letter."
+    }
+  ]
+}

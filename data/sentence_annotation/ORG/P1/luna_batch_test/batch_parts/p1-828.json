@@ -1,0 +1,364 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, Computers have been an incredible help to many people as they advance in knowlege.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and opens with the essay's topic and positive position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But, many people do not think about the negative affects of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_counterpoint",
+      "reason": "Introduces the opposing side that frames the essay's discussion of advantages and disadvantages."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers make research easier to find, and they organize data well and quickly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of benefits without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers make comunication easy, but there are many negative affects as well as positive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_two_sides",
+      "reason": "Signals the essay's two-sided structure before the discussion develops communication and disadvantages."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Chat rooms on computers are a great way to communicate quickly, but they can also be dangerous.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a specific claim about chat rooms within the two-sided discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "More and more kids are spending time on computers, rather than outside excersising and communicating with friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a disadvantage but does not clearly organize or connect a larger idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Chat rooms are commonly used by kids as well as adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens a focused discussion of chat-room use by both age groups."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Kids use them to talk with friends, make plans, and catch up relatives.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the chat-room subtopic."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But kids aren't the only people that use chat rooms.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Shifts the established chat-room discussion from children to adults."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Adults use them too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a detail already signaled by the preceding transition."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Some for good, others for bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief detail within the adult-use discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Adults sometimes have chats for their work to talk with their fellow workers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the adult-use subtopic."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They can communicate easily what has been done and what needs to be done at the office such as what bills have been paid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the workplace example without a distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "This is a good way for workers to know whats going on outside of the office.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the workplace example and closes that chat-room use case."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There, are many other useful advantages of computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Moves from the chat-room discussion to a broader group of computer advantages."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Some other advantages of computers are the computers functions.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_subtopic_signal",
+      "reason": "Announces a category of advantages but does not establish a clear, distinct grouping for the following examples."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers are good for finding information quickly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins a recognizable information-use group that the next sentences develop."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Computers are useful to find information for school projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the information-use group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Computers can also take that information, and organize it on graphs, and computer programs such as microsoft powerpoint.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the information-use group with a related example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Other pluses about computers, are that they can teach hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces another distinct advantage after the information-use discussion."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Typing can help majority with this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the hand-eye-coordination point."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Typing is also another advantage.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim within the advantage discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If people don't have great pendmanship, they can use a computer to type essays, homework, and school projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of typing's usefulness."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This makes reading the assignment easier for the student as well as the teacher.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Explains the result of the typing example and rounds off this advantage group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "There are many advantages to computer, but there are also disadvantages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_transition",
+      "reason": "Clearly shifts from the advantages developed in the preceding section to disadvantages."
+    },
+    {
+      "sentence_id": 25,
+      "text": "More and more kids are spending is their free time on the computer, instead of ouside exercising.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a disadvantage within the newly signaled section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This is causing kids to become less active.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding disadvantage."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Being in a chat room all day is also a disadvantage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces another disadvantage within the disadvantages section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Kids today are using a new language in chat rooms as well as texting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a detail of the chat-room disadvantage."
+    },
+    {
+      "sentence_id": 29,
+      "text": "They are using abrevations for words and phrases, such as \"idk\" for \"i dont know\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example within the language concern."
+    },
+    {
+      "sentence_id": 30,
+      "text": "This language is damaging how kids read and write.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "States the consequence and completes the language-concern group."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Although chat rooms on computer can be useful, they can do also be dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Returns to the earlier chat-room topic and introduces its danger as a further disadvantage."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Kids as well as adults go into chatrooms and talk to other people, saying invalid information about themselves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the setup for the chat-room safety concern."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Such as age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific detail to the safety concern."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Some adults go into chat rooms and pretend to be a teenager.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the safety discussion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "They talk to kids until they find out something like an address, phone number, school, and district.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example of online danger."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Once they got information like that, they can find out many other things about kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the safety explanation."
+    },
+    {
+      "sentence_id": 37,
+      "text": "this is extremely dangerous and unfortunately, it does, and has happened.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Emphasizes the real-world consequence and closes the extended safety discussion."
+    },
+    {
+      "sentence_id": 38,
+      "text": "As you can see there are many advantages as well as disadvantages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a move from the body discussion toward the concluding position."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I believe, if people can find a balance between them, people will agree more about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restates_position",
+      "reason": "States the essay's balancing position as part of its conclusion."
+    },
+    {
+      "sentence_id": 40,
+      "text": "In my opinion computers are handy, but dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_summary",
+      "reason": "Summarizes the two-sided position developed across the body."
+    },
+    {
+      "sentence_id": 41,
+      "text": "If kids are more careful online, and spend more time outside than on the computer, there would be less controversy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding recommendation without a distinct structural function beyond the established position."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Parents would be less concerned about their childs safety and health if kids only used computers for homework, and were safe about who they talk to online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concluding recommendation with supporting detail."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Also, what kids say in profiles.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_fragment",
+      "reason": "Introduces an additional point in the conclusion but leaves its relationship to the preceding sentence unfinished."
+    },
+    {
+      "sentence_id": 44,
+      "text": "If all of this happened, there would be a balance, and I think people would be less drasticly over a period of time, and people would be more comfortable.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Returns to the balance idea and provides an essay-ending conclusion."
+    }
+  ]
+}

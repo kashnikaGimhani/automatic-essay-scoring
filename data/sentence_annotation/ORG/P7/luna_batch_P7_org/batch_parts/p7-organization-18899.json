@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the topic but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Being patient can get you want and I gonna tell you a story about how I got what I wanted by being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the story’s patience-and-reward idea, which the scooter request and eventual outcome develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It @DATE1; two weeks before my birthday I asked for a male scooter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the birthday timeframe and request that motivate the refusal, waiting, and eventual fulfillment."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was told I was too young for one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The refusal creates the obstacle that leads to the narrator’s disappointment and subsequent waiting."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Of course I was upset",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the refusal without establishing a distinct structural change."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was furious.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an emotional reaction to the refusal but does not advance or redirect the event sequence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I waited a few days, but I didn�t get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the waiting period and establishes that the initial interval does not fulfill the scooter request."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I waited another week",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the established waiting period by a distinct interval before the birthday outcome."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I still didn�t get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "States the continued lack of fulfillment after the additional week, carrying the unresolved request toward the birthday."
+    },
+    {
+      "sentence_id": 9,
+      "text": "When my birthday came, (@DATE2) I finally got my matai scoot!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier scooter request and waiting sequence with the anticipated birthday outcome."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was so happy!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Gives the reaction to receiving the scooter, completing the outcome of the developed episode."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That�s why people should be patient because you might get what you ask for!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the story’s fulfilled request to the opening patience-and-reward idea as a concluding reflection."
+    }
+  ]
+}

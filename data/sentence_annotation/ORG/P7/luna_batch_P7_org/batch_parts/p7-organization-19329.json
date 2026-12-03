@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient in gym class today for my shill test, I did great in got @NUM1 out of @NUM1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the gym-class test and its result, establishing the experience developed through the later waiting details."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We have @NUM3 biols in my class so it was quiet the wait also when it was my town it took a half of a minute to do it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds classroom and timing details, but their relationship to the larger sequence is too unclear to establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We wasted all have on the shill will and I was waiting to play dodge-ball all have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the test-time episode by connecting the time spent on it with waiting to play dodge-ball."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It starts because we didn�t get to play dodge-ball.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the preceding mention of waiting to play dodge-ball by stating that the class did not get to play."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I pretty much wasted my invite have on the shill test and it starts will tests my story, the end.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the test and the time spent on it, bringing the account back to its opening experience as it ends."
+    }
+  ]
+}

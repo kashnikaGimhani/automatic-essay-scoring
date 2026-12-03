@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Ok some books can be really offensive and some magazines can be bad like this one sports magazine i read talked about some atheletes and their accidents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_initial_idea",
+      "reason": "Introduces a qualified position and starts the first example-based idea group."
+    },
+    {
+      "sentence_id": 1,
+      "text": "like one article was talking about @PERSON1 playing basket ball and he had the stomach flu and he was having a hard time playing cause he had to use the bathroom alot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "'I mean who would want to let the world know that they used the bathroom on themselves'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the example but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "thats bad!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the magazine example before the essay moves to a different concern."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And another thing why do libraries have books that have sexual things in them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_opening",
+      "reason": "Signals a distinct second concern and shifts the discussion to sexual content in library books."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Theres quiet a few books that are like that for an example theirs this book called 'wake' and its about a girl who gets pulled into other peoples dreams like there was this girl who had a dream and it was sexual i thought wow why is this book in here.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example and explanation for the second concern without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It also had alot of cursing in it i enjoyed it but i think it should be removed from the librarie.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details and a recommendation within the same book example, without distinctly advancing or closing the idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Cause theres kids that arent of age so they should'nt read them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a reason for the recommendation but does not independently establish a structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "i dont know thats all i have to say right now other then look at what your kids read theses days you might get upset",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Signals an ending and turns to a final appeal to readers about their children's reading."
+    }
+  ]
+}

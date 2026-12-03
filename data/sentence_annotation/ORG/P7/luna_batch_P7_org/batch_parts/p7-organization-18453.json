@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am going to write a story about a tim e that I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patient experience the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When I was eleven, on @DATE1 my mother was due to have her baby.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the anticipated birth that motivates the excitement and subsequent events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I couldn�t wait",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Introduces anticipation of the birth, which the next sentence reinforces."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was so excited.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a feeling that reiterates the anticipation without creating a distinct structural step."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We went to the doctors officeand we shifted into her room.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account from awaiting the birth to arriving at the room where the events unfold."
+    },
+    {
+      "sentence_id": 5,
+      "text": " (me and  @CAPS1 my mom�s best friend) and @CAPS2 her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an unclear participant detail without establishing a distinct connection or progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When we got into the room my mother was having contractions,she was yelling, screaming and squeezing my dads hand.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the room arrival into the labor episode that prompts the narrator’s reaction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I got scared while she was yelling and I didn�t want her to get hurt.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mother’s distress during labor to the narrator’s fear and concern."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I walked out of the room and me and @CAPS1 went and got the baby @PERSON1 her first dress.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the response to the labor scene with a new action involving getting the baby’s first dress."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The baby came home",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the narrative from the birth episode to the baby’s return home."
+    },
+    {
+      "sentence_id": 10,
+      "text": " she was always crying  ",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the ongoing challenge at home that leads into the narrator’s lesson about patience."
+    },
+    {
+      "sentence_id": 11,
+      "text": "thats when I learned to be patient holding babys .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the baby’s crying at home to the narrator’s concluding reflection on learning patience."
+    }
+  ]
+}

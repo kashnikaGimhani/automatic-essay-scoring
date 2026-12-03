@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I believe that people spend too much time on the computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "States the writer’s overall position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If people spend hours on the computer it will result in bad eye sight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They don�t get enough exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another claim but does not clearly organize the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "most teens aren't getting home work done because of this @CAPS1",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces homework as a new reason, then the next sentence returns to eyesight rather than developing this point."
+    },
+    {
+      "sentence_id": 4,
+      "text": "people sit on the computer for countless hours their eye sight is slowly going bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_reason_scattered",
+      "reason": "Returns to the eyesight point after the homework reason has begun, scattering the reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The bright lights of the screen make your eyes unclear state say more people lose eyesight from looking of a computer than they would by staring at a light.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail about the eyesight claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Sitting down in front of the screen you aren't down in front of the screen you arents getting any exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the exercise claim, though it does not clearly organize the essay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You mostly just move your hands and fingers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the exercise point."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If people dont exercise for at least @NUM1 minutes a day, we will all become week.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the exercise point."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Lastly, your teenager probably do their homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a final, distinct reason after the eyesight and exercise points."
+    },
+    {
+      "sentence_id": 10,
+      "text": "while they are in his or her room they've most likely all the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the homework point without a distinct organizing function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "if they spend too much time on the computer they are more likely to fail their classes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the homework-related consequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "which means they will most likely stay back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the consequence within the homework point."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In other words, people spend too much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restatement_closure",
+      "reason": "Restates the central position as a concluding signal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If we continue this most people will lose eye sight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence after the restatement without a distinct organizing role."
+    },
+    {
+      "sentence_id": 15,
+      "text": "if citizens keep sitting there then we will became unhealthy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another consequence to the closing claims."
+    },
+    {
+      "sentence_id": 16,
+      "text": "And lastly, more teens want do homework and wont succeed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final consequence but does not provide a clear new structural function."
+    }
+  ]
+}

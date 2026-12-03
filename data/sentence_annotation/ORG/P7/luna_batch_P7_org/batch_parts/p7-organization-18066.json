@@ -1,0 +1,144 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day it was a cool new game that came out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the game that becomes the focus of the boy’s later efforts."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was a kid that had volume @NUM1, @NUM2, @NUM3, and @DATE1, but they said this is the hot volume.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background about the game without a distinct effect on the events that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The kid asked his mom for @PERCENT1 @CAPS2 said �what for?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the boy’s effort to obtain the game and leads into his explanation to his mother."
+    },
+    {
+      "sentence_id": 3,
+      "text": "� @CAPS1 said �so I can buy this cool new game.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the boy asks his mother for money, connecting the request to the game introduced earlier.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS1 said �so I can buy this cool new game.�"
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 said �@CAPS3 your father and I have to pay bills and buy food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives the reason the mother cannot provide the money, developing the obstacle to the boy’s goal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 said �@CAPS4 I understand,� in a dissaponting voice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the boy’s response to his mother’s refusal before the story moves to his father."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS8, when the boys hard working father walked through the door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces the father’s arrival, setting up the boy’s next request after his mother’s refusal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The boy said �@CAPS5, could I please get @NUM4 ???, so I can buy this game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the effort to get the game by presenting the boy’s request to his father."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The father said �@CAPS6, I know how much you want this game, but I�m sorry I need to help your mother pay bills.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The father’s financial reason explains the second refusal and motivates the boy to find another way to earn money."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The @CAPS6 said �@CAPS4 I understand.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the boy accepting the refusal before the grandmother’s offer creates a new opportunity."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS8 the boy�s grandmother called and said I need someone to cut my law for @NUM5�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the job that gives the boy a way to earn money for the game after his parents cannot pay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The boy grinned and said � I�ll be right over there.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the boy accepting the grandmother’s offer, leading directly to mowing the lawn."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS1 mowed the lawn with excitement.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries out the job accepted in the previous sentence before the boy receives money and heads to the store."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When @CAPS1 got the @NUM5??? @CAPS1 went right to the game store and when @CAPS1 arrived the line was @DATE1 blocks long.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects earning money to reaching the store, where the long line creates the next waiting challenge."
+    },
+    {
+      "sentence_id": 14,
+      "text": "His grandmother said �well you gatto have patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Links the long line to the story’s patience theme and frames the boy’s need to wait."
+    },
+    {
+      "sentence_id": 15,
+      "text": "�@CAPS10 as the boy was next in the line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the line-waiting episode to the boy being next, following the grandmother’s advice about patience."
+    },
+    {
+      "sentence_id": 16,
+      "text": "To be continued�",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Ends before the boy’s wait or purchase is resolved, leaving the established line-waiting challenge unfinished."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@CAPS1 on hurry up,� my friend said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces someone urging the speaker to hurry, setting up the following reply about patience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "�I know, be patient,� I said.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds directly to the friend's urgency and introduces the patience idea developed in the next sentences."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Being patient means that you are understanding and tolerant.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general definition but does not distinctly connect or organize the later bathroom episode."
+    },
+    {
+      "sentence_id": 3,
+      "text": "A patient person experiences without complaining.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim about patience without a distinct structural role in the episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "One day, we had a basketball game away at a different school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the setting and occasion for the subsequent bathroom events."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My team and I all went to the bathroom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the established game-day situation into the bathroom episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was the last one to go into a stall.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the bathroom sequence by establishing the speaker's place in it before the others leave."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They all left and one girl stayed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the bathroom episode from the speaker entering the stall to the others leaving and one girl remaining."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Being patient is all ways a good thing",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Shifts from the bathroom episode to a general judgment without connecting it to what happened there."
+    },
+    {
+      "sentence_id": 9,
+      "text": " have you ever heard something like �Patience is a virtue?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_reflection_integration",
+      "reason": "Continues the general reflection with a rhetorical question rather than relating the episode to the patience idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": " Well if you don�t get used to it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Ends with an incomplete thought that does not resolve or reconnect to the bathroom episode."
+    }
+  ]
+}

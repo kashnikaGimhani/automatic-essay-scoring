@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I don't believe that any certain materials, such as books, music, movies, magazines, etc; Should be removed from the libraries shelves, because any thing can be offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position on removing materials from libraries and gives the essay's organizing issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "What if someone needed to resourch about the @NUM1?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a distinct research-access reason that the next sentence develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well they really won't be able to, if all the books about @NUM1 were taken off the shelves, only bacause someone found it offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Completes the research-access point by explaining the consequence of removing those books."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now days, everything is offensive to somebody.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a broad supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For this, people need to understand that it is what it is, and if you were not appart of that problem, then what do you need to worry about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the broad claim but does not clearly organize or resolve an idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "This day and age is evil all around the world.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from offense and censorship to a sweeping claim about evil without establishing its connection to the preceding point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There are going to be things happening that are going to make people feel a little offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general supporting statement without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Just like all the earthquakes around the world, I know that there is some people offensive about that, but what if somebody was in college, and they wanted to learn more about what happened, so maybe they can get a group of people, and make there lives better.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The earthquake example returns to the research point but does not clearly integrate its proposed group action with the argument about library materials."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People are hurting and I understand that, but us people are not here to judge, we are here to help the poor, and the sick, get by with what they have, and just help them see that there is a way out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interruptive_digression",
+      "reason": "Moves into helping the poor and sick without connecting that discussion to the censorship argument, interrupting the progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "With all this said I don't believe that we should remove the books, music, movies, and magazines off the shelves in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the opening position and closes the essay with a clear conclusion."
+    }
+  ]
+}

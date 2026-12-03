@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "First off, I do like censorship laws to an extent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens with a qualified position that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "However, the government cannot ban everything that they deem innapropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated position without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think it depends more on what the family deems innapropiate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related qualification to the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I do not think they should have any completely inaccessible areas in libraries for children of younger ages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct argument about children's access that the following sentences develop."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I believe that the viewer should have a family member's consent to view said content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the access argument with a consent condition."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I also believe that if the content is not relative to the viewers interests, then they should just not look at it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related qualification about individual choice."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They are not required to look at it so if they do not like it, then they do not look at it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding point about choosing whether to view material."
+    },
+    {
+      "sentence_id": 7,
+      "text": "However, if the library does not consent to holding the books, music, movies, magaines, etc., then they do not have to and the viewer can go somewhere else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Moves from individual viewing choices to the library's discretion over what it holds."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And if they do have the books, music, etc., then they can put limits and ratings on them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the library-policy discussion with a related condition."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But I do not think that an adult could go in and complain about innapropriate material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a related claim about adults objecting to library materials."
+    },
+    {
+      "sentence_id": 10,
+      "text": "As I said before, if they do not like it, then they are not required to look at it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reopens the earlier no-obligation-to-view point without advancing the library-policy argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I actually think that the government should not tolerate parents whining and complaining about the content of different materials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct argument about parents' objections, developed by the following sentences."
+    },
+    {
+      "sentence_id": 12,
+      "text": "One parent should not have the ability to take away others' privilages to books, because they deem it innapropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the argument against one parent's objection limiting others' access."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Just because they do not like the content, does not exclude all others from enjoying it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates and explains the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Also, if a library does have an age restriction on certain materials, then appropriate acts of discipline should be taken for the viewer of said materials.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the earlier age-access discussion after the parent-objection argument, creating a late shift between idea groups."
+    },
+    {
+      "sentence_id": 15,
+      "text": "However, if the viewer has an adult family member with them and has their consent, then I think they should be able to view the material, regardless of ratings.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Ends by adding a new consent exception to the returning age-restriction point, leaving that qualification without a concluding synthesis."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One of the most patient time I have ever had was in downtown @LOCATION1 at one of the greatest @CAPS1 places around @CAPS1 poupules!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patient experience and its location, which the following sentences develop as a wait for food."
+    },
+    {
+      "sentence_id": 1,
+      "text": "As I my dad and friend waited at our  table, @CAPS2 were very hungry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the waiting situation and hunger that explain the difficulty and patience developed next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It had been @NUM1 minutes scince @CAPS2 orderd, but I stayed patient as much as I was mad and hungry I stayed indefatigable for my food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The elapsed wait and hunger establish the challenge, while the narrator's continued patience develops the central experience before the food arrives."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Finaly  it came and I was satisfied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "The food's arrival resolves the earlier wait and hunger, completing the episode."
+    }
+  ]
+}

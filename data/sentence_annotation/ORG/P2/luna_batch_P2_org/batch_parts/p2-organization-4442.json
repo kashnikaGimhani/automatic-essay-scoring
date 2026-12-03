@@ -1,0 +1,172 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A few months ago I was at the local library searching for the perfect book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdotal_introduction",
+      "reason": "Opens with a library experience that sets up the essay's central example."
+    },
+    {
+      "sentence_id": 1,
+      "text": "After an hour of searching I decided on one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was happy with my choice as I checked it out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary detail within the opening anecdote."
+    },
+    {
+      "sentence_id": 3,
+      "text": "As I anxiously started reading my book, I found language, drug abuse, and sexual content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the experience that supports the position but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "As a teenager, I do not want or need to be exposed to any innapropriate material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a response to the anecdote without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "No one should be exposed to that, and because of that experiance, I believe that censorship in libraries is a must.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_from_anecdote",
+      "reason": "Connects the opening experience to a clear central position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Due to sexual content, drug abuse, and vulgar language, one must be seventeen to purchase a ticket for a rated-@CAPS1 movie.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces a distinct comparison that begins the essay's policy argument."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I believe that since that is true for movies, it should also be true for books, magazines, and music.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_comparison",
+      "reason": "Explicitly extends the movie comparison to the library materials at issue."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS2 literature is not necessary and innapropriate for any age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim to the argument without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The world exposes certain literature to children, and then is shocked when they see children in jails, gangs, and other horrible situations.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about children's exposure without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The world has set their standards too low, and the children of todays society are following after our footsteps.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Shifts from the material's content to a broader concern about societal standards and children."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Author, Katherine Paterson once said,     '...if I have a right to remove that book from the shelf-that work I abhor-then you also have exactly the same right so does everyone else.'",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weakly_integrated_citation",
+      "reason": "Introduces a quotation whose stated point about shared removal rights does not clearly develop the preceding concern about standards and children."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS2 quote shows the impact that people have on generations to come.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_quote_integration",
+      "reason": "Its explanation links the quotation to generational impact but does not resolve how that point supports the censorship argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Everyone has their own opinion and @CAPS2 is mine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restates_position",
+      "reason": "Returns to the writer's stance after the quotation and marks a transition toward the closing appeal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "As a daily newspaper reader, I could not quiet my voice any longer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_audience_address",
+      "reason": "Frames the argument as a public intervention by a newspaper reader."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I had to step-up and say something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the public-voice framing without a distinct organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I am apart of a generation that is being affected greatly by the world in a negative way.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal claim within the closing appeal without a distinct structural effect."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The first step to changing that is to set the standards high.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_recommendation",
+      "reason": "Moves from the stated problem to a proposed first step."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Protect the future generations and censor what children are allowed to be exposed to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "action_recommendation",
+      "reason": "Develops the proposed response into a direct recommendation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Situations will become better when libraries choose to censor and remove offensive materials from shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_claim",
+      "reason": "Connects the recommendation back to library censorship and provides a concluding rationale."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If libraries censor materials, then next time I wnat to find the perfect book, I will.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_closure",
+      "reason": "Closes by returning to the opening search for a book and ties the anecdote back to the proposed action."
+    }
+  ]
+}

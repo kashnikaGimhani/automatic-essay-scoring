@@ -1,0 +1,491 @@
+[
+  {
+    "essay_id": 19527,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 3,
+    "essay_text": "@NUM1. Last, year I had to go to the doctor on my birthday. So after I came home from school I left right back out. When we got there we had to wait in the lobby. There were crying babys every where, we still had to go to the movies, and shopping. @NUM2. There were still to many people in front of me. I started to get mad. Finally, they called my            name. I was so happy I didnât know what to do.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "source_aggregated_rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 1.5,
+      "reference_rubric_levels": [
+        1,
+        2
+      ],
+      "reference_level_type": "between_levels",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "@NUM1.",
+        "start_char": 0,
+        "end_char": 6,
+        "proposed_label": "NEUTRAL",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The masked numbering token is not independently a narrative relation; the doctor visit continues across it.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 1,
+        "text": "Last, year I had to go to the doctor on my birthday.",
+        "start_char": 7,
+        "end_char": 59,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "The birthday doctor appointment establishes the situation developed by the departure from school, the lobby wait, and eventual name call; a discernible organizing thread characterizes the [1,2] reference interval.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "19527_p1"
+        ]
+      },
+      {
+        "sentence_id": 2,
+        "text": "So after I came home from school I left right back out.",
+        "start_char": 60,
+        "end_char": 115,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Leaving again after school locates the doctor trip in time; this intermediate step is ordinary chronology.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "When we got there we had to wait in the lobby.",
+        "start_char": 116,
+        "end_char": 162,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "Arrival at the doctor leads directly to waiting, which is prolonged and eventually resolved by the name call. This recoverable sequence characterizes original levels [1,2], particularly level 2 logical sequencing.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "19527_p2"
+        ]
+      },
+      {
+        "sentence_id": 4,
+        "text": "There were crying babys every where, we still had to go to the movies, and shopping.",
+        "start_char": 163,
+        "end_char": 247,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The crying babies and still-pending movies and shopping give the waiting room episode pressure, but these plans are background rather than a substantial unfulfilled narrative promise.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 5,
+        "text": "@NUM2.",
+        "start_char": 248,
+        "end_char": 254,
+        "proposed_label": "NEUTRAL",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The second masked numbering token does not interrupt the recoverable waiting-room sequence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 6,
+        "text": "There were still to many people in front of me.",
+        "start_char": 255,
+        "end_char": 302,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The crowded queue extends the already established wait without starting a new episode.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 7,
+        "text": "I started to get mad.",
+        "start_char": 303,
+        "end_char": 324,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Annoyance follows from the continued wait; the local reaction is understandable but not independently decisive of the organization level.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 8,
+        "text": "Finally, they called my            name.",
+        "start_char": 325,
+        "end_char": 365,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The name being called resolves the delay introduced in the lobby and sustained by the queue; this logically linked endpoint is diagnostic of the [1,2] interval through original level 2 sequencing.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "19527_p3"
+        ]
+      },
+      {
+        "sentence_id": 9,
+        "text": "I was so happy I didnât know what to do.",
+        "start_char": 366,
+        "end_char": 408,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The narrator’s happiness follows from finally being called, completing the emotional response, though it adds little new structural organization.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "19527_p1",
+        "sentence_id": 1,
+        "text": "go to the doctor on my birthday",
+        "start_char": 27,
+        "end_char": 58,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "The initial appointment is the destination reached after school and the setting of the later wait. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "19527_p2",
+        "sentence_id": 3,
+        "text": "we had to wait in the lobby",
+        "start_char": 134,
+        "end_char": 161,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "This sets up the wait that ends when the narrator is called. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "19527_p3",
+        "sentence_id": 8,
+        "text": "they called my            name",
+        "start_char": 334,
+        "end_char": 364,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The call directly resolves the established wait in the lobby and queue. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "The full school-to-clinic-to-wait-to-call chronology is recoverable and largely clear, despite aggregated gold 3 (reference [1,2]). No dependable organizationally negative SUPPORT was found; possible gold–evidence mismatch merits human review. Masked numbering is not treated as evidence of interrupted organization. The unrealized movies/shopping plans are situational background, not a demonstrable abandoned major episode."
+  },
+  {
+    "essay_id": 18265,
+    "prompt_id": 7,
+    "split": "source_dev",
+    "trait": "organization",
+    "gold_score": 4,
+    "essay_text": "@DATE1 one, day I was at the store with my sister and my mom thair were people coting, runing in each other and yelling âget out of my wayâ. That made me mad and every one else but like every one else I was not yelling at the overwellmed people. It was almost christmas I seen why every one was geting so mad. We were all trying to just mind are own bussnie. But for some reson people dust made everyone else mad so thatâs when patience came in. After all we got out and when home. Thatâs why you should have patience.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "source_aggregated_rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 2.0,
+      "reference_rubric_levels": [
+        2
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "@DATE1 one, day I was at the store with my sister and my mom thair were people coting, runing in each other and yelling âget out of my wayâ.",
+        "start_char": 0,
+        "end_char": 144,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The crowded Christmas-shopping scene sets up the rude behavior that provokes the narrator’s response and the later appeal to patience; the event relation follows original level 2 logical sequencing.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18265_p1"
+        ]
+      },
+      {
+        "sentence_id": 1,
+        "text": "That made me mad and every one else but like every one else I was not yelling at the overwellmed people.",
+        "start_char": 145,
+        "end_char": 249,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The shoppers’ pushing and shouting produce anger, but the narrator does not shout back; this contrast develops the initial conflict in a logical way consistent with original level 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18265_p2"
+        ]
+      },
+      {
+        "sentence_id": 2,
+        "text": "It was almost christmas I seen why every one was geting so mad.",
+        "start_char": 250,
+        "end_char": 313,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The approach of Christmas supplies a plausible reason for the crowd’s agitation; this background connects but is not alone decisive of level 2.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 3,
+        "text": "We were all trying to just mind are own bussnie.",
+        "start_char": 314,
+        "end_char": 362,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "Trying to mind their own business continues the restrained family response, without adding a new major stage.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "But for some reson people dust made everyone else mad so thatâs when patience came in.",
+        "start_char": 363,
+        "end_char": 451,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "underdeveloped_event",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "The narrative moves from irritation and minding their own business to saying patience “came in,” but never shows a further choice or interaction establishing how patience changed the situation before the family left. The main scene remains sequential, but this important response-to-outcome connection is not fully clear, differentiating original level 2 from level 3.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18265_p3"
+        ]
+      },
+      {
+        "sentence_id": 5,
+        "text": "After all we got out and when home.",
+        "start_char": 452,
+        "end_char": 487,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The family leaves and goes home after the conflict; the departure is chronologically recoverable though the precise resolution of the conflict is not elaborated.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 6,
+        "text": "Thatâs why you should have patience.",
+        "start_char": 488,
+        "end_char": 526,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "basic_conclusion",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The final lesson refers back to the shoppers’ behavior and narrator’s restraint; it is generic rather than independent diagnostic evidence.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18265_p1",
+        "sentence_id": 0,
+        "text": "people coting, runing in each other and yelling",
+        "start_char": 72,
+        "end_char": 119,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The crowd disruption establishes the conflict answered by restraint. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18265_p2",
+        "sentence_id": 1,
+        "text": "I was not yelling at the overwellmed people",
+        "start_char": 205,
+        "end_char": 248,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "causal_connection",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "high",
+        "reason": "The narrator’s restrained response contrasts with the earlier shouting. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "18265_p3",
+        "sentence_id": 4,
+        "text": "so thatâs when patience came in",
+        "start_char": 417,
+        "end_char": 450,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "NEGATIVE",
+        "organization_feature": "underdeveloped_event",
+        "rubric_component": "Organization and connections between ideas and/or events are logically sequenced.",
+        "confidence": "medium",
+        "reason": "The asserted change to patience is not concretely developed between the continued anger and leaving. Applicable rubric: Organization and connections between ideas and/or events are logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "The core shopping-conflict sequence is logical. The statement that patience “came in” lacks a clearly developed new response before departure; this level-2 versus level-3 clarity distinction is interpretive and merits review. This negative is not about spelling or story sophistication."
+  }
+]

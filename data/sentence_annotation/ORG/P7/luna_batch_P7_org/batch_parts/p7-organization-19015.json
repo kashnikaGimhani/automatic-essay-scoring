@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I have had to be patient a few times in my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the broader patience theme before the essay narrows to a specific airport experience."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some times we have  to be patient at the doctors, waiting for new game  and movie releases.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_transition",
+      "reason": "Gives general examples of waiting that set up the shift to the particular experience introduced next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "but I am  going to tell you about a time I had to be patient at an airport.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_preview",
+      "reason": "Announces the airport episode that the following sentences develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "One time I had to be patient at an airport.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the airport episode announced in the preceding sentence without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The problem wasent waiting for the plane to arive or the line for our ticket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Clarifies what the airport difficulty was not, narrowing the setup before explaining the actual cause of the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We had to wait because all the planes were down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Identifies the reason for the airport delay, developing the problem introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "We had to sleep there overnight.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the consequence and duration of the grounded planes, advancing the delay into an overnight stay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I was being as patient as I could but my grandma didn�t like how we had to wait over an hour just to get into the food court and then another hour just  to get our food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the overnight airport wait with a further food-court delay and contrasts the narrator’s patience with the grandmother’s reaction."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It was very crouded and it took all patience to not get angry at all the other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the crowded conditions to the narrator’s effort to remain patient during the established wait."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Some examples of how i was feeling oxbout  my patients is picture being at the doctors, long car rides, or maybe even waiting for a test score and there are many other things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Shifts from the developed airport episode to a list of other waiting situations without connecting them to what happened at the airport."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Make sure you work on patients  and stay calm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers general advice about patience but does not distinctly organize or connect the preceding episode."
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience, whats the first word that comes to your mind when you hear that word?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central topic and frames the following reflection on waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Waiting?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Names waiting as the idea that the next sentence connects to patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I know that�s the main word in my mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the opening question about waiting to the announced story about being patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Here is a story when I was very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Previews the personal patience story that the testing episode develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Every kid dreads meap testing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the testing situation that becomes the challenge in the story."
+    },
+    {
+      "sentence_id": 5,
+      "text": "it was @DATE1 and we have to be completely silent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds the time and silence requirement that establish the circumstances of the testing challenge."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It�s hard enough to be quite.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the difficulty of the silence requirement before the added challenge of sitting near friends."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But it�s harder when your next to your friends, and your a girl.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Builds on the difficulty of being quiet by identifying circumstances that make it harder."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We had to do meap writing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the testing episode to the writing task that the following sentence describes."
+    },
+    {
+      "sentence_id": 9,
+      "text": ", writing is the most wrost for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the writing task is especially difficult within the testing episode.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "writing is the most wrost for me."
+    },
+    {
+      "sentence_id": 10,
+      "text": "But when I was done I felt really good and quiet for everyone else.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Moves from the difficult testing task to its completion and the narrator's resulting quiet behavior."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That�s the story when I had to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by referring back to the patience story introduced before the testing episode."
+    }
+  ]
+}

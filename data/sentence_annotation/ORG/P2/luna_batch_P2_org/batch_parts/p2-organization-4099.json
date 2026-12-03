@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libraries are community centers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens with a broad claim that frames libraries as valuable community resources."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Children and adults go to libraries to check out new books that could give them new experiences and information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Develops the opening by identifying the experiences and information that library books provide."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If libraries took out books because they were inappropriate or offensive, then young adults and adults would never recieve those new experiences.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_claim_to_consequence",
+      "reason": "Links the possibility of removing books to the loss introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Libraries require all sorts of books to make it a qualified library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If libraries censor their books, then other materials might start vanishing as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another consequence but does not distinctly organize or connect the essay's ideas."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Most young adults read about books that are about adventure, mystery, or love.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a new body idea about young adults' reading interests before the mystery-book example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A person could find a mystery book with a serial killer for a main character offensive, but you can't rewrite the book for one person; futhermore, take that book completely off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Moves from the example of potentially offensive content to the argument against altering or removing the book."
+    },
+    {
+      "sentence_id": 7,
+      "text": "That book is public property.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief supporting assertion without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If the library took that mystery book off the shelf, then the library is taking away the experience of another young adult reading it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the example's claim but does not independently establish a structural transition or closure."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One teenager's thoughts do not account for other teenagers' thoughts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the reason group by generalizing from the example to the competing perspectives of young readers."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Libraries that take away offensive or inappropriate books might influence other multi-billion dollar industries to second guess their work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct argument that censorship could affect industries beyond libraries."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The movie industry, for example.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_signal",
+      "reason": "Identifies the movie industry as the first example of the broader argument introduced just before it."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The movie industry might second guess the directors or actors/actresses they are hiring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie-industry example without a separate organizing function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Actors and actresses have a large influence on many teenagers and children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context for the following illustration without distinctly changing the organization."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Imagine if a child's favorite actor disappeared from future movies; that child would be left without a role model.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the preceding point but does not independently organize the essay's progression."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The affects of censoring books and magazines go way beyond the libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Summarizes the broader implication of the movie-industry example and bridges to another industry."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Music artist might also be affected.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals a second, distinct industry example that develops the preceding claim about effects beyond libraries."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Rappers curse and swear in their music because it is how they voice their opinions and personal experiences.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting detail within the music-industry idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "For example, @ORGANIZATION1, a famous rapper.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_example_integration",
+      "reason": "Introduces an example but leaves it as a fragment, requiring the next sentence to supply the relevant explanation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "He curses in his music because it's how he shows his emotion in an event.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies the explanation needed to connect the named rapper to the music argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If music publishers wouldn't publish him because his work is offensive, then he would lose his job and career.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the censorship consequence within the music-industry example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This is how people in today's society make their living; by providing entertainment to other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Broadens the individual example into a concluding point about livelihoods, completing the music-industry group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Libraries have no right to take away any books from other children and adults.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Returns to the central position and begins the essay's concluding synthesis."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Authors know what they are writing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the conclusion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They write it because it shows emotions and feelings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting explanation without independently organizing the conclusion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It is the same thing with music artists and screen-play writers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrates_prior_reasons",
+      "reason": "Connects the authors in the conclusion to the music and film creators discussed in earlier body groups."
+    },
+    {
+      "sentence_id": 26,
+      "text": "If movies were all about unicorns the movie industry would fall apart quickly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an illustrative claim within the concluding discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Libraries, as a whole, need to think about the bigger picture before they extinguish books, experiences, thoughts, and hard work",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends with a recommendation that returns to the censorship issue and gathers the essay's concerns into a final statement."
+    }
+  ]
+}

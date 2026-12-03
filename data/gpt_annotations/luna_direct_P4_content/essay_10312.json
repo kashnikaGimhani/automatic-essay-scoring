@@ -1,0 +1,43 @@
+{
+  "annotation_order": 67,
+  "essay_id": 10312,
+  "gold_score": 0,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 0,
+  "content": 0,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 0,
+  "language": 0,
+  "narrativity": 0,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 0.0, 'language': 0.0, 'narrativity': 0.0, 'style': nan, 'voice': nan, 'overall': 0}",
+  "essay_text": "I think the author ended the story with that sentence because every winter all or most plants die off, and during the spring the would have to start all over in growing this plant.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think the author ended the story with that sentence because every winter all or most plants die off, and during the spring the would have to start all over in growing this plant.",
+      "start_char": 0,
+      "end_char": 180,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misinterpretation",
+      "reason": "Misreads the ending as showing the hibiscus must be regrown after winter, although Saeng expects it to survive and bud in spring.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

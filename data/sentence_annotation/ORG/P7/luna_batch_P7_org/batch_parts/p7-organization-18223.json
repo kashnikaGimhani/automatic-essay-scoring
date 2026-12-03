@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Waiting for my child was the longest @NUM1 hours of my life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the prolonged wait for the child that the following events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had been in the waiting room for nearly the whole time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds duration and setting without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The nurses kept giving me updates, to calm me, to no avail.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Introduces the nurses' repeated updates and their failure to ease the narrator's anxiety, leading into the next response."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So I @CAPS1 out a smoke to ease my nerves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The word “So” connects the unsuccessful reassurance to the narrator's attempt to manage the anxiety."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I didn�t know if my wife, or our baby would live.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "States the central uncertainty behind the narrator's fear during the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Would it live happy?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a worry about the baby but does not create a distinct structural connection or stage."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I just @CAPS1 a puff of smoke, and waited for hours",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns from the worry to the narrator's coping action and extends the established wait."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I sat, shutting out the rest of the world to shield my own thoughts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting episode by showing the narrator withdrawing to manage his thoughts."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Would it be picked on?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another worry about the child within the established waiting episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I sat, ignoring the nurses pleading, trying to reassure me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the narrator's response to the ongoing wait, contrasting the nurses' reassurance with his continued withdrawal."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Would it shut life out?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another anxious question without establishing a distinct structural turn."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I sat, waiting for my newborn child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the central waiting situation without a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My silence was broken, by a baby crying.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "The baby's cry ends the preceding silence and waiting, changing the episode's circumstances."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I rushed over to my wife�s room, to find her holding a beutiful baby girl.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier uncertainty about the wife and baby by revealing the baby and advancing to the outcome."
+    },
+    {
+      "sentence_id": 14,
+      "text": "�@CAPS1 you long enough�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "The quoted remark follows the reunion and provides a final, connected close to the waiting episode."
+    }
+  ]
+}

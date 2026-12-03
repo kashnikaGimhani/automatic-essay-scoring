@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I think Computers are a good effect in our lives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a letter salutation and states the writer’s position to open the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some of the reasons why I say this is the good to use when researching has fun games and activities, and they keep you in touch with long distant reletives.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three reason groups that the body develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First if you just been given a assignment for school or work you @MONTH1 have to type and research on what ever topic a computer is a great source of knowledge if researching something or even checking your bills, @CAPS1,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Begins the first body reason, following the preview with research and information use."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Computers are fun they have lots of games and activities for you to play and do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the research reason to the next previewed reason, games and activities."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Just think you sitting in the house on a rainy day bored out you mind and have no thing to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example within the games and activities idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Just go on your computer and play some game or just find some activities you whole family could do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the existing games and activities group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Lastly, Computers are good to stay in contact with long distant family members these days all you have to do is get a web cam and hours it up to your computer and now its they our grandma, grandpa, cousin, and uncle, or who ever is right there you can talk to them like you were on the phone with no cost.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the final previewed reason, contact with family, after developing the earlier reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In conclusion, as you can see after all I wrote computers, are good for researching, playing games or doing activities, and staying in touch with family",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recap",
+      "reason": "Signals the conclusion and recaps the three body reasons."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I @CAPS2 in my house the computer is mostly used for the web cam to see my grandma in @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "interrupted_closure",
+      "reason": "After the conclusion recap, it returns to a body detail, interrupting the essay’s movement toward closure."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Well I hope this letter changed you oppinion on this great invention, the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final audience-directed closing after the body and conclusion."
+    }
+  ]
+}

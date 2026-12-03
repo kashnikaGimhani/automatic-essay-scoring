@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once my friend @PERSON1 was very patient,he waited @NUM1  months for the xbox @NUM2 game @CAPS1 v.s @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the friend’s long wait for the game, which the following waiting and arrival develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He quietly waited day after day for the game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the established wait over time before the game arrives."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But one day after school it arrived.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier expectation by stating that the awaited game arrived."
+    }
+  ]
+}

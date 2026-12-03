@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, The question everyone is asking if computers benfit society?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and frames the question that the letter will answer."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that computers don�t because you can�t get exercise if youre always on the computers and @CAPS2's really hard to enjoy nature too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the position and introduces the exercise-and-nature reason developed later."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason comuters don't benefit society is that you aren't interacting with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason",
+      "reason": "Clearly introduces a distinct second reason, which is developed in a later idea group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "hopfully I have encouraged you to not use computers as much and go have fun with your family.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals that the letter has concluded before the promised reasons have been developed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you are always on the computer how are you going to get exercise?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_previewed_reason",
+      "reason": "Begins the body development of the exercise reason introduced in the opening."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS2's proven that more than half of united states of @CAPS1 is over weight.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail within the exercise idea group without a distinct organizational function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Exercising is more important than using the computer and knowing that you could be doing something use that you know is better wouldn't you do @CAPS2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exercise argument but does not distinctly organize or connect the essay."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Interacting with poeple is important to do because you can meet new people and if you don;t then you might learn to be shy and not make as much friends as you like",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_idea_development",
+      "reason": "Returns to the previewed social-interaction reason and establishes its body discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS2's true taht oyu can make new friends over the computer but @CAPS2's not the some meeting them in person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the social-interaction idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also if you do make a \"friends\" over the internet, you don't know if they are a stalker or a murderer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a further detail in the existing social-interaction discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I urge you to go out and meet new people and not on the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the social-interaction idea group with a recommendation tied to its discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "knowing that you are better off not using the computer and being with the poeple you like, wouldn't you do @CAPS2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal within the social-interaction discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Yes you can play games on the computer but @CAPS2 would be ebtter if you play @CAPS2 with your fmaily.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "late_new_reason",
+      "reason": "Introduces a new games-and-family point after the social section has reached local closure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "To answer the question everyone is asking I believe that computers don't benefit society at all and hopfully I have encouraged you to believe this too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the opening question and restates the position as the essay's final closure."
+    }
+  ]
+}

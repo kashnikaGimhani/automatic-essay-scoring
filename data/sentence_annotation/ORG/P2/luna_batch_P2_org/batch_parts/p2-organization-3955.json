@@ -1,0 +1,276 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Some people often go to the library to check out books,movies,magazines,etc..",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing libraries and the kinds of materials at issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But what some people might not realize is that some of the things that they have at the library might be offensive towards certain people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_setup",
+      "reason": "Introduces the offense concern that the essay's position will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that everything thats in the libraries should stay there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the essay's position after setting up the issue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Obviously the library allowed it there for some reason.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So honestly it cant be that bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the preceding claim without distinctly advancing the structure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I do not think certain things should be removed from the library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_position",
+      "reason": "Restates the position just given without introducing a new section or advancing the argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "People have to realize that that's life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a supporting assertion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There's going to be certain things that you dont like but you have to deal with it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding assertion as supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you watch tv you'll notice that there's some offensive things towards certain people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example for the point about encountering offensive material."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But no one really makes a huge thing out of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The books might be offensive to you but to someone else it could just be another book that they want to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct reason based on differing readers' reactions to a book."
+    },
+    {
+      "sentence_id": 11,
+      "text": "With no intentive purpose of offending anyone.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "This detached fragment leaves its relationship to the preceding point about readers unclear."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The library is all about learning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Opens a distinct reason group focused on libraries' educational purpose."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Everything is for educational purposes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the educational-purpose claim immediately after sentence 12 without developing the reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I've read books that I stopped and thought about for a second while I was reading it and noticed that theres some pretty harsh things in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a personal example relevant to the educational-purpose discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But i didn't complain about it, I just kept reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal example without a distinct larger structural function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Alot of books are based off of true events so no matter how offensive they are to people, you just have to think what the purpose was for the author to create this book and same thing with movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a reason about considering authors' purposes and extends it from books to movies."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So people can see what the author has to say.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an explanation for the preceding claim."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Everyone has the right to have their own opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct principle about individuals' right to express opinions."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And thats what most magazine articles are about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the opinion point to magazines as supporting detail."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Expressing what you think about a certain topic.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of what magazine articles contain."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Even in the @CAPS1 class that im in now we had to read 'To @CAPS2 A @CAPS3'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "illustrative_example",
+      "reason": "Introduces a specific classroom example to illustrate the preceding argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Some @CAPS4 @CAPS5 people might think its racist but it reallu isn't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Applies the essay's point about differing reactions to the example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The author is trying to get his point out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the explanation of the author's purpose."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Of how things use to be before white and colored people were treated the same.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "Begins as a fragment rather than a clearly integrated continuation of the author's point."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Now if you still think that is being offensive towards you or other people then thats alright.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification",
+      "reason": "Qualifies the argument by acknowledging that readers may still find the material offensive."
+    },
+    {
+      "sentence_id": 26,
+      "text": "That's why this is a free country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting explanation for the preceding qualification."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Everyone has the right to say how they feel and not get in trouble for it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the freedom-of-expression reasoning without a distinct structural function."
+    },
+    {
+      "sentence_id": 28,
+      "text": "So I hope i got the point across that it's alright for some things to be offensive towards people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay's central position."
+    },
+    {
+      "sentence_id": 29,
+      "text": "As long as thats not the whole point of what you watching or reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the concluding position."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Which i doubt it is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reinforces the qualification without changing the essay's structure."
+    },
+    {
+      "sentence_id": 31,
+      "text": "So next time your reading or watching something that is offending you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Begins a final recommendation directed to readers as the essay closes."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Think about the point that the person who wrote or made the movie were trying to get across.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_recommendation",
+      "reason": "Completes the final recommendation and ties it back to the author's-purpose argument."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Mybe by it offending you it is getting the point across.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by returning to the essay's central claim about the purpose of potentially offensive material."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In the story i am going to tell you, it involves one of my friends and myself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Announces a story about a friend but does not establish a specific situation that the narrative develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "After school one day meself and a buddy of mine went to my house for the night.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the participants, setting, and occasion for the events that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was alot of fun, we started off playing video games and laugh really hard when one of us would die in the game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the first activity and its laughter without a distinct structural effect beyond the event itself."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Then after awhile of that it was dinner time and my mom told us to get off and come eat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine chronological transition to dinner."
+    },
+    {
+      "sentence_id": 4,
+      "text": "it was really fun at dinner, we throw stuff at each other when my parents weren't looking.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the dinner activity without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was a blasted, until dinner was over and we didn't have anything to throw at each other anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the end of the dinner activity and establishes the change that leads to their next activity."
+    },
+    {
+      "sentence_id": 6,
+      "text": "But now it was time to start playing games again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next activity in the chronological sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now at this time it was about teen o'clock and we were getting really tried so we put in the movie step brother and watched it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects their tiredness to the choice to watch a movie, explaining the shift in activity."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It was the best time we had all day",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evaluates the movie experience but does not independently establish a structural relationship."
+    },
+    {
+      "sentence_id": 9,
+      "text": "we were laughing non stop at everything that was said in the movie and it was great.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes their response to the movie without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "We both loved it and really wanted to watch it the next morning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds their reaction and a future wish, which the following sentence addresses."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But before we could my friends dad was there to pick him up so that was the end of the best time with my friend and the funnyest time ever too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Closes the planned continuation by explaining that the friend's pickup ended their time together."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It was great",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Reopens the completed account with a repeated evaluation of the already-described best time."
+    },
+    {
+      "sentence_id": 13,
+      "text": "we laught non stop the whole night.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier account of nonstop laughter during the movie without adding a new development."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Now that just shows that laughter is the shortest distance between two people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Connects the concluding generalization to the shared laughter and time together described in the story."
+    }
+  ]
+}

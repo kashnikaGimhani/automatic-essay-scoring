@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, Have you ever thought about all the intresting things you can do on computers such as call people, order groceries, and read books for school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_letter_opening",
+      "reason": "Uses a newspaper salutation and an opening question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Today it seems like the world is held together by technology and I think computers are at number one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_introduction",
+      "reason": "States the writer's overall position after the opening and establishes the essay's direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "\"@CAPS1 my older sister moved to @CAPS2 it was hard to keep intuch and see eachother, but we found out about @ORGANIZATION1, which is a site where people all over can add people and chat, call, or webcam eachother, so we do that everyday and it's like she never left home.\" @PERSON2 says about the internet site @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops an example of online connection within the argument."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS4 sure @PERSON2 and a lot of others love their computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_transition",
+      "reason": "Moves from the personal connection example to a broader point about people's use of computers."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Studies show that @NUM1 out of @NUM2 people get more done in the day online @PERSON1 says \"everyday my day is shortened because my @CAPS3 because while at work I can order my groceries and have them delivered by four o clock @CAPS1 I arive home from work I can make doctor apt, school apts and schedul meetings all with one touch/click where ever I go, instead of looking on the calander or picking up the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces and develops a distinct convenience/productivity reason with an example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@PERCENT1 of couples today say they met online via twitter, facebook, myspace or aol.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_anchor",
+      "reason": "Introduces a separate reason—meeting people online—after the productivity discussion."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The internet is great for meeting new people because you @CAPS4 eachother and get to know one another or look at their profile pictures and things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the online-meeting reason without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You cand find peolple just like you online and after a while the two of you are friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the existing idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I have some of my best friends online through a mutual friend's page and it's a sucessful friendship today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example within the online-friendship discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Even schools took education to the web, with all books from a class avalible at home online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_anchor",
+      "reason": "Signals and introduces education as another distinct area of computer use."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Students can even check grades online now and recieve comment from teachers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the education idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So now students are pushed to use the web at home and at school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_group_closure",
+      "reason": "Draws together the preceding school examples into a concluding point for that idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I hope I have opened your mind a little to understand the internet is not all bad, and people spend so much time on them now because everything has moved to the web like school, stores, food, even tv you name it the web has it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like an essay conclusion, but the essay then restarts with further body discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Personaly I spend about an hour or two on the web chating, studying, watching tv.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides personal detail after the apparent conclusion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "After I might go walk or play my @CAPS5 but i'll still conected to the web because the @CAPS5 picks up on wi-fi connections.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example rather than establishing a distinct structural relationship."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So I think computers let you open up and connect with others and get other things done on the web.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Returns to the central position and summarizes the essay's main reasons."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I hope by now you feel the same",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a final appeal to the reader that closes the persuasive letter."
+    }
+  ]
+}

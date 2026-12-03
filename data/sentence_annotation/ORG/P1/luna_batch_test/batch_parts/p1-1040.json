@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @PERSON1, @CAPS1 name is @PERSON2 and I am here to give you @CAPS1 opinions about computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Addresses the reader and establishes the letter's purpose before the supporting points."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are fun and educational.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reasons",
+      "reason": "Sets up the two broad ideas that the following discussion develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They have lots of websites for games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail within the discussion of fun websites."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Such as portaportal, @NUM1.com, they have safe fun games for kids under @NUM2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples supporting the games point without a distinct structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They also have educational websites that help you with your work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_second_reason",
+      "reason": "Moves from game websites to the educational side of the opening claim."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Such as google.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the educational-websites idea."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Ask your question.com these websites have all the info on things you need help with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of educational websites rather than establishing a separate structural connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They also have @CAPS2, facebook.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transitions_to_new_reason",
+      "reason": "Signals a shift from educational websites to social-networking uses."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Yes I know there has been rumors about people threatening over chats.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "acknowledges_counterpoint",
+      "reason": "Introduces a counterpoint within the social-networking discussion before responding to it."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But other than that your able to chat with your friends instead of waiting for your mom to get off the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "responds_to_counterpoint",
+      "reason": "Connects directly to the preceding concern and returns to the benefit of chatting."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS2 lets you meet new people without having to tell them who you are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the social-networking discussion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS1 opinion is that computers are safe in different occassions but are also very fun & educational.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the overall opinion and closes the letter after the supporting points."
+    }
+  ]
+}

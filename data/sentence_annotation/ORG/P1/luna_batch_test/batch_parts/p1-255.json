@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper editor, Computers have been a great advancement in technology, but some people think otherwise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with the topic and differing views."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is a great thing to have some people say but others think it is a hazard to health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background detail to the opening without a distinct structural role."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think it is an excellent thing to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer's position before the supporting reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I have come up with @NUM1 reasons to support my opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Signals that supporting reasons will follow."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers help you keep in touch with distant friends and/or family, they assist you in research, and they even let you do shopping.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the three reason groups developed in the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Firstly, if you have any relatives or friends that live far away computers have websites such as aol or facebook & myspace that you can use to keep in touch with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Signals and begins development of the first previewed reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Most of them are free to create an account so you don't need to worry about monthly bills for them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the first reason group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So this is a lot better than driving and paying gas for visiting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with a supporting comparison."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Computers even have webcams for video chat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the first reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "With video chat you can see each other & talk at the same time, thats amazing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the video-chat example without changing the organization."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Secondly, you can search the web for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Clearly moves to the second reason previewed in the body."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you have a project and you need more information than books give you then just use google or ask.com.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the research reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "You can easily find the details and information you need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting detail to the research reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "All this takes is just a couple minutes, which is alot better than reading for an hour or time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the research group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Lastly, if you really want something or need it just shop online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_group",
+      "reason": "Signals and begins the final reason previewed in the body."
+    },
+    {
+      "sentence_id": 15,
+      "text": "For example if you are a really cool toy that you want to buy for your daughter or son, but its not for sale in stores then buy it off the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the shopping reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "They even ship your item fast.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the shopping example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I like buying off the internet.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a personal statement within the shopping section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "When I really wanted a bike I saw my mom end up getting it for my birthday.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the shopping section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In conclusion, computers are very handy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and begins a summary judgment."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If you need information, talk to someone, or buy something its got it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_summary",
+      "reason": "Recaps the three body reasons in the conclusion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I use computers a lot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal detail within the concluding section."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I think they are very great to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_position",
+      "reason": "Ends by reaffirming the opinion stated in the introduction."
+    }
+  ]
+}

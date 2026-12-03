@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient is when I was going skating.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the skating outing that the following waiting episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "And I was waiting for my mother to come pick me up from @CAPS1 @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the pickup situation that gives context to the later mistaken time and extended wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I told my friends \"yu ll need a ride\" and I made a mistake and told my mother  the wrong time period it  was @NUM1 and I told my mom @NUM2 and had to wait a whole @NUM3 hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the mistaken pickup time to having to wait, developing the situation introduced earlier."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I am writing a letter to you to explain why I think computers are not good to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a letter opening to state the topic and the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My three supporting reasons are that if you are on the computer all the time there's a chance that you might gain weight and becom obese.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Begins a preview of the reasons that the body develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You would rather be on the computer than to hang out with your family, and lastly you won't have any friends to talk to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the preview of the family and friendship reasons, which appear later in that order."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Please read on to hear my story.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Invites the reader to continue but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First of all if your always on the computer your not going to get up and go outside for a little because it won't be important to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_reason_sequence",
+      "reason": "Signals and begins the first body reason from the preview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also your going to have to eat and when you get exited your going to want to eat more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then you'll start getting overweight because you don't want to exercise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with a related detail."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Secondly, you would spend less time with your family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_reason_sequence",
+      "reason": "Clearly starts the second body reason, following the previewed order."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You would think that your going to hang out with them later.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the family reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So then you play more and get addicted.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the family reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So then you and your family would grow apart.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the consequence within the family reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And you would be lonely because you gave up your family just so you can play a game on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the family argument without introducing a new organizational step."
+    },
+    {
+      "sentence_id": 12,
+      "text": "For my last reason on this matter is that you wont have friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_reason_sequence",
+      "reason": "Signals the final body reason, matching the preview’s sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I think you won't have friends because if your on the computer all the time you wont even bother to go to the park to play or go to the gym, to try to get into sports then you won't meet anyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the friendship reason with supporting explanation."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The only friends that you would most likely have is friends on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the friendship reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That you will never meet in real life and won't socialize to the about there life and to hang out with.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the point about online friends; it does not create a distinct structural disruption."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In conclusion I think it is not a good idea to have a computer because you can become obese, you will spent less time with your family, and you won't have any friends to talk to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Signals closure and recaps the three reasons in the same sequence as the preview."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I hope you enjoyed this letter and take it into consideration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a courteous final closing to the letter."
+    }
+  ]
+}

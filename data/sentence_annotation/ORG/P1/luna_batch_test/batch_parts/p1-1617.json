@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I feel that the people using computers benefits our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a newspaper salutation and establishes the writer’s position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I feel this way because computers give people the ability to learn about far away places: and people have educational websites, and even allow people to talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Previews the main reasons that the following body sections develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First of all computers give people the ability to learn about far away places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_transition",
+      "reason": "Opens the first body reason in the order previewed in the introduction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When I was in sixth grade I had to do a project on @ORGANIZATION1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the first reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "didn't know anything about him.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context to the example without changing the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "But, luckily we have computers so I was able to @ORGANIZATION2 on a computer and found a wodd or information on him and got an a plus on the project.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the existing reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, when I was in fourth grade I had to do a project on @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the same reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I went on a computer went on @CAPS1.com a get lots of imformation and got on a plus.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The second reason computers are benefitial to the society is because computers have educational websites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly begins the second reason, following the first reason in the previewed sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computer technologist @PERSON1 saids, \"@CAPS2 percent of the computers websites are educational.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support within the educational-websites reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I also remember when i was in seventh grade the whole class went on @CAPS3. com and were able to learn math and have fun at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the same reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Last but not the least, computers allow people to talk with other people from around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_transition",
+      "reason": "Signals and introduces the third reason in the announced progression."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Theres a website calle myspace.com and it allows me and other people to talk online around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the third reason with a related example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I asked my class and ninety percent of them go on myspace.com.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail supporting the existing example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "On the other hand the computer does have cons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_transition",
+      "reason": "Clearly signals a shift from the benefits to a related counterpoint."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Some kids go on unprohibited websites that are not for minors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a drawback within the counterpoint section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Theres a website called @NUM1.com and it has shooting and killing games that are not for kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the drawback section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Also, some people are computer addicts who stay on computers almost twenty four seven.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related drawback within the counterpoint section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Now, you know my reasons, why computers are good to the society, they give people the ability to learn about far away places and people, have educational websites, and even allow people to tlak to other people online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_and_closure",
+      "reason": "Returns to the thesis and recaps the previewed reasons to close the argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "What is your choice in these actions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "audience_closing",
+      "reason": "Ends by addressing the newspaper’s readers with a closing question."
+    }
+  ]
+}

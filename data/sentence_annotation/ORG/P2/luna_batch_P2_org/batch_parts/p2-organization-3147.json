@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "IN MY OPINION I THINK THAT SOME BOOKS PROBABLY SHOULD BE REMOVED FROM THE SHELVES IF SOME OF THE BOOKS AREW FOUND OFFENSIVE.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the position on removing offensive materials, establishing the essay’s central direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "SOME OF THE MOVIES AND BOOKS PEOPLE FIND OFFENSIVE CAN BE PRETTY BAD AND SAY NASTY THINGS AND STUFF LIKE THAT.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting claim but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "SOME MUSIC CAN BE PRETTY OFFENSIVE TOO BECAUSE IT CAN SAY NASTY THINGS AND THINGS LIKE THAT BUT NOT ALL MUSIC IS BAD..",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces music as another category of material and qualifies that claim, extending the essay’s discussion beyond books and movies."
+    },
+    {
+      "sentence_id": 3,
+      "text": "IT DEPENDS ON THE KIND OF MUSIC YOU LIKE TO LISTEN TO IF IT SAYS NASTY THINGS BECAUSE THERE IS MANY DIFFERENT TYPES OF MUSIC TO LISTEN TOO.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts from whether offensive music should be removed to listeners’ preferences and music variety without resolving how those points relate to the position."
+    }
+  ]
+}

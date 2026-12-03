@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that laughter is very important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Introduces the essay's central claim about laughter, which the following example and advice develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is very important to me because let's say that a student falls and you laugh at him just because you think its funny it's going to hurt that student.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Develops the opening claim with a hypothetical example that establishes the harm behind the subsequent advice."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think that instead of laughing at someone that you could be a good kid and ask him if he is ok and help him up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a response to the example, without a distinct additional organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "That shows that student that he really has a friend that cares about him alot and doesn't laugh at him and really cares about his best friend.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the suggested response within the example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You also can get rewarded for doing something good but to me it's really not about what I get it's the things i do to help out my peer's .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related reflection on helping others, without a distinct structural connection or disruption."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I think that we should not laugh and have a positive attitude and be mature about what we do and what we say and reacact to things like laughing at someone else.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the advice not to laugh at others after the preceding example has already established that point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I also think that if I would have fell and I got really hurt and kids would start laughing at me so thats what I learn respect the students the way that you want to be respected.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Returns to the same hypothetical harm and respect lesson, repeating the already-established rationale rather than adding a new stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So I wouldnt like people to make fun of me so why would I like to make fun of someone else if I wouldnt want them to make fun of me thats why you should treat your peers with respect.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "The concluding questions and advice repeat the respect lesson just stated, without a new resolution or development."
+    }
+  ]
+}

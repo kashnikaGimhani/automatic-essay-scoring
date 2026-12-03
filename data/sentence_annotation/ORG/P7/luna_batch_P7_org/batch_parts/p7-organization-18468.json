@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am going @NUM1 write about a time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My advocate @PERSON1 was soppese @NUM1 buy me some pens fo many of @DATE1 year as part of my @DATE1 money.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the expected purchase that motivates the later requests and waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I have been asking him everyday since then.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the earlier expectation to repeated requests over the ensuing period."
+    },
+    {
+      "sentence_id": 3,
+      "text": "�@PERSON2, @CAPS1 @MONEY1 do ur daily shopping yet�?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "A specific question advances the established repeated requests into a conversation about the purchase."
+    },
+    {
+      "sentence_id": 4,
+      "text": "�no.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The answer explains why the anticipated purchase has not yet happened."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS2.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief dialogue turn has no clear distinct effect on the episode's progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS3 said �because I want my pens @CAPS4 @DATE1 present remember the @NUM3 owe me�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The explanation links the request to the promised pens and the earlier expectation."
+    },
+    {
+      "sentence_id": 7,
+      "text": "�@CAPS5 I do but be patient�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "The reply acknowledges the request and sustains the central conflict between wanting the pens and having to wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "�@CAPS6 ok my patients is about @NUM1 fall apart.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "The response develops the waiting episode by showing the speaker's patience nearing its limit."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I have been waiting ever since.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Returns to the central waiting situation and provides a concise closing outcome."
+    }
+  ]
+}

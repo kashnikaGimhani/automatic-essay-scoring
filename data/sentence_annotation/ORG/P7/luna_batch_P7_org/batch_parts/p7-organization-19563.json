@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A few weeks ago, we had a garage sale and a mom to mom sale.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the two sales that form the setting for the later waiting, work, and outcomes."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I had to be patient because of the customers that were driving by or the mom to mom sale when we had to wait for people to come to our table.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Explains the waiting challenge at the sales and establishes the situation developed by the later events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "At the garage sale I had a lemonade sale.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an activity at the established sale without a distinct effect on the event progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Out of both sales we made a lot of money but, still we had to take some stuff home and donate it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_outcome",
+      "reason": "Reports the sales' results, including unsold items, developing the outcome of the established events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The sales were fun but, we had to go through it all and, price it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds the preparation and pricing work as a stage in the sales experience."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So we just sat there but, sometimes I was happy because the people had bought the stuff",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects waiting at the sale with the satisfaction of customers buying items."
+    },
+    {
+      "sentence_id": 6,
+      "text": "we had a lot of fun doing a mom to mom sale and a garage sale!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates enjoyment of the established sales without adding a distinct connection or stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I think that we did pretty god!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a brief judgment about the sales without distinctly organizing or connecting the events."
+    },
+    {
+      "sentence_id": 8,
+      "text": "We did sell some stuff but, some of it we still had left to pack up and take home to donate.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the earlier outcome that some items had to be taken home and donated, with little new development to move the account forward."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We hadto do a whole lot of work but I liked it a lot!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final reaction to the work without a distinct structural connection or closure beyond the preceding account."
+    }
+  ]
+}

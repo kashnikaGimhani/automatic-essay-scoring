@@ -1,0 +1,292 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I feel that negative effects of computers on people is much greater than the positive effects.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form and states the position that organizes the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers have caused a massive amount of obesity in the @LOCATION1 and that number is growing everday.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a body claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers can also be time-consuming and people could spend hours and even days on a computer without doing anything else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States another reason in the preview without further organizing the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Lastly, computers can be dangerouis to many kids and could even end up in death.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previewed_reason",
+      "reason": "Signals the third major reason in the opening sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I feel that xomputers are too harmful for society and should be stopped.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Restates the position as if concluding before the essay develops its three reasons."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Obesity is @CAPS4 of the biggest problems in the @LOCATION1 and is growing bigger everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins the obesity discussion after the opening previewed that reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Over @PERCENT1 of @LOCATION1 population is obese and computers have been a major conributer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the obesity idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Put yourself in the mind of a computerf addicy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_setup",
+      "reason": "Introduces the illustrative scenario that the following sentences develop."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It is dinner time and you are hungry, but you don't want to lose too much time off of your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the scenario introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You hurry down to the nearest fast-food store and by yourself a cheeseburger, fries, and a soda.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the obesity example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You then go back to your house and eat the food while on your computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Not only is the fast-food bad for you, but you dont even give your body a chance to burn @CAPS7 those calories and carbohydrates that you just ate by exercising.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's relationship to the obesity claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Computer addicts do this almost everyday and before they know it, they are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the obesity argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@NUM1 pounds!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding obesity statement rather than establishing a distinct organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "In addition, people who thier hand-eye coordination can do it in every other ways than just going on a",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Abruptly introduces an unclear hand-eye-coordination idea that interrupts the obesity discussion and is not developed before the next reason begins."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers contribute to a large portion of the obese population, but they also can be extremely time-consuming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_between_reasons",
+      "reason": "Bridges the obesity discussion to the time-consuming reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 16,
+      "text": "People on computers waste a huge amount of their timer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the time-use idea group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "These people stay on thier computers for hours amd sometimes they dont even realize it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the time-use claim."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They say \"@CAPS1, let my check my email.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example illustrating time spent on computers."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS1 look, I recieved a @CAPS2!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS1, let me just change my @CAPS3 acconut.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the quoted example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@CAPS4 thing thing another and @CAPS7 of a madden, @NUM2 or @NUM3 hours have already passed by.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the time-use example."
+    },
+    {
+      "sentence_id": 22,
+      "text": "People who stay on computers @CAPS7 day waste precious time could be spent with family, exercising, or finding a true love.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the time-use idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Time is sao precious in our lives and we must not waste it staying o a computer @CAPS7 day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Summarizes the time-use argument before the essay moves to the next previewed reason."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Not only can they be time consuming, computers can also be dangerous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_between_reasons",
+      "reason": "Connects the time-use discussion to the danger reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Kids around the country are being killed, raped, and bulled @CAPS7 to computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim within the danger idea group."
+    },
+    {
+      "sentence_id": 26,
+      "text": "They show thier pictures on chat sites, give away too much information, and enough.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the danger discussion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "They have a critical knocking on their front door.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the danger example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Also, those been who suicide because they were bulled on the @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail in the danger idea group."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Cyberbullying can be just as harmful.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces cyberbullying as a related subtopic within the broader danger discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "If not more harmful, than vregular bullying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the cyberbullying point rather than making a distinct organizational move."
+    },
+    {
+      "sentence_id": 31,
+      "text": "These kids fare such strong mental and emotional harm that they make bad decisions, including suicide, and @NUM4 in school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the cyberbullying discussion."
+    },
+    {
+      "sentence_id": 32,
+      "text": "In addition, there can be explicit content on the @CAPS5, including pictures and video that can harm a child's young mind",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another danger-related example."
+    },
+    {
+      "sentence_id": 33,
+      "text": "The danger of computer is so great than they should be @CAPS7 in @CAPS7 computers are too risky for whivh is why they shouldn't be a time consuming.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Jumbles a danger-based wrap-up with a return to the time-consuming argument, disrupting the progression of the danger section."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Lastly they can be extremely dangerous to children.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the danger reason after it has already been developed and summarized, restarting rather than advancing the argument."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Because of these should be banned from @CAPS7 society for the well- using of the @LOCATION1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Attempts an essay-wide concluding recommendation, bringing the argument toward closure."
+    }
+  ]
+}

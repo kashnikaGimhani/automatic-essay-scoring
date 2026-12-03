@@ -1,0 +1,388 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It all started one @DATE1 after school, when my girlfriend and I decided to make a plan to go to my house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the time, participants, and destination that frame the day's events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were not planning to walk home, we missed the bus.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the pair walks, setting up the route of the ensuing events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS6 we began to walk down the ramp from the high school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary movement in the established sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "While we were walking we got hungry.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A routine intermediate event in the sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS6 we went to the @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "We ordered a @CAPS1 and some drinks.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary scene detail before the soda incident."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@PERSON1 decided to shake up my soda @CAPS13 hand it to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the prank that drives the first mishap and its comic consequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Me not knowing what's up @CAPS6 I asked, \"@CAPS2 you shake up my soda?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue and reaction within the established prank."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS3 said, \"@CAPS4 I @CAPS2 here's mine, let's trade.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exchange without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I @CAPS2 and ended up opening the one @CAPS3 shook for real.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Pays off the soda setup by showing the prank's result."
+    },
+    {
+      "sentence_id": 10,
+      "text": "\" That was a lil devious!\" I said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A response within the scene, not a distinct organizational anchor."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS6 when I stood up to chase her and poor soda on her, I tripped and fell on some goat heads.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "The intended retaliation turns into the first physical mishap, advancing the episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": "While I was in pain, @PERSON1 was cracking up with laughter @CAPS13 said, \"@CAPS5 @CAPS6 stupid, who falls over a stump!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the immediate reaction to the fall."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS6 I got up from the ground and pulled all of the thorns out, @CAPS13 continued to walk home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the pair out of the fall episode and back toward their destination."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We were already more than half way to my house, when @PERSON1 decided to hit me in the shin and run.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Re-establishes their progress toward home and introduces a new prank that starts the next chase."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Of course not learning my lesson the first time, I chased her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the second chase to the earlier failed attempt to chase her."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I chased her for about a block and a half.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary distance detail in the chase."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Basically to my yard before I slid on mud, and @CAPS13 fell in a puddle of water.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Carries the chase to its destination and turns it into another mishap."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I thought I was going to loose it when @PERSON1 was laughing too dramaticly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the laughter during the scene."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Out of @CAPS14 were, I jumped up and was going to put her face in it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An immediate action in the chase aftermath."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS3 ended up running inside my house, and locking the door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the pursuit indoors and sets up the attempted entry."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The reason I knew @CAPS3 @CAPS2 lock it, was because I ran @CAPS6 fast to bust in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator expects to get inside, setting up the next consequence."
+    },
+    {
+      "sentence_id": 22,
+      "text": "before I @CAPS2 I turned the knob, but it didn't open though.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate action in the attempted entry."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Instead the impact forced me to fly back, and land on poop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the attempted entry with an unexpected consequence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "The bad part was that it was fresh, why, well because my back was warm in a certain spot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the immediate aftermath without changing the event sequence."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I quickly took off my shirt and threw it away, @CAPS13 headed inside to shower.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Closes the mishap episode and transitions the narrative indoors."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@PERSON1 asked me why I was going to shower, but I decided to lie to her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate exchange before the narrator reveals the reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@CAPS12 I told her what really happen, @CAPS13 @CAPS3 will laugh and make fun of me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the concealment in the preceding sentence and links back to the story's laughter."
+    },
+    {
+      "sentence_id": 28,
+      "text": "After I was done showering I asked @PERSON1, \"@CAPS7 you want to go shoot some glass bottles in the back?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Marks a clear shift from the mishaps to a new shared activity after the shower."
+    },
+    {
+      "sentence_id": 29,
+      "text": "@CAPS3 replied, \"@CAPS9 I'm down let's go!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Confirms the invitation within the new activity."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS6 I set up six bottles and was ready to shoot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Establishes the setup for the bottle-shooting episode."
+    },
+    {
+      "sentence_id": 31,
+      "text": "First @PERSON1 tried and hit four out of six.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary first turn in the activity."
+    },
+    {
+      "sentence_id": 32,
+      "text": "That's pretty good for being a girl.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief evaluation that does not alter the organization."
+    },
+    {
+      "sentence_id": 33,
+      "text": "@CAPS6 I went to replace the four bottle @CAPS3 shot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An intermediate action in the activity."
+    },
+    {
+      "sentence_id": 34,
+      "text": "As I was doing @CAPS6 @CAPS3 shot me in the butt.\"@CAPS11!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Interrupts the bottle-replacement action with a new prank and reverses the target of the mishap."
+    },
+    {
+      "sentence_id": 35,
+      "text": "I yelled and wanted to cry, but I didn't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Immediate reaction to being shot."
+    },
+    {
+      "sentence_id": 36,
+      "text": "The only thing I @CAPS2 was swore like @CAPS14 other, and aimed my gun to @PERSON1 to get her back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Makes the narrator's retaliation an explicit response to the prank."
+    },
+    {
+      "sentence_id": 37,
+      "text": "@CAPS3 was quick to run upstairs and grab my @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An action in the retaliation sequence, with no distinct structural effect."
+    },
+    {
+      "sentence_id": 38,
+      "text": "@CAPS3 said with a freaked out voice, \"@CAPS12 you come any closer I'll throw this out the window!\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Raises the stakes of the retaliation by introducing the threat to throw the item."
+    },
+    {
+      "sentence_id": 39,
+      "text": "@CAPS13 I said to her, \"@CAPS14 you won't, you know how much I paid for that!\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Dialogue continuing the threat exchange."
+    },
+    {
+      "sentence_id": 40,
+      "text": "@CAPS15 my luck shot her in the leg.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Delivers the outcome of the narrator's retaliation and the threatened confrontation."
+    },
+    {
+      "sentence_id": 41,
+      "text": "Well turns out @CAPS3 wasn't lieing bout throwing it out the window.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the just-recounted incident without disrupting its sequence."
+    },
+    {
+      "sentence_id": 42,
+      "text": "It was ok though, because I could get another one.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief explanation of why the consequence was acceptable."
+    },
+    {
+      "sentence_id": 43,
+      "text": "That @DATE1 with @PERSON1 was great, but @CAPS3 laughed at me most of the time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Gathers the day's episodes under a summary that foregrounds the recurring laughter."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I didn't care, whatever makes her happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reflection following the summary, without a distinct structural function."
+    },
+    {
+      "sentence_id": 45,
+      "text": "I really @CAPS7 like making her smile.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general reflection on the relationship."
+    },
+    {
+      "sentence_id": 46,
+      "text": "I delt with a lot of pain that day, and lost a shirt with poop.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps earlier incidents but does not introduce a new organizational connection."
+    },
+    {
+      "sentence_id": 47,
+      "text": "It's all good though, it's going to be a great memory when we look back on this day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by reflecting on the day's events as a shared future memory."
+    }
+  ]
+}

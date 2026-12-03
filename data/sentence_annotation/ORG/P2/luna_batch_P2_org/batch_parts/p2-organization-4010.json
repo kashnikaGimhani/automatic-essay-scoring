@@ -1,0 +1,332 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The library is an important place for the knowledge seeker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens by establishing the library as the subject and framing its value."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The library holds books of past and current writers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about library materials without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It also holds information on past and current events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the introductory description without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Censorship in libraries has become an ongoing debate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic, but does not independently establish a distinct structural step."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Censorship in libraries should not be allowed to avoid offenseive history, books, or newspaper articles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews the three subject areas developed in the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Censorship in libraries should not be allowed to avoid offensive history.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Narrows the previewed position to the first body section, history."
+    },
+    {
+      "sentence_id": 6,
+      "text": "One reason to ban censorship in historical events is because it would create a loss of information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces a specific historical-information reason for the first body section."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Periods like the holocaust, the genocide of about six million @CAPS1 by @LOCATION2, would eventually die with the generations that knew about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the information-loss reason with an example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The holocaust was an event that became known @CAPS2 wide during @CAPS2 @CAPS3 @CAPS4 which was a major historical event.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the preceding historical example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The slave trade would be another historical event lost to censorship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another example within the established history argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The slave trade is a major part in @CAPS5 history that helped shape the country it is today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the slave-trade example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another reason to ban censorship in historical events would be because of their importance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Signals a second, related reason within the history section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If we censor certain materials we began to forget key parts of history.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the importance reason within the established group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Keeping those historical facts poses an opportunity to teach and learn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the historical argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Censorship in libraries aimed toward historical events should not be allowed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the section position and closes the history group before moving to books."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Also, censorship in libraries shouldn't be allowed to change books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Moves from the completed history section to the next previewed subject, books."
+    },
+    {
+      "sentence_id": 16,
+      "text": "One reason is beacuse authors wrote their books how they intended them to be read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the central reason for opposing changes to books."
+    },
+    {
+      "sentence_id": 17,
+      "text": "An example is @PERSON2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example but does not itself establish a broader structural relationship."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The author of The @CAPS6 of @PERSON3 and The @CAPS6 of @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides identifying detail for the preceding example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Both books use the word @NUM1r to convey the tone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the books argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Another examample is the author of To @CAPS7 A @CAPS8, @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_example_integration",
+      "reason": "Announces another example but leaves it undeveloped before the discussion shifts back to the general reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Another reason to ban censorship in books is because that's an authors writing style.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates and clarifies the established author-intention reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The author writes a book how they want it to be read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the established reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Therefore they use the language and words of the time period they write about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding explanation by stating its consequence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@PERSON2 didn't use @NUM1r because he was racist, he used it to convey what times were like and how people talked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to and explains the earlier book example within the same argument."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Censorship in libraries shouldn't be allowed to change books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the section position and closes the books argument."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Finally, censorship in libraries shouldn't be allowed to get rid of newspaper articles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces the final previewed subject and signals the last body section."
+    },
+    {
+      "sentence_id": 27,
+      "text": "One reason is because newspapers was the way to send out information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the information-sharing reason for retaining newspaper articles."
+    },
+    {
+      "sentence_id": 28,
+      "text": "It brought peoples attention to recent happenings.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the newspaper-information reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It informed people of what was going on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the same reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Getting rid of that is just another loss of information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the preceding information details to the consequence of censorship."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Newpapers were key players in getting out information about @LOCATION3, @CAPS2 @CAPS3 @CAPS4, the assasination of @CAPS12 and @ORGANIZATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples supporting the newspaper-information argument."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Another reason to keep from censoring newpapers in libraries is because of their importance today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Signals a second reason, shifting the newspaper section from historical information to present importance."
+    },
+    {
+      "sentence_id": 33,
+      "text": "They continue to keep people informed of recent and also past events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the present-importance reason."
+    },
+    {
+      "sentence_id": 34,
+      "text": "An example is the death of @LOCATION1 and how he caused the deaths of many @CAPS13 on @DATE1 eleventh.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the present-importance discussion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Articles about views on the death penalty.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_fragment",
+      "reason": "Introduces a new newspaper topic as an unfinished, unintegrated fragment just before the section closes."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Censorship shouldn't be allowed in libraries to get rid of offensive newspaper articles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Restates the section position and closes the final body argument."
+    },
+    {
+      "sentence_id": 37,
+      "text": "The library is a homestead to the knowledge seeker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_return",
+      "reason": "Returns to the opening library theme as the essay moves into its conclusion."
+    },
+    {
+      "sentence_id": 38,
+      "text": "There, they can read about past and current events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding detail about what readers find in libraries."
+    },
+    {
+      "sentence_id": 39,
+      "text": "They can also read classics by great authors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related concluding detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Censorship should not be allowed in libraries to avoid offensive history, books, or newspaper articles.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Restates the central position and brings the three body subjects together in the final sentence."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local Newspaper I ting that computers are good because u get to learn about other people like famous people that deid a long time ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens in letter form and states the writer's position with an initial reason."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are good because u get to learn about other places like @LOCATION2, @LOCATION1, texas.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Introduces a distinct reason after the opening point about learning about people."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Learning about other places is fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief comment within the existing reason about learning about places."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Having a computer is good because u get to serf the web you could play games, see and alot of other times you will like.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Shifts to web use and bundles several activities without clearly organizing their relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You could talk to frends from far.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct point about communicating with distant friends."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Talking from mySpace or yahoo and other website that you could talk to tiferent people that you met trew the wed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples elaborating the preceding point about talking with distant friends."
+    }
+  ]
+}

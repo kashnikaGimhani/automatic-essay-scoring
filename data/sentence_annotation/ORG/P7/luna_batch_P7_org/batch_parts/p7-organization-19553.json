@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One early @TIME1 in @LOCATION2, @LOCATION1 for a @ORGANIZATION1 skating competition I completed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the skating competition and setting for the later wait to learn whether the writer advanced."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was waiting to hear if I made it to the @DATE1 part of the event.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central question that motivates the later waiting and announcement."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I had completed in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This fragment does not establish a distinct structural connection beyond the competition already introduced."
+    },
+    {
+      "sentence_id": 3,
+      "text": "it was seven in the @TIME1 when we left the rink.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places leaving the rink in time before the meal and return described next."
+    },
+    {
+      "sentence_id": 4,
+      "text": "We went get a bite to eat and went back to the rink when we were finished.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the interval between leaving the rink and returning to await the competition result."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My best friend @PERSON1 also was in the same event I competed in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Introduces the friend whose result becomes a comparison point in the following expectation and announcement."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I knew she would make it to the @DATE1, but I didn�t know if I would or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Establishes the contrast between the friend’s expected advancement and the writer’s uncertainty, building the stakes for the announcement."
+    },
+    {
+      "sentence_id": 7,
+      "text": "After a endless wait they were about to call out the people who made it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the waiting period to the imminent announcement that will answer the earlier question."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I kept saying over and over again in my head my number I was given.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes an action during the established wait without creating a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They called @PERSON1�s number.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the announcement and links the friend’s expected result to the writer’s still-pending number."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was waiting for my number to still be called, but they never called it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Resolves the anticipation of the writer’s number by establishing that it was not announced."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I had not made it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "States the outcome of the earlier uncertainty and confirms the significance of the number not being called."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was disapointed, but I couldn�t do anything about it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode with the writer’s reaction to the result established in the preceding sentences."
+    }
+  ]
+}

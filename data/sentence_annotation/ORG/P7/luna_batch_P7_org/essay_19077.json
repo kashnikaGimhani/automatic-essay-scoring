@@ -1,0 +1,82 @@
+{
+  "annotation_order": 341,
+  "essay_id": 19077,
+  "gold_score": 4,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 18,
+  "content": 4,
+  "organization": 4,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 5,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 5,
+  "voice": null,
+  "target": "{'content': 4.0, 'organization': 4.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 5.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 5.0, 'voice': nan, 'overall': 18}",
+  "essay_text": "One time I was patient was last year when I was at a amusment park in @LOCATION2 callnt cedarpaint. I was slunting in line to get to get on a amazing lollermaster called the @CAPS1 @CAPS2 @CAPS3 force. It was a very tuff ride and delitedly ?? in the ?? but it was ten hours long. Standing in the hot unbearableline hurts ,horid, ussually when in @LOCATION1",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was last year when I was at a amusment park in @LOCATION2 callnt cedarpaint.",
+      "start_char": 0,
+      "end_char": 99,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the amusement-park visit that the following sentences develop into a waiting experience.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was slunting in line to get to get on a amazing lollermaster called the @CAPS1 @CAPS2 @CAPS3 force.",
+      "start_char": 100,
+      "end_char": 201,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the line and the goal of getting on the ride, setting up the waiting situation.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was a very tuff ride and delitedly ?? in the ?? but it was ten hours long.",
+      "start_char": 202,
+      "end_char": 279,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds the ride's difficulty and duration to explain why the established wait was challenging.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Standing in the hot unbearableline hurts ,horid, ussually when in @LOCATION1",
+      "start_char": 280,
+      "end_char": 356,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the line-waiting situation to discomfort, reinforcing the difficulty described in the preceding sentence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

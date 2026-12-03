@@ -1,0 +1,300 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local news paper, I agree that technology has a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and states the position at the start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Just like other electronic devices, computers can help you with hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Plus, some people like teachers, want to get staff off the internate for their students to learn about people and places.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another claim in the opening rather than a distinct organizational anchor."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Others just want to talk to other family or friend member in other towns, states, countries, or continents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim to the opening list."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Once you read this letter, then you will understand my reasoning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Promises an explanation but does not establish a substantive progression or closure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Firstly, these technology enhanced dictionaries help you with hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first body reason and begins an ordered development of the opening claims."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Before the computer, people had lose success in writing quickly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They had to make short notes or short handed notation like w/ or.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the detail within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Nowadays people write quicker and can write full words and sentences.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same writing-related detail."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They never understood what they wrote they put it in full sentences.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the first reason without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "When you play computer games, it gives you even more hand-eye coordination,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the first reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "That was only the first three reasons.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "confusing_progression_signal",
+      "reason": "The claim about the first three reasons does not clearly match the single reason just developed, disrupting the sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Secondly, teachers use computers to get alot of school work and get information about history and geography.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Marks a second major reason and advances the ordered body discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "like an online school book, it can get information on just about anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the education and information reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It can look up when @PERSON1 was born.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a specific example within the same reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When the dinosaurs went extinct.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the information section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Fun what the government is doing now.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the same information section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "A computer can store what you learn too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the information-related discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It also has search engines that help you locate the information like @ORGANIZATION1 or @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail about accessing information."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Statistics show that more than @PERCENT1 of people on earth use search engine to find something on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides evidence within the same reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "On search engines they have websites, pictures, movies, maps and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples within the information section."
+    },
+    {
+      "sentence_id": 21,
+      "text": "That is why people use computer for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the information examples together with a concluding statement for that reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Have you ever fell like you don't want to travel across the @LOCATION2 just to see your relative.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the communication reason with a distinct new situation."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Well I have a solution to your problem.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the response to the situation but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Computers have all sorts of stuff to can fanicate to other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the claim developed in the communication section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The computer mostly uses e-mail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the communication reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "E-mail is like a letter, but put electronically.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within the same reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "It also has @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another communication detail."
+    },
+    {
+      "sentence_id": 28,
+      "text": "It is also like a letter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the communication detail."
+    },
+    {
+      "sentence_id": 29,
+      "text": "If you buy a special camera that connects to your computer you can talk to them personaly.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another example within the communication reason."
+    },
+    {
+      "sentence_id": 30,
+      "text": "You don't even have to travel to see your relatives in @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Relates the examples back to the section's travel situation."
+    },
+    {
+      "sentence_id": 31,
+      "text": "That is the last reason why computers have positive effects on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Explicitly marks the end of the final body reason before the conclusion."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Most people use computers effectively.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a concluding claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 33,
+      "text": "They get hand eye coordination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps one of the reasons in the conclusion."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Also, the learn important facts about places and people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps another reason in the conclusion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Plus they can talk to other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Recaps the final reason in the conclusion."
+    },
+    {
+      "sentence_id": 36,
+      "text": "See what I mean, computers are some and also a positive part of society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Ends by reaffirming the position after summarizing the body reasons."
+    }
+  ]
+}

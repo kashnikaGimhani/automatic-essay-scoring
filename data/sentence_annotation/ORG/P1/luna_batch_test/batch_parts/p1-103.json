@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, Have you ever been running late to a party and just realize you don't have the directions to the person's house?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Combines the salutation with an engaging opening question to begin the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever had to write a paper and there wen't any books or encyclopedias available?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Or have you ever just wanted to catch up with an old friend?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the opening questions."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 you answered yes to at least one of these questions, there is a good chance you have used a computer in your lifetime.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_to_thesis_transition",
+      "reason": "Connects the opening questions to the essay's focus on computers."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers have positive effects because they can give you quick and reliable @CAPS2 and the can be fun too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews the two main reasons developed in the body."
+    },
+    {
+      "sentence_id": 5,
+      "text": "To begin with let's go back to that example in the paragraph above.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_transition",
+      "reason": "Signals the return to the first previewed reason and begins its development."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Have you ever been running late to a party and realize you do not have the direction's to the person's house?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates an example within the first reason's discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS1 you have, there are two things you can do in that situation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the alternatives used to explain the example."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can call up the person who probably wan't answer because they're @CAPS4 fun at their party, or you can go on the computer, type the person's address in and you will have your directions in seconds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example with two alternatives within the same idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Call me crazy, but this way seems quicker more efficient and reliable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Evaluates the example without a distinct structural role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mother always says to me, \"@CAPS1 you're @CAPS4 trouble finding @CAPS2, go on the computer,\" because she knows that there is all the @CAPS2 in books on the @CAPS3, and more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting detail for the first reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And it's just one click away, @CAPS4 sold that, the computer has positive effects on you because it gives you quick and reliable @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_closure",
+      "reason": "Returns to the thesis's first reason and wraps up the discussion before introducing the next reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "In addition, computers have positive effects on you when you're trying to have fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_transition",
+      "reason": "Clearly signals the shift to the second reason previewed in the thesis."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example, @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example but does not itself establish a broader organizational relationship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS5 is used by teens and adults like, and for one reason only, to socialize with friends via computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within the second reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS1 you to another date and wait to see what your last friend's up the best thing to do would be to go on @CAPS5 and ask",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "The unclear, unfinished example interrupts the development of the socializing reason before the evidence that follows."
+    },
+    {
+      "sentence_id": 16,
+      "text": "A @ORGANIZATION1 shows that in a family of five, four of them use the @CAPS3 to communicate and socialize with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies evidence for the socializing reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Obviously, this is how computers have a positive effect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the socializing discussion to a local conclusion before the essay's final wrap-up."
+    },
+    {
+      "sentence_id": 18,
+      "text": "In conclusion, whether you're bored at home and it's a rainy day, or @CAPS1 you have to nght a research paper you saved until the last minute, a computer will be there for you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay-wide conclusion and returns to examples from the body."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Positive effects computers have - are that they are quick and reliable, and they are fun to use.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_restatement",
+      "reason": "Closes by restating the two reasons introduced in the thesis."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 I support that computers have a positive effect on people because they have so many things to do and learn on the computer, because on the computer you can look up many things like sports, animal world history and lot more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_first_reason",
+      "reason": "States the position and begins the first reason, giving the letter a recognizable starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The reason I support this is because I like to look up history about @CAPS2 and @CAPS3 pioneer who have changed humanity.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening reason with an example but adds no distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The @CAPS4 reason why I say computer effect people is because it teaches you how to type faster and know now to get certain places on the computer for example say you mom was asked you do you know how to get to a certain website to buy new furniture.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Introduces a distinct next reason, moving the body from looking up information to computer skills."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS6 third reason of how computers effect people is if say one day you had to do a project, on what happen during @CAPS2 revolution and you were one of those people that spend all their time looking up @CAPS2 revolution on the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason_group",
+      "reason": "Labels this as a new reason but returns to looking up information, overlapping with the earlier reason rather than clearly advancing a distinct idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That means that project should be real easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the project example within its idea group without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The @CAPS4 reason why I say computers affect people is because they teache better communicating skills on things like facebook and @CAPS5, because when I'm in school kids tell each other to go on there facebook when they get home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Moves to communication as another body reason and supplies a related example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I also think computer affect people because say you have a idol and wan't to look up that person for example I like football, basketball @CAPS6 idols are @PERSON1 peterson and @PERSON2 iverson, so everytime I go on the computer I look up both of @CAPS6 idols.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_return_to_earlier_reason",
+      "reason": "Returns to looking up information after developing communication, scattering a benefit already raised earlier."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS6 last reason why I say computers effect people are because they teach how to read because everytime on the computer haves something to read about no matter what it is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_marker",
+      "reason": "Signals the final reason, giving the sequence of body ideas a recognizable endpoint."
+    }
+  ]
+}

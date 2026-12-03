@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "It was a bright sunny day and there was a long line outside the airport.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the airport setting and crowded waiting situation developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People were waiting for their flight to @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Identifies the anticipated flight that motivates the extended waiting described afterward."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It has been three hours and everyone was getting impatient, but there was a young little boy in the group that didn�t seem to complain, he was very patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the boy’s patience in contrast to the group’s impatience, establishing the thread continued through later delays."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now it has to be five hours, their flight has been delayed, the sun went down, and there was a riot going on, but still the little young boy was still waiting patiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the established wait with a delay and worsening circumstances, showing the boy continuing to wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It has now been twelve hours, people begain to leave, it was midnight, and yet the boy was still waiting there and has not yet move.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the wait to a later stage, with people leaving while the boy remains."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Now there was only fifteen people left, it was dusk, and yet the boy waited there patiently.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Places dusk after the preceding sentence’s midnight, making the timeline of the continuing wait unclear."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There flight has arrived and only there was three people there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier anticipation of the delayed flight and moves the episode toward boarding."
+    },
+    {
+      "sentence_id": 7,
+      "text": "They went in the plane.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the arrival into boarding, leading into the account of what happened to the people who had left."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The other people that left saw the plane ready to take off and ran towared it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Reconnects the earlier detail that people left to the departing plane and the outcome that follows."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But they were too late and the only people who made it to @LOCATION1 was the two girls and the patient boy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the contrast between those who left and the boy who waited, completing the flight’s outcome."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The end.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A routine ending marker that adds no distinct connection or development to the episode."
+    }
+  ]
+}

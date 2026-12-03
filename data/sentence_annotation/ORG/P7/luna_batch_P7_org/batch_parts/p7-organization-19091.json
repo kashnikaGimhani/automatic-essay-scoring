@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "An warrior named @PERSON1 was waiting patiently for his sword, he was waiting for an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the warrior’s wait for a sword and its duration, setting up the waiting episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "He just sat quietly while every one was yelling.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds the contrast between the warrior’s quiet waiting and the surrounding yelling to develop the established situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He was happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reaction adds a feeling but does not establish a distinct stage or connection in the sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "All he could think of was his @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This thought supplies detail about the warrior without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He loved swords so much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "His love of swords helps explain the importance of the sword he is waiting for."
+    },
+    {
+      "sentence_id": 5,
+      "text": "He had @NUM1 as swords.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The number of swords adds background detail but does not advance or connect the events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So he was patiently to get his sword.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "It restates the established wait without adding a distinct stage or meaningful development."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Then he battled ninjas.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the warrior from waiting into a new action, advancing the episode."
+    },
+    {
+      "sentence_id": 8,
+      "text": "He went after the ninjas because they to a boy named @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives a reason for the preceding battle and introduces the boy who returns later."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then he turned them to dust.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the battle to its outcome by showing what the warrior did to the ninjas."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The sword was made of magic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the previously established sword to the warrior’s defeat of the ninjas."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Then the warrior and @PERSON2 went to school.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Moves from the battle to a school setting without explaining how this new episode follows from the conflict."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The warrior was the teacher and @PERSON2 was the student.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the school episode introduced in the preceding sentence by specifying the characters’ roles."
+    }
+  ]
+}

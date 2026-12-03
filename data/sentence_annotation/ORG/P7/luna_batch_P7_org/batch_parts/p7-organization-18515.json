@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@PERSON1 and his dad were planning on going fishing on that @DATE1 @TIME1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned fishing trip that the subsequent preparation and events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They got everything they needed fishing pots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from planning the trip to preparing for it before they leave."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Tackle box, fishing nets, bait, and lunch.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists supplies already covered by the preparation sentence without establishing a distinct structural step."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They drove down to the lake, got into their small rowboat and were off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the prepared trip into the fishing location and begins the outing."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@PERSON1's dad was the first to catch something.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the dad's early catch, which sets up the contrast with @PERSON1's later wait for a bite."
+    },
+    {
+      "sentence_id": 5,
+      "text": "He caught a ten inch small mouth bass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Specifies what the first catch was before the story explains its size and what happens to it."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was too small so he threw it back and continued fishing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the catch's small size to releasing it and continuing the fishing episode."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The lake was quiet today.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides atmosphere without changing or connecting the sequence of fishing events."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There was a small breeze in the @DATE2 air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds setting detail without a distinct structural effect on the episode."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The sun was up but it was still a little cold.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the weather without advancing the event sequence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The sat there quietly, patiently.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Establishes the waiting stage between the early fishing and the dad's next catch."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@PERSON1's dad got another pull on his line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins a second catch sequence after the earlier catch and continued fishing."
+    },
+    {
+      "sentence_id": 12,
+      "text": "He quickly reeled it in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Advances the second bite into the reveal of what the dad caught."
+    },
+    {
+      "sentence_id": 13,
+      "text": "this time he caught a twenty inch pike.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Provides the outcome of reeling in the line and continues the dad's catch sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Another one too small so he threw it back.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects this catch's small size to releasing it, repeating the established pattern of catch and release."
+    },
+    {
+      "sentence_id": 15,
+      "text": "''The fish are really biting today hu?'' said his dad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The dialogue comments on the fishing but does not distinctly advance or connect the episode."
+    },
+    {
+      "sentence_id": 16,
+      "text": "But the truth was they had been out there for an hour and @PERSON1 hadn't gotten a bite.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Contrasts the dad's catches with @PERSON1's lack of a bite, establishing the waiting challenge developed in the later fishing."
+    },
+    {
+      "sentence_id": 17,
+      "text": "They fished for another hour or so before taking a break to eat lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the wait before marking a new stage with the lunch break."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They just brought sand wiches, chips, and a few waters.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies meal detail within the already established lunch break without a distinct structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "When they were done eating they went back to fishing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Connects the lunch break to the resumed fishing that leads to @PERSON1's turn."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERSON1 casted his line as far as he could get it to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Begins @PERSON1's renewed effort after the meal and sets up his wait for a bite."
+    },
+    {
+      "sentence_id": 21,
+      "text": "He sat and waited for about twenty minutes when he finally got a tug on his line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the earlier prolonged wait and renewed casting to the anticipated bite."
+    },
+    {
+      "sentence_id": 22,
+      "text": "''I got one. I got one,'' he told his dad trying to reel his line in as fast as could.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the bite into @PERSON1's effort to reel in the fish, leading to its measurement."
+    },
+    {
+      "sentence_id": 23,
+      "text": "When he got it in the boat, they measured it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Connects reeling the fish in to the next step of finding out its size."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@PERSON1 caught a fourteen inch largemouth bass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Gives the result of measuring the fish and fulfills the earlier buildup to @PERSON1 finally getting a bite."
+    },
+    {
+      "sentence_id": 25,
+      "text": "''@CAPS1 like you caught dinner for tonight ''. Said his dad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure",
+      "reason": "The dad's comment frames the catch as a successful outcome of the wait."
+    },
+    {
+      "sentence_id": 26,
+      "text": "They stayed out about twenty more minutes then went in with a fish dinner",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the outing by connecting the successful catch to their return with dinner."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@PERSON1's patients caught him a good fish.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits patience in connection with the successful catch, tying the ending to the story's central experience."
+    }
+  ]
+}

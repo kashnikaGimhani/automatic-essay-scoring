@@ -1,0 +1,104 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day my grandfather and I went fishing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the fishing episode that the later attempts to catch a turtle develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "my grandfather always says it is important to always wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the advice about waiting that frames the narrator’s later persistence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "When we got to our fishing zone I said I wanted to catch a turtle and my grandfather said, �that will take far ever just catch some fish.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the turtle-catching goal and the grandfather’s contrary expectation, setting up the ensuing conflict."
+    },
+    {
+      "sentence_id": 3,
+      "text": "� I told him that was going to catch a turtle and that was final.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Reinforces the established goal and carries the disagreement into the narrator’s fishing attempts.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I told him that was going to catch a turtle and that was final."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When something pulling at my fishing rod I taint to pull it in and what pulled my line was a small white bass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the sequence of catches, showing that the first pull yields a fish rather than the hoped-for turtle."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The next thing that pulled on my fishing rod was a big white bass.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the established sequence with a second catch before the narrator’s later frustration."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was getting angry because there were no turtles bitting my line.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the repeated fish catches to the unmet turtle goal and motivates the significance of the next catch."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The very next thing that tugged at my line was a @NUM1 inch white bass it was the biggest fish I ever caught before but it weren�t a turtle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the catch sequence and contrasts the impressive fish with the still-unfulfilled turtle goal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "After I caught that fish I said it�s time for a break time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Marks a break after the run of fish catches, transitioning the episode to the later return of the rod’s pull."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was eating a sandwich and my grandpa was jacking around and catching fish.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Places the narrator’s break alongside the ongoing fishing, maintaining the established episode while the narrator waits."
+    },
+    {
+      "sentence_id": 10,
+      "text": "At the time I was finshing my sandwich and my fishing rod was pulling.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Connects the end of the sandwich break to a new pull on the rod, setting up the final catch."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I had to grab my fishing rod and ??? in my fish but it weren�t a fish it was a baby turtle.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the established goal by revealing that the final pull is a turtle rather than another fish."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever seen a book or magazine on a shelf that looked offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens by engaging newspaper readers with the issue the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Say, maybe some sort of book that highly deals with drugs, alcohol or even sex?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of offensive material without a distinct structural effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well, some parents don't want their kids to 'accidently' pick up this book and read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds context about parental concern without establishing a separate organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It could scar them mentally for life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a supporting concern without advancing or closing an idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Offensive books are not meant for kids or even some kids in the early teens.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the essay's first clear reason for restricting children's access."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They are too young to learn about drugs, alcohol and/or sex.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the age-based reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If a kid picks up a book about sex, which I highly doubt would be on a library shelf, what would they say to their parents?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an illustrative scenario within the existing reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "'@CAPS1, look what I found.' is exactly what the kid would say and show the book to their parent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the illustrative scenario without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The parent, in shock, could sue the library for having such an offensive book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the example but does not change the essay's organization."
+    },
+    {
+      "sentence_id": 9,
+      "text": "However, some @CAPS2 do not find books like that on library shelves offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_transition",
+      "reason": "Signals a contrasting view and begins a distinct idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It might 'provide' good information for their lives or even someone else's life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the contrasting view without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS2 are the ones who should be reading those kinds of books, not their children.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the contrasting view within the same idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It can and will mentally scar them for life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier scarring claim without developing it, interrupting the contrast with an unexplained return to the initial concern."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The library could do simple things, like for example: they could make a room just for @CAPS2 and have the offensive movies/books/magazines, ect in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation_introduction",
+      "reason": "Introduces a practical proposal that responds to the preceding concerns."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Kids can't enter unless they are @NUM1 or older.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the proposed arrangement without a separate organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "That could be a good idea because their children wouldn't be picking up those kinds of offensive books and it will keep their mind safer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Explains the proposal's purpose and completes this idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Us children are always curious to know things, especially when we are growing up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "After the proposal has been locally completed, this returns to children's access concerns without clearly connecting the new point to the preceding solution."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We'll ask about drugs, alcohol and even sex when the time is right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the curiosity point without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 18,
+      "text": "But for the library to have things like that on their shelves is just very offensive to parents and other @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Reasserts the earlier objection after the curiosity point, returning to an established concern rather than clearly advancing the argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The library staff should take action and make a separate room for @CAPS2 @CAPS3",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_recommendation_incomplete_closure",
+      "reason": "Reintroduces the already proposed separate room at the end without adding development, leaving the conclusion repetitive and unfinished."
+    }
+  ]
+}

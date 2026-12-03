@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, Computers are a usefull tool when doing a school report or something to that effect but, @CAPS2 we really need thoes computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_position",
+      "reason": "Opens in letter form and states a position that frames the essay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When using a computer for a school project @CAPS3 can be a hassel.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a complaint but does not provide a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "One of many problems people are fased with while using a computer are freazing, when doing a project and your computer frezz's @CAPS3 can be verry time consumming.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops a specific problem within the existing discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another problem is pop up's, pop up's can couse virouses, and when you computer gets a virous, @CAPS3 leads to becoming very slow.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals and develops another computer problem after the preceding problem."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Witch leads us to are next problem slowness, when a computer becomes slow @CAPS3 is verry a digital.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "Introduces slowness as the next problem immediately after the prior sentence already develops a virus causing slowness, creating overlapping problem groups."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are several problems and risks that come with a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "section_transition",
+      "reason": "Summarizes the computer-problem discussion and signals a broader set of risks to follow."
+    },
+    {
+      "sentence_id": 6,
+      "text": "One health problem is that you can become a hermet and stay inside all day because your too attached to the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins a distinct health-risk group under the broader risks introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Another problem is that you can become verry obease because your not getting any physical exersise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related health-risk detail within the group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "One risks of using a computer is that you could end up getting an fassebook, @CAPS1, or myspase, and meating some one who is protending to be some one there not and get abducted by a molester!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another risk example without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There are other alternations you could make instead of using an computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_alternatives",
+      "reason": "Signals a shift from risks to possible alternatives."
+    },
+    {
+      "sentence_id": 10,
+      "text": "One alternation is that you could go to the local library and cheak out books on your topick that your wanting information on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_development",
+      "reason": "Develops the alternatives section with its first clearly signaled option."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Another alternation is to ask teachor if she/he could leand you a class text book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a second related alternative within the established section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But the main aternation is computer to old fashon books!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes an option within the alternatives discussion without a distinct structural role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So now @CAPS3's your choice,\"@CAPS2 we realy need computers or can we live with out them?\" @CAPS3's your choice!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the opening question and closes the letter by presenting the choice to readers."
+    }
+  ]
+}

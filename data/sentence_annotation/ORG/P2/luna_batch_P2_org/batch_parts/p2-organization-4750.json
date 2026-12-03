@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There should not be sensorship on the books in the library just think of how many great pieces of literature out there that no one would be able to get there hands because they didn't reach your standards.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason_opening",
+      "reason": "States the position and begins the argument with a reason about readers losing access to books."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People wouldn't be able to reads some of their favor right books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Repeats the prior access-to-books point without developing it, leaving the argument stalled."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Would you really want to take that from the people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_prior_reason",
+      "reason": "Turns the access concern into a direct question that reinforces and connects to the preceding reason."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If my arguement did' change your mind you copuld atleast put the sensored books behind the counter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_alternative",
+      "reason": "Offers a fallback solution to the stated position and gives the essay a concluding direction."
+    }
+  ]
+}

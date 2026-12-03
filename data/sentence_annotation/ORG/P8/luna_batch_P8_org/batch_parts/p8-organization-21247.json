@@ -1,0 +1,380 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " There is a difference between right and wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general opening statement that does not yet establish a specific narrative situation."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Most of us learn from it and most of us don't.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general reflection that supplies no distinct structural link to the story."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We all have a choice either to face of @CAPS3 we have done wrong, or just lie about it and get into even more trouble then you already are.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thematic_framing",
+      "reason": "Introduces the choice between honesty and evasion that the later story and its lesson develop."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Ever wondered when you are about to do something wrong and you don't think first?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Poses the question that the next sentence directly connects to the narrator's experience."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Well this was one of those times when I wasn't thinking first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Answers the preceding question and frames the story as an instance of acting without thinking."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was nine year's old, @ORGANIZATION1, @PERSON1 and I, were playing at the park joking around, playing on the old rusted blue swing set, just having a good time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the participants, age, and setting for the incident that follows."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Nothing much to do at a park but shoot hoop's, run around, go on the monkey bar's that have ton's of bacteria on them, down the drenched slide, and play tag if we had the energy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "An extended inventory of park activities delays the car-related incident without preparing its development."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@ORGANIZATION1 see's two rusted broke down car's that look like they have been there for centuries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the abandoned-looking cars that prompt the central decision and later consequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@ORGANIZATION1 say's out of his dumb brain of his \" We should go over there and throw rocks at those car's you guy's.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the proposed mischief that sets up the group's choice and ensuing events."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I shack my head, nodding at @ORGANIZATION1 with a wide grin on my face.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An immediate reaction within the scene without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@PERSON1 say's with zero tolerance for any negatively say's \" @CAPS1 we shouldn't those car's are owned by somebody. How would you feel if someone idiot kid's came and wrecked your car's?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces a counterargument that makes the group's choice consequential and prepares the narrator's hesitation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I think for a second, well he does have a point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator considering the warning before the group decides what to do."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I would flip my chicken if some idiot kid's did that to my car.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates the narrator's reaction to the warning but does not independently advance the structure."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We are all looking at each other thinking @CAPS3 to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief pause in the decision sequence without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Sixteen minutes go by and still nothing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Marks the continued pause but does not establish a meaningful transition or development."
+    },
+    {
+      "sentence_id": 15,
+      "text": "With my idiot brain i say \" @CAPS2's, do those car's don't belong to anyone? They don't even look like then can move, look's like they have been sitting there sense the dinosaurs were here.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "The narrator's rationalization changes the group from hesitation toward acting on the proposal.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "With my idiot brain i say \"@CAPS2's, do those car's don't belong to anyone? They don't even look like then can move, look's like they have been sitting there sense the dinosaurs were here.\""
+    },
+    {
+      "sentence_id": 16,
+      "text": "@PERSON1 walks off and mumbles to him self \" @CAPS3 idiot kid's I already know they're going to get into trouble.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Signals the expected trouble immediately before the remaining pair proceed to the cars.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@PERSON1 walks off and mumbles to him self \"@CAPS3 idiot kid's I already know they're going to get into trouble.\""
+    },
+    {
+      "sentence_id": 17,
+      "text": "@ORGANIZATION1 and I look at each other like we just saw a ghost.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary reaction between the decision and their movement toward the cars."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We finally start heading towards the rusty broken down car's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves the story from deliberation into the consequential action at the cars."
+    },
+    {
+      "sentence_id": 19,
+      "text": "On the way there with @ORGANIZATION1's clumsy feet trip's over a piece of wood.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A minor incident on the way that does not materially shape the event sequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Finally get to the two rusty broken down car's, I pick up a rock.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Places the narrator at the cars and begins the central act of damaging them."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I think for a second to ask me is this okay?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief internal reaction during the action without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 22,
+      "text": "should I be doing this?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the narrator's momentary hesitation without independently advancing the structure."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Just with pure pressure and the guilty conscience, I threw the rock.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's social pressure and misgivings to the decision to throw the first rock."
+    },
+    {
+      "sentence_id": 24,
+      "text": "One after the other, just kept on throwing rocks, pipes, car parts, logs, and beating it with a gigantic metal pipe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the initial act into sustained, escalating damage to the cars."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@ORGANIZATION1 and I leave, now we are exhausted we take a break and look at @CAPS3 we have done to those rusty broken down car's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shifts from the damaging episode to its aftermath and prompts the description of the result."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The two car's look like the just been hit with a tornado.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Shows the consequence of the preceding damage before the laughter and later discovery."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@ORGANIZATION1 and I just start laughing our head's off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Places the prompt's laughter within the immediate aftermath of the destructive act."
+    },
+    {
+      "sentence_id": 28,
+      "text": "We kept on laughing almost until we were about to wet our selves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the same laughter episode without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 29,
+      "text": "There was @CAPS1 one around and @CAPS1 one saw us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Establishes the apparent absence of witnesses, which makes the later encounter with the owner consequential."
+    },
+    {
+      "sentence_id": 30,
+      "text": "At least that's @CAPS3 we thought.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Marks the boys' mistaken assumption, setting up the later revelation that the owner has found them."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Was about four day's later and back at the park @PERSON1 and I, and @CAPS1 sign of @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves the narrative forward in time and returns to the park for the next encounter."
+    },
+    {
+      "sentence_id": 32,
+      "text": "About to go home from the park a tall, blond, old, big feet, lady walk's up to us and asks us out of @CAPS1 @CAPS4 \" @CAPS4 do you to live?\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the unexpected question that begins the discovery of the boys' involvement."
+    },
+    {
+      "sentence_id": 33,
+      "text": "We were just kid's at the time and I say without even thinking one tiny bit \" I leave right down the street, it's the second to the last house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The narrator's unthinking answer supplies the information that enables the owner to find his home."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I'll show you if you would like?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted offer without a separate structural contribution."
+    },
+    {
+      "sentence_id": 35,
+      "text": "The lady with big feet reply's \" @CAPS5 that would be great, thanks.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An ordinary conversational response within the encounter."
+    },
+    {
+      "sentence_id": 36,
+      "text": "@PERSON1 and I start walking home just wondering why did that lady want to know @CAPS4 we live?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides the boys' reaction as the encounter continues, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Get around the block and we see that lady's car in front of my house.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Reveals the connection between the lady and the narrator's home, answering the question raised in the preceding sentence."
+    },
+    {
+      "sentence_id": 38,
+      "text": "@PERSON1 and I look at each other and I knew @CAPS3 he was thinking.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Signals the boys' recognition of the impending consequence before the narrator states the friend's thought."
+    },
+    {
+      "sentence_id": 39,
+      "text": "@PERSON1 was thinking that I'm screwed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the friend's interpretation of the discovery, following the anticipatory exchange."
+    },
+    {
+      "sentence_id": 40,
+      "text": "The lady with the big feet ended up being the owner of those two rusty broken down car's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the earlier uncertainty about the cars' ownership and the lady's purpose."
+    },
+    {
+      "sentence_id": 41,
+      "text": "I didn't know @CAPS3 to say or do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An immediate reaction to the revelation without a distinct structural role."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Just the thought going through my mind that was telling me I'm screwed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the narrator's reaction to the discovery without advancing the resolution."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Never been so grounded and whooped hard in my life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the punishment that follows the revelation as part of the outcome."
+    },
+    {
+      "sentence_id": 44,
+      "text": "If there are some lesson's of @CAPS3 @ORGANIZATION1, @PERSON1, and I have learned it would be don't touch anything that is not yours, be respectful of @CAPS3 is not yours, treat everything with respect even if it's not yours, and not to be idiot kid's again.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "The lesson repeats the same instruction about respecting others' property in several formulations."
+    },
+    {
+      "sentence_id": 45,
+      "text": "This has shown @ORGANIZATION1, @PERSON1 and I right from wrong, telling the truth, face @CAPS3 we have done wrong, and think about doing something before your actions get's you in trouble.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "The final sentence restates the preceding lesson about right and wrong and repeats the opening's framing without meaningfully extending the conclusion."
+    }
+  ]
+}

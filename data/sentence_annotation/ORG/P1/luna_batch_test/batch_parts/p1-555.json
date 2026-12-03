@@ -1,0 +1,252 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper, I heard you were discussing if more and more people using computers was a benefit to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and establishes the issue for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe that @CAPS4 has a negative affect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position that the following body sections develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They get to interact with people who arent safe, they spend less time exercising and they get into more trouble thean before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three reasons that are developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Spending more time, online in chat rooms causes people to meet preditors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins development of the first previewed reason, unsafe online interactions."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Take my friend @PERSON5 she was online one day when a man started to talk to her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the online-safety discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "She thought he seemed acceptable when he said he was @NUM1 and a model.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the ongoing example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "She flirted with him on and on, day after day until one day her friend logged on and found out the man was really @NUM2 and a pervert.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@PERSON5 @CAPS1 the only on that this has happened to @NUM3 out of @NUM4 people in chat rooms say they have been lied to like this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim to the online-safety argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Website designer @PERSON2 say, \"More and more people everyday are falling for lies over the @CAPS5 and getting in sticky situations like getting asked to meet the person.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting testimony within the same reason group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS1 the saying \"@CAPS2 talk to strangers?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical remark to the online-safety discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Spending all your time sitting down on the computer means less time outside exercising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly shifts to the second previewed reason, reduced exercise."
+    },
+    {
+      "sentence_id": 11,
+      "text": "At triputs, this girl @PERSON4 wasnt in shape enough to stay up with the players.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the exercise discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Instead of being our practicing like the rest of us, she was in her house talking on facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 13,
+      "text": "She wasnt prepared when @CAPS4 came, time to show what you had so she didnt make the softball team.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example’s account of its consequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The next year she made captain because she was out training everyday before the big day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example’s outcome within the exercise section."
+    },
+    {
+      "sentence_id": 15,
+      "text": "She's not the only one with a laziness problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "generalization_transition",
+      "reason": "Broadens the individual example into the section’s wider claim."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@NUM5 out of every @NUM6 americans are couch potatoes and choose to go online than to stay in shape.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds evidence to the exercise reason group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Nutritionalist, @PERSON1 says, \"This generation is worse than the last. They complain when they cant do something but thats because instead of going outside, they're on their butts watching @CAPS3 or online.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting quotation within the exercise section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@CAPS4's a breath of fresh air, what do you have to loose?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_transition",
+      "reason": "This abrupt, unclear remark interrupts the exercise discussion without clearly connecting it to the next reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Kids seem to get in alot more trouble online then they ever have on the streets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins the third reason previewed in the introduction, increased trouble."
+    },
+    {
+      "sentence_id": 20,
+      "text": "They're out posting threats, dissing each other, sending personal messages or pictures and worst of all sometimes hurting someone so bad they commit suicide one year.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples supporting the newly introduced reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The neighbor was more popular than this lady's daughter so she created this person online that the neighbor fell for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a specific example within the online-trouble discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The online \"guy\" began trashing the teenage girl so bad she ended up hanging herself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the example’s consequence within the same discussion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "People, including singer @ORGANIZATION1 have been caught in sexting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example related to online trouble."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@CAPS4's embarrasing, innappropriate and against the law yet @CAPS4 still happens.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the preceding example within the same reason group."
+    },
+    {
+      "sentence_id": 25,
+      "text": "These people are not alone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "generalization_transition",
+      "reason": "Signals a move from individual cases to broader evidence about online trouble."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@NUM3 out of @NUM4 people have gotten in big trouble through the @CAPS5.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies broader evidence within the third reason group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Governer, @PERSON3 says, \"@CAPS5 and phones are destroying this society. Theres too much real life drama already.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a quotation supporting the online-trouble argument."
+    },
+    {
+      "sentence_id": 28,
+      "text": "@CAPS6't you see something wrong with all of this?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_conclusion",
+      "reason": "Connects the developed concerns to the writer’s concluding appeal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "My opinion on @CAPS4 all is that we should use the computers less before we all start interacting with people that will scare us, become couch potatoes, and get into huge trouble.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Restates the position and brings together the three reasons previewed in the opening."
+    },
+    {
+      "sentence_id": 30,
+      "text": "@CAPS4's really not worth the damage of getting scared, hurt, lazy, or taking your own life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final evaluative statement that closes the argument."
+    }
+  ]
+}

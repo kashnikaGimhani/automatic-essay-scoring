@@ -1,0 +1,82 @@
+{
+  "annotation_order": 228,
+  "essay_id": 21476,
+  "gold_score": 4,
+  "prompt_id": 8,
+  "trait": "organization",
+  "essay_set": 8,
+  "overall": 28,
+  "content": 6,
+  "organization": 4,
+  "word_choice": 6,
+  "sentence_fluency": 6,
+  "conventions": 6,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": null,
+  "voice": 6,
+  "target": "{'content': 6.0, 'organization': 4.0, 'word_choice': 6.0, 'sentence_fluency': 6.0, 'conventions': 6.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': nan, 'voice': 6.0, 'overall': 28}",
+  "essay_text": "One time I was sick, and I told my mom \"I need to get some ice tea\" so I get up and go to the freezer. Suddenly my throat gets irritated and I feel the need to cough, so I do and instead of coughing on the side I do it right into the ice bucket. And it just so happens that my mom was standing next to me, and she says \"@CAPS1 god! son what was that?\" so we started laughing. It was ironic because the germs would be preserved in the ice box it was funny I was keeping my germs alive and my mom used that ice.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was sick, and I told my mom \"I need to get some ice tea\" so I get up and go to the freezer.",
+      "start_char": 0,
+      "end_char": 102,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the illness and need for ice that set up the later incident.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Suddenly my throat gets irritated and I feel the need to cough, so I do and instead of coughing on the side I do it right into the ice bucket.",
+      "start_char": 103,
+      "end_char": 245,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Builds the incident from the cough to the mishap that drives the story.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "And it just so happens that my mom was standing next to me, and she says \"@CAPS1 god! son what was that?\" so we started laughing.",
+      "start_char": 246,
+      "end_char": 375,
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate reaction and laughter without a distinct additional organizing effect.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was ironic because the germs would be preserved in the ice box it was funny I was keeping my germs alive and my mom used that ice.",
+      "start_char": 376,
+      "end_char": 509,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preserved-germs explanation and the mother's use of the ice after already introducing that irony.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

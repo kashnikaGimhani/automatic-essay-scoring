@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper: @CAPS1 you think computers are great for everyone?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and opens with a question that introduces the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think computers are one of the greatest inventions ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer’s position after the opening question."
+    },
+    {
+      "sentence_id": 2,
+      "text": "What's really great about them is how much you can learn from computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "You can learn hand-eye coordination, learn about faraway places, and talk online to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews the three ideas developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Surely, read on to see why computers are very important to us all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Invites the reader to continue but adds no distinct structural contribution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Many people think that computers are bad for our mind, but actually they're not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a counterclaim without establishing a major organizational section."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When on computers you can learn hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Begins development of the first reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can be able to type well and very fast after a while and improve your eye sight by reading your writing or notes for a paper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details within the hand-eye coordination discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Lastly, you can even have fun, relax, and type out your papers for reports.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds examples within the body but does not clearly establish a separate structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Definitely, read on to see what computers can @CAPS1 too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reader prompt without a clear organizing relationship to the following reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They're a lot of faraway places that have their own specil way of showing you a great time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Shifts to the next previewed reason, about learning about faraway places."
+    },
+    {
+      "sentence_id": 11,
+      "text": "On the internet, that have a list of vacation spots or places that grab your attention to visit.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example within the faraway-places discussion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "They give you details on why to visit it and a fair price.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the same idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Think about it, would it be cool to visit a great place, like @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers an example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Without a doubt, continue reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A reader prompt that does not itself organize the body."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Have you ever wanted to play outside but it was raining or your friends were not around.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets up an example for the online-friends discussion."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Well, on the computer you can talk online to your friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Introduces the third previewed reason and connects it to the preceding setup."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You can see how their doing or what their doing and still have a good time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-friends idea with a supporting detail."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Not to mention, you can even make new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the same idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Lots of kids and teens go online to make new friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Surely, you should agree that computers are great.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a move from the body toward the concluding position."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I think computers are very unique and important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Restates the writer’s position as part of the conclusion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "That's why so many kids to adults use it the computers so much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "They use it to learn hand-eye coordination, learn about faraway places, and talk online to other.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Returns to the three reasons previewed in the introduction, summarizing the body."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Thank you for reading my paper local newspaper.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a closing directed to the newspaper reader."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, my name is @PERSON1",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper salutation and begins a letter-style introduction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am @NUM1 and I go to naylor school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Personal background detail without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I am writing to you convince that computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the letter's purpose and establishes the essay's position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Please read the following reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_preview",
+      "reason": "Signals that the body will present reasons supporting the stated position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers have a positive effect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Repeats the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Your able to communicate with people all over the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting claim within the body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When my brother goes on the computer he get's to talk to my family in @LOCATION1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the communication reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I like to use skpye because when we talk to family in @CAPS1.R we use a webcam to keep in touch with my family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related communication detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "They teach hand eye coordination and help me in ping-pong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_progression",
+      "reason": "Moves from communication to another distinct reason supporting the position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It help me wacth the ball in computer and I do the same in the wreak.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the hand-eye coordination reason with an example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You have lot's of access to different information, my mom found a job in the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines broad access to information with a job-finding example without clearly integrating their relationship."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Everybody have access to weather or news,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another detail about access to information."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some say it's a lack of exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Shifts from benefits to a contrasting concern, marking a new idea group."
+    },
+    {
+      "sentence_id": 13,
+      "text": "People get addicted to the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concern within the contrasting idea group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Some can get obese and mess with your love life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further details within the concern group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "These are the reasons why I belive computers are good for society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding summary of the reasons and restates the position."
+    },
+    {
+      "sentence_id": 16,
+      "text": "This is why people should agree that advance in technology.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the appeal without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Technology keeps on upgrading.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_restart",
+      "reason": "Introduces a new, undeveloped point after the essay has already signaled its conclusion."
+    }
+  ]
+}

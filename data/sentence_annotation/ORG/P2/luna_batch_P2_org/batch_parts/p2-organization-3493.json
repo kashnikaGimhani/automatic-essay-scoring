@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think books that have nudity, curse words, or gang related violence should be put in either a adult shelf or taken off for good.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position and frames the essay around what should happen to the materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They show kids stuff they shouldnt see or do when they get older.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the stated concern but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They just arent appropriate.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the preceding concern as a broad claim without advancing the reason, stalling the short progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "No childeren should know about drugs, sex, or epspecially gang violence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of the content at issue without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Its stuff they should never even find out about.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the claim that children should not encounter this material without developing the examples or argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So i think we should take them books off the shelf, if people want to read them they can go buy themselves a copy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the opening position and closes with a proposed alternative for readers."
+    }
+  ]
+}

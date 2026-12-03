@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when I was at my dad�s office.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the office visit as the experience developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were there for an hour.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Gives the duration of the office visit, explaining the extended period in which patience was needed."
+    },
+    {
+      "sentence_id": 2,
+      "text": "And be patient until we left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the need for patience to the departure that ends the office visit."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It was not easy being patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to the situation without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I had to take an entire hour not saying anying.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the difficulty of waiting by specifying the challenge of remaining silent for the hour."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Until my dad told me too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The intended relationship to the silence is unclear, so no distinct structural effect is reliably established."
+    }
+  ]
+}

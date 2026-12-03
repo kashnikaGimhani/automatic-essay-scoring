@@ -1,0 +1,316 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, Some people say that computers are fun, smart, and do no harm.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Begins the letter by introducing the topic and the view the essay will address."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Is that true though?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A question continuing the opening without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Do computers make harm?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without establishing a separate structural role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Well, for one thing, I know that computers can take up!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first reason, beginning a recognizable sequence of arguments."
+    },
+    {
+      "sentence_id": 4,
+      "text": "a lot of peoples time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding claim but adds no distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, many people don't go outside as much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This is because most people are usually on their computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example within the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What are they doing on the computer you ask; well lets, find out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces a section exploring what people do on computers, leading into specific uses."
+    },
+    {
+      "sentence_id": 8,
+      "text": "There are many things a person can do on a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General statement within the section introduced by the previous sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It can be fun chatting, educational or hard working.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists computer uses without a distinct organizing function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "A lot of people use a computer for fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the computer-use discussion with a claim."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example, many people use the computer to chat with their friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the discussion of computer use."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are many sites to chat with friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the chatting example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That can usually take up a lot of peoples time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects chatting back to the essay's first reason, but does not establish a distinct structural anchor."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A lot people can talk for hours on the computer and that is what takes up their time instead of going outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains how chatting relates to time spent indoors."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Another example is the games that people are playing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Introduces games as another specific use, extending the discussion of computer activities."
+    },
+    {
+      "sentence_id": 16,
+      "text": "To me, the computer games are one of the biggest problems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the games discussion."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is because a lot of the games can be to much fun, that it can be find a game and play it all the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the claim within the same idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This can not only take up their time outside, but it can ruin their life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the games argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The game can be so addictive that kids and adults might not get their work done.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the games argument with a further consequence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "That can cause failure in school or getting fired at work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the consequence described in the preceding sentence."
+    },
+    {
+      "sentence_id": 21,
+      "text": "On the other side though, a lot of people use a computer for work and school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_transition",
+      "reason": "Signals a shift from problems to the opposing, beneficial uses of computers."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Beside internet chating and computer games, many people use computers for school and at work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the counterpoint's topic without a separate organizational contribution."
+    },
+    {
+      "sentence_id": 23,
+      "text": "People type their work up or they send work to their e-mail to bring home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the work-and-school discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This is a good thing about computers, but also a bad thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a qualification within the counterpoint."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It is a good thing because now people can get their work done faster.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the positive side of the qualification."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This is a bad thing because it is another reason to stay inside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the negative side of the qualification."
+    },
+    {
+      "sentence_id": 27,
+      "text": "For work, people depend on computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the work topic without a distinct structural function."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They save work on their and they use computers to build things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds details within the work discussion."
+    },
+    {
+      "sentence_id": 29,
+      "text": "For exemple, people use a computer to program a robot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the work discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Although they use computers for a good reason people should make time for outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_main_claim",
+      "reason": "Connects the counterpoint back to the essay's central recommendation to spend time outside."
+    },
+    {
+      "sentence_id": 31,
+      "text": "A lot of people need to take breaks off the computer: because computers can do harm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the recommendation with a supporting claim."
+    },
+    {
+      "sentence_id": 32,
+      "text": "This is because if they spend all their time on the computer they can get sick.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim within the same idea group."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Going outside, exercizing and getting fresh air is very important.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the recommendation without a distinct structural role."
+    },
+    {
+      "sentence_id": 34,
+      "text": "So people out there, get off your computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Begins the closing appeal, returning the reader to the essay's central recommendation."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Stop chatting, pause your game, take a break from your work, and go outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands the closing appeal with specific actions."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Enjoy the nature.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the closing appeal."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Most of your day should not be on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the recommendation within the conclusion."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Thank you for your time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Provides a conventional closing for the letter."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Click,� �ok, cool grandma thanks.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opens with a brief exchange, but does not establish a distinct structural connection to the later waiting sequence."
+    },
+    {
+      "sentence_id": 1,
+      "text": "�  I say �your welcome.� @CAPS1 says.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the exchange without a distinct effect on the organization of the later events.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I say �your welcome.� @CAPS1 says."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�When will they be here� I say.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the anticipated arrival that motivates the subsequent waiting and checking."
+    },
+    {
+      "sentence_id": 3,
+      "text": "�I don�t know.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The reply continues the dialogue but does not add a distinct structural relationship."
+    },
+    {
+      "sentence_id": 4,
+      "text": "@CAPS2 you don�t know what @CAPS3 talking about, which you probably don�t, @CAPS3 talking about my shoes I just ordered online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Clarifies that the anticipated arrival is the ordered shoes, connecting the question to the essay’s central event."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There called @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the shoes but does not create a distinct progression or connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And boy was I goin crazy over these things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds enthusiasm about the shoes without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I waited for @NUM1 days and every day I would ask my mom, are they here yet, are they here yet, but every time l did, they weren�t there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Develops the central wait through repeated checks and the continuing absence of the shoes."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I was starting to get mad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the wait but does not itself establish a new stage or connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So finally l rode my bike around to get it off my mind and I see a @ORGANIZATION1 truck and I thaught on yes hes probably going to my house with my shoes, so I raced home and waited, and waited but still no shoes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects frustration to an attempt to distract himself, then the truck sighting to renewed anticipation and disappointment."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So the next day l look up online were my shoes were, and it said @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode to the next day and supplies tracking information that renews the expectation of delivery."
+    },
+    {
+      "sentence_id": 11,
+      "text": "MI.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief location fragment whose structural role in the sequence is unclear."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was flipping out",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports excitement, but the following clause rather than this reaction provides the expectation’s connection to delivery."
+    },
+    {
+      "sentence_id": 13,
+      "text": "that meant they were coming.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Interprets the tracking information as evidence that the shoes are on their way, setting up renewed waiting."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So again @CAPS3 wating, and waiting and my mom decided we go somewhere.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to waiting and introduces the departure that leads to the next delivery-related uncertainty."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So l went in the car to leave, and I thaught l heard the truck, but nope so we finally arive back at my house and l looked to the left and yup!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Develops the departure into a false alarm and then the return home, leading directly to the discovery."
+    },
+    {
+      "sentence_id": 16,
+      "text": "there they were sitting on my front ?? in a rough brown box.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfillment",
+      "reason": "Resolves the earlier repeated expectation by revealing the shoes have arrived."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I run over pick it up and dash inside tear it open and there lies the best shoes known to man.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the discovery into opening the package, developing the arrival into its outcome."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I try them on (@CAPS6) they are awesome.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the package opening with trying on the shoes, completing the delivery episode’s immediate sequence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I thank my grandma and all my patients flew away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the shoes’ arrival to the stated end of the narrator’s impatience, closing the patience thread."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I felt so happy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends with the narrator’s reaction to receiving the shoes, reinforcing the episode’s resolution."
+    }
+  ]
+}

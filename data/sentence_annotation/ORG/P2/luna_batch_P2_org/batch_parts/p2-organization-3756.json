@@ -1,0 +1,324 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are many books, types of music, movies, magazines, etc. that are found offensive to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the range of materials that frames the essay's censorship question."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Should they be removed?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "guiding_question",
+      "reason": "Poses the central question that organizes the response."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It depends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_position",
+      "reason": "Signals a qualified answer to the opening question."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If something is so inappropriate or offensive then it should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "initial_position",
+      "reason": "States a conditional position that introduces the essay's argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Today, there are many books that teach or give a bad message.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct discussion of books after the initial position."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If I see one, I just try ignore it; I do not pick it up and read the back or take it home and read it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides personal detail within the books discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I know what I am allowed and not allowed to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal context to the same idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But does that mean I should take it off the shelf and throw it away because I'm not allowed to read it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_transition",
+      "reason": "Turns from personal avoidance to the broader question of whether a reader should remove a book."
+    },
+    {
+      "sentence_id": 8,
+      "text": "No.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_response",
+      "reason": "Directly answers the preceding question and advances the argument against removal."
+    },
+    {
+      "sentence_id": 9,
+      "text": "As much as I would like to, just to prevent others from reading it, I cannot.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the response without introducing a separate organizational function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is sad that we have to worry about these things in the first place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reflection to the book discussion without changing its organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I think the area where the most offensive things are, are movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly opens a new media-type discussion after the books section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are so many movies now that have inappropriate scenes: bad language, scary scenes, etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie topic with examples."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Some movies are not rated appropriately either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related point within the movie discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There is a movie out now that is rated @NUM1 and is extremely scary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example supporting the movie discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I cannot imgaine watching this movie as a middle schooler; I watched it as a sophomore and was scared.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example with personal experience."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I never would have though it would have been that bad because of its rating.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same movie-rating example."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Some movies for children even have inappropriate things; they might be hidden and the child not understand, but it is still there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related concern about children's movies within the same idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Why does it need to be there in the first place?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a rhetorical question within the movie argument without a distinct structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Is it that important?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same rhetorical questioning."
+    },
+    {
+      "sentence_id": 20,
+      "text": "No.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the movie discussion's rhetorical questions with a clear answer."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Another area that is bad, are video games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals a distinct new media category after the movie discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "There are kids who play them so much, all they think about is killing, guns, and war.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the video-game concern with a claim about its effects."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There are kids who think of these things so much they begin to think it is cool to point guns and knives at other kids.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same claimed effects within the video-game group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Some do it in a joking way, but others do not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the example without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "These things are dangerous and hurt people-mentally and even emotionally.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_closure",
+      "reason": "Draws the video-game discussion to a concluding claim about harm."
+    },
+    {
+      "sentence_id": 26,
+      "text": "You go to a grocery store or a gas station and see magazines with inappropriate things on them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces another distinct media category, magazines, after the video-game section."
+    },
+    {
+      "sentence_id": 27,
+      "text": "No child should see those things, but if they are there anyone is going to look.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine concern with an explanation."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Different genres of music @MONTH1 even send bad messages.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Begins a distinct music discussion following the magazine point."
+    },
+    {
+      "sentence_id": 29,
+      "text": "There are some radio stations that, with certain songs, bleep out words like drugs and alcohol, but with other songs that have curse words, keep them there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the music discussion."
+    },
+    {
+      "sentence_id": 30,
+      "text": "I do not really understand that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the example without altering the structure of the discussion."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Yes, drugs and alcohol are bad, but why isn't a curse word?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the contrast within the music example."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Just saying the words drug or alcohol are not bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related explanation to the same music point."
+    },
+    {
+      "sentence_id": 33,
+      "text": "These types of things are very offensive to people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_transition",
+      "reason": "Gathers the preceding media-type discussions into a broad concluding section."
+    },
+    {
+      "sentence_id": 34,
+      "text": "But is there really anything they can do?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_question",
+      "reason": "Shifts from the examples to the question of what people can do, initiating the conclusion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Not really.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_response",
+      "reason": "Answers the concluding question and establishes the final section's point."
+    },
+    {
+      "sentence_id": 36,
+      "text": "We all have our opinions and we can speak our minds, but sometimes we do not get want we always want.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the conclusion's point about limits on people's ability to get what they want."
+    },
+    {
+      "sentence_id": 37,
+      "text": "We cannot really do anything about this.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding conclusion that people cannot get what they want without advancing it."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Others belive it is okay to watch and listen and read these kinds of things, but with the things we read, watch, adn list to on a regular basis are what we think about.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_conclusion_shift",
+      "reason": "After signaling that the response is about what can be done, shifts to a new claim about habitual media shaping thought rather than completing that conclusion."
+    },
+    {
+      "sentence_id": 39,
+      "text": "If you put bad things in your mind that is all you will begin to think about and it will become a part of your life",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Extends the newly introduced claim and ends without resolving its relationship to the preceding conclusion."
+    }
+  ]
+}

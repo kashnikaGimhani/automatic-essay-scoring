@@ -1,0 +1,144 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Topic: write a story in your own way about patience",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct story event or connection."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 you ever seen someone @CAPS1 good patience?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the account as an example of someone’s patience, which the following neighbor story develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "well I @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief response without a distinct structural connection to the neighbor’s story."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS5 neighbor had just couldn�t wait till the soccer try outs for score.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the neighbor’s goal and impatience that lead to the tryout and waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He practesd all day jugling pasing , and moves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the tryout goal through preparation before the event."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The day came and for tryouts.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the preparation toward the anticipated tryout."
+    },
+    {
+      "sentence_id": 6,
+      "text": "He went and jugled , talked with the coach , shaved off some moves and went home .�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows what happened at the tryout and brings the episode to the coach’s decision period."
+    },
+    {
+      "sentence_id": 7,
+      "text": "�it will be a couple weeks to see if your on the team or not the coach @CAPS3 � @CAPS2 ,� @CAPS3 @CAPS5,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "The coach’s stated delay explains the waiting period that drives the neighbor’s reaction and the advice that follows."
+    },
+    {
+      "sentence_id": 8,
+      "text": "�I can�t wait that long�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The neighbor’s response connects the coach’s delay to his impatience and sets up the narrator’s advice."
+    },
+    {
+      "sentence_id": 9,
+      "text": "After he got back he told me all about it.�",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Relays the tryout account without establishing a distinct new stage beyond the events already described."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I @CAPS1 to wait a couple of weeks,� he @CAPS3 .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Restates the waiting problem and the neighbor’s reaction, linking the tryout’s delay to the narrator’s response."
+    },
+    {
+      "sentence_id": 11,
+      "text": "So I told him about patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The advice responds directly to the neighbor’s difficulty waiting."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The more you complain I @CAPS3 the worst you will get on your disippointment.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Elaborates the advice by explaining how complaining relates to disappointment."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So he went home and practiced a move he couldn�t make.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Shows the neighbor acting after the advice, continuing the account while he waits for the team decision."
+    },
+    {
+      "sentence_id": 14,
+      "text": "A few days later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Marks the time passage before the outcome is revealed."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I was walking out side when suddenly, � @CAPS4� @CAPS5 friend came screaming out side saying �I made it�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Reveals the team result, resolving the earlier wait for the coach’s decision."
+    },
+    {
+      "sentence_id": 16,
+      "text": "just smiled as I @CAPS3 \"patience patience works.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by connecting the outcome to the patience advice given earlier.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "just smiled as I @CAPS3 \"patience patience works.\""
+    }
+  ]
+}

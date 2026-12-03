@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@CAPS1          @CAPS1 a day where there are no books in the school library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "scenario_opening",
+      "reason": "Opens with an imagined empty-library scenario that frames the essay's concern about censorship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A librarian walks through the now empty corridors, reminising of the days before censoring, before everyone told her of what they found offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_opening_scenario",
+      "reason": "Continues the opening image and gives it a concrete focus before the essay turns to its argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Everyones ideas are different, but that absolutely does not mean they should have everyone else comply.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_principle",
+      "reason": "Moves from the opening scenario to a general principle that introduces the position against censorship."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Saying such, if someone finds a book offensive, they just should not pick it up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Transitions from the general principle to a distinct argument about individual choice."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Just don't read it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the preceding advice without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "By pushing to have the book taken out, they would be implying that they know best, and usually, they don't know best.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the individual-choice argument without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "A @CAPS2 could be offended by a fashion magizine in the library @LOCATION1 simply has an advertiziment for a body wash.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the established argument about offensive material."
+    },
+    {
+      "sentence_id": 7,
+      "text": "She @MONTH1 say something like '@CAPS3 child shouldn't see things like this,' then demand it be taken out of the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same illustrative example without a separate structural effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Does that make sense?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorically challenges the example but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I didn't think so either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the rhetorical question without advancing or reorganizing the idea group."
+    },
+    {
+      "sentence_id": 10,
+      "text": "In addition, if one woman was able to take a magazine out of the library, then another man or woman would believe they had the same power.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "extends_consequence_argument",
+      "reason": "Builds from the individual example to the broader consequence of allowing one person to censor material."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Censoring could become a casual thing, and books could be thrown out daily!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_consequence",
+      "reason": "Advances the preceding consequence by showing how censorship could become routine."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Now, that's only on a small scale.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_scale_shift",
+      "reason": "Signals a shift from the individual example toward a larger-scale consequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS1 if they actually took this up with higher authorities.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_argument_link",
+      "reason": "Introduces a conditional escalation but leaves the thought unfinished, weakening the connection to the next consequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That book would be taken away from all schools in the @LOCATION1",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_consequence",
+      "reason": "Begins a wider-scale consequence but runs into the next idea without completing the relationship clearly."
+    },
+    {
+      "sentence_id": 15,
+      "text": "brings us to this problem.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_transition",
+      "reason": "This fragment does not clearly identify what brings the essay to the problem, disrupting the transition to the next argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Should we, as people,as normal citizens, really decide what others are able to read?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "frames_central_question",
+      "reason": "Turns the escalation into a focused question that frames the essay's central position."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The answer to that is a definate no.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "answers_central_question",
+      "reason": "Directly answers the question and closes this stage of the argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Let's look on the other end of this now, too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_new_reason",
+      "reason": "Clearly signals a shift to another aspect of the argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "What will happen to the authors who wrote the books that are now banned?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a question within the newly introduced reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "As an example, I'll use @PERSON1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example in the author-focused discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "What would happen to her if the series '@CAPS4 @CAPS5' were banned from schools?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the author example without changing the essay's structure."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Also, what about the kids that like to read?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "broadens_reason",
+      "reason": "Expands the discussion from authors to students, establishing a related but distinct consequence."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This is just taking good books away from the students...Because someone didn't believe in magic and threw a fit about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the student-focused consequence without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 24,
+      "text": "That librarian from the beginning is leaving now, theres no more books to check out, bring back, or read anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_opening_image",
+      "reason": "Returns to the opening librarian scenario, tying the closing section back to the essay's framing image."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The kids have to go to a public library to get all the books they want to read, and are then still discouraged from reading because the material wasn't proper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence within the returned librarian scenario without a distinct structural function."
+    },
+    {
+      "sentence_id": 26,
+      "text": "This shouldn't happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws a brief conclusion from the preceding consequences before the final position."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Books do not need to be censored, and people who have a problem with a book just shouldn't ruin it for everybody",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Restates the position and closes the essay with a direct appeal to readers."
+    }
+  ]
+}

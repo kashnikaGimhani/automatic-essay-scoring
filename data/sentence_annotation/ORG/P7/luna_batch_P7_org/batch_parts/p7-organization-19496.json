@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "�@CAPS1  @CAPS1 @CAPS1!!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear opening does not establish a recoverable structural role."
+    },
+    {
+      "sentence_id": 1,
+      "text": "�@CAPS3 @ORGANIZATION1 while running down the stairs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This fragment gives no clear connection to the later book-and-errands sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS4 have to get this cool new book!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the book goal that motivates the later errands and waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It looks really really good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This description elaborates on the book without changing the sequence or connecting events."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Please, please, please!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The repeated plea adds emphasis but does not create a distinct structural connection."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS4 have to do errands before @CAPS4 go.� replied @ORGANIZATION1�s @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes that errands must happen before getting the book, explaining the delay in the stated goal."
+    },
+    {
+      "sentence_id": 6,
+      "text": "�@CAPS6 you are patient @CAPS4 can get the book.� persuades her @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects being patient with the promised book, linking the challenge to the earlier goal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@ORGANIZATION1 who wants the book bad replied ok and they went to do errands.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the promise and agreement into the errands that must precede getting the book."
+    },
+    {
+      "sentence_id": 8,
+      "text": "First stop they went to the gas station then post office, then to the car wash, then finally to the grocery store.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Sequences the stops as a progression through the established errands."
+    },
+    {
+      "sentence_id": 9,
+      "text": "At the grocery store @ORGANIZATION1 helps her @CAPS1 shop.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the final stop in the errands sequence by showing the child helping there."
+    },
+    {
+      "sentence_id": 10,
+      "text": "All day @ORGANIZATION1 was patient and didn�t complain once.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thread_integration",
+      "reason": "Summarizes patience across the errands, tying the day's events back to the condition for getting the book."
+    },
+    {
+      "sentence_id": 11,
+      "text": "�The last item on the list is pasta for dinner,� @CAPS8 @ORGANIZATION1�s @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a remaining task at the grocery store, extending the errands episode before its completion."
+    },
+    {
+      "sentence_id": 12,
+      "text": "�@CAPS7 I can�t seem to find it.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The difficulty finding pasta creates an obstacle that motivates the subsequent offer to search."
+    },
+    {
+      "sentence_id": 13,
+      "text": "�I�ll go find it.� @CAPS8 @ORGANIZATION1 who was eager to get her book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The offer responds to the pasta-search problem while the eagerness to get the book reconnects the obstacle to the main goal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@ORGANIZATION1 looks down every aisle until she finally finds the pasta her @CAPS1 wants.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_event",
+      "reason": "Shows the search resolving the obstacle introduced by the missing pasta and the offer to find it."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When @ORGANIZATION1 finally finds her @CAPS1 she is in the checkout.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from finding the pasta to the checkout stage, continuing the grocery-store sequence."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When the cashier is done ringing all the items, @ORGANIZATION1 and her @CAPS1 go to their car and unload.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from checkout to leaving the store and unloading the completed groceries."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When they get to their house @ORGANIZATION1 forgot about the book until her @CAPS1 came over to her and gave it ot her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "After the errands, this brings the earlier book goal to fulfillment when the parent gives her the book at home."
+    },
+    {
+      "sentence_id": 18,
+      "text": "@ORGANIZATION1 @CAPS8 her thank yous and then realized it isn�t hard to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the book-receiving episode with gratitude and a reflection that connects patience to the preceding events."
+    }
+  ]
+}

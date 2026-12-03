@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever been to a library?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_hook",
+      "reason": "Opens by directly engaging readers before introducing the library issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever thought that some material from the libraries could and have been found offensive and wanted them to be removed from the library?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Moves from the opening question to the essay’s central issue of removing offensive materials."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I'm here to talk about the content of libraries and what we should do with them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "purposeful_introduction",
+      "reason": "States the topic and signals that the essay will address what should be done about library materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Every time you walk into a library, you are surrounded with books and other learning or reading material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides general background without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Yes this material is helpfull in finding things to pass the time or to help understand a certain subject, but some have been found offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about library materials and their potential to offend."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Stories such as romance novels or vulgar horror and action stories have been viewed as innapropriet to some ages.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of materials considered inappropriate for some ages."
+    },
+    {
+      "sentence_id": 6,
+      "text": "These novels contain anything from brutal horror, to adult material, or foul language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Details the content of the examples without changing the organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Parents argue that these books should be removed from the libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Presents the opposing view that leads into the writer’s stance."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I do not agree.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly marks the writer’s response to the opposing view and begins the argument for keeping the books."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I beleive that such books and novels can be a great help to the immagination of others and get the mind flowing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting reason without a distinct structural function beyond developing the position."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Yes i do agree that some novels are not age apropriate for young children, but that does'nt mean that they should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_and_response",
+      "reason": "Acknowledges a concern and connects it to the essay’s response that removal is not necessary."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I think that if people are so worried about their children reading these books that they should either go into the library with their child, or simply give the child a certain area that they are allowed to pick a book from.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_alternative",
+      "reason": "Develops the response with a concrete alternative to removing the books."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Another way of avoiding these wrightings getting into the wrong hands is to section off the more aggressive and adulterated books to a certain spot in the library and allow only age apropriate people inside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_alternative",
+      "reason": "The signal “Another way” introduces a distinct, related solution after the parental-supervision option."
+    },
+    {
+      "sentence_id": 13,
+      "text": "An age restriction of thirteen years and up would be a responsible decision.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the age limit for the proposed section without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "An age younger could be innapropriate for them, but any older and it could keep them from learning and expanding their mind to it's full potential.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the age restriction’s rationale within the same proposal."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The point of this writing is to show that removing these books and novels from the libraries is not going to help anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the concluding section and restates the central position."
+    },
+    {
+      "sentence_id": 16,
+      "text": "if anything it could hurt us by not allowing our minds to reach newer and higher limmets by learning and understanding the complexity of these novels.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_rationale",
+      "reason": "Continues the conclusion by explaining the harm that removal could cause."
+    },
+    {
+      "sentence_id": 17,
+      "text": "sectioning off these novels in an age apropriate area or having parental discression will help to keep the age correct for the books that they get",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_unresolved_addition",
+      "reason": "After signaling and developing the conclusion, it introduces another proposal and ends unfinished, disrupting closure."
+    }
+  ]
+}

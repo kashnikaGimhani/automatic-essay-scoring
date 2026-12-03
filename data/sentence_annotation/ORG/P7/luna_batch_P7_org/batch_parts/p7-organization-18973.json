@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is one of the things that people need to have.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea that the following examples and advice develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I remember when l was in the store and my cousin wanted to go home and her mom was being and said wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Begins a specific store incident that the next sentence explains through the cousin’s impatience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My cousin was impatient that day because she wanted to go home.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Clarifies the reason for the impatience introduced in the store incident."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I think that patient will help you go through life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Moves from the cousin’s incident to a broad claim without connecting that event to the claim; the following example starts a separate illustration."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For an example if you were going out with your friend and she was driving and you got tired and wanted to go home and said lets go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a hypothetical situation that develops the preceding claim about patience in life."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then you were the one that was impatient because she was the one driving.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Identifies why the person in the hypothetical would be impatient, completing the example begun in the previous sentence."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Patience will always be one of the things we have to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the general importance of patience but does not establish a distinct connection between the examples."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If you be patient you could do things much better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects patience to a beneficial outcome, continuing the essay’s general advice after the examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You have to sometime wait for mangers to call you to get the next job applied for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a concrete job-related example of a situation in which patience requires waiting."
+    },
+    {
+      "sentence_id": 9,
+      "text": "But can't be impatient or you won't get hired for that job.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Gives the consequence of impatience in the job example, extending the waiting situation from the previous sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You always have to be patient because you don't know what would happen if you didn't be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the advice and examples with a concluding reason for practicing patience."
+    }
+  ]
+}

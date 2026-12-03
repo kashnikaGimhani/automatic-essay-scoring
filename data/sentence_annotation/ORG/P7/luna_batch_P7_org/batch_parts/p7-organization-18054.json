@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Today I am talking about patents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the topic of patience that the following examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patents mean�s to take something easy or to handle something with comaness.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a definition, but does not establish a distinct connection or progression in the events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Like for example I went to an @CAPS1 machean and I wanted to get money, @CAPS2 I put the card and the pen, then I wanted @NUM1 dolors @CAPS2 @CAPS3 gave me only the receipt @CAPS4 cash @CAPS4 cards @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces an example and advances it from seeking money to the machine's response."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I dident brack @CAPS3",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief, unclear span has no reliably identifiable structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I just called the company and I got the mony and the card.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Follows the machine's response with a call and recovery of the money and card, completing that episode."
+    },
+    {
+      "sentence_id": 5,
+      "text": "New this is the main story I vent to the mall to get a shoe @CAPS3 vas one hundred and ten @CAPS3 was on sale one hundred dollors, @CAPS2 I wanted to buyit the casher man sad �one hundred and ten dollars please� @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Signals a main story and establishes the purchase and price discrepancy that the following exchange addresses."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I told �him @CAPS3 was on sale, he sad �get out of my store @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_progression",
+      "reason": "Connects the cashier's price demand to the narrator's correction and the cashier's response."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I told him I came to buy a shoe. @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Continues the exchange after the cashier's response and precedes the narrator's departure."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I returnd @CAPS3 and vent out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the confrontation to the narrator leaving the store."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Theats atime when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Identifies the preceding store episode as an instance of patience, connecting the ending back to the topic."
+    }
+  ]
+}

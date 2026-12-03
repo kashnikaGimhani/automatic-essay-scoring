@@ -1,0 +1,116 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Turn @CAPS1     @CAPS2 I see a book that I don't particularly care for, I simply put it down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Introduces the writer's response to disliked books and establishes the personal-choice argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I really don't see the need to due @CAPS1 with all books that @MONTH1 be offensive to a single person, or group of people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Connects the opening example to the central opposition to removing books."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Any time I look through the library, I come across a few books that are slightly inappropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the personal-choice argument without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "However, @CAPS2 I see these books, I don't make a big deal about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without independently establishing or changing the essay's organization."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I just put that book down and continue my search.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I couldn't imagine how scarse out book selection would be if we were to rid the libraries of all books that people might find offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Extends the personal-choice example into a consequence of removing books, completing the first reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also, there are many people that find The @CAPS3 offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Signals a new reason group about the effects of removing material."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If we were to remove all @CAPS4 text from libraries, then we would have a hard time passing the word of @CAPS5 to people who do not have access to such literature.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Develops the newly introduced concern by explaining a consequence of removal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Although I do not fully agree with the ideas of many theorists, I do not ask that their work be banned from public libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_qualified_reason",
+      "reason": "Begins a distinct argument against banning work despite disagreement, advancing the essay beyond access to literature."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I don't like @PERSON1's book on eveolution; but because of our freedom of speech, he has every right to write about his discoveries and belifs.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Follows the qualified claim with a specific example and its freedom-of-speech rationale."
+    },
+    {
+      "sentence_id": 10,
+      "text": "As you can so clearly see, I am by no means claiming to be open-minded to others thoughts or beliefs.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals a summative conclusion before the essay introduces another body argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "However, @CAPS2 it comes to literature and and art, I think that a variety makes us unique.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "The contrastive shift moves to variety after the prior sentence signaled closure, without integrating this new reason into the preceding argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If everyone read the same books, listened to the same music, and watched the same movies, then we could have a very boring culture.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Explains the new variety argument with a consequence and connects its examples into one idea."
+    },
+    {
+      "sentence_id": 13,
+      "text": "That is certainly not the basis on which this great country was founded!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes the final argument with an emphatic concluding statement."
+    }
+  ]
+}

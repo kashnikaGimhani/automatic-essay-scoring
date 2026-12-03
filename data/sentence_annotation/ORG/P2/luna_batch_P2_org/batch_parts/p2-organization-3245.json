@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think as long as the book ain't offensive or bad then people should keep reading it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a position on whether library materials should remain available."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If its offensive I think they shouln't read it at all cause it would not be right to read such a thing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening position without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also I think if there is bad music it should be taken off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from books to music without developing or clearly connecting this new media category to the preceding claim."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Parents or teachers wouldn't want there kids finding out bad words to say",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Adds a general rationale about adults and bad words without clarifying how it supports the claim about music or the preceding book discussion."
+    }
+  ]
+}

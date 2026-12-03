@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear newspaper editor, I think we should have internet, or computers at our houses.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Uses a newspaper salutation and states the letter's position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We should have it because we can chat with our friends and family, noone would get bored doing nothing and we learn new things from different websites.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews the main reasons that the body develops."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We should be able to communicate to our friends and family @NUM1 out of @NUM2 people in our school think having a computer is good.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim and statistic without a distinct structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For example my friend moved to @LOCATION1, we couldn't talk on the phone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_development",
+      "reason": "Introduces a personal example developing the communication reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It was long distance",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies detail within the personal example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I talk to her over facebook.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 6,
+      "text": "There are a lot of websites you can talk on like facebook, twitter or even myspace",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples within the communication idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "you can even skype.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the same idea group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "skype is when you have a webcam and you talk threw it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains an example within the communication discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My mom said that most of her friends chat online with her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the communication idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It doesn't matter how old are you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Shifts from communication examples toward the broader idea that computers benefit users of any age."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Anyone can learn important things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the learning idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are a lot of websites that are educational",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a supporting detail for the learning claim."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@PERCENT1 things on the computer are worth having.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim related to the educational websites."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If you are old and you can't go to school just go to google and type any math term, science, @CAPS1, or even learning a new language.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of learning online within the same idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Everytime I have to do my social studies homework I go online trust me it's really helpful.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a personal example supporting the learning idea."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Some things on the computer are very fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_transition",
+      "reason": "Signals a shift to the distinct entertainment and boredom reason previewed earlier."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You won't get bored on the type of games they have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the entertainment idea with a supporting detail."
+    },
+    {
+      "sentence_id": 18,
+      "text": "A lot of parents complain that their children are doing bad things in the streets.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a claim related to the boredom argument."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The do there kind of things, because are bored",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the claim about boredom and children's behavior."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@NUM3 people think that statement is true.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for the preceding claim."
+    },
+    {
+      "sentence_id": 21,
+      "text": "If they had a computer, and playing games, or talking to friends, they would be like they are.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the proposed connection between computer use and boredom."
+    },
+    {
+      "sentence_id": 22,
+      "text": "@STATE1 and @PERSON1 are two state that have more people that go on the computer than any others states.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Introduces an unexplained statistic about computer use that does not integrate with the boredom argument or the concluding points."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Remember it's not only fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Signals a move toward the closing reminder that computers have benefits beyond entertainment."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Everyone enjoys having a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a broad claim within the concluding section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I think we should have internet access because we can do a lot of things some people think it's bad, but not everything is.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "restated_position",
+      "reason": "Returns to the central position and summarizes the counterpoint as the essay moves into its closing."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We should have a computer, because, we can chat with friends, we can learn important and interestings things and we won't get bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_recap",
+      "reason": "Recaps the main reasons previewed in the opening, providing a clear link to the essay's conclusion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I hope you made up your mind and decided that all internet access is not a waste of time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Directly addresses the reader and closes with a persuasive call to accept the position."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I'm not the only one that thinks that \" a computer is what keeps or alive\".",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "After the direct closing appeal, this final thought restarts the argument with an unclear, disconnected quotation."
+    }
+  ]
+}

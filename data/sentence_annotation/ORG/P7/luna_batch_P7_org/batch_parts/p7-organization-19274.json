@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I�m going to write about a time when my sister was being patient to go to the dentist.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the sister’s patience at the dentist, the experience developed by the later waiting and reflection."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One day my mama said she was going to take my little sister to the dentist.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned dentist visit that the intervening errands delay."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My sister was so happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reaction to the plan without a distinct effect on the sequence or its connections."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Also my mama had to go to other places to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the additional stops that explain why the dentist visit comes after other activities."
+    },
+    {
+      "sentence_id": 4,
+      "text": "First, we went to costland mall to get me a homecoming dress.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the ordered series of stops before the dentist visit."
+    },
+    {
+      "sentence_id": 5,
+      "text": "After that, we had to go to shoe depot get me some shoe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the errands from the dress stop to the next stop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Third, I went to go get my hair done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the ordered errands leading up to the trip home and dentist."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Last, we were on our way home but I told my mama my little sister had to go to the dentist.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the series of errands to the dentist visit by showing the reminder as they head home."
+    },
+    {
+      "sentence_id": 8,
+      "text": "When we got to the dentist, we had to wait @NUM1 min.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Fulfills the established dentist-visit plan and introduces the waiting central to the account."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I told my little sister @CAPS1.M.G this whole day you have been patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the patience introduced at the start and connects it to the day’s events."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I couldn�t do that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the reflection by contrasting the speaker’s own patience with the sister’s."
+    }
+  ]
+}

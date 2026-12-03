@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever went to a library and found that some books arn't really the best choice for younger kids to be reading?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the question of age-appropriate library materials for young readers."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well I am about to write a persuasive essay explaining what I think is best for younger children to be reading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_preview",
+      "reason": "Signals the essay's purpose and previews its focus on what younger children should read."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I have went to multiple libraries and found that some books, magazines, and movies are way to extreme for kids to be reading/watching.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the writer's experience as the first basis for the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I personaly think that children who arn't above @CAPS5 years old shouldn't be exposed of rated @CAPS1 or @CAPS2 @NUM1 books, movies, or magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States a specific age-based restriction that organizes the ensuing recommendations."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Children shouldn't have to know what adult movies, books, or magazines should look like at the age @NUM2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation for the age restriction without a distinct structural function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "What I think kids should watch or read are @CAPS2 movies and books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation",
+      "reason": "Completes this opening reason group by naming the materials the writer considers appropriate."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Some of you are probly like 'but it's not like there going to know what it means.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_introduction",
+      "reason": "Introduces an objection that the following sentences address."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS4 if children don't know what something means then that deffinantly won't stop them from saying it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_response",
+      "reason": "Directly responds to the preceding objection and advances the argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Children learn by hands on or watching other things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim within the response without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "They will eventually ask what does this mean or mommy what does this word mean.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response with an example of children's questions."
+    },
+    {
+      "sentence_id": 10,
+      "text": "No parent is ready to tell there child at the age of three what a four letter word means.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the same parental-response idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you are one of the few parents that don't know how to explain things to your child then thats when you can bring out the older books/movies.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualified_recommendation",
+      "reason": "Moves from the objection's response to a conditional recommendation about when older materials may be introduced."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But don't let them read it on there own.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the recommendation without changing the structure of the argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Usually kids will start asking about more adult things when the hit the age @CAPS5 and up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "age_stage_transition",
+      "reason": "Introduces a later age stage, progressing the discussion from young children to older children."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Thats when you as a parents can start letting them read and watch older movies and books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation_development",
+      "reason": "Fulfills the age-stage transition with a recommendation for older children."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Tweleve years old is still a pretty young age for a kid to be reading and watching older movies on there own.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces a distinct qualification about independent access at age twelve."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Thats when you as a parent can sit down next to them and explain what is going on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recommendation_development",
+      "reason": "Develops the age-twelve qualification with a specific parental approach."
+    },
+    {
+      "sentence_id": 17,
+      "text": "As a kid we look up to our parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting explanation for parental guidance without a distinct structural function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We learn from seeing what you guys do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the parental-influence explanation as ordinary support."
+    },
+    {
+      "sentence_id": 19,
+      "text": "That is the exact same thing as reading and watching movies that are way to extreme for us at the age of ten.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the earlier age-ten restriction without clearly connecting it to the distinct age-twelve discussion, blurring the progression between age groups."
+    },
+    {
+      "sentence_id": 20,
+      "text": "At the age of sixteen then usually kids are fine on there own they know what to expect.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "age_stage_progression",
+      "reason": "Advances the age-based sequence to a later stage of independent access."
+    },
+    {
+      "sentence_id": 21,
+      "text": "They know what is happening and they know how to handel it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding claim about older teenagers without a distinct organizing function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "In conclusion I think that rated @CAPS1 books, magazines and movies should be kept above ages one-@CAPS5.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay's age-based position."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I think that kids will be better off learning about things that they need to know by the time middle school starts.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_age_sequence",
+      "reason": "Introduces a new timing for what children should learn after signaling the conclusion, without reconciling it with the earlier age thresholds."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Then once they hit highschool they will already know about what becoming an adult is all about",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "conclusion_shift",
+      "reason": "Continues the new school-stage argument after the conclusion signal, leaving the ending focused on a separate timeline rather than clearly closing the position."
+    }
+  ]
+}

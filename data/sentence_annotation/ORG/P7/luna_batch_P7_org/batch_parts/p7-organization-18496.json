@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am the type of person who you would call inpaient but I will try to explan it in the best way I can",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the narrator’s impatience and signals an explanation developed in the following sentences."
+    },
+    {
+      "sentence_id": 1,
+      "text": "the only time I am patient is when something existing on tv comes on",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the opening claim by introducing a specific exception to the narrator’s impatience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "my frinds are always paient for everything @CAPS1 @CAPS2 and other things but I am never paient",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_event_continuity",
+      "reason": "Contrasts the friends’ patience with the narrator’s impatience, but the claim that the narrator is never patient conflicts with the exception just given."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time I was pacent was I was wating in line for lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the waiting-in-line experience that the next sentence explains."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was pacent becou�s thair where lot�s of other people in line and people where letting other people cut tham so the line was getting longer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the line was difficult and getting longer, developing the challenge behind the opening situation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "That is the story of one of the times I was pacent.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Restates the opening claim that this is a time the writer was patient, rather than resolving or developing the waiting episode."
+    }
+  ]
+}

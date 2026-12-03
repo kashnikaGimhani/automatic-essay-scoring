@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Removal of Books",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_framing",
+      "reason": "The heading identifies the essay’s subject before the opening question and position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If there is a book that someone takes offensive, should every book similar to that book be taken of shelves?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Frames the issue that the following sentence answers, establishing the essay’s opening direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "No, even though people @MONTH1 find things in books offensive, they should not remove the books off shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "Directly answers the opening question and establishes the position for the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When i was in the sixth grade my teacher asked me to read and write a summary on 'A @CAPS1 @CAPS2 @CAPS3'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_introduction",
+      "reason": "Introduces a personal experience that develops the essay’s position through the following account."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I searched the whole library for the book then finally decided to ask for help, the privilage to read the book has been taking away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_development",
+      "reason": "Advances the introduced experience from searching for the book to discovering it was unavailable."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The book was no longer allowed in elementry schools, due to the fact parents were seeing what their children were reading and found the book very offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds explanation within the anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After many reports about the book, the book was taken out of the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdotal account with a detail about the book’s removal."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For me to do as my teacher asked i had to go to a public library and get the book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_closure",
+      "reason": "Completes the personal account by showing how the writer resolved the difficulty."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you find a book offensive keep @CAPS3 to yourself and dont read the book, they shouldnt be able to remove books just because of what people think of them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_general_argument",
+      "reason": "Moves from the personal example to a general principle that restates and develops the essay’s position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Many people love different types of books, no matter if they are offensive or not others @MONTH1 like them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support for the general point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I believe that everyone has a right to read anything they want, books are made to be read and looked at.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a further reason—readers’ right to access books—after the preceding discussion of differing preferences."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If books are being taking away then very less books will be read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the access argument with a consequence but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But the more books read and understood, more books will be wrote and published.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same reason by describing a further consequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The same has to do with music, movies, magazines, ect, they all are made for a reason and should be checked out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "extension_to_related_materials",
+      "reason": "Broadens the established argument from books to the other materials named in the prompt."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS3 is great to learn about different things by reading, listening, reveiwing, ect, even the things people @MONTH1 find offensive, they @MONTH1 teach lessons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_reason_and_closure",
+      "reason": "Develops the related-materials point through their educational value and ends the essay on that supporting idea."
+    }
+  ]
+}

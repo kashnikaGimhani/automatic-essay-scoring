@@ -1,0 +1,148 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Once before I went to @CAPS1 point with my friend @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the outing that the following sentences develop through its journey and waits."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was patient on the way there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Begins the outing's sequence of patient moments with the trip to the destination."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was patient in line to get inside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the journey to waiting to enter the destination."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I was patient in line to get on the dragster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a later, specific wait within the outing after getting inside."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was patient to go on all the rides.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Broadly restates patience while waiting for rides, already illustrated by the dragster line, without establishing a distinct new stage."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Once I had to go to the hospital to get an echo on my heart.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a separate patience episode that the next sentence develops through waiting for results."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was patient waiting for my results.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the hospital visit and heart test to the consequential wait for results."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I am always patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general claim but does not distinctly organize or connect the specific episodes."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Well most of the time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies the general claim without adding a distinct structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Once I went to @LOCATION1, I was patient to go through security.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces another travel episode and its first stage, security, before the plane-related waits."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was patient on the plane waiting to get there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the travel sequence from security to waiting during the flight."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I was patient to get off.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the plane sequence from waiting to arrive to getting off."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I was patient for my luggage.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a subsequent wait after getting off the plane."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I have to go to school.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces school as a setting, but the next sentences provide the patience examples; this sentence alone does not establish a distinct connection."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I am patient waiting to  lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins a school-related example of patience by identifying a wait during the school day."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I am patient for school to be over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds another school-day wait, moving from lunch to the end of school."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I am patient to wait till class is over.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the preceding wait for school to be over without clarifying a distinct class or changed circumstance."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Like I said I am mostly patient.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Restates the earlier claim that the writer is mostly patient rather than meaningfully revisiting the episode sequence."
+    }
+  ]
+}

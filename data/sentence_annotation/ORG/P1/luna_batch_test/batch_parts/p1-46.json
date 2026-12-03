@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, Local Newspaper @CAPS1 here to inform you that the time we spend on computers is needed because it helps you with information, it helps you to become smarter and it helps you with hand-eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form, states the position, and previews the three reasons developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I will now explain to you why the time we spend on computers is needed by stating these three reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "organizational_preview",
+      "reason": "Signals an ordered three-reason structure that the following body sections take up."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason I'll like to state that will convince you with the time we spend on computer's are needed is it helps us with information and it teaches stuff about place's, people, culture and more it teaches us useful information which takes a while to learn so the time we spend on computeres is needed to learn new information.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Begins the first announced reason and develops the information topic as a distinct body section."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My second reason I'll like to state that will convince you with.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The announced second reason breaks off before stating its point, interrupting the otherwise signaled progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The time we spend on computer's are needed is it helps us to become smarter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Resumes the second announced reason and establishes its distinct focus on becoming smarter."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Say if you needed help with fractions you can go on a math site it helps you with it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the established second-reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computers make you become become smarter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the claim within the existing second-reason group without a distinct organizing role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "And at the end of the day it's about who's smarter not who does more excerise.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the second-reason discussion without establishing a separate structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My third and final reason which contribute to why we spend the time we spend on computer are needed because it teaches you good hand-eye coordination because it help with typing and become more faster to do essay's and when you have good hand-eye coordination you dont make a lot of mistake's typing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_group",
+      "reason": "Clearly introduces the third previewed reason, continuing the announced progression."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So I have come to my conclusion why a lot of computer time is needed because it helps with information, you become smarter, and it teaches good hand-eye coordination this is why a lot of computer time is needed probably even more computer time is needed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_and_recap",
+      "reason": "Signals closure and recaps the three reasons previewed in the opening and developed in the body."
+    },
+    {
+      "sentence_id": 10,
+      "text": "A lot of computer time is needed because you get smarter plus it beneifts society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final restatement of the position after the recap, completing the letter's closing."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper @CAPS1, Computers are a great invention that we have created.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Uses a letter salutation and begins the essay with a broad opening claim."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some people are concerned that people are spending too much time on their computers and hanging with your friends and family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a concern but does not independently establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Wait I also agree but spending time on your computer can actually be a good thing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_transition",
+      "reason": "Pivots from the stated concern to the writer’s position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It can be a good thing because you can learn something new every minute, you can also interact with your friends on it, lastly you can do things at the same time hang with your friends and getting exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews several reasons that provide an organizing direction for the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Every minute you are on the computer you can learn something new!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Returns to the first reason in the preview and begins its development."
+    },
+    {
+      "sentence_id": 5,
+      "text": "For example, let's say that you are on a gaming sights playing a game and suddenly an advertisement appears.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It will most likely give you knowledges about the advertisement you are watching.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the existing idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also study shows that everytime you are on a computer for atleast @NUM1 minutes you can learn something new you spend your .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail about learning; its wording alone is not evidence of an organizational weakness."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Even way for them to communicate is via internet/computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Moves from the learning discussion to the previewed reason about communicating."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This way you can make arrangements.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication reason with a supporting detail."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I know that spending too much time on a computer is not all that great, but these are just of the benefits from it so please consider this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the concern and summarizes the benefits while closing with a request to readers."
+    }
+  ]
+}

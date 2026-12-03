@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I disaree with computers are for you becau if one you don't do nothing this you can meee bad people three you can in samething bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "The opening mixes a position with unclear, disconnected ideas, so it does not establish a coherent direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So if you want to know what happen next you will have to keep reading on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfulfilled_structural_signal",
+      "reason": "It promises a suspenseful progression but adds no meaningful organizing relationship to the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Reason are you do nothing because people need to now and because evebady have to lost thing son thing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_reason_grouping",
+      "reason": "It introduces a reason but combines unclear ideas without establishing how they form a coherent group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But if you keep doing nothing ever day your bady will all used to doing fun you can't move or walk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the inactivity idea with a detail but adds no distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Reason two you can meet dad on the computer becauce people can not tell you all the thing you want to know and they can be doing thing that not ok and they can be want by they can be filters.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "numbered_reason_sequence",
+      "reason": "Labels a second reason, providing a recognizable ordering signal after the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Reason three you can all in something bad becauce you can be takeing to you and you say something about your self and they are about something hav and you don't know they use you for something you don't know now tell someone can to you and say you all in why but they tell you so being on the computer far a long time can get you in something big.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "numbered_reason_sequence",
+      "reason": "Labels a third reason and continues the essay's recognizable sequence of reasons."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You don't do nothing, you can had really now you can in something bad.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_return",
+      "reason": "After the third reason, it abruptly returns to the earlier inactivity idea without a clear recap or connection."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now you know why being on the computer far along time can be bad.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_closure",
+      "reason": "Signals a conclusion by restating the essay's overall position."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Now what will you why you that side.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "After signaling the conclusion, it introduces an unclear new thought rather than completing the ending."
+    },
+    {
+      "sentence_id": 9,
+      "text": "P.S. thin I you for taking so are time reading this.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "The postscript provides a recognizable letter-style final sign-off."
+    }
+  ]
+}

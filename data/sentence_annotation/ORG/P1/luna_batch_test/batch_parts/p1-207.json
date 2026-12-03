@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 a computer isn't harmful in any way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening_and_position",
+      "reason": "Uses a newspaper salutation and immediately states the letter's central position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It helps people learn about things they didn't know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a supporting claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also it lets people interact with people around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim but does not distinctly organize the essay."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another is that it lets people stay in touch with family and friends around the globe.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_additional_reason",
+      "reason": "Signals a distinct additional reason after the learning and interaction claims."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers don't harm, they help.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without advancing the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers are a learning tool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces a learning-focused idea group that the following education and exploration claims develop."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Schools like mine have over a hundred computers but they are only used for education.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the learning idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Anyway even if we try to go on different sites we get redirected to a blocked website.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related school-use detail without a distinct structural role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Cars and other machines were built by computers which supplied the blueprints.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_topic_shift",
+      "reason": "Introduces a separate, unexplained claim about machines that interrupts the learning and school-use discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "There is one thing computers are mostly used for, and thats to learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "returns_to_learning_reason",
+      "reason": "Reorients the discussion to learning after the unrelated machines claim, establishing the next learning example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Are you thinking about going on vacation somewhere but don't know how things work around there?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_example",
+      "reason": "Poses a specific scenario that sets up the following explanation of computers as a learning resource."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well a computer can help you with those promblems.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the scenario but does not add a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It lets you see how people are and what the place looks like with a virtual tour.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the vacation example with supporting detail."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Even with some assistance if you don't know about traditions or beliefs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same example rather than organizing the essay."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Computers are a great way to explore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_subtopic_closure",
+      "reason": "Summarizes the exploration example and closes the learning-focused idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Computers are a great way to communicate with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_new_reason",
+      "reason": "Clearly begins a distinct communication idea group after the exploration section."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Family members that live on the otherside of the world can use computers to talk and see how your doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the communication reason."
+    },
+    {
+      "sentence_id": 17,
+      "text": "How about old friends that moved away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another example within the same communication idea group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You can still talk and communicate with each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the old-friends example without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Getting in touch with friends and family isn't all that bad is it?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws the communication examples together in a closing question for that idea group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "And these are reason to show how computers aren't harmful in anyway.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap_and_conclusion",
+      "reason": "Signals a summary of the preceding reasons and leads into the final conclusion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It gives people a good education.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a supporting reason within the summary."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It lets people learn about cultures of places around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates a supporting detail within the summary."
+    },
+    {
+      "sentence_id": 23,
+      "text": "And talking to friends is something thats good, not bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the communication reason within the summary."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This is why computers don't harm people, they help.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Concludes by reaffirming the central position after summarizing the reasons."
+    }
+  ]
+}

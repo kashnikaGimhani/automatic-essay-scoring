@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I blive that computers have a lot of effects on people for example there eyes, there body, there mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_preview",
+      "reason": "States the topic and previews the three effects developed in the following ideas."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First you eyes if you set next to the computer too close you eyes gets effected by the computer screen and you @MONTH1 lose your eyes and then you woudnt be able to see or read or do alot of fun staff like playing as you want to set near the computer or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Begins the first numbered reason, following the previewed sequence of effects."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Second your body if you set on the computer for a whole day and not exersice you will get fat in other word you body will become fat and you will not be able to ran and do a lot of stuff and so are you just set on the computer for the whole day or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequential_reason_group",
+      "reason": "Introduces the second reason in the order previewed by the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Thrid is you if you watch on you computer like a video or play a new game and you mind if only thinking about doing that and then when you go to school you will only be think about that and you will forget every thing you wanted to do at you thinkin about because of that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequential_reason_group",
+      "reason": "Introduces the third reason, completing the opening's sequence of effects."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Fanilly I am telling every on to not spened too much time on the computer and be exersing and fun act side are working on you school work and doing homework and exersice and I want everyone to have a good life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a final recommendation and brings the letter to a closing."
+    }
+  ]
+}

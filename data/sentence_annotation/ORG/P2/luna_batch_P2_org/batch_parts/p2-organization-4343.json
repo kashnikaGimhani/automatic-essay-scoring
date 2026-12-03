@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No they should not have the cd's books and  etc off the store shleves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position on removing materials from library shelves."
+    },
+    {
+      "sentence_id": 1,
+      "text": "they should leave them on the shelve si think.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "they should olny remove the old video games.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from leaving materials on shelves to advocating removal, without explaining how this fits the opening position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "and books and music.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Adds books and music to the removal list, further extending the unresolved shift in position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "every other",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unfinished_idea",
+      "reason": "Ends with an incomplete span, leaving the developing removal argument unresolved."
+    }
+  ]
+}

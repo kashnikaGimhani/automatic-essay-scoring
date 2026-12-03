@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I had to have patient's in the @CAPS1 of @CAPS2",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the situation requiring patience, which the following sentence locates further."
+    },
+    {
+      "sentence_id": 1,
+      "text": " we had to have patient in the @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Continues the initial situation by identifying where patience was needed."
+    },
+    {
+      "sentence_id": 2,
+      "text": " The @CAPS3 was @CAPS4 here slow we got ther a @TIME1 the we @CAPS5 it at @NUM1 we where in the @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details of the situation, but the unclear phrasing does not establish a distinct structural contribution."
+    },
+    {
+      "sentence_id": 3,
+      "text": " For hours and at a @CAPS7 pant's at the @CAPS3 I was @CAPS9 going to go @CAPS10 to the car and fall a sleep.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the waiting situation by showing its duration and the narrator's urge to leave and sleep."
+    },
+    {
+      "sentence_id": 4,
+      "text": " But I used patient's to go trow that @CAPS3 and got the @CAPS11 scering of a @CAPS12",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the preceding urge to leave to enduring the situation and reaching an outcome."
+    },
+    {
+      "sentence_id": 5,
+      "text": " I had patients sowe I can Do something @CAPS13.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects patience to what the narrator could do, giving the episode a concluding purpose."
+    }
+  ]
+}

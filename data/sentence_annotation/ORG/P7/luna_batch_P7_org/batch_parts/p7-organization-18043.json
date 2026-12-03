@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am always patient with my family, my mom and @CAPS1 do a lot of me and fan always patient if they take some where.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience with family and being taken places, which the later hockey and homework examples develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Sometimes, for hockey my mom and @CAPS1 take me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the initial family-and-travel situation with a specific hockey example."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Hockey.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the hockey topic from the preceding sentence without adding a distinct event or connecting idea, interrupting the progression."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My @CAPS1 usally takes but on @DATE1 my mom takes me and I patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Adds a specific variation to the hockey example by contrasting who usually takes the speaker with who takes them on the dated occasion."
+    },
+    {
+      "sentence_id": 4,
+      "text": "For homework, I am always patient, if I go to @PERSON1�s golfland my mom, saids she will take and I�m always patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces a separate homework-related example under the same patience theme, extending the family examples beyond hockey."
+    }
+  ]
+}

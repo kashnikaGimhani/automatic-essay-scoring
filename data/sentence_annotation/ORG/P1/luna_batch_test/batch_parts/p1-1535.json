@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Here is my @CAPS1",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Opening phrase without a clear organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think computers are useful and here are my @NUM1 reasons",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and signals that the essay will present reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "one kids can talk to their friends @CAPS2 they are punsied.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Begins the announced sequence of supporting reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My second reasons is people can go on the computer @CAPS2 they are bored for ex: @CAPS2 a kid beat all teir games and @CAPS2 they are bored they go search for new ones to buy,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Marks and develops the second reason in the announced sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "my final reason is @CAPS2 people want to look up something for something 'like their project but @CAPS2 the labireey is closed they can just copy down the thing they need.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces and develops the final reason, completing the initial preview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "My first reason is, kids can talk to their friends on the computer @CAPS2 they are grounded for ex: I was grounded in @DATE1 for slapping my cousion in face but I still got to talk my friends kthen we are still talking but the only way to trick your parterents are to tell you are aking your friend about homework.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_development",
+      "reason": "Returns to the previewed first reason and develops it as a distinct body section."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Myh second reasons is people can go on the computer @CAPS2 they are bored for ex: @CAPS2 a kid beat all his games and he is broded te can go serch for new ones to buy or rent them or play downloadable games for the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_development",
+      "reason": "Continues the body in the same order by expanding the previewed second reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "My final reason is @CAPS2 someone wants to look up something for his or her project and the liebreey is closed for information and copy it down for your project.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_development",
+      "reason": "Develops the final previewed reason, preserving the essay's sequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My conclusion is we need computers to survive without them we will be in the stone age still.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a conclusion and closes the essay by restating the overall position."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The mood was sweet and the room was worm with most of my family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the family gathering that frames the ensuing childhood memory."
+    },
+    {
+      "sentence_id": 1,
+      "text": "except for my brother and at the time i was only about @NUM1 or @NUM2?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the brother and narrator's age without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Hell i can't really remember so I'm just going to guess on the age.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Continues the age aside rather than developing the story, delaying the central incident."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Whatever getting back to the story, so I'm looking all around our @NUM1 story house trying to find my brother but for some reason this time it just seems impossible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Returns from the age digression and establishes the search that drives the incident."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And all I can hear in the back ground is my family laughing as this little @NUM1 or @NUM2 year old is running full speed up and down hallways and opening and closing doors to rooms that hes never been in be for.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_pacing",
+      "reason": "Develops the search through escalating activity and family laughter before the reveal."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And also shouting at the top of his lungs \"@CAPS1 where you be at i can't finded you\".",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another action in the ongoing search without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And with one more door to open that's at the beginning of the hallway where every one is sitting or standing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Positions the final door and observing family to build anticipation for the encounter."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This little boy comes running down the hall in a panic who can't find his brother.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the search action without adding a distinct structural relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "And opens up the door and out pops @PERSON1 his brother who is wearing the scary monster mask and says \"I will get you tonight if you don't eat all your dinner\".",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the search by revealing the brother behind the door and connects the earlier setup to the threat."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So know what I did just as he told me to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Bridges the brother's instruction to the narrator's response."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I ate my dinner so fast I ended up throwing up because a was so scared that he was going to come after me that night!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the consequence of the threat and completes the immediate event sequence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And the funny thing is that this happened for the @DATE1 of my life so that the funny thing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Attempts to close with a recurrence claim, but its unclear connection does not clearly resolve or reflect on the narrated incident."
+    }
+  ]
+}

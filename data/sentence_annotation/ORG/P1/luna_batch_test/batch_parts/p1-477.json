@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, @ORGANIZATION1 @CAPS1 opinion is getting out of mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Opens in letter form and establishes the central concern about computer use."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They're people who are getting addicted to to @CAPS2, such as games, websites, communication and email websites and etc.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples of computer activities within the addiction argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Therefore, they're people who are just plain addicted to the computer, such as @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the central claim without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I know people who are addicted on @CAPS3 because, they get addicted to talking to people, and looking at other people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example supporting the addiction claim."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So they dont cooperate correctly with there school work (so they get bad grades) or they loose connection with family members and friends (so they become lonely and depressed).",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_development",
+      "reason": "Connects the addiction discussion to its consequences for schoolwork and relationships."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then thier only friend is the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the relationship consequence rather than a distinct structural anchor."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also other effects on the computer is if your addicted to a website (in generaal) you can get out of shape, because your not spending enough time excersing, there is already enough people in @LOCATION1 that is obesed and it is already a add on to the problem.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals and begins a second consequence group, shifting from social and school effects to physical health."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I read online than in @LOCATION1 is obesed.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Introduces an obesity-related point whose relationship to the computer-use claim is not clearly integrated with the preceding consequence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So computers are a addiction waiting to happen.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_transition",
+      "reason": "Returns to the central claim after the consequence discussion, preparing for the recommendation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Therefore people need to start spending time friends and start excersing and stay away from the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_recommendation",
+      "reason": "Closes with a recommendation that follows from the essay's addiction and health concerns."
+    }
+  ]
+}

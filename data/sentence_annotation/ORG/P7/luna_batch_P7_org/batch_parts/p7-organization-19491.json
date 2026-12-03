@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient last year when I was when I was taking the ??? and it was not done.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes an unfinished experience of being patient that frames the following complaints."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I hate being patient and when I do it is boring.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reaction to patience but does not distinctly connect or advance the established experience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Patients seem like they take forever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Develops the preceding complaint by giving a reason patience feels boring."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And then people just start getting head akes and then you get in trouble by your mom or dad or teachers for talking to much.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Extends the complaint into a sequence of waiting-related frustration and consequences."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And that is why I don�t like being patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Uses the preceding complaints as the stated reason for the concluding dislike of being patient."
+    }
+  ]
+}

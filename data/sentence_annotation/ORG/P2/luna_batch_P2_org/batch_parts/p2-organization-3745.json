@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Yes!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_opening",
+      "reason": "Signals an affirmative response to the censorship prompt and opens the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "i believe that because such as books had alots of informtionsalso when listen musice i feel like so sweet like i maen i'm so happy...",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Jumbles a claim about books with a music-related reaction, leaving the relationship between the ideas unclear."
+    },
+    {
+      "sentence_id": 2,
+      "text": "when i read the magazines i know about the world something about people and animlas about...",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example of what the writer learns from magazines without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@NUM1 i belive that because musice is good for listening..",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restarts the argument with another repeated 'i belive that because' claim and revisits music without connecting it to the preceding magazine idea."
+    },
+    {
+      "sentence_id": 4,
+      "text": "when you listen musice everyday you know what they mean then you will be know the mean, first i'm listen american musice i feeled like crazy now i know how to listen musice...",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music point with a listening example, though it does not establish a distinct organizing function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Yes!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_opening",
+      "reason": "Repeats the initial affirmative restart rather than advancing the argument's progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "i belive that because the magazines is good for reading .",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_reason_opening",
+      "reason": "Begins another reason in the same formula without clearly grouping it with the earlier magazine claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "one think when i caome american i feel like so sad because i don't no anyboday also i don't no how to read magazines that's why, and two month later i have new friend then they teach me how to speak @CAPS1 and they teached me how to read magazines @NUM2 yers later  i got alots of friends in school my teacher told me kabee don't worry about to learn speak @CAPS1 when you come school everyday you will be speak @CAPS3 very well then  i'm studies everyday for learn speak @CAPS3   now i can speak @CAPS3 very well at @CAPS4",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "The extended account shifts from learning to read magazines to speaking and school without clearly separating or resolving those idea groups."
+    },
+    {
+      "sentence_id": 8,
+      "text": "i love all teacher because they are teached me how to speak @CAPS3 that's why...",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Ends on gratitude toward teachers and speaking rather than closing or reconnecting the discussion of library materials."
+    }
+  ]
+}

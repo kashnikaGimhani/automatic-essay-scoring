@@ -1,0 +1,396 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever been at the library and asked yourselve any of the following questions?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "audience_facing_introduction",
+      "reason": "Opens by addressing readers and frames the essay around library concerns."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Who reads this?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A question in the opening sequence without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Why is it here?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without independently organizing an idea."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Are kids reading or watching this stuff?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example to the opening questions but does not establish a separate structural role."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Do kids check these out?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening sequence of questions."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Or have you ever wondered or said to your self any of these statements?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introductory_transition",
+      "reason": "Shifts the opening from questions about materials to imagined objections to them."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I don't want my kids to pick this up and read this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the kinds of objections introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "This is so offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the illustrative objections without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "This goes against all our morals.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example to the opening sequence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I don't know what kind of freak convention this is but I'm no part of it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the imagined objections without advancing the essay's structure."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Lets get out of here.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An additional imagined reaction within the opening example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This place is wack.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same illustrative sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Ever consider what books get banned from the library?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_issue",
+      "reason": "Turns from imagined reactions to the central topic of book banning."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Who bans the books?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the topic-setting questions but does not add a distinct structural move."
+    },
+    {
+      "sentence_id": 14,
+      "text": "I think things should have to be very offensive to pull them off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "central_position",
+      "reason": "States the qualified position that anchors the argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "I think that they should just stick them to a side of the library and put a age on it or you have to be a certain age to check out those books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "policy_proposal",
+      "reason": "Introduces an alternative to removal that develops the position into a practical proposal."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I dont think the cussing books are that offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Begins a specific reason group distinguishing profanity from material warranting removal."
+    },
+    {
+      "sentence_id": 17,
+      "text": "When the person (No matter who it is)goes out into the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the example's setting but has no separate organizational function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They are going to learn and hear curse words.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the profanity reason with an ordinary supporting claim."
+    },
+    {
+      "sentence_id": 19,
+      "text": "People use them like they do the words 'and' or 'the'.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the same reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "They are going to hear them till thier grave.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation that people will encounter curse words."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Wheather they chose to use them or not that's thier choice.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Closes the profanity discussion by connecting exposure to individual choice."
+    },
+    {
+      "sentence_id": 22,
+      "text": "For them to be banned or moved to a diffrent group of books they should have to be sexist, raciest, have alot of sex, or just really grusome.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Sets a threshold for restriction and introduces a distinct category of more serious material."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I think they should go upstairs with the mushy romance and wacked out western.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposal_development",
+      "reason": "Develops the restriction threshold into a placement proposal."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I mean people could go up there and check them out but that is the adult library area.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the proposed placement would work."
+    },
+    {
+      "sentence_id": 25,
+      "text": "The staircase should be by the circulation desk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a practical detail to the placement proposal."
+    },
+    {
+      "sentence_id": 26,
+      "text": "When they are not busy they should go upstairs and check and see if there are any young children up there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supervision detail within the same proposal."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I think The top level or a certain area should be the adult area.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Clearly begins a more detailed organization of the library's proposed areas."
+    },
+    {
+      "sentence_id": 28,
+      "text": "They have mushy lovey dovey stuff, they have cow boy shoot off stuff, and the offensive stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists materials assigned to the adult area, developing the proposal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "The stuff with too much sex, really raciest, or really sexist, or grusome stuff like people killing people for fun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the content included in the adult area."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Also they should have the adult magazines up there too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another item to the adult-area proposal."
+    },
+    {
+      "sentence_id": 31,
+      "text": "Don't act like you don't know what im talking about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Addresses readers but does not advance or reorganize the proposal."
+    },
+    {
+      "sentence_id": 32,
+      "text": "You know how you go down a aisl at the @CAPS1 market and there are girls in thier bikini and half naked.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an illustrative comparison within the adult-material discussion."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Then there are the cosomos both should be upstairs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the examples supporting the adult-area proposal."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I mean they talk about how to give pleasureable sex.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 35,
+      "text": "I would hate for some little @NUM1 year old or @NUM2 year old to pick that thing up she would be scarred for life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Closes the adult-magazine example by linking it to the essay's concern about children's access."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Then the main level or area should be teen books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_progression",
+      "reason": "Advances the proposed floor-by-floor arrangement from the adult area to the teen area."
+    },
+    {
+      "sentence_id": 37,
+      "text": "You know vampire books, @CAPS1 heros, crazy fiction stuff, and then the magazines and movies that aren't bad.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples of materials for the teen area."
+    },
+    {
+      "sentence_id": 38,
+      "text": "Then the bottom level should be the children level.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_progression",
+      "reason": "Completes the floor-by-floor proposal by moving from teen materials to children's materials."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Games puppets and movies and easy books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples for the children's level."
+    },
+    {
+      "sentence_id": 40,
+      "text": "That about sums that up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Explicitly closes the library-level proposal before the essay shifts to who should decide on banning."
+    },
+    {
+      "sentence_id": 41,
+      "text": "I dont think just anybody should be able too ban a book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_argument",
+      "reason": "Introduces a distinct governance issue after completing the library-placement proposal."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I think it should be open but not just anyone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Qualifies who should participate in the decision, developing the governance point."
+    },
+    {
+      "sentence_id": 43,
+      "text": "There should be a huge meeting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "decision_process_proposal",
+      "reason": "Introduces a concrete process for resolving the question of who may ban books."
+    },
+    {
+      "sentence_id": 44,
+      "text": "With the mayor, a couple teachers one english teacher from each level, and parents, and the librabiens.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies participants in the proposed meeting."
+    },
+    {
+      "sentence_id": 45,
+      "text": "The person who wants in banned should have to tell everyone why and stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "process_development",
+      "reason": "Adds an accountability step that develops the proposed decision-making process."
+    },
+    {
+      "sentence_id": 46,
+      "text": "Like Author Katherine Paterson said 'All of us can think of a book we hope none of our children or any other children have taken off the shelf.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a quotation relevant to the decision-making argument."
+    },
+    {
+      "sentence_id": 47,
+      "text": "But if i have the right to remove that book from the shelf, then you also have the exact same right and so does everyone else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The quotation elaborates on shared authority but does not independently close the essay's argument."
+    },
+    {
+      "sentence_id": 48,
+      "text": "And then we have no books left for any of us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_closure",
+      "reason": "Ends with the quotation's consequence, reinforcing the concern about unrestricted individual authority."
+    }
+  ]
+}

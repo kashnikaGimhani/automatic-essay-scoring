@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, Some people are asking others about the effects computers have on other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a newspaper-letter salutation and introduces the issue before stating the writer’s position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some experts are concerned that people are spending too much time on their computer and less time exercising, enjoying nature, and interacting with family and friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives background on the opposing concern without a distinct structural function beyond the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But my opinion is that the comuter is great and it does not keep people away from other activitys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the writer’s position and establishes the central argument for the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First, the computer does not keep people away from other activitys because, there are @NUM1 hours in a day, and it's that persons folt if they don't get off the computer, and go do other activitys.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the first reason, beginning an identifiable sequence of body arguments."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Even though the computer has lots of things, and it is very interesting.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins a concession but leaves it unresolved, interrupting the development of the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "This isolated fragment breaks the argument’s progression and does not connect coherently to the surrounding claims."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Should still have the common since to get off nad go do other things, so I think it's there fult if they don't get off the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Restarts the prior thought after the isolated fragment, disrupting the development of the first reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also there are a lot of reasns that people don't get out and do other activitys, so why just stop computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the existing argument without a distinct organizing function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Secondly, the computer does not keep people away from other activitys, because there are lots of destration that keep people away from other activitys, so why blame computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Marks a second reason, making the essay’s body sequence recognizable."
+    },
+    {
+      "sentence_id": 9,
+      "text": "For example the television keeps people from doing other activitys, but their not talking about stop that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the second reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also the computer teaches you about a lot of thngs, an can so you a lot of things that you don't know about and is trying to find out.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a separate benefit of computers without establishing how it connects to the second reason about distractions."
+    },
+    {
+      "sentence_id": 11,
+      "text": "For example your family's history, you could go look that up on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the computer’s informational benefit without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Lastly, the computer does not keep people away from other activitys, because if people were really worried about there other activitys then they would get off the computer and go do what they had to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals the final reason in the essay’s sequence of body arguments."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example if they had to go to the gym then they should get off the computer, and go to the gym because the computer does not make you fat, you make yourself fat, so the should be resonable enough to go to the gym, and not be on the computer all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final reason with an example but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Also if you were going to spend time with your family the how could the computer stop you from doing that, you should already know what you need to do and I don't think the computer would make you forget things like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the final reason with another example rather than adding a distinct structural anchor."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So it would be the person's fult if they forget not the computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the argument within the final body section without clearly closing the essay."
+    },
+    {
+      "sentence_id": 16,
+      "text": "To rap this up, computers does not keep people away from other activitys, because it's there responablity to remeber what they need to do not the computers and there are lots more destrations then computers, but it's still not computer's falty it your's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals closure and restates the central position as the essay’s ending."
+    }
+  ]
+}

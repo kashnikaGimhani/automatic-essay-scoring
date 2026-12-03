@@ -1,0 +1,82 @@
+{
+  "annotation_order": 966,
+  "essay_id": 18179,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 5,
+  "content": 0,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 1,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 0.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 1.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 5}",
+  "essay_text": "Patience is eporten. Becus if you don�t haf patience you wont git that far in lif. If you don�t haf patience pepol wunt lak you at all. And yeu don�t haf patience you wont be abl to fis stuf.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is eporten.",
+      "start_char": 0,
+      "end_char": 20,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience as the central idea that the following claims develop.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Becus if you don�t haf patience you wont git that far in lif.",
+      "start_char": 21,
+      "end_char": 82,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_development",
+      "reason": "Gives a consequence of lacking patience, beginning the explanation of why it matters.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "If you don�t haf patience pepol wunt lak you at all.",
+      "start_char": 83,
+      "end_char": 135,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Adds a distinct consequence to the explanation established by the previous sentence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "And yeu don�t haf patience you wont be abl to fis stuf.",
+      "start_char": 136,
+      "end_char": 191,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Continues the connected list of consequences with another way lacking patience affects a person.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

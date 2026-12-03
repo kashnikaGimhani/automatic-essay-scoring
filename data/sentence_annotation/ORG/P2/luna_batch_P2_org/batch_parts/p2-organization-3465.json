@@ -1,0 +1,92 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In my own personal opinion this letter to the newspaper with my views on censorship in libraries is that I think music, books, magizines, and etc should be stayed on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Introduces the newspaper-directed topic and states the position that materials should remain available."
+    },
+    {
+      "sentence_id": 1,
+      "text": "If they can get illistrated they should be able to be read or listened to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The things in this paragraph will be about the content of music,books, magizines, and etc.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "failed_structural_signal",
+      "reason": "Announces a broad set of topics, but the following discussion moves among media without developing the announced grouping coherently."
+    },
+    {
+      "sentence_id": 3,
+      "text": "The music industry too many people think some songs are innapropriate but really that ruins the whole point of the whole entire song.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music point without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Maybe it could be age adviced but thats all they should do they should not cut down the content.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the music argument with a qualification, but does not distinctly alter the organization."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The magizines should be read or looked at by anyone because they are illistrated books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_group",
+      "reason": "Clearly shifts from music to a separate magazine-related reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "They should be aloud anywere if they got illistrated.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the magazine claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Movies should be put in the library with age advice because someone had to allow that movie to go out in theatres, @CAPS1, or on the @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Adds movies as another media type without connecting it to the preceding magazine point or organizing the separate examples into a clear progression."
+    },
+    {
+      "sentence_id": 8,
+      "text": "From my experience I have seen people complain about these things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an experience after the media-by-media discussion but does not connect it to a particular reason or develop it as evidence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I really do not get why you should complain about these things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the experience-based reaction without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Now you decide what your views are on censorship in libraries",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_closure",
+      "reason": "Directly addresses readers and closes by returning to the essay's central issue."
+    }
+  ]
+}

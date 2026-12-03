@@ -1,0 +1,252 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 Newspaper, @CAPS2 you know what computers are doing to the people of the @LOCATION1?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with a question that introduces the essay's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well I @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "attempted_position",
+      "reason": "Begins to establish the writer's position after the opening question."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People are on the @NUM1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We need to @CAPS2 something about these computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim that does not establish a distinct section or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "They are preventing people from exercising, going outside, are are just making them stay in there house all day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim with details about computer use."
+    },
+    {
+      "sentence_id": 5,
+      "text": "One reason I think we should get rid of computers is because people aren't getting there exercise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Explicitly introduces the first reason and gives the following discussion a recognizable focus."
+    },
+    {
+      "sentence_id": 6,
+      "text": "the computer, next to the @LOCATION2, is probably the number one thing that makes people fat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A supporting claim within the exercise reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Kids are sometimes on the computer all day eating snacks and junkfood when they should be eating healthy fruits and vegetables.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the existing reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You could.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Abruptly breaks the first reason's development and leaves the thought unfinished before the discussion shifts."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Almost @CAPS2 anything on the computer that you @CAPS2 in your everyday life, that's how good technology is.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Shifts from the criticism of computer use to praising technology without connecting that point to the exercise reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The computer is the thing that gets people addicted to something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a related claim about computer use but does not itself organize the essay."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The computer has games, internet, and ways to talk to people that get then attached.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail for the preceding claim."
+    },
+    {
+      "sentence_id": 12,
+      "text": "A second reason is that computers just keep taking money out of your pocket.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly signals a second, distinct reason and advances the essay's sequence."
+    },
+    {
+      "sentence_id": 13,
+      "text": "When you buy a computer most people just buy the most expensive one, because the salesman talks then into it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the cost reason with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Most people don't know what kind of computer they are supposed to buy, so they buy the most expensive one because they think the more, the better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the same cost point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Also just buying the computer isn't all of it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_connection",
+      "reason": "Connects the initial purchase discussion to the additional costs developed next."
+    },
+    {
+      "sentence_id": 16,
+      "text": "When you download softwares, games, and moble things that all cost money.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names examples of the additional costs."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Downloading one thing can cost up to one hundred dollors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the cost discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "plus, most people can't afford these downloads after buying themselves a pricy computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same cost argument with a consequence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "My third opinion is that the computer is just a complete waist of time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a third distinct reason and continues the recognizable sequence of arguments."
+    },
+    {
+      "sentence_id": 20,
+      "text": "People spand hours on the computer doing stupid stuff, like playing games and talking to the, when they should all be outside enjoying the fresh air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the time-wasting reason with examples."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Going outside is very important to your health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supports the ongoing contrast between computer use and outdoor activity."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Next time your on the computer doing something that doesn't need to be done, go outside.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers advice within the existing argument rather than marking a new structural section."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Think about it, hour often @CAPS2 you go outside?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A rhetorical question continuing the outdoor-activity discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "My guess, not much.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Answers the preceding question within the same discussion."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Now @CAPS2 you know what computers are doing to the people of the @LOCATION1?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_transition",
+      "reason": "Signals a return to the opening question and begins the essay's concluding recap."
+    },
+    {
+      "sentence_id": 26,
+      "text": "They are making people fat, not getting there exercise, eating junk food and play games all day long on this stupid piece of technology.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_recap",
+      "reason": "Recaps earlier concerns as part of the conclusion, connecting the ending to the body."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Instead of being on the computer all day why don't you think about going air you need.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives concluding advice related to the earlier outdoor-activity argument."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Also you don't want to be waisting all of your hardworked money on a stupid piece of technology.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the previously developed cost reason as part of the closing appeal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Plus, you don't want to deal with softwares and there viruses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another closing claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 30,
+      "text": "My advice, computers are terrible.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends with a concise final recommendation that closes the letter."
+    }
+  ]
+}

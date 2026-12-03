@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day when I was out camping with my friend @PERSON1 I asked him if we could climb the dunes and he said we would do it later.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the camping setting and postponed goal that the waiting and later climb develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "So I waited hours and hours and hours and hours then he said acler our lunch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the postponement into an extended wait and sets lunch as the next point for revisiting the climb."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Then I asked him after lunch and he said yes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the earlier plan to ask again after lunch and moves the story toward the climb."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But when is saw the dunes I knew it was a bad idea for me to climb it but I did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces hesitation at the dunes and connects it to the decision to climb anyway."
+    },
+    {
+      "sentence_id": 4,
+      "text": "After I got to the top.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the narrator at the top immediately before the account of falling."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I fell and @CAPS1 stayed there like, a dead animal.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the climb into a fall and its immediate aftermath."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After five minute I was good and climbing to the top dune off because after I got up I ran down the dune and when my friend told me to stop I stop I stoped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from recovery to climbing and then running down, developing the episode through further actions."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But I got seed in my coat pocket.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_episode_shift",
+      "reason": "Introduces the unrelated seed detail during the account of descending the dune, interrupting that sequence without connecting it to what follows."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Then I hit a rock and did a front flip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Adds a new mishap in the ongoing descent, developing the episode beyond the earlier run down the dune."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Then I fell, when my friend carte down we both lauphed and @CAPS2 back to our campsite.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects another fall to the friend's arrival and shared laughter, then brings the camping episode to a close with the return to camp."
+    }
+  ]
+}

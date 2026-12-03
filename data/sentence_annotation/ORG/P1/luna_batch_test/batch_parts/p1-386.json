@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, I believe that computers have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and states the writer’s position as the opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I believe this because we can talk to people in different countries in a quarter of a second, we can send e-mails to other people, and finally we can go to @LOCATION1, ask @CAPS1 question and get an instant reply.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews three reasons that the following body sections develop in order."
+    },
+    {
+      "sentence_id": 2,
+      "text": "First, we can talk to people in different countries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_body_reason",
+      "reason": "Signals and begins the first reason from the preview."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Did you ever have a relative go on vacation in a foreigh country and have no way of calling them to see if everything is okay?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lets say for instance that they brought their laptops but for at their cellphones.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the first reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Then, the only way we can contact them is by e-mail.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example within the first reason."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Even if your just happens in you can keep in touch through email.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the ongoing contact argument without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can even a computer so you can video chat, and not have to wait to get your reply.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another detail within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Next, we can send e-mails to other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_body_reason",
+      "reason": "Signals the next reason, following the order established by the preview."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Have you ever set somebody a letter by mail and had to wait two to three days for a reply?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the e-mail reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Sometimes, your letter is even lost, and these is no way of finding out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the mail comparison."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Well with e-mail, the wait time of your reply depends on how fast the person whom you are talking to types and most people I know can type a reply in @NUM1 to @NUM2 seconds.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the e-mail comparison with a supporting detail."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I believe that is a from two to three cars.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_digression",
+      "reason": "Introduces an unrelated, unexplained idea in the e-mail section, interrupting its progression."
+    },
+    {
+      "sentence_id": 13,
+      "text": "With e-mail those is an eghty three percent chance that your email will not be lost.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to a supporting point about e-mail reliability."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If for some reason it is lost, there will be a message sent to you telling you that your message was lost and that you need to sent a new message.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of e-mail reliability."
+    },
+    {
+      "sentence_id": 15,
+      "text": "But most likely chances are that your message wil reach its destination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the local e-mail point without a distinct essay-level organizing function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "can go to @LOCATION1, ask @CAPS1 question and get an instant reply.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_body_reason",
+      "reason": "Begins the third reason previewed in the introduction, completing the planned sequence."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Were you ever wondering about something and the answer was on the tip of your tongue but you just cant think of it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the third reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "If so you probably would be smart to go to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the example to the third reason without establishing a separate structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You can ask @CAPS1 question and get an instant reply.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a detail within the third reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "And I mean @CAPS1 question you can ask questions from wat the price of is in @LOCATION2, to what an is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies examples within the third reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "If you wanted to you could ask math questions as well, such as what is the square root of pi, and what is @NUM3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the third reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "From @LOCATION1 to myspace the internet is full of information that can have a positive effect on people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_synthesis",
+      "reason": "Broadly sums up the third reason and links it back to the essay’s overall position before the final statement."
+    },
+    {
+      "sentence_id": 23,
+      "text": "This is why I think that the has a positive effect on people, we can talk to people different countries we can send e-mails, and we can ask all sorts of questions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes by restating the position and recalling the essay’s three reasons."
+    }
+  ]
+}

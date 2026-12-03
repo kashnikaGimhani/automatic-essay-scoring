@@ -1,0 +1,152 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Here is a story, about patience, in my own way called @CAPS1�s @CAPS2 @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the story but does not establish a distinct event or connection developed later."
+    },
+    {
+      "sentence_id": 1,
+      "text": "�@CAPS4, hurry up and find my shoes ??????  And I do not want to be late for school again�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the rushed search for shoes and the concern about being late that motivate the following exchange.",
+      "validation_flags": [
+        "trimmed_sentence_whitespace"
+      ],
+      "original_model_text": " �@CAPS4, hurry up and find my shoes ??????  And I do not want to be late for school again�."
+    },
+    {
+      "sentence_id": 2,
+      "text": " I hollered at my @CAPS4 �@CAPS1�, @CAPS4 said in a hustled voice, you asked me a second ago, it doesn�t take a second to find some lost shoes, you just have to be patient.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator’s urgency about the shoes to the reminder to be patient."
+    },
+    {
+      "sentence_id": 3,
+      "text": " �I know, I know, I sighed but I still don�t want to be late�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_development",
+      "reason": "Continues the exchange by showing that the narrator remains concerned about lateness after the reminder."
+    },
+    {
+      "sentence_id": 4,
+      "text": " �I know but remember, being patient will get you far.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Reinforces the patience lesson that the narrator later applies at school."
+    },
+    {
+      "sentence_id": 5,
+      "text": " �@CAPS6� I agreed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Records agreement in the exchange without adding a distinct connection or new stage."
+    },
+    {
+      "sentence_id": 6,
+      "text": " So that @CAPS3 at school @CAPS1 remembered her moms words and was very patient all @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Carries the earlier advice into the school episode by showing the narrator remembering it and acting patiently."
+    },
+    {
+      "sentence_id": 7,
+      "text": " She didn�t whine with her friends about the bus being so slow to get to school, she didn�t cut her friends in the lunch line to get her food faster.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the school episode through two related examples of the narrator managing delays without complaining or rushing others."
+    },
+    {
+      "sentence_id": 8,
+      "text": " At gym, she didn�t grab the volleyball when someone had it the their shoe so she wouldn�t be boared instead she stood there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds a later gym example that extends the narrator’s patient behavior beyond the bus and lunch line."
+    },
+    {
+      "sentence_id": 9,
+      "text": " During the end of the @CAPS3 @LOCATION1 friends started acting like her too.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Moves from the narrator’s individual examples to friends beginning to follow her behavior."
+    },
+    {
+      "sentence_id": 10,
+      "text": " Their teacher noticed how very patient they were when they raised their hand instead of blabbing out the answer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the teacher noticing the patient behavior that the narrator and friends have developed."
+    },
+    {
+      "sentence_id": 11,
+      "text": " At the end of that class period they all got some candy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Follows the teacher’s observation with the outcome of the class-period episode."
+    },
+    {
+      "sentence_id": 12,
+      "text": " The other students noticed and wondered how they could get candy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the candy outcome to the other students’ curiosity about how it was earned."
+    },
+    {
+      "sentence_id": 13,
+      "text": " Then in @LOCATION1 next class she could feel everyones eyes on her but she knew it was for a good reason.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator’s reaction in the next class, but does not clearly advance or disrupt the main sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": " Every one learned to raise their hands and not push when they  left the classroom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Extends the patience lesson from raising hands to not pushing as the group leaves the classroom."
+    },
+    {
+      "sentence_id": 15,
+      "text": " Prity soon every one started getting candy and the teachers were so happy!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier candy episode by showing that everyone later receives candy as the teachers respond happily."
+    },
+    {
+      "sentence_id": 16,
+      "text": " When I got home that @CAPS3 I huged my @CAPS4 so hard then I told her what happened at school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the school events back to the parent whose advice began the story by recounting them at home."
+    },
+    {
+      "sentence_id": 17,
+      "text": " I then learned to be patient from then on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the sequence by stating the lasting lesson drawn from the earlier advice and school experience."
+    }
+  ]
+}

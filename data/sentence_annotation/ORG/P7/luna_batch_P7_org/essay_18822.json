@@ -1,0 +1,69 @@
+{
+  "annotation_order": 761,
+  "essay_id": 18822,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 6,
+  "content": 1,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 1,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 1.0, 'voice': nan, 'overall': 6}",
+  "essay_text": "Patience is about whaiting and having what for staff you want like if I wont anything Patience is that you have to what before you get it. So patience, it means that you have to what in a good maner",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Patience is about whaiting and having what for staff you want like if I wont anything",
+      "start_char": 0,
+      "end_char": 85,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces patience and wanting something, establishing the idea developed in the following definitions.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "Patience is that you have to what before you get it.",
+      "start_char": 86,
+      "end_char": 138,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conceptual_development",
+      "reason": "Develops the initial idea by connecting patience with waiting before receiving what is wanted.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "So patience, it means that you have to what in a good maner",
+      "start_char": 139,
+      "end_char": 198,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Restates the preceding definition that patience means waiting before getting something, without developing the idea further.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

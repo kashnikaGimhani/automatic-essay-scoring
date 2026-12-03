@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "one time I was in  patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces a past experience of patience that the later car-ride events appear to develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We was an are way to see the point.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear wording does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The had family was with us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a participant detail without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We all was in @NUM1 car and vans.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds travel background but does not establish a distinct new stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I was like and the van @NUM2 and the car and @NUM3 in the car.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear description does not establish a distinct structural effect."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It was like a @NUM3 hour drive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Establishes the length of the drive, giving context for the later impatience and waiting."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I was in the car with my mom and @NUM1 sister.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies who was in the car without a distinct effect on the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We was and takere for like a hour.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unclear account does not reliably establish a distinct event stage or connection."
+    },
+    {
+      "sentence_id": 8,
+      "text": "First I was on the fane then I was just having a family talk bye like an hour",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Orders activities during the drive as successive parts of the waiting period."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I was so in patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "States the impatience that is answered by the mother's reassurance in the next sentence."
+    },
+    {
+      "sentence_id": 10,
+      "text": "And all I could here was my mom like be patient we gone get there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The mother's reassurance responds to the stated impatience and connects it to the anticipated arrival."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I�m like no no I want to be there @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Shows the narrator's continued impatience after the mother's reassurance, developing their exchange."
+    },
+    {
+      "sentence_id": 12,
+      "text": "She like we got all day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Continues the exchange by contrasting the narrator's urgency with the mother's reassurance."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then we stop to get something to eat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces a later stop on the trip before the eventual arrival."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Then we was there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the trip's anticipated arrival after the drive and intervening stop."
+    }
+  ]
+}

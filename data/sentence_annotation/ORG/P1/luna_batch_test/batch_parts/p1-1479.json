@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "My oponion is computers should be used for many different purpuses.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_opening",
+      "reason": "States the position at the outset, giving the letter a basic organizing direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One reason is chating online with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Introduces the first reason in a recognizable sequence of reasons."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Another reason is that if you are going far away and you know someone that can give you directions to where you are going then you can chat with them as they give you directions to where them as they give you directions to where your heading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops an example within the stated reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another reason is if you have family that does not live with you and you can't go an see them then you can chat with them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the online-chatting idea."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Another rwson is that of your going somewhere and you don't know the weather for the next day then you can go online and find out what's the weather for that day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Signals a move from chatting to a distinct reason, maintaining a basic sequence of ideas."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also if people really want to exercise then they can go on there computer and go to youtube and od exercise from there computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a claim about computer-based exercise without a distinct organizing function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Also if you want to see the @CAPS1 then you can search it on your computer to see what's going on.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example but does not distinctly organize or connect the reasons."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Lastly if you don't think it's rite for people to have computers then you should try to get one to see how much stuff you can do with it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another claim, but the transition does not establish a clear structural role for it."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You will be amazed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly elaborates the preceding claim without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is my reason why people should have computers to enjoy while chating, watching @CAPS1 and many other stuff that you can't probably imagine.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like a summary or conclusion, but the essay then restarts with additional arguments."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Also, maybe kids should not have computers but they can get one when they get older.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "After the attempted conclusion, it introduces a new qualification instead of completing the essay's direction."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also, if kids need to search from school then they can also do that there are many reasons why people should get computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a school-use claim and a general assertion without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "That my my opinion about why people should have computers.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a final statement that functions as a basic closure to the letter."
+    }
+  ]
+}

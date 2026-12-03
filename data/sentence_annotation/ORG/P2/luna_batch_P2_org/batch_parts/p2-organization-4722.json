@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "In our socioty, a lot of people and places take offense to certain things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by introducing the essay's concern with offensive material."
+    },
+    {
+      "sentence_id": 1,
+      "text": "In my opinion, librarys and book stores should not remove things from their shelves becuase they could be offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the central position and gives the essay a clear argumentative direction."
+    },
+    {
+      "sentence_id": 2,
+      "text": "People have the right to pick something up, over look it, and decide wheither it's offensive or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the position with a supporting claim but does not independently shape the essay's structure."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If a book or movie that someone wrote or directed could get to them bad enough for them to freak out and complain to places that are selling it, then that book or movie probably shouldnt have been made.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from arguing that offensive materials should remain available to suggesting they should not have been made, disrupting the stated position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I agree, somethings are offensive, but if someone you dont know wrote it or directed it, then dont let it bother you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_central_argument",
+      "reason": "Returns to the essay's argument against restricting offensive material after the preceding shift."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I believe that music is a way that people express themselves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_introduction",
+      "reason": "Introduces expression through music as a distinct supporting idea for the anti-censorship position."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I honestly don't think that music should be censored when it's sold in any store.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the music discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If the material is to graphic for children or some people, then don't listen to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a response within the music discussion but does not independently alter the organization."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you need things to be censored because of words or topics just so you can read, listen, or watch them, then maybe you just should do it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "contradictory_closure",
+      "reason": "Ends by allowing censorship after arguing against removal, leaving the essay's concluding position unresolved."
+    }
+  ]
+}

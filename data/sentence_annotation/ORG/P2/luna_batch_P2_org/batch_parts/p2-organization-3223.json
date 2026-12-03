@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "There are different types of books, movies, magnazines, and tape recorders in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists library materials but does not yet establish a clear organizational role."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Books can be fiction or nonfiction.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about books without distinctly advancing the essay's structure."
+    },
+    {
+      "sentence_id": 2,
+      "text": "However, books or any other items can be offensive to people but to others it is just a book to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the disagreement about offensive materials that frames the position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So therefore, libraries should not remove books or any other items from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the central position after introducing the issue."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Who picks out the books, movies, magnazines, and tape recorders?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Opens a distinct body point by raising who selects the materials."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The answer is the customers at the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Answers the preceding question and develops that body point."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The authors of the books or items did not.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "Introduces authors as a contrast to customers without clarifying how this relates to who selects library materials."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The authors gave the decision to choice between books or items.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Continues the authors point but leaves its relationship to the customers' selection unresolved."
+    },
+    {
+      "sentence_id": 8,
+      "text": "No one can blame the authors.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Closes the brief authors-related point, though its connection to the selection argument remains unclear."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also, there are different kinds and different types of writtters or artists.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from who selects materials and whether authors are to blame to types of writers and artists without establishing a structural connection."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Writters and artists took their time for completing a novel or series for us to read or hear.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about writers and artists but does not resolve its connection to the preceding selection argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "People should not take it seriously about books or other source because it can be nonfiction are fiction.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Offers a broad conclusion about books that does not clearly complete or connect the preceding point about authors' effort."
+    },
+    {
+      "sentence_id": 12,
+      "text": "My next example why libraries should not remove items off the shelf is it might offensed someone but not to others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Signals a next body point about differing reactions to potentially offensive materials."
+    },
+    {
+      "sentence_id": 13,
+      "text": "For example slavery can offensed a colored person but to others it is just a historical event.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example for the stated point without a distinct additional organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "People need to know what happened in the past with historical events.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the value of the historical example within its idea group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "People need to read the introduction before checking out the book to know if they like it or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related suggestion, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Therefore, people should not try to remove it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Uses the preceding discussion to close this body point with a recommendation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "If a child checks out a book and their parents let them, it is the parents fault.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct reason focused on parental responsibility."
+    },
+    {
+      "sentence_id": 18,
+      "text": "It is there fault because parents let their child check the items out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the parental-responsibility claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Also, if a person has a problem with books or any other sources then complain but the libraries should not remove it from the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Shifts from parental responsibility back to the earlier general position without integrating the intervening reason into this recommendation."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Like I said before, one person might not like the book or other source but another person might like it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the earlier difference-of-opinion point after the parental-responsibility discussion without developing that reason further."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Libraries are for people to check out books or other sources, and not to remove books or other source off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Closes the essay by restating its central position about libraries."
+    }
+  ]
+}

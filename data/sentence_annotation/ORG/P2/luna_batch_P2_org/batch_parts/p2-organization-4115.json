@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am writing this essay to you to tell you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_opening",
+      "reason": "Directly addresses a reader and signals that the essay will present a position."
+    },
+    {
+      "sentence_id": 1,
+      "text": "That offensive books,music,movies,magazines,etc., Should not be on our library shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay’s central position after the opening."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Because If are kids pick them up there will be @CAPS1, and crime.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_reason_integration",
+      "reason": "Introduces a reason for the position but leaves its relationship to the claim unfinished."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some people mite ask how do I know this well say you see this cd cass that says black mans only cd.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts to an anticipated question and a new example without clearly connecting either to the preceding reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "And a white boy picks it up well then a black kid sees it and that white boys hand the black guy will try to rip it out of his hand.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_example_integration",
+      "reason": "Continues the example, but its relationship to the stated concern about crime remains unclear and unresolved."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Therefore starting a fight.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_closure",
+      "reason": "Attempts to conclude the example with a result, but does not complete the thought or provide an essay-level conclusion."
+    }
+  ]
+}

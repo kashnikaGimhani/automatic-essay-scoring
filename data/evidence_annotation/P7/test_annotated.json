@@ -1,0 +1,516 @@
+[
+  {
+    "essay_id": 18734,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 1,
+    "essay_text": "When I was at a shop I found my friend from @LOCATION1 and start to talk to me about patient  and hi start to talk to me about that and I tol  to hem that I didn't know what is that main and we start to explain to me what was that and how start to produced. Then he tld me a story about that and I was learning  about the story.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+    "rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "When I was at a shop I found my friend from @LOCATION1 and start to talk to me about patient  and hi start to talk to me about that and I tol  to hem that I didn't know what is that main and we start to explain to me what was that and how start to produced.",
+        "start_char": 0,
+        "end_char": 257,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are weak.",
+        "confidence": "medium",
+        "reason": "The shop encounter leads to a discussion in which the narrator asks what patience means, followed by an explanation and a story. These basic but loosely developed connections characterize the weak yet discernible organization of the original [0,1] interval.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "18734_p1"
+        ]
+      },
+      {
+        "sentence_id": 1,
+        "text": "Then he tld me a story about that and I was learning  about the story.",
+        "start_char": 258,
+        "end_char": 328,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "MIXED",
+        "organization_feature": [
+          "chronological_progression",
+          "underdeveloped_event"
+        ],
+        "rubric_component": null,
+        "confidence": "medium",
+        "reason": "The friend’s story follows the earlier explanation and the narrator learns from it, giving an intelligible next stage. However the story itself is never described, so its relationship to the earlier explanation cannot be assessed; this is not by itself a proven breakdown in sequencing.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "18734_p1",
+        "sentence_id": 0,
+        "text": "I found my friend from @LOCATION1",
+        "start_char": 21,
+        "end_char": 54,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are weak.",
+        "confidence": "medium",
+        "reason": "The shop encounter leads to a discussion in which the narrator asks what patience means, followed by an explanation and a story. These basic but loosely developed connections characterize the weak yet discernible organization of the original [0,1] interval.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "A shop meeting, request for explanation, and subsequent story are recoverable in order despite compressed syntax. The story is not supplied, limiting evaluation of its integration, but this is not automatically a broken link. The limited, loosely developed sequence can characterize [0,1]; no reliable negative SUPPORT. Review interpretation of the compressed conversation.",
+    "source_aggregated_rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 0.5,
+      "reference_rubric_levels": [
+        0,
+        1
+      ],
+      "reference_level_type": "between_levels",
+      "individual_rater_scores_known": false
+    }
+  },
+  {
+    "essay_id": 17963,
+    "prompt_id": 7,
+    "split": "source_train",
+    "trait": "organization",
+    "gold_score": 6,
+    "essay_text": "Once upon a time there was a preeteen name lola @CAPS1 lived in a land called wounder land and lola was a single queen @CAPS1 had lots of money and food and @CAPS1 had a big house but there was one thing that lola was missing @CAPS3 was a preteen prince there were lots of boys thowing themselves at her but not one of the cute strong preteen boys was the one for her. So one day @CAPS1 wanted to go to the village and see all her people and they were very happy to see her they yelling her name llola lolal and telling her that is was the best queen they ever had. Then after they stop yelling her name @CAPS1 saw a cute and strong preteen prince and has name was @PERSON2 and @CAPS1 fell in love and went over there and said hello and he said @CAPS4. Then @CAPS1 said do you want to come to my place and have diner and he said yes. Were do you live and @CAPS1 said in the big place he said ok see you at six. He did not know @CAPS1 was a queen so he went to the place and they at carb legs then after diner they played veido games afer that they started to like each other. Then a month later the were boyfriend and girlfriend everything was going good. @CAPS1 wanted him to ask her to marrie her but @CAPS1 had to wait patiently and @CAPS1 did @CAPS1 waited a year and he still did not ask her to marrie him. @CAPS1 new that if @CAPS1 ask him @CAPS3 would not work out so @CAPS1 wait and @CAPS1 waited some more and he tell didnt ask her so the next day @CAPS1 went out with her friends @PERSON1, @LOCATION1, feanne and @CAPS5 and they went to the @CAPS6 and they sat in the mud bath and they were talking about how @LOCATION2 and @PERSON2 were doing and @LOCATION2 said they were doing good. @CAPS3 is just wont ask me to marrie him I dont think he wants to ask me but we liveing together. The next day @CAPS1 @CAPS1 came home and all her friend and family were in her house and in front of everyone he ask her to marrie him and @CAPS1 said yes and everyone was happy for her and he said I was going to ask you I just wanted @CAPS3 be one you will never forget and @CAPS1 ask her friends if they knew and they said yes everyone knew we just couldnt tell you. A year they had a big wedding @CAPS3 was so perty and @CAPS3 was the wedding of the village and everyone was there and they partyed all night. The @CAPS7.",
+    "rubric_source": "prompts[\"7\"].cross_attention_score_texts.organization",
+    "gold_rubric_text": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced.",
+    "rubric_levels": {
+      "0": "No organization evident.",
+      "1": "Organization and connections between ideas and/or events are weak.",
+      "2": "Organization and connections between ideas and/or events are logically sequenced.",
+      "3": "Organization and connections between ideas and/or events are clear and logically sequenced."
+    },
+    "annotation_granularity": [
+      "sentence",
+      "phrase"
+    ],
+    "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+    "evidence_supervision_mask": 0,
+    "annotation_semantics": "SUPPORT means text supports assigning the observed gold score, including weaknesses for low gold scores. COUNTER means conflicting with the gold-level description. CONTEXT and NEUTRAL have no definitive binary evidence target until adjudicated. Non-gold score levels have no evidence labels.",
+    "sentences": [
+      {
+        "sentence_id": 0,
+        "text": "Once upon a time there was a preeteen name lola @CAPS1 lived in a land called wounder land and lola was a single queen @CAPS1 had lots of money and food and @CAPS1 had a big house but there was one thing that lola was missing @CAPS3 was a preteen prince there were lots of boys thowing themselves at her but not one of the cute strong preteen boys was the one for her.",
+        "start_char": 0,
+        "end_char": 368,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The queen’s desire for a partner establishes a goal that leads to meeting the prince, dating and eventual marriage. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p1"
+        ]
+      },
+      {
+        "sentence_id": 1,
+        "text": "So one day @CAPS1 wanted to go to the village and see all her people and they were very happy to see her they yelling her name llola lolal and telling her that is was the best queen they ever had.",
+        "start_char": 369,
+        "end_char": 565,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "coherent_transition",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The village visit makes the subsequent chance meeting possible; the villagers’ praise is scene-setting.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 2,
+        "text": "Then after they stop yelling her name @CAPS1 saw a cute and strong preteen prince and has name was @PERSON2 and @CAPS1 fell in love and went over there and said hello and he said @CAPS4.",
+        "start_char": 566,
+        "end_char": 752,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Meeting the prince during the village visit answers the opening desire for a partner and initiates the ensuing courtship. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p2"
+        ]
+      },
+      {
+        "sentence_id": 3,
+        "text": "Then @CAPS1 said do you want to come to my place and have diner and he said yes.",
+        "start_char": 753,
+        "end_char": 833,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "The dinner invitation follows the introduction and prepares for their time together.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 4,
+        "text": "Were do you live and @CAPS1 said in the big place he said ok see you at six.",
+        "start_char": 834,
+        "end_char": 910,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Arranging where and when to meet keeps the dinner plan understandable.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 5,
+        "text": "He did not know @CAPS1 was a queen so he went to the place and they at carb legs then after diner they played veido games afer that they started to like each other.",
+        "start_char": 911,
+        "end_char": 1075,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The prince attends the invited dinner and they spend time together; this connects the invitation to the emerging relationship. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p3"
+        ]
+      },
+      {
+        "sentence_id": 6,
+        "text": "Then a month later the were boyfriend and girlfriend everything was going good.",
+        "start_char": 1076,
+        "end_char": 1155,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "A month later they become a couple, advancing the encounter and dinner toward the subsequent expectation of marriage. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p4"
+        ]
+      },
+      {
+        "sentence_id": 7,
+        "text": "@CAPS1 wanted him to ask her to marrie her but @CAPS1 had to wait patiently and @CAPS1 did @CAPS1 waited a year and he still did not ask her to marrie him.",
+        "start_char": 1156,
+        "end_char": 1311,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The established relationship leads to her desire for a proposal and a year of waiting, creating the main difficulty resolved at the surprise proposal. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p5"
+        ]
+      },
+      {
+        "sentence_id": 8,
+        "text": "@CAPS1 new that if @CAPS1 ask him @CAPS3 would not work out so @CAPS1 wait and @CAPS1 waited some more and he tell didnt ask her so the next day @CAPS1 went out with her friends @PERSON1, @LOCATION1, feanne and @CAPS5 and they went to the @CAPS6 and they sat in the mud bath and they were talking about how @LOCATION2 and @PERSON2 were doing and @LOCATION2 said they were doing good.",
+        "start_char": 1312,
+        "end_char": 1696,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Her continued wait leads into a friends’ gathering where the unresolved proposal becomes the subject of discussion, maintaining the story’s central tension. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p6"
+        ]
+      },
+      {
+        "sentence_id": 9,
+        "text": "@CAPS3 is just wont ask me to marrie him I dont think he wants to ask me but we liveing together.",
+        "start_char": 1697,
+        "end_char": 1796,
+        "proposed_label": "CONTEXT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "topic_continuity",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Her complaint to friends restates the unresolved expectation, linking the gathering to the marriage question.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      },
+      {
+        "sentence_id": 10,
+        "text": "The next day @CAPS1 @CAPS1 came home and all her friend and family were in her house and in front of everyone he ask her to marrie him and @CAPS1 said yes and everyone was happy for her and he said I was going to ask you I just wanted @CAPS3 be one you will never forget and @CAPS1 ask her friends if they knew and they said yes everyone knew we just couldnt tell you.",
+        "start_char": 1797,
+        "end_char": 2166,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The surprise proposal resolves her year-long uncertainty and explains why her friends had kept quiet, connecting waiting to the promised outcome. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p7"
+        ]
+      },
+      {
+        "sentence_id": 11,
+        "text": "A year they had a big wedding @CAPS3 was so perty and @CAPS3 was the wedding of the village and everyone was there and they partyed all night.",
+        "start_char": 2167,
+        "end_char": 2309,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The wedding a year later follows the accepted proposal and completes the relationship sequence begun with the village meeting. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": [
+          "17963_p8"
+        ]
+      },
+      {
+        "sentence_id": 12,
+        "text": "The @CAPS7.",
+        "start_char": 2310,
+        "end_char": 2321,
+        "proposed_label": "NEUTRAL",
+        "organization_polarity": "NONE",
+        "organization_feature": "none",
+        "rubric_component": null,
+        "confidence": "high",
+        "reason": "Closing masked fragment does not add structural evidence beyond the wedding.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review",
+        "phrase_ids": []
+      }
+    ],
+    "phrases": [
+      {
+        "phrase_id": "17963_p1",
+        "sentence_id": 0,
+        "text": "there was one thing that lola was missing",
+        "start_char": 184,
+        "end_char": 225,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "narrative_orientation",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Introduces the lack of a partner subsequently answered by the prince. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p2",
+        "sentence_id": 2,
+        "text": "saw a cute and strong preteen prince",
+        "start_char": 611,
+        "end_char": 647,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The encounter begins the relationship that leads to marriage. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p3",
+        "sentence_id": 5,
+        "text": "after diner they played veido games afer that they started to like each other",
+        "start_char": 997,
+        "end_char": 1074,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Connects the dinner invitation with their growing relationship. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p4",
+        "sentence_id": 6,
+        "text": "a month later the were boyfriend and girlfriend",
+        "start_char": 1081,
+        "end_char": 1128,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Moves the courtship forward before her wish for marriage. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p5",
+        "sentence_id": 7,
+        "text": "waited a year and he still did not ask her to marrie him",
+        "start_char": 1254,
+        "end_char": 1310,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "logical_event_sequence",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Establishes prolonged uncertainty later answered by the proposal. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p6",
+        "sentence_id": 8,
+        "text": "they were talking about how @LOCATION2 and @PERSON2 were doing",
+        "start_char": 1592,
+        "end_char": 1654,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "event_integration",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Introduces discussion of the continuing relationship at the gathering. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p7",
+        "sentence_id": 10,
+        "text": "in front of everyone he ask her to marrie him",
+        "start_char": 1886,
+        "end_char": 1931,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "effective_conclusion",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "The proposal resolves the established year-long wait. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      },
+      {
+        "phrase_id": "17963_p8",
+        "sentence_id": 11,
+        "text": "A year they had a big wedding",
+        "start_char": 2167,
+        "end_char": 2196,
+        "proposed_label": "SUPPORT",
+        "organization_polarity": "POSITIVE",
+        "organization_feature": "chronological_progression",
+        "rubric_component": "Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "confidence": "high",
+        "reason": "Continues from accepting the proposal to the concluding wedding. Applicable original rubric: Organization and connections between ideas and/or events are clear and logically sequenced.",
+        "verified_label": null,
+        "verified_polarity": null,
+        "review_status": "pending_human_review"
+      }
+    ],
+    "review_notes": "The fairy-tale account has a clear partner-seeking, courtship, waiting, proposal and wedding sequence. The masked closing fragment and compressed dialogue do not establish a separate organizational weakness. No dependable negative SUPPORT identified.",
+    "source_aggregated_rubric_levels": {
+      "0": "Prompt 7; genre=Narrative; trait=organization; score=0; direction=Resolved organization score 0. No clear organization is evident.",
+      "1": "Prompt 7; genre=Narrative; trait=organization; score=1; direction=Resolved organization score 1. Organization is very weak, and connections between ideas or events are unclear.",
+      "2": "Prompt 7; genre=Narrative; trait=organization; score=2; direction=Resolved organization score 2. Organization and connections between ideas or events are weak.",
+      "3": "Prompt 7; genre=Narrative; trait=organization; score=3; direction=Resolved organization score 3. Organization is somewhat present, but sequencing and connections are uneven.",
+      "4": "Prompt 7; genre=Narrative; trait=organization; score=4; direction=Resolved organization score 4. Organization and connections between ideas or events are generally logically sequenced.",
+      "5": "Prompt 7; genre=Narrative; trait=organization; score=5; direction=Resolved organization score 5. Organization is mostly clear, with logical sequencing and mostly effective connections between events.",
+      "6": "Prompt 7; genre=Narrative; trait=organization; score=6; direction=Resolved organization score 6. Organization and connections between ideas or events are clear and logically sequenced."
+    },
+    "scoring_structure": {
+      "original_rubric_score_range": [
+        0,
+        3
+      ],
+      "aggregated_gold_score_range": [
+        0,
+        6
+      ],
+      "aggregation_method": "sum_of_two_raters",
+      "average_rubric_score": 3.0,
+      "reference_rubric_levels": [
+        3
+      ],
+      "reference_level_type": "exact_level",
+      "individual_rater_scores_known": false
+    }
+  }
+]

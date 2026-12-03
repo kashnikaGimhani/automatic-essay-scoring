@@ -1,0 +1,300 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, Computers have a positive effect on people because they teach hand-eye coordination, give people the ability to learn about faraway places and people and allow people to talk online with other people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Addresses the newspaper, states the position, and previews the three reasons developed in sequence."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The invention of computers is the single most important event of the @DATE1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@PERSON1, a professor at @ORGANIZATION3 says that \"the invention of computers has led to hundreds even thousands of new discoveries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting evidence within the opening discussion."
+    },
+    {
+      "sentence_id": 3,
+      "text": "This week alone, @CAPS3 have discovered @NUM1 new drugs that could put an end to cancer.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the quoted supporting detail without a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "A report in @ORGANIZATION1 stated that @PERCENT1 of fortune @NUM2 companies are run soley by computer programs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies another supporting fact."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@ORGANIZATION1 also state that the other @PERCENT2 of fortune @NUM2 companies plan to switch to computer based operations by the end of @DATE2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related fact to the preceding report."
+    },
+    {
+      "sentence_id": 6,
+      "text": "For personal use, computers allow you to communicate with your fellow peers in order to work on school projects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example of computer use without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Computers make life easier in general and can help with all life throws at you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Makes a broad claim but does not establish a distinct structural relationship."
+    },
+    {
+      "sentence_id": 8,
+      "text": "First, computer teach hand-eye coordination and can improve reflexes and reaction time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals and begins the first reason from the introduction’s preview."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Computer based video games can prepare you for real life tasks and challenges by improving your physical skills.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with a supporting claim."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Numerous flight simulators and driving simulators are available on the consumer market.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the first reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "In this day and age, flight schools require their students to complete hundreds of hours of flight simulators.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the first reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Some driving schools even make their students learn to drive in a simulator before hitting the open road.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example within the first reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Other games such as the @CAPS1 @CAPS2, require you to think on your feet and can improve your reflexes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues development of the first reason with an example."
+    },
+    {
+      "sentence_id": 14,
+      "text": "This @CAPS2 maker you dodge bricks and can greatly improves reaction time as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the example within the first reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "All of the programs available via the computer can help you with real life obstacles and make you think createvly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Generalizes the examples and closes the first reason before the next signaled reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Next, computers allow you to learn about faraway places and people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals and begins the second reason from the introduction’s preview."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is espicially interesting because you can learn about a countries culture without actually going there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the second reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This oppurtunity allows you to imerse yourself in different cultures and religions and would make it easier to relate to people to in faraway lands.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason with a related explanation."
+    },
+    {
+      "sentence_id": 19,
+      "text": "@CAPS4 once said \"@CAPS3 are afraid of only what is different than us, therefore, @CAPS3 have nothing to fear if nothing is different.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces supporting quotation within the second reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS4 meant that if @CAPS3 know about people and places different than use, @CAPS3 do not have to be afraid of anything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the quotation within the existing reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Computers allow us to see people all around the world an learn about them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the second reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Seeing different things enriches our life and can make us better people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws a concluding implication from the second reason before moving to the next."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Lastly, the invention of computers allows us to communicate with people from all around the world.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals and begins the final reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 24,
+      "text": "With the invention of @CAPS5, @ORGANIZATION2 and @CAPS6, @CAPS3 can talk to friends that move out of town.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the communication reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "@ORGANIZATION2 reported that of its @NUM4 million users, @NUM5 million users have friends that live in a different country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting evidence within the communication reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "When I was @NUM6, my friend @PERSON2 move to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins a personal example within the communication reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "@CAPS3 missed each other until I turned @NUM7 and @ORGANIZATION2 was invented.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example."
+    },
+    {
+      "sentence_id": 28,
+      "text": "@CAPS3 were both online one day and I searched his name to see if he had an account.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same personal example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "He did and @CAPS3 immeadiatly started video chatting on a weekly basis.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the sequence of events in the example."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Programs like @CAPS5 allow you to make new friends as well as reconnect with old friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related implication within the communication reason."
+    },
+    {
+      "sentence_id": 31,
+      "text": "In short, the birth of computer has allowed for vast improvement in society as a whole.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Signals the conclusion and restates the overall position after the three reasons."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Individuals can talk with friends who live in different countries as if they were in the same room.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes a benefit already developed in the communication section."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Businessmen and women can have meetings on the computer with programs such as @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding example of computer communication."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Government officials can talk with other leaders from around the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related example in the conclusion."
+    },
+    {
+      "sentence_id": 35,
+      "text": "Despite some people that think the advent of computer has affected communication.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "The concluding counterpoint is left as a separate unfinished thought, interrupting the final assertion."
+    },
+    {
+      "sentence_id": 36,
+      "text": "I belive that it is an effective too that everybody should have access to.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_position",
+      "reason": "Returns to the writer’s position and ends with a clear concluding recommendation."
+    }
+  ]
+}

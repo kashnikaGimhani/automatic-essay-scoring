@@ -1,0 +1,76 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient when we were going to @LOCATION1 for one of my baseball tournaments.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the trip and tournament as the situation for the patience examples that follow."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It is like a @NUM1 hour drive threw @LOCATION2 and that is the way we went,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the long drive that frames the subsequent events during the trip."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was sitting in the back of the car and I had an ear ake so my ear was hearting and I had to wait @NUM1 hours.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the car ride to the ear discomfort and the need to wait, developing the initial trip situation."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another reason is my little brother @PERSON1 was trying to grab my feet, and take his stuffed animal and hitting me with it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a distinct difficulty during the trip as another example of the patience being described."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I would tell him to stop and he would not so eventully I took the stuffed animal and he would yell at me to give it back so I would.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the brother episode through the student's response and the resulting exchange."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The last reason is we had to wait @NUM3 minutes in a line so we could get back into the @LOCATION3 from @LOCATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Signals a final distinct example and connects the wait in line to getting back into @LOCATION3."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Then when we were at the front of the line a guy asked my mom question and he asked my two brothers and I who the two people were in the front seat and we said �are mom and dad�.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the line episode from waiting to reaching the front and being questioned."
+    },
+    {
+      "sentence_id": 7,
+      "text": "He asked that to make sure we were not being kidnapped.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reason for the question in the preceding sentence, clarifying the line encounter."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Those are all reason�s why I had to be patient on are @NUM1 hour drive to @ORGANIZATION1 town.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the examples as reasons for patience and returns to the initial drive."
+    }
+  ]
+}

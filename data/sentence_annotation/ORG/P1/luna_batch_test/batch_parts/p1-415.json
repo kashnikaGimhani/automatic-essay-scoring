@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1 @CAPS2, Computers are all around us where ever you go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a letter salutation and opens with the essay's central topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You can learn things on them or play games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives examples of computer use without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Although computers are all around us they do not have a possitive effect on people because, harmful people could findout where you live and they are too addicting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_and_preview",
+      "reason": "States the position and previews the two reasons developed later."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Where ever you look you can find a computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_topic_shift",
+      "reason": "Returns to general prevalence after the thesis and begins an intervening discussion rather than developing its previewed reasons."
+    },
+    {
+      "sentence_id": 4,
+      "text": "At home, in school, in your car, at work, and hotels.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists places where computers are found within the prevalence discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Being exposed to these computers are helpful.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces a benefits claim that redirects the argument away from the thesis's previewed harms."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Everything we see now a days is run by or has a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the intervening prevalence discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "In the future we are going to see more and more computers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the prevalence discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Buisnesses practically run off of computers, soon they will run them by thereself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a business-related detail within the intervening discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also with so many computers it creates jobs.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the benefits discussion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "You can make computers, program them, fix them, and even supervise them doing work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists examples supporting the preceding jobs claim."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Even though everyone says they are safe on the computer, they are not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_previewed_reason",
+      "reason": "Returns from the benefits digression to the thesis's first previewed concern."
+    },
+    {
+      "sentence_id": 12,
+      "text": "While on a chatting website you could meet someone and they might be a child melestor or a.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-safety concern with an example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They can find out where you live and when no one is home or when you are home alone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the safety argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "With your address they can even look at your house on a website or possibly get your houses blueprints.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the safety example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Then they can come and leave you mentally scared for life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the consequence within the safety example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There are tons of things you can do on a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the second previewed concern, computer games and addiction."
+    },
+    {
+      "sentence_id": 17,
+      "text": "For example you can play games.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names an example within the games discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "There are games with virtual worlds or games that are fun and have no meaning.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides details about the games being discussed."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Either way games on the computer are too addicting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_claim",
+      "reason": "States the central claim of the second previewed reason after introducing games."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You say you are going to play for @NUM1 minutes but they are so addicting you play for @NUM2 hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the addiction claim with an example."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The games just suck you in and your stuck.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a concluding detail to the games argument."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Although computers are all around us they do not have a possitive effect on people because harmful people can find out where you live and they are too addicting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_recap",
+      "reason": "Recaps the thesis and its two reasons before the final closing thought."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Computers are good and bad at the same time.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_conclusion",
+      "reason": "Introduces a broad both-sides claim after the recap that weakens the essay's stated position without integrating it."
+    },
+    {
+      "sentence_id": 24,
+      "text": "People need to know when to stop using it or it can drasticly change your life.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends with a broad concluding warning connected to the essay's concern about computer use."
+    }
+  ]
+}

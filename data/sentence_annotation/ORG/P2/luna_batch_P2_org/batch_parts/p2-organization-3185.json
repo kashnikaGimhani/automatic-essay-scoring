@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Book Censorship?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A title identifies the topic but does not establish a distinct organizational function."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Should books be censored?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens with the central question that frames the essay's discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "This a national problem about the contents of books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Frames the issue as a national one, connecting the opening question to the essay's qualified position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It is a big deal.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the importance of the issue without advancing its organization."
+    },
+    {
+      "sentence_id": 4,
+      "text": "What one parent feels is very offensive another @MONTH1 feel it has a necessary life lesson that their children need to learn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sets_up_disagreement",
+      "reason": "Introduces differing parental views, preparing for the essay's discussion of censorship and parental choice."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you ask me thaqt question I would say, '@CAPS1 I believe the books should ,but to a national scale and not a community one.'",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's qualified position and introduces the distinction between national and community censorship."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS2 this I mean a book with things like references to nudity or other things of volgur nature ,not just because it has a bad word in it that a parent feels to be inappropiate for their child.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "clarifies_position",
+      "reason": "Explains the qualification in the preceding position by distinguishing the kinds of material it concerns."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I believe there should be a national rating system for books like there is in the movie industry.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_policy_proposal",
+      "reason": "Advances the national-level position with a concrete policy proposal."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also i believe that it is the parents' job to regulate what their children read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Signals and opens a distinct parental-responsibility reason for the writer's position."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If they believe the book is vulgar or inappropiate but the system don't then you need to prevent their children from reading it without taking it off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_parental_responsibility",
+      "reason": "Develops the parental-responsibility idea by explaining how parents can respond without removing a book."
+    },
+    {
+      "sentence_id": 10,
+      "text": "It is the parents' job to regulate the reading of their children not the contents of the bookshelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "completes_reason",
+      "reason": "Summarizes and completes the parental-responsibility argument developed in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Like in Katherine Paterson's @CAPS3 ' All of us can think of a book we hope none of our children or any children have taken off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_quote_integration",
+      "reason": "Introduces a quotation but breaks its argument across sentence boundaries, leaving the quoted thought unfinished here."
+    },
+    {
+      "sentence_id": 12,
+      "text": "But if I had the right to remove that book from the shelf-that work I abhor-then you also have exactly the same right and so does everyone else.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_quote_continuation",
+      "reason": "Continues the quotation's argument without completing or integrating it into the writer's point."
+    },
+    {
+      "sentence_id": 13,
+      "text": "And then we have no books left on the shelf for any of us.' @CAPS2 this I believe she means that if we all took a book of the shelves for our children there would be no books because what is not offensive to you @MONTH1 be very offensive to another parent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrates_evidence",
+      "reason": "Completes the quotation and explains its relevance by connecting it to differing parental views and the preceding argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So the parents should leave it on the shelf and prevent their own kids from reading it and let the other parents worry about their own kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "draws_conclusion_from_reason",
+      "reason": "Uses the quotation's reasoning to reach a clear recommendation that reconnects with the parental-responsibility argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS1 I believe in a goverment censorship program but to an extent.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeats_position_without_progression",
+      "reason": "Reopens the censorship position after the recommendation has effectively concluded the argument, without developing a new direction."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It is the parents' job to regulate the readings of their children ,but they do not need to regulate the contents of the bookshelf",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_ending",
+      "reason": "Repeats the parental-responsibility claim as the ending rather than providing a distinct, integrated conclusion to the essay."
+    }
+  ]
+}

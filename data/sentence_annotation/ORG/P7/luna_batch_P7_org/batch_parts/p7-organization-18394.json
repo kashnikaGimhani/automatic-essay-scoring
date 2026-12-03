@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when I was at the dentists on the to get a cavity filled.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the dentist visit and cavity filling as the situation developed through the subsequent waiting."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When we got there they said my appointment wasn�t for another a??? but my mom didn�t want to leave.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the appointment delay and the decision to stay, setting up the waiting that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was so???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The fragment's role in the sequence is unclear, and it establishes no distinct connection or disruption."
+    },
+    {
+      "sentence_id": 3,
+      "text": "TV was on???.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This appears to be a detail during the wait, with no distinct structural effect established."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When it finally was my turn it took the???or who is also my ???about another??? hour to get ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from the initial wait to the turn finally arriving, then adds a further delay before the procedure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "A learning experience is ??? learned to be patient when someone  takes to long to do nothing",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by reflecting on patience in relation to the preceding experience of waiting."
+    }
+  ]
+}

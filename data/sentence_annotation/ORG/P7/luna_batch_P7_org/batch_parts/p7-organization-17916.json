@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One day I had to wait in a line for @NUM1 hours just to get on a roler coaster @CAPS1 hot very  paicent so I just fell asleep while standing with my eyes open.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes a long wait for a roller coaster and the narrator's response, setting up the first patience episode."
+    },
+    {
+      "sentence_id": 1,
+      "text": "My mom had to have paicents so i just fell asleep while standing with my eyes open.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats the same falling-asleep event from the roller-coaster wait without indicating a distinct occurrence, interrupting the shift to the mother's patience."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My mom had to have patient when we were in traffic  to get to the camping grounds.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Develops the mother's patience introduced in the previous sentence by establishing the traffic situation and destination."
+    },
+    {
+      "sentence_id": 3,
+      "text": "We had to wait @NUM2 hours just to get out of traffic but mom didnt freek out or anything.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Adds the duration of the traffic wait and connects that challenge to the mother's calm response."
+    }
+  ]
+}

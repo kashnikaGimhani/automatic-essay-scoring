@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "yes because what if a @NUM1 year old could find a offensive to have a book that talks about his race in a bad way.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_example",
+      "reason": "Opens with a concrete hypothetical about offensive material, establishing the essay's concern."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Now if a man walks in and finds a offensive book about his race he @MONTH1 take the shitchuration to a new level like maby he @MONTH1 demand it to be taking off the shelf or somthing else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same hypothetical scenario without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If a women walks in with her son or daughter and find a dirty nasty book about sex, drugs, guns and knifes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_idea",
+      "reason": "Introduces another scenario but leaves its relationship to the argument unresolved before the essay shifts to its position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So yes a offensive book should be taken off a shelf if the book or books are in a public libeary.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's position after the opening examples and focuses it on public libraries."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Only reason the books should be taken off the shrelf is because if its a public libeary alot of kids and their pearents to read, do research and do homework.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_progression",
+      "reason": "Introduces the main reason after “So yes” signals a conclusion, interrupting the progression from position toward closure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "And that is why a public libaery should take a offensive book off their shelf",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the stated position and closes the essay."
+    }
+  ]
+}

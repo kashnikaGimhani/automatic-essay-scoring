@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Last month, I had to go get a root canal.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the dental procedure that creates the situation developed in the following events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was very nervous .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the fear that is intensified by the wait described next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I arrived at the dentist office , half scared  to death by the of the pain ,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Places the narrator at the dentist and establishes fear of pain as context for the waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "there two people in front  of me so I had to wait , which made me more scared.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the people ahead and resulting wait to the narrator's increasing fear."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The  time had come for me to go with the dentist .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from waiting to going in for the procedure."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I was patient the whole  time .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the established wait and dentist visit to the narrator's central claim of patience."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After it was done ,I was fine ,it didn�t even hurt .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Gives the immediate outcome of the procedure, following the visit and patience claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "When I got home ,I fell asleep ,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Extends the account from the completed procedure to what happened afterward at home."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I woke up in pain though ,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces a later change from feeling fine to experiencing pain."
+    },
+    {
+      "sentence_id": 9,
+      "text": "my tooth felt on fire.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the pain already introduced without establishing a distinct structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I never complained though, and when my mom was trying to hurry and my medicine, I never yelled at her to hurry or cried .",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the narrator's response to the pain and connects the later challenge to the patience theme."
+    },
+    {
+      "sentence_id": 11,
+      "text": "This was the time that I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by explicitly identifying the preceding dental experience as an instance of patience."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libraries are a place where anyone can find books to read, on any topic they choose.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the library-book context and frames the issue of readers' access."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This is a right that should stay in the reader's hands, and not the library's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the central position that organizes the argument that follows."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Every person can read about whatever topics they please, and those working at libraries should not have an influence on which books peole read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without a distinct additional structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Censorship of books is competely unneccessary.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reasserts the stance without establishing a new organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If somebody wants to read about a specific topic, then they have the right to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting claim within the book-access idea group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Reading a book that is offensive to the reader is the reader's choice; nobody forced them to read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the book-access argument by distinguishing availability from a reader's choice to read."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Upon finding a book that is offensive, the reader then can make that decision, and not read the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example of reader choice within the established idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Though just because this one reader finds this book offensive, does not mean a different person would, and this different person has the right to read this book if they choose.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Shifts from an individual's choice to differing readers' views, extending the argument to other people's access."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finding a book offensive is a simply an opinion, and has no factual evidence.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces a distinct argument about the subjective basis for judging a book offensive."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So who has the right to say whether a book is offensive or not?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_connection",
+      "reason": "Connects the claim that offense is subjective to the question of who should decide."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Just because somebody running a library belives a book to be offensive or innappropriate, does not mean the book should be taken off the shelf.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting claim within the subjectivity-and-authority idea group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "There is no one person who can say whether or not a book is offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_closure",
+      "reason": "Summarizes and closes the preceding point that no single authority can define offense."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Other items such as music, movies, or magazines also should not be censored, though some of them are already.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "scope_transition",
+      "reason": "Signals a shift from books to other media and previews the examples developed next."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Movies for example, are all rated, and this therfore gives the viewer the choice of what level of movie they would like to watch.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_group_opening",
+      "reason": "Begins the movie example group by presenting ratings as a way for viewers to choose."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The viewer should not expect to check out a rated '@CAPS1' movie, and see no material with foul language, violence, or other 'offensive' subjects.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail within the movie example group."
+    },
+    {
+      "sentence_id": 15,
+      "text": "By choosing a higher rated movie, the viewer is making their own choice of what they see, and so the librarians should not take it upon themselves to take away these films.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie example's claim about viewer choice without a distinct structural effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It is simply not thier responsibility.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_group_closure",
+      "reason": "Provides a concise closing judgment for the movie example group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Music also is rated, and if thought neccessary, has a parental warning label, telling the listener that this album has explicit content.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parallel_example_opening",
+      "reason": "Opens a distinct music example that parallels the preceding movie discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Though just as with movies or books, everybody has the right to listen to whichever music they please, and should not have to search at places other than a library, because the librarian thought the music to be innappropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_connection",
+      "reason": "Connects the music example to the earlier book and movie arguments, applying the central choice principle to another medium."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Magazines @MONTH1 not be rated, but this does not mean the library should make the executive decision to rate them, and get rid of the ones found to be 'offensive'.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "parallel_example_opening",
+      "reason": "Adds the magazine example as another distinct application of the position."
+    },
+    {
+      "sentence_id": 20,
+      "text": "As mentioned several times above, it is the reader's choice to view material; not the librarian's.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "example_group_synthesis",
+      "reason": "Links the magazine example back to the essay's recurring principle and consolidates the media examples."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Whether the material is books, music, movies, or magazines, the consumer has the right to read, listen to, or view whatever they please, without the influence of librarians.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Gathers the media discussed in the body and restates the central position as the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Each person has their own say of what material they choose to consume, and nobody else has the right to tell them otherwise.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_restatement",
+      "reason": "Completes the conclusion by restating the consumer-choice principle as a final closing thought."
+    }
+  ]
+}

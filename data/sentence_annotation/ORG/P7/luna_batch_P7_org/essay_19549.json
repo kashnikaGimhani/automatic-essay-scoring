@@ -1,0 +1,56 @@
+{
+  "annotation_order": 1000,
+  "essay_id": 19549,
+  "gold_score": 2,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 8,
+  "content": 2,
+  "organization": 2,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 2,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 2,
+  "voice": null,
+  "target": "{'content': 2.0, 'organization': 2.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 2.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 2.0, 'voice': nan, 'overall': 8}",
+  "essay_text": "When I was and the @NUM1 grade and I had to put a mible set up, and then I went to put the mible set up and it bruck and then we went to the park and I had to wate for the shag, and after that went to the ice making and I had to hart in a line of people in then when we got ther we  pard them are munem and axyer that we went ice starting. and then that was all we did which  that day in then he went back to the house to build are mible mirne and art of that way went to the house in plade outside in inside  the house",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When I was and the @NUM1 grade and I had to put a mible set up, and then I went to put the mible set up and it bruck and then we went to the park and I had to wate for the shag, and after that went to the ice making and I had to hart in a line of people in then when we got ther we  pard them are munem and axyer that we went ice starting.",
+      "start_char": 0,
+      "end_char": 339,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves through the broken setup, trip to the park, waiting in line, and ice activity as stages of the day's events.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "and then that was all we did which  that day in then he went back to the house to build are mible mirne and art of that way went to the house in plade outside in inside  the house",
+      "start_char": 340,
+      "end_char": 519,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to building the item mentioned at the start after the day's outing, reconnecting the ending to the opening activity.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being patient means that you are understand and tolerant a patient person experiences difficulties without complaining.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general definition, but does not distinctly organize the later story events."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I�m writing about a time when my friend @PERSON1 was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the friend’s patience as the experience developed in the following events."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS1� @PERSON1 said to @ORGANIZATION1 as he was leaving to spend his whole @DATE1 in the upper pininusula of @ORGANIZATION1 and @PERSON1 were dating since the beginning of the year.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the departure and relationship background that explains the later separation and waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She was sad @CAPS2 weeks had passed and @CAPS4 was the beginning of a new school year",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the time apart and approaching school year to her sadness and continued wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": ".She had been patient all @DATE1 @CAPS3 to see him again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Links her patience during the separation to the anticipated reunion.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "She had been patient all @DATE1 @CAPS3 to see him again."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Finally the first day of school came she skipped up to him and he @CAPS3 called a way",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Moves the waiting episode to the anticipated meeting, where his response changes the expected reunion."
+    },
+    {
+      "sentence_id": 6,
+      "text": ".Couple of confused weeks late she said to him are you jumping  me or ???",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Advances the aftermath of the meeting to her later attempt to clarify their relationship.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Couple of confused weeks late she said to him are you jumping  me or ???"
+    },
+    {
+      "sentence_id": 7,
+      "text": "He thought about @CAPS4 for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Shows the delay after her question, setting up the continued wait for his answer."
+    },
+    {
+      "sentence_id": 8,
+      "text": "She had been patient waiting for an answer @CAPS4 never came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects his prolonged consideration to the unanswered question and her patience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Finally she decided to jump him but, she never did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Introduces her decision and its reversal before the following sentence describes what happened instead."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So @CAPS5 gabby and me did",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "The “So” links the friends’ action to her abandoned decision in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": ".@CAPS4 far her on the outside she was mad but on the inside she was probably screaming",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes her reaction after the action, without distinctly changing or connecting the event sequence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS4 far her on the outside she was mad but on the inside she was probably screaming"
+    },
+    {
+      "sentence_id": 12,
+      "text": "today she has �moved� on and now is dating a boy named @PERSON2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the account by showing the later outcome of her moving on from the relationship."
+    }
+  ]
+}

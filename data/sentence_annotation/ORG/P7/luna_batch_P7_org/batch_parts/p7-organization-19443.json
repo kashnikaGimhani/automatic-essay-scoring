@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember a long time ago when I was patient for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the past patience episode that the following sentences explain."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I was patient for about four months.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Specifies the duration without adding a distinct connection or stage."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was waiting to get the video game system @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Identifies what the patience episode centers on, developed through the system's release and eventual purchase."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And I was extremely patient for this.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the opening claim of patience without advancing the waiting episode."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So basically what happened was that there was this new, high tech, amazing game system coming out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the system's upcoming release as the situation motivating the wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The @ORGANIZATION1 @CAPS1 .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the system but does not establish a distinct structural connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Everyone was eager to get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Establishes broad demand that helps explain why the system is unavailable."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Including me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the narrator to the preceding general eagerness, tying it to the personal wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The only problem was that they were all sold out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Introduces the obstacle that makes obtaining the system take patience."
+    },
+    {
+      "sentence_id": 9,
+      "text": "So for christmas, my dad told me that he would get me one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds to the shortage with a promise that establishes the narrator's expectation of getting a system."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was so happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction to the promise without changing the episode's progression."
+    },
+    {
+      "sentence_id": 11,
+      "text": "But we both knew that it would be a long time before he could get one.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "motivated_waiting",
+      "reason": "Qualifies the promise by establishing why the narrator must wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "So I waited, and waited, and waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the established waiting period forward toward the later opportunity to buy the system."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Then one night around @TIME1, my dad wake me up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Marks a shift from waiting to a new opportunity in the episode."
+    },
+    {
+      "sentence_id": 14,
+      "text": "He said that they were selling alot of @CAPS3.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the reason for waking the narrator and motivates their trip to buy the system."
+    },
+    {
+      "sentence_id": 15,
+      "text": "So we got in the car, drove to watiest, and waited in the line for a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the opportunity into the trip and queue that precede their turn to buy the system."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Finally, it was our turn.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Advances the queue to the point at which the purchase can occur."
+    },
+    {
+      "sentence_id": 17,
+      "text": "We bought the @CAPS1, went home, and set it up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Fulfills the earlier expectation of getting the system and moves the episode from purchase to use."
+    },
+    {
+      "sentence_id": 18,
+      "text": "The next day, I finally played my @CAPS1:",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Completes the earlier goal of obtaining the system by showing the narrator using it."
+    },
+    {
+      "sentence_id": 19,
+      "text": "And thats a story about a time I have been patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by framing the completed purchase-and-wait episode as an example of patience."
+    }
+  ]
+}

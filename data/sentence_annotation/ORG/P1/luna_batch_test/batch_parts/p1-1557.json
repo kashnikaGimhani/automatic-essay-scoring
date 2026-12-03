@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, @CAPS1 tired, lazy people sitting on their computer and wasting their life bacause of it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_opening",
+      "reason": "The opening does not clearly establish the letter's purpose or position before the next sentence reframes the issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The issue to with is do you think that people are spending to much time on the computer or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Frames the question the letter will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I strongly believe that people are spending to much time on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position after introducing the issue."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And, here are @CAPS2 reasons why, people are spending less time exercising, people not enjoying nature, and less time interacting with family and friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Previews three reasons that give the body a recognizable direction."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Without a doubt you probably know that exercising is at least somewhat helpful to life, @CAPS4 if people are sitting home @NUM1 on the computer with no exercise, it is going to cause people to gain an excess amount of wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_development",
+      "reason": "Begins developing the first reason named in the preview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Because the more they just sit around.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Breaks the exercise argument into an incomplete fragment, interrupting its progression."
+    },
+    {
+      "sentence_id": 6,
+      "text": "And do nothing except the computer.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another fragment rather than continuing the explanation in a coherent sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The more they're going to be and the more lazy they're going to be.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Continues the broken sequence of fragments in the exercise argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So they're not going to want to do anything and really it's just a waist of life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same argument with a claim, without a distinct structural function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "And, in some cases it can cause depression.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "links_to_related_effect",
+      "reason": "Extends the discussion from inactivity to another consequence of excessive computer use."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Just ask a local resident who says \" @CAPS2 mom used to be on the computer all the time and did nothing with her life,\" and @CAPS3 she became depressed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the depression point."
+    },
+    {
+      "sentence_id": 11,
+      "text": "And, soon after, killed herself.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example rather than making a distinct organizational move."
+    },
+    {
+      "sentence_id": 12,
+      "text": "@CAPS3 more and more people are going to become like.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_integration",
+      "reason": "Makes a broad generalization after the anecdote without clearly integrating it with the argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "I know that a lot of people like to be outside when its a nice sunny day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "next_reason_opening",
+      "reason": "Begins the nature-related reason previewed earlier."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS4 @CAPS1 somebody on that day in a room, with their eyes to the computer screen.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Introduces the nature example as a fragment, leaving its relationship to the preceding claim unclear."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Because they cant think of anything else to do with their lives.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Continues the incomplete example with another fragment rather than integrating its explanation."
+    },
+    {
+      "sentence_id": 16,
+      "text": "@CAPS4 @CAPS1 if that was someone you loved.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Begins a conditional appeal but leaves it incomplete, interrupting the progression of the nature point."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Doing that with their life.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds a disconnected fragment to the unfinished conditional."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I'm pretty sure you would try to do something to help them get off that path.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the appeal within the same idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Just ask another local resident @PERSON1 who says, \"I remember coming home everyday, and there was @CAPS2 mom, no shades up, pitch block, it was like a dark cave, and she would sit there for hours on the computer wasting her life, and I remember asking her how long has it been since you've gone outside, she answered, its been almost two months.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example related to the discussion of being indoors and not going outside."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@CAPS4 I know from @CAPS2 family that there was a family member of mine who was a \"computer junkie\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "next_reason_opening",
+      "reason": "Shifts to the family-interaction reason previewed in the introduction."
+    },
+    {
+      "sentence_id": 21,
+      "text": "And, I remember at a family get together @CAPS2 aunt was the only one who could never come.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the family-interaction example."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Because she was to busy on the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding example within the same idea group."
+    },
+    {
+      "sentence_id": 23,
+      "text": "And, she",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unfinished span does not show a distinct organizational contribution."
+    }
+  ]
+}

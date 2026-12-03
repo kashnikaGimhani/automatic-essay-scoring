@@ -1,0 +1,120 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient, was when I went to @CAPS1 point with @CAPS6 family and @CAPS6 friend @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the outing that the later ride and waiting episode develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "We rode some rides, then @CAPS6 sister said �can we ride the @CAPS2 @CAPS3 again?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial outing to the sister's request, setting up the ride the narrator agrees to wait for."
+    },
+    {
+      "sentence_id": 2,
+      "text": "� I replied �sure, even though it was our fifth time riding the ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the sister's request to the narrator's agreement and establishes that they choose to ride again.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I replied �sure, even though it was our fifth time riding the ride."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS6 sister and I went and stood in  line for the ride.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the agreement with the action of joining the line, beginning the waiting stage."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I said �we should ride front row.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces the pair's plan for the ride while they are waiting in line."
+    },
+    {
+      "sentence_id": 5,
+      "text": "� @CAPS4 said �we should.�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "The agreement confirms the front-row plan introduced in the preceding sentence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS4 said �we should."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS5 we went to the front row and the line was packed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries the plan into the crowded line, connecting their intended ride arrangement to the wait ahead."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@CAPS5 we waited twenty minutes or @CAPS5 when someone threw up on another cart.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Develops the wait into a delay when someone throws up, introducing the obstacle that extends it."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The employies had to clean up the barf, which took another twenty minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains how the incident in the line caused the additional delay."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS5 we kept waiting and waiting un till they let us on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Continues from the cleanup delay to the eventual boarding, advancing the central waiting episode."
+    },
+    {
+      "sentence_id": 10,
+      "text": "After the ride, I exclaimed �who would barf on a ride like @CAPS7,� @CAPS6 dad replied �I don�t know.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Places the narrator's reaction and the father's reply after the ride, leading into the later reflection on the wait."
+    },
+    {
+      "sentence_id": 11,
+      "text": "� @CAPS7 day is a day that I rember @CAPS6 patience because I waited forty to sixty minutes for a ride that wasen�t worth the wait.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closure_and_reflection",
+      "reason": "Reflects on the completed waiting episode and links its duration to the narrator's patience.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "@CAPS7 day is a day that I rember @CAPS6 patience because I waited forty to sixty minutes for a ride that wasen�t worth the wait."
+    },
+    {
+      "sentence_id": 12,
+      "text": "What was worth the wait is seeing the smile on @CAPS6 sister�s face and her laughing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Revisits the judgment that the ride was not worth the wait and resolves it with the sister's happiness as the meaningful payoff."
+    }
+  ]
+}

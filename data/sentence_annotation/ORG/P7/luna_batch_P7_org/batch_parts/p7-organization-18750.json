@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient was when @CAPS1 came.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the arrival that frames the patience episode developed in the following sentence."
+    },
+    {
+      "sentence_id": 1,
+      "text": " And I was getting hungry so I went inside and asked when is dinner @CAPS2?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects hunger to going inside and asking about dinner, developing the situation established by the arrival."
+    },
+    {
+      "sentence_id": 2,
+      "text": " And @CAPS3 and hour.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The incomplete, unclear phrase does not establish a reliable structural connection or disruption."
+    }
+  ]
+}

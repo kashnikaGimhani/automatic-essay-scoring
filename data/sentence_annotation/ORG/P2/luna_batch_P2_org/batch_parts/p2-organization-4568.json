@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Works of literature are works of literature no matter what they contain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_generalization",
+      "reason": "Opens by establishing the essay’s broad position that literature should not be excluded based on its content."
+    },
+    {
+      "sentence_id": 1,
+      "text": "All liteature should be placed on the shelves of a library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the central position that leads into the qualified proposal for handling offensive material."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If for some reason the material is offensive or deemed as crude then it should go into a restricted section where permission is required to enter.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_and_solution",
+      "reason": "Qualifies the position with a practical solution that the later access-control discussion develops."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Literature is a strong item when it comes to persuasion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general claim without distinctly organizing the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So we must take care of what we allow to be released or seen and to which eyes.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves toward controlling what is released or seen, a direction that sits uneasily with the preceding claim that all literature belongs on library shelves."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Literature is written by the author for many reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct reason group focused on authors’ purposes."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Perhaps the reason is to make money or to share a point of view but either way the author generally wants his or her literature to be read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the author-purpose reason without a separate structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "How would the author ever achieve his or her goal if we decided to remove their hard work from the library shelves.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Applies the author-purpose idea to the removal question but does not independently shape the essay’s organization."
+    },
+    {
+      "sentence_id": 8,
+      "text": "It simply could not be read if it is not available.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief explanation within the author-purpose argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "This is one reason why certain books should not be altogether removed from the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Explicitly identifies and closes the author-purpose idea group as a reason for the position."
+    },
+    {
+      "sentence_id": 10,
+      "text": "No matter how crude a topic @MONTH1 be it @MONTH1 still be needed by certain individuals.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces a distinct need-based reason that the following educational example develops."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If there were images of a nude person in a scientific book that librarians did not want children to get their hands on then how would students study a topic such as sexual education or anatomy for a class?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example supporting the need-based reason without a distinct organizing function."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Of course there are people who simply want to see nudity for foolish pleasure and that is why permission should berequired to obtain these books.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "qualification_and_connection",
+      "reason": "Acknowledges a contrasting use and connects it to the proposed permission requirement."
+    },
+    {
+      "sentence_id": 13,
+      "text": "A small closed off room in a library should be sufficient to contain all the books deemed crude.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a practical detail to the restricted-access proposal."
+    },
+    {
+      "sentence_id": 14,
+      "text": "This way the only access to the books would be to get a key from a librarian.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_development",
+      "reason": "Explains how the proposed restricted section would operate, extending the solution coherently."
+    },
+    {
+      "sentence_id": 15,
+      "text": "A book not read @MONTH1 as well never have been written.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the already developed author-purpose reason without adding a clear new stage to the argument."
+    },
+    {
+      "sentence_id": 16,
+      "text": "There is absolutely no point in destroying certain types of literature because some @MONTH1 feel offended.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the anti-removal position and author-availability argument, repeating established ground rather than advancing the essay’s progression."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The simplest solution would be to simply make it so the only people to view these books would want or need to go view them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "solution_restatement",
+      "reason": "Returns to the qualified-access solution and links the closing argument to the essay’s earlier proposal."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We simply can not lose certain pieces of writing because some parents do not trust their childs eye or because a person @MONTH1 be offended at the material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support for retaining material without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "After all, when everybody has a chance to say what is offensive there will be no books left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Ends with a broad consequence that brings the argument back to the opening position against removing books."
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "\"@CAPS1 ma, do you know where my purse is.\"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Introduces the purse and license concern that returns during the later traffic stop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I wonder where it is, I need to put my license in my wallet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Connects the opening purse search to the license issue that becomes important later."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I kept looking around and found it in my room under all my dirty clothes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Resolves the immediate search but does not itself shape the larger sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "A sigh of relief came over me, I was glad I found it before something happened.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an immediate reaction to finding the purse."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I woke up @DATE1 @TIME1 and figured it would be just another day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Shifts into the day's chronology after the opening purse frame."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I had plans to go to a basketball game after school.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the day's main plan, which organizes the upcoming events."
+    },
+    {
+      "sentence_id": 6,
+      "text": "It was the biggest game of the season, we were playing our rivals, the @CAPS2 @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds background about the planned game."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The day was going by slow though, I couldn't wait until it was over.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports impatience while the day proceeds toward the game."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Finally the bell rang, school was over, I drove home a little disappointed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the account from school to home without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I wasn't sure if my friends were going to the game with me, if they didn't go I probably wouldn't either.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Establishes uncertainty about attending that the next decision resolves."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I was determined though, I texted them at five and convinced them it would be fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows how the narrator overcomes the attendance uncertainty and makes the outing happen."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I picked up my friend @PERSON1 first, then @PERSON2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the ordinary pickup sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "This is when my normal day turned into one of the most eventful days ever.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the transition from the ordinary day setup to the eventful outing."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The @ORGANIZATION1 (where the game was being held) was about twenty minutes away, I had to stop and get gas before we left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains the destination and the gas stop that sets up the car trouble."
+    },
+    {
+      "sentence_id": 14,
+      "text": "We went to the cheapest spot in town and filled up my car.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a routine step before the car trouble."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When it was time to leave, my car decided not to start.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces the complication that drives the first major incident."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I have an old car and it doesn't start all the time, it just sits there for a while until it wants to start.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the car trouble is plausible and frames the delay that follows."
+    },
+    {
+      "sentence_id": 17,
+      "text": "There were some guys in the other lane that we new staring at us.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds scene detail during the car trouble."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We just started laughing it was really embarrassing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports a reaction within the incident."
+    },
+    {
+      "sentence_id": 19,
+      "text": "The attendant asked us if we needed something else and I said no, my car just wasn't starting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the gas-station interaction."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I tried turning it on again, but it just kept dieing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports another unsuccessful attempt within the established car problem."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Out of all the other days my car decided not to start, today.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "awkward_pacing",
+      "reason": "The fragment emphasizes the inconvenience but interrupts the unfolding car incident without completing a clear thought."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Then some men came out and told me that they had to move my car I got so embarrassed and starting laughing again.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Escalates the car problem from a delay to pressure to move the vehicle."
+    },
+    {
+      "sentence_id": 23,
+      "text": "I always laugh when I get nervous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the laughter in the embarrassing incidents and prepares for its recurrence later."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I told them to let me try turning on my car once more, I prayed my car would turn on this time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Builds anticipation around the final attempt to resolve the car problem."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It did, I was so relieved and embarrassed, I left as soon as I could.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the car complication and moves the group on toward the game."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Twenty minutes later we were in @ORGANIZATION1 in front of the school, and just my luck again, no parking spots.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Moves forward from the resolved car trouble to the next obstacle at the destination."
+    },
+    {
+      "sentence_id": 27,
+      "text": "We drove around for about five minutes until we found one that was walking distance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the practical resolution of the parking problem."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Then we gathered our things and walked to the game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an ordinary transition into the game."
+    },
+    {
+      "sentence_id": 29,
+      "text": "It hadn't started yet but it was about to, I had a feeling it would be a really close game.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the close, back-and-forth game that follows."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Soon the game began and just how I figured, the game kept going back and forth, we got a point, they got a point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation of a close game through the alternating scoring."
+    },
+    {
+      "sentence_id": 31,
+      "text": "It was really exciting but there where two parents behind us that were really into the game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the setting and spectators during the game."
+    },
+    {
+      "sentence_id": 32,
+      "text": "They kept shouting at players, shouting at the referee, and just being annoying.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the spectators' behavior."
+    },
+    {
+      "sentence_id": 33,
+      "text": "The game was good, but in the end The @CAPS2 @CAPS3 won by @CAPS6 points.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Brings the game episode to its outcome."
+    },
+    {
+      "sentence_id": 34,
+      "text": "It was a little disappointing, but The @ORGANIZATION1 did have a good team.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the narrator's reaction to the result."
+    },
+    {
+      "sentence_id": 35,
+      "text": "After the game we were going to eat at @ORGANIZATION2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Introduces the next destination and extends the outing beyond the game."
+    },
+    {
+      "sentence_id": 36,
+      "text": "We left the game quickly after it was over so we wouldn't get stuck in traffic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the decision to leave promptly and links the game to the drive that follows."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I was driving down this road I thought I new but then I realized I didn't recognize it at all.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Introduces uncertainty about the route that shapes the next part of the drive."
+    },
+    {
+      "sentence_id": 38,
+      "text": "@PERSON2 told me to keep going she new where we were.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the narrator continues along the unfamiliar road."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I stayed on the road and luckily it took us straight to down town by @CAPS7.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Resolves the uncertainty about the route by establishing where the road led."
+    },
+    {
+      "sentence_id": 40,
+      "text": "I got onto one of the main roads and headed to @ORGANIZATION2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the drive toward the planned destination."
+    },
+    {
+      "sentence_id": 41,
+      "text": "The road I was on had a million stop lights though, and I was stopping every @NUM1 minutes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a driving detail before the next incident."
+    },
+    {
+      "sentence_id": 42,
+      "text": "Then a pedestrian decided to cross the street in front of me, I waited for him to cross even though he wasn't even on a crosswalk.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary interruption in the drive."
+    },
+    {
+      "sentence_id": 43,
+      "text": "I kept going no worries on my mind, music blasting, when suddenly rainbow lights behind me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Abruptly changes the drive from uneventful to the traffic-stop incident."
+    },
+    {
+      "sentence_id": 44,
+      "text": "This day couldn't get any worse, I pulled over and waited for the @CAPS8 to come up to my window.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Develops the new complication by showing the narrator responding to the stop."
+    },
+    {
+      "sentence_id": 45,
+      "text": "He asked for my license and registration.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Prompts the license search that reconnects to the purse and license concern in the opening."
+    },
+    {
+      "sentence_id": 46,
+      "text": "I got my purse and looked in my wallet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Returns to the purse introduced at the start and begins the anticipated license search."
+    },
+    {
+      "sentence_id": 47,
+      "text": "My heart pounded where was my license i had just put it in my purse a few days ago.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Raises the immediate concern that the license cannot be found."
+    },
+    {
+      "sentence_id": 48,
+      "text": "I started to panic and laughter filled the air.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's reaction during the search."
+    },
+    {
+      "sentence_id": 49,
+      "text": "My nerves got to me I couldn't help it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Connects the laughter in this incident to the earlier explanation of nervous laughter."
+    },
+    {
+      "sentence_id": 50,
+      "text": "I looked everywhere finally he asked if I had my school I.D, I went to pull it out and there was my license right underneath.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Resolves the license search and pays off the opening concern about finding the purse and license."
+    },
+    {
+      "sentence_id": 51,
+      "text": "He went back to his car, leaving me bursting with laughter.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the narrator's reaction while the officer is away."
+    },
+    {
+      "sentence_id": 52,
+      "text": "He came back and told me my insurance was expired, another thing that added to my day.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "complication_development",
+      "reason": "Adds a new consequence to the traffic stop before it concludes."
+    },
+    {
+      "sentence_id": 53,
+      "text": "I was still laughing when he gave me my ticket for speeding and expired insurance.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Brings the traffic-stop episode to its concrete outcome."
+    },
+    {
+      "sentence_id": 54,
+      "text": "I think I got it because I was laughing and he thought I was taking it as a joke.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers the narrator's explanation for the ticket without changing the event sequence."
+    },
+    {
+      "sentence_id": 55,
+      "text": "You cant control nerves though, or at least I can't.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes with a reflection that returns to the nervous laughter demonstrated in the incidents."
+    }
+  ]
+}

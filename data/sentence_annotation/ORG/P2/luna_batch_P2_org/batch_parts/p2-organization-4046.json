@@ -1,0 +1,372 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you want your children to have bad images in their head?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening",
+      "reason": "Opens with a question that frames the issue for readers through children's exposure."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Does everybody deserve to read or watch anything they want?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Extends the opening into the broader question the essay will address."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe strongly that these materials should be removed from libraries in most cases.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis",
+      "reason": "States the position that organizes the ensuing arguments."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Offensive materials have no business being in libraries.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These materials are not good for children, offend people, and do not look good on the libraries that carry them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "roadmap",
+      "reason": "Previews the essay's three main lines of argument: children, offense, and library reputation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First, I believe there is absolutely no reason for any child to see explicit material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly introduces the first body reason, focusing on children's exposure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "This material can create a very ambitious young child.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason but does not create a distinct organizational effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "If a child sees a magazine containing pornography, the child will think that this material is acceptable.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting explanation within the first reason."
+    },
+    {
+      "sentence_id": 8,
+      "text": "The truth is, that child should not know about anything of this subject until he or she receives approval from his/her parents.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same point about children's exposure without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I know from experience that most parents would not want one of their children to see any of this material for a very extensive time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the established first reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I have had a few disturbing experiences myself.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "anecdote_setup",
+      "reason": "Signals a personal example that is developed in the following sentences."
+    },
+    {
+      "sentence_id": 11,
+      "text": "One time when I was a young lad, I checked out a horror movie from the local library not knowing what the movie was about.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins the promised anecdote within the first reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "I made sure my parents were not home when I watched it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the anecdote without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "After about three minutes, I was terrified.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the anecdote's sequence."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The images from the film stayed in my head for a good month.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the consequence of the anecdote."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Children do not deserve the feeling of fear for that long of a time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Draws the anecdote back to the broader claim about protecting children, closing this reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Next, some material in the library contain certain things that offend random people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Signals a new body reason about material that offends people."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Large public libraries contain music with explicit lyrics.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the offense reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We, as a society, do not want our youth to hear the nasty words in some of the rap songs that are released.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the music example within the current reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "In addition to that, this music offends many adults as well.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the same music point to adults; the transition does not itself create a distinct structural function."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Adults agree that there is no reason for any rap to be released in a public place like a library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the music argument without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Music is a very great art, but when certain people abuse it, it no longer has a good image.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the music discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I have observed that children listening to rap at a very young age are more likely to end up turning out to be an unsuccessful individual.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides another supporting claim within the same reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Also, some specific magazines contain images that are offensive to the people of our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces a distinct example of offensive material, shifting the body from music to magazines."
+    },
+    {
+      "sentence_id": 24,
+      "text": "This idea relates to my first idea, but I will speak some of it again.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Explicitly reopens the earlier child-exposure reason rather than keeping the magazine discussion distinct, contributing to overlap."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Images like blood can sometimes offend the people of our generation.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the magazine example within this section."
+    },
+    {
+      "sentence_id": 26,
+      "text": "We do not need any of this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly reiterates the position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 27,
+      "text": "If offensive material was banned from libraries, our society would have eliminated one more problem that is taking away from our good world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting claim to the magazine/offense discussion."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I have been offended of some different magazine pictures before.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a personal detail in support of this reason."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Someday when I have kids, I will never let them go to certain sections of the library with this material.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related personal perspective without changing the structure of the argument."
+    },
+    {
+      "sentence_id": 30,
+      "text": "Last, I want to address the fact that specific libraries can carry a bad reputation if they carry this material.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly introduces the final body reason, concerning libraries' reputations."
+    },
+    {
+      "sentence_id": 31,
+      "text": "In addition, employees will definitely go to a different library without the bad music and the violent movies.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reputation/customer argument with a related consequence."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Most of the adults that want their children to be successful and have a good, creative mind will think twice about going to the library without censorship of certain items.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another supporting explanation within the reputation reason."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I have read that libraries with bad material are much less likely to attract customers than libraries with censorship.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides support for the same library-attractiveness point."
+    },
+    {
+      "sentence_id": 34,
+      "text": "I know that if I was the manager of a public library, I would make sure that any items that have the potential to offend people would be immediately removed.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal hypothetical response within the established reason."
+    },
+    {
+      "sentence_id": 35,
+      "text": "A library should definitely not want that bad gossip to go around town about how bad that specific library is.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the reputation discussion with a related consequence."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Censorship is as necessary to libraries as flavor is to food.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the case for censorship but does not distinctly advance the organization."
+    },
+    {
+      "sentence_id": 37,
+      "text": "Shelves that contain inappropriate books, magazines, and music will only make their number of customers drop.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the already-developed customer-attraction claim without adding a new structural step, stalling this reason."
+    },
+    {
+      "sentence_id": 38,
+      "text": "If you think that this is only going to help libraries, I dare you to go ahead and try it out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Addresses readers within the public argument but does not distinctly organize the body."
+    },
+    {
+      "sentence_id": 39,
+      "text": "Everyone has their own opinions, but I am a firm believer in censorship at public and private libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Marks a return from the body to the writer's concluding position."
+    },
+    {
+      "sentence_id": 40,
+      "text": "Inappropriate books, magazines, and music will only destroy the good reputation that a library @MONTH1 have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the reputation reason in the conclusion."
+    },
+    {
+      "sentence_id": 41,
+      "text": "A library is a great place to be, but the libraries without censorship are an utter disappointment.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concluding position without a distinct structural function."
+    },
+    {
+      "sentence_id": 42,
+      "text": "After all, it is your life, and you get to choose the way you want your children to act.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reader-directed closing appeal without distinctly summarizing or organizing the reasons."
+    },
+    {
+      "sentence_id": 43,
+      "text": "Disturbing materials are only going to bring a negative effect on these minors.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the child-protection claim as a concluding supporting point."
+    },
+    {
+      "sentence_id": 44,
+      "text": "I hope to see the amount of censorship rise in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Expresses a clear final hope that closes the essay's argument."
+    },
+    {
+      "sentence_id": 45,
+      "text": "If it does, people will see a dramatic change in all of my ideas discussed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "final_closure",
+      "reason": "Ends by referring back to the essay's discussed ideas and their anticipated result."
+    }
+  ]
+}

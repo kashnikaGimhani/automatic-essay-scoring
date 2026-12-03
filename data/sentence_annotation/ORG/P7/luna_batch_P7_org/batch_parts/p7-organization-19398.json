@@ -1,0 +1,28 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I was patient when whey was going to lunch and I was staning their paient and we got or lunch and avir @CAPS1 was patient then wan we got or lunch",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "The second mention of getting lunch repeats the already stated lunch event without indicating a distinct occurrence, weakening progression."
+    },
+    {
+      "sentence_id": 1,
+      "text": "and I no a time wen my fraed was patient to      wan we was at the water fouten to get some water and some gris cam up to the water fauten to get some water.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Introduces a friend's patience as a second example, then develops it through the encounter at the water fountain."
+    },
+    {
+      "sentence_id": 2,
+      "text": "He watet patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Concludes the water-fountain episode by identifying the friend's patience during the encounter."
+    }
+  ]
+}

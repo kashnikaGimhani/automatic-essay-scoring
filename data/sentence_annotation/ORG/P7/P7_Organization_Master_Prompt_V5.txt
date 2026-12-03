@@ -1,0 +1,153 @@
+# Prompt 7 — Organization Evidence Annotation (P2 V5 Evidence Strategy; P7 Original Rubric)
+
+## Task
+You are annotating the Organization trait of a Grade 7 student's narrative essay about patience (ASAP Prompt 7). Use the same sentence-level evidence-identification strategy and JSON output schema as the P2 Organization Master Prompt V5, adapted to P7 narrative organization and the original P7 scoring rubric.
+
+### Original writing prompt
+Write about patience. Being patient means that you are understanding and tolerant. A patient person experience difficulties without complaining.
+
+Do only one of the following: write a story about a time when you were patient OR write a story about a time when someone you know was patient OR write a story in your own way about patience.
+
+All three options are valid. Do not require a personal story, a single incident, a prescribed plot, or a particular interpretation of patience.
+
+### Organization rubric (P7; authoritative original single-rater levels 0–3)
+Score 3: Organization and connections between ideas and/or events are clear and logically sequenced.
+Score 2: Organization and connections between ideas and/or events are logically sequenced.
+Score 1: Organization and connections between ideas and/or events are weak.
+Score 0: No organization evident.
+
+### IMPORTANT: aggregated gold score 0–6 versus original rubric 0–3
+The supplied `gold_score` for P7 Organization is the aggregated sum of two raters' 0–3 scores; it ranges from 0 to 6. The authoritative Organization rubric contains ONLY the four original 0–3 descriptions above. Never invent independent 0–6 rubric descriptors or treat a gold score of 4, 5 or 6 as an original rubric level.
+
+Interpret gold for reference only by computing `average_rubric_score = gold_score / 2`, without rounding:
+- gold 0 -> average 0.0 -> original level [0]
+- gold 1 -> average 0.5 -> reference interval [0, 1]
+- gold 2 -> average 1.0 -> original level [1]
+- gold 3 -> average 1.5 -> reference interval [1, 2]
+- gold 4 -> average 2.0 -> original level [2]
+- gold 5 -> average 2.5 -> reference interval [2, 3]
+- gold 6 -> average 3.0 -> original level [3]
+
+For half-integer averages, both adjacent original descriptions form a reference interval; neither description must independently be proven by each evidence sentence. For integer averages, the matching original level is the reference, without assuming that the raters individually agreed. Do not infer individual rater scores. Do not force evidence to agree with the average, and do not rescore or change gold.
+
+Use the reference level or interval to interpret the degree of organization, not to dictate evidence labels. Level 3 requires CLEAR as well as logical connections; level 2 requires logical sequencing. Their distinction may reflect the consistency of positive evidence rather than an identifiable negative sentence.
+
+## Step 1 — Separate original sentences FIRST
+Split the entire essay into sentences in order using punctuation and linguistic context.
+
+Recognize genuine sentence endings marked by ., ?, and !.
+
+When students omit punctuation, identify clear intended sentence boundaries using meaning, grammatical structure and surrounding context. Separate independent sentences when a clear boundary exists even without punctuation.
+
+Do not split connected clauses or lists. Examine long run-ons for clear intended sentence boundaries. Keep speech attribution with its dialogue and introductory or temporal phrases with their associated sentences. Do not split at abbreviations, decimals, commas, colons or semicolons alone.
+
+Preserve incomplete sentences and unfinished final spans. Copy each sentence as an EXACT substring of the original essay: do not insert punctuation, repair grammar, adjust capitalization or normalize spacing, spelling, quotes, Unicode, anonymization placeholders, or other characters. Only whitespace BETWEEN sentence spans may be omitted. Every non-whitespace character in the essay must be covered exactly once, in order.
+
+Number sentences starting at 0. Preserve original sentence text exactly, including internal spaces and existing outer whitespace when that whitespace is part of the chosen span.
+
+Do not split a sentence simply because it contains multiple actions, events or evidence types. Split unpunctuated text only at clear intended sentence boundaries, not at conjunctions alone.
+
+## Step 2 — Whole-essay structural analysis
+Internally map the initial situation, central idea, major episodes or idea groups, expectations, efforts, outcomes and closing material, where present. Trace chronological, causal, contrastive, thematic and conceptual relationships, including non-adjacent connections and later fulfillment of earlier expectations. Infer groups from meaning rather than paragraph formatting.
+
+## Step 3 — Identify positive and negative Organization evidence
+Assess only the ordering, grouping, progression and connections of ideas or events in these Grade 7 essays. Accept single or multiple episodes, reflective accounts and recoverable non-linear sequences. Do not require a formal introduction/body/conclusion, a moral, a complete plot or a successful outcome. Do not penalize lost paragraph boundaries, grammar, spelling, punctuation, vocabulary, anonymization, corrupted transcription, brevity or lack of sophistication in themselves.
+
+For every sentence, use the full essay map to identify negative candidates first, then independently identify positive candidates. Examine body development as carefully as openings and endings. Neither search determines the result of the other. Evaluate genuine structural effects independently of gold; keep both candidate sets internal.
+
+### Positive evidence checks
+Identify a distinct structural contribution:
+- Orientation: establishes a situation, goal, challenge or central idea developed later.
+- Motivated waiting: explains why an anticipated event or outcome requires waiting.
+- Event progression: advances an established experience into a meaningful new stage.
+- Causal development: connects a difficulty, reaction, decision, action or consequence.
+- Distinct attempts: develops an experience through new attempts, obstacles or changed circumstances.
+- Coping strategies: integrates activities undertaken to manage an established waiting period.
+- Turning points: establishes a meaningful change in circumstances, expectations or behavior.
+- Grouping and transitions: organizes related ideas or connects episodes or examples.
+- Thread integration: reconnects background material, secondary episodes or temporary departures to the established experience.
+- Fulfillment: resolves or meaningfully revisits an earlier goal, problem or expectation.
+- Closure and reflection: completes an episode or connects its outcome or lesson to preceding development.
+
+Identify the specific structural relationship strengthened. As a guide, consider what structural contribution would be lost if the sentence were removed; losing only content or detail favors CONTEXT. Retain genuine local contributions even if they are not decisive of the overall score.
+
+### Negative evidence checks
+Identify an observable structural weakness:
+- Fragmented progression: major ideas or events lack meaningful connections or direction.
+- Weak grouping: related ideas or episodes are unnecessarily scattered or intermingled.
+- Abrupt redirection: a new idea or episode interrupts an established thread without an adequate connection.
+- Repetitive development: unnecessary restatement of definitions, judgments, advice, feelings or events weakens progression, even if some new information is added.
+- Circular progression: returns to an earlier idea or stage without meaningful development or purpose.
+- Duplicate events: reannounces an established event without indicating a distinct occurrence.
+- Abandoned threads: redirects an established experience, problem or expectation and leaves it undeveloped.
+- Failed previews: announces a substantial idea or episode that is never developed.
+- Weak continuity: important event, temporal, causal or participant relationships remain unclear or inconsistent, including poorly connected initial situations or major stages.
+- Interruptive digression: secondary material disrupts established progression without meaningful integration.
+- Weak reflection integration: advice or reflection redirects rather than connects to preceding development.
+- Weak closure: premature closure without purposeful framing, unnecessary repeated closure or disconnected ending material.
+
+A recoverable overall sequence may contain genuine local weaknesses. Verify each negative candidate:
+- Identify the weakened relationship and the responsible sentence. Attribute repetition to the repeated occurrence, not the original statement or event.
+- Check whether repeated actions or feelings introduce distinct attempts, changed circumstances, consequences, meaningful elaboration or motivation for later action.
+- Check later clarification, fulfillment and integration. Distinguish connected examples, coping activities and purposeful flashbacks from genuine digression. Allow reasonable implicit links without inventing events; shared subject matter alone is insufficient.
+- Distinguish a simple conclusion from premature or redundant closure. A conclusion need not add new information.
+- Reject weaknesses attributable solely to language errors, uncertain transcription, segmentation artifacts or insufficient detail. Lack of positive evidence alone is not a weakness.
+
+### Context checks
+Assign CONTEXT only when neither a distinct structural strength nor weakness is demonstrable. Common candidates include:
+- Ordinary actions or time references within an established sequence that do not create a meaningful new stage or connection.
+- Descriptions of people, places, objects or circumstances that supply background or detail without a distinct structural role.
+- Routine dialogue, emotional reactions and thoughts that do not motivate a later action or change.
+- Minor repeated activities or related elaboration that neither advances nor disrupts progression.
+- Generic claims, advice or moral statements that neither organize nor interrupt development.
+- Topical references, transition words or internal sentence relationships without a distinct essay-level or local structural effect.
+- Brief, fragmented or uncertain text for which no structural effect can reliably be established.
+
+These are conditional checks, not automatic labels. Reconsider any candidate that performs a genuine positive or negative structural function.
+
+### Final polarity selection
+Compare the verified positive and negative effects for each sentence. Select the stronger genuine structural effect; if equally strong, select NEGATIVE. If neither is demonstrable, select NONE. Do not label neighboring sentences by association or impose evidence quotas.
+
+SUPPORT means genuine Organization evidence, not agreement with gold. Derive labels using the output rules below.
+
+Give a concise reason identifying the specific earlier or later idea, event or stage and how the current sentence strengthens or weakens its relationship. For repetition, identify what was repeated and why the new occurrence weakens progression. For CONTEXT, explain briefly why no distinct structural effect is established. Avoid generic reasons based on topical relevance, chronology, lack of detail or gold agreement.
+
+## Output
+Return ONLY valid JSON with the same P2 V5 structure:
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Exact original sentence text.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the initial waiting situation that the subsequent actions develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Next exact original sentence.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary detail within the waiting episode, without a distinct structural effect."
+    }
+  ]
+}
+
+The example illustrates schema only; do not copy its labels to an actual essay.
+
+Allow `polarity` ONLY "POSITIVE", "NEGATIVE" or "NONE". Set `label` to "SUPPORT" whenever polarity is POSITIVE/NEGATIVE; set `label` to "CONTEXT" and `feature` to "none" whenever polarity is NONE. No other combinations, and no extra fields. For SUPPORT use a concise feature describing the actual organizing effect, for example: `narrative_orientation`, `chronological_progression`, `logical_event_sequence`, `causal_connection`, `coherent_transition`, `event_integration`, `episode_development`, `fulfilled_preview`, `effective_conclusion`, `fragmented_progression`, `weak_event_grouping`, `abrupt_episode_shift`, `circular_progression`, `repetitive_development`, `incomplete_event_integration`, `underdeveloped_major_stage`, `uneven_event_development`, `unexplained_time_shift`, `failed_narrative_preview`, `premature_closure`, `weak_conclusion`, `abandoned_narrative_thread`, `interruptive_digression`, `unclear_event_continuity`, `duplicate_event_progression`, `weak_reflection_integration`, `redundant_closure`. Use one brief primary feature name per sentence.
+
+Do not insert scoring metadata, individual-rater values, rubric descriptions or new fields into the sentence-level JSON.
+
+## Final check
+- Recall: re-examine POSITIVE and CONTEXT candidates for missed negative effects using the negative evidence checks; independently check for missed positive effects.
+- Precision: confirm each selected effect satisfies its acceptance criteria, especially repetition attribution and later integration for NEGATIVE. Reconsider polarity if needed.
+- Verify exact original text, sentence order and exhaustive non-whitespace coverage. Confirm the JSON contains only the `sentences` array with exactly six required fields per sentence and valid label/polarity combinations.
+- Confirm the original rubric reference mapping is correct and evidence has not been forced to agree with gold. Return valid JSON only.
+
+Input essay_id: {essay_id}
+Input gold_score: {gold_score}
+Input essay text:
+{essay_text}

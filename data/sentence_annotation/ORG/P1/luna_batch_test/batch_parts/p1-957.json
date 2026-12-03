@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local @CAPS1, I am deligted to write this letter to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a salutation and opening statement to establish the letter form."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It has come to my attention that the people who support advances in tecnology believe that computers have a positive efffect on people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic but does not establish a distinct organizational structure."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I agree with those people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the writer's position before presenting reasons."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I agree with them because one: you can communicate with your family and friends via email, via @CAPS2, via @CAPS3 ets.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Introduces the first reason in a numbered preview that is developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Number two: you can use a computer for research, and number three: it can tell you directions or give you info. on a resteraunt or place you want to go.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Completes the preview of the research and directions reasons later discussed."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I will now get into more detail on these three topics.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_signpost",
+      "reason": "Signals that the following body will develop the three previously previewed topics."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You can communicate with your family or friends via computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Opens the first body section by returning to the communication reason in the preview."
+    },
+    {
+      "sentence_id": 7,
+      "text": "For example my friend amor, when we were best freinds and we were in third grade, he had to move to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example within the communication section."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I cried the first day he moved.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the example without a distinct organizing function."
+    },
+    {
+      "sentence_id": 9,
+      "text": "then the next week or so I got an email from him and so now we can keep in touch with each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the communication example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "He comes & to @LOCATION2 every @DATE2 and we hangout with each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail to the example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Maybe one day, I will like to go visit him now In @LOCATION3 becasue he moved again, but I will have to do some research on @LOCATION3 first.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_between_reasons",
+      "reason": "Connects the communication example to the next previewed reason, research."
+    },
+    {
+      "sentence_id": 12,
+      "text": "With a computer you can research alot of things like this year our language @CAPS4 class read a book called \"my brother @CAPS5 is dead\" and it was a true story.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Introduces the research section, fulfilling the second reason in the preview."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Se we had to some research on the book and I found out that without computers how would I be able to research anything on the website it shared where everything , a description of the thing, and how to get there (diretions).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the research example and its details."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Directions are very important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Shifts to the third previewed reason by establishing directions as the next topic."
+    },
+    {
+      "sentence_id": 15,
+      "text": "The show you how to get to a certain destination.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the directions topic without a separate organizing function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "You can get directions off a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the directions section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I remember one year I had to go to my friends birthday party and we didn't know how to get there.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins an example supporting the directions section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "So I went online on @DATE1 and we got the directions from there and we printed them out and we found the place in @NUM1 minutes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the directions example."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Without a computer we would have been able to find the house easily.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the example's claim but does not provide distinct essay-level closure."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You @MONTH1 disagree with me on this because a computer can have bad websites and can also became very addicting to some people, but I think I am right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_and_response",
+      "reason": "Acknowledges an opposing view and returns to the writer's position as the body moves toward its conclusion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Thank you for reading this letter, once again computers are good for the study!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closure",
+      "reason": "Closes the letter with thanks and a final restatement of the position."
+    }
+  ]
+}

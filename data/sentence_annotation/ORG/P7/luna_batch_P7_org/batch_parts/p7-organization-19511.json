@@ -1,0 +1,100 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "A time when I was patient, I have been patient plenty of times but one I mostly remember is when I was waiting for a friend to get home from school (I missed schoo)",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the remembered waiting situation that the following activities and eventual reunion develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "while waiting I did plenty of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Frames the following activities as ways the narrator filled the established wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I played my xbox @NUM1 and I got on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coping_strategies",
+      "reason": "Begins the sequence of activities undertaken during the wait."
+    },
+    {
+      "sentence_id": 3,
+      "text": "But while xbox I saw one of my friends come online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "turning_point",
+      "reason": "Shifts the waiting episode toward the friend’s eventual arrival online, which is revisited later."
+    },
+    {
+      "sentence_id": 4,
+      "text": "He lives in @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides background about the friend without a distinct effect on the event sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Moures @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "This brief unclear detail has no reliably established structural role."
+    },
+    {
+      "sentence_id": 6,
+      "text": "After he got online we played most of day then I got off and watched @CAPS3 because I was bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances from the friend coming online to playing together and then returning to solitary activities."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Nothing was on so I got on the computer, still bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the unavailable viewing choice and continued boredom to another activity during the wait."
+    },
+    {
+      "sentence_id": 8,
+      "text": "So I tried to take a nap, didn�t work.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Adds another distinct attempt to pass the time after the computer activity."
+    },
+    {
+      "sentence_id": 9,
+      "text": "After that I tried to play my xbox but after another hour (nowaround @TIME1) it got bored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Continues the sequence with another activity and marks the additional time spent waiting."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I still played for about another half an hour till I just redid my account while listening to music and played some more till he got online.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Extends the waiting sequence through further activities and returns to the earlier expectation of the friend coming online."
+    },
+    {
+      "sentence_id": 11,
+      "text": "We played all day till night",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Fulfills the anticipated reunion by ending with the two friends playing together."
+    }
+  ]
+}

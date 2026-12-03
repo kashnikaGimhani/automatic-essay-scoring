@@ -1,0 +1,308 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Local Newspaper, I think Computers have a positive effect on people because it helps their education,you can talk to family and friends, and you can get better hand-eye corrdination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens in letter form, states the position, and previews the three body reasons."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Read on to find interesting details about computers and their positive effect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Invites the reader to continue but does not add a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS4 first reason that computers are positive is that it can help you with your education.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Clearly signals the first reason from the preview and begins its body section."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I mean come on, how many college students do you see without a laptop?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the education reason with an example."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You see none.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Am I right?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical detail within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "You always need a computer because you have to type eveything, and do research for big essay papers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds supporting details to the education reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People think \"we'll, there's always the library?\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an objection within the education discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@CAPS1 your wrong.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Responds to the objection but does not create a distinct organizational connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "@CAPS4 local library closes at @TIME1 pm.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail for the response."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I'm sure college students are yo way later than @TIME1 doing homework.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the supporting example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Just imagine, late at night, @NUM1 pm, no library, no computer, and a giant essay due tomorrow.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates the same example rather than advancing the essay structure."
+    },
+    {
+      "sentence_id": 12,
+      "text": "What are you going do?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical question within the education reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "@CAPS1, you better get yourself a laptop before the next giant essay comes!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the example locally but does not mark a larger structural boundary."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@CAPS2, even if you did go to the library, who wants to log all of your books down stairs, and drive to the library and then finally get there and realize you forgot something.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail within the education reason."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Thats just a waste of time!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Concludes the preceding example, not the essay-wide idea group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Next, computers are positve because you can talk to your friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_transition",
+      "reason": "Signals the next distinct reason, following the order previewed in the introduction."
+    },
+    {
+      "sentence_id": 17,
+      "text": "For one it saves a load of money because email doesn't cost anything!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Begins development of the communication reason with a supporting point."
+    },
+    {
+      "sentence_id": 18,
+      "text": "I have a @ORGANIZATION1! email and I don't pay a cent for it!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives an example for the preceding point."
+    },
+    {
+      "sentence_id": 19,
+      "text": "With a cellphone you have to buy the phone and pay the bill every month.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a comparison within the communication reason."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Did you know the average american spends atleast #@NUM2 each month on cellphones?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a supporting detail within the same idea group."
+    },
+    {
+      "sentence_id": 21,
+      "text": "It's out @CAPS2, what if you never see a certain family member?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces another communication example within the established reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I know @CAPS4 cousin just had a baby and her dad lives in @LOCATION1 @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides context for the family communication example."
+    },
+    {
+      "sentence_id": 23,
+      "text": "So, she got a webcam, and now everyday they talk, and her dad gets to see the baby.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the example's outcome within the communication group."
+    },
+    {
+      "sentence_id": 24,
+      "text": "They think the they always talk about everything day, and other things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 25,
+      "text": "After, I have just said all these wonderful things, you look someone in the eyes and then than that computer don't help people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_transition",
+      "reason": "The unclear pivot interrupts the communication example and does not establish a clear transition to the next reason."
+    },
+    {
+      "sentence_id": 26,
+      "text": "For @CAPS4 final reason, computers are positive because you could gain hand-eye corrdination, @CAPS4 brother, @PERSON1, loves, and I mean obssesive love, loves video games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Explicitly introduces the final previewed reason and begins its development."
+    },
+    {
+      "sentence_id": 27,
+      "text": "He's addicted to them!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the example in the hand-eye coordination section."
+    },
+    {
+      "sentence_id": 28,
+      "text": "He can't stop playing them, and I dont mind at all.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I dont mind because now he can chew gum, jotdown ideas for his essay, think about whats he's gonna have for lunch, and play a video game.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example without a distinct structural role."
+    },
+    {
+      "sentence_id": 30,
+      "text": "How's that for multi tasking!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical comment within the existing example."
+    },
+    {
+      "sentence_id": 31,
+      "text": "@CAPS2, you will be healthier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim within the final reason group."
+    },
+    {
+      "sentence_id": 32,
+      "text": "Think about it, better reflexes, better hand-eye, better and happier doctor!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies supporting details for the final reason."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I mean seriously, if you play computer games you can have fun while knowing your going to make your doctor happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the development of the hand-eye coordination argument."
+    },
+    {
+      "sentence_id": 34,
+      "text": "And who do sent want to move your doctor happy!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Rhetorical detail within the final reason."
+    },
+    {
+      "sentence_id": 35,
+      "text": "For @CAPS4 conclusion, computers have a positive effecton you because they help your education, talk to your friends and family, and have better hand-eye corrdination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_closure",
+      "reason": "Explicitly concludes by restating the position and recapping the three reasons from the introduction."
+    },
+    {
+      "sentence_id": 36,
+      "text": "Tell me right now that computer don't help people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a closing rhetorical challenge but does not establish a separate organizational function."
+    },
+    {
+      "sentence_id": 37,
+      "text": "I know, you can't because computers help us in so many ways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Provides a final statement that reinforces the essay's position and completes the letter."
+    }
+  ]
+}

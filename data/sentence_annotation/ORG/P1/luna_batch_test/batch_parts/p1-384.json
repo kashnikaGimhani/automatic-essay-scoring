@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1, @CAPS2 you think computers have a possitive effect on people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper reader and opens with the topic the letter will discuss."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I know I @CAPS2.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Immediately follows the opening question with the writer's stance."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are good for many reasons: @NUM1 reason is because people can learn about far away places; @NUM2 they can talk to people and learn about their culture and @NUM3 they can teach hand eye coordination.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_of_reasons",
+      "reason": "Previews three reasons that give the body a recognizable organizing direction."
+    },
+    {
+      "sentence_id": 3,
+      "text": "First off if you're taking you want to learn about where you are going.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins developing the first previewed reason about learning about places."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers can help with that!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reinforces the current point without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Also if you want to find good hotels you can use the computer for that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related travel example within the existing reason group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you need transportation just log onto google and type in what you're looking for.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another related travel example without a distinct structural role."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Now if you are doing a project for school or something on a different area of the world you can log onto your skype, facebook, @CAPS3, @CAPS4, or any other website that you.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Shifts from travel planning to school and online communication without clearly connecting this discussion to the travel examples."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You can @CAPS2 many things while talking to freinds on the internet, such as: find out school assignments, find out due dates, make dates and many more wonderfull things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-communication topic introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Hand-eye coordination is very important.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_transition",
+      "reason": "Introduces the final reason from the earlier preview, giving the body a recognizable progression."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Computers can help with that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the claim to computers within the current reason group."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Drivers need very good hand-eye coordination; if you don't have that then plan on a big insurece bill.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the hand-eye-coordination reason."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If you don't have good hand eye coordination then you are going to have a hard time with a lot of stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the same reason without a distinct organizational contribution."
+    },
+    {
+      "sentence_id": 13,
+      "text": "So thats why computers are a good thing to have in our society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the overall position."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can learn about where you are going, stuff that you need to get done, and even become a better driver.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summary_of_reasons",
+      "reason": "Closes by recapping the major reasons developed in the body."
+    }
+  ]
+}

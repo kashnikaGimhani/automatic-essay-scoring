@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "This is a story about a time I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It was night time and all of a sudden wire from my  braces popped out of place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the unexpected problem that creates the need to wait."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It was sticking out of my mouth and there was nothing  I could about it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail about the wire and helplessness, without a distinct new stage in the sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I had to wait for my mom to get home and to to me but I was scared but I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the wire problem to waiting for the mother's help and establishes the fear and patience that frame the wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I kept waiting until my mom got there and we got the wires already out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Resolves the earlier wait for the mother's arrival by reporting that the wires were taken out."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There my stuff my mom I was patient, use l",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The unfinished, unclear closing text has no reliably identifiable structural effect."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear, local newspaper, @CAPS1 you like computers?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Addresses the newspaper and opens with a question to introduce the topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I @CAPS1, computers help you learn about all kinds of things.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_claim",
+      "reason": "States an initial position and introduces a reason that begins the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Plus computers let you chat to people on there computer even if you can't call them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the opening claim without a distinct structural role."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Another reason why I love computer are because when I have to write a project I can just type it!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_signal",
+      "reason": "Signals a separate reason, adding writing to the reasons introduced in the opening."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers make eveything easier.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general supporting claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So, @CAPS2 consider liking computers.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Sounds like a concluding appeal before the essay develops its later reason groups."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Initially, imagine you have a project due in two days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a concrete example that develops the previously introduced writing-project reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Your mom can't drive you to the library and you have no information on the subject.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides circumstances for the example without a distinct organizational role."
+    },
+    {
+      "sentence_id": 8,
+      "text": "But hey, don't you have a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the project example rather than establishing a separate structural connection."
+    },
+    {
+      "sentence_id": 9,
+      "text": "You can use the computer to lock up your subject and a @CAPS3 different websites will come speed quick to your screen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how the computer helps within the ongoing example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Most of then will help you learn about the subject and then you have time to finish it and hang out with your friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the same example with further details."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Secondly, @CAPS4 @CAPS5!!!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_transition",
+      "reason": "Signals a move from the first developed example to a second reason group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "you frogot what page of the book your suspose to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a scenario for the computer's usefulness without a distinct organizational role."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Also you lost all your friends contacts.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another circumstance within the same reason group."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Not to fear super duper computer is here.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the scenario rather than marking a distinct structural shift."
+    },
+    {
+      "sentence_id": 15,
+      "text": "You can email or chat to your friends online and see what pages to read and get there phone numbers back.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the solution within the ongoing second reason group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Did you know @PERCENT1 out of @NUM1 People said that the chat & email programs are @CAPS6 because they can contact friends, family, and co-workers.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the discussion of online communication."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Finally, you can type your essay on the computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_transition",
+      "reason": "Signals and introduces a third reason after the communication section."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Writing a @NUM2 paragraph essay takes to long, so use your computer to help you out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the writing reason introduced by the transition."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Go to microsoft office and type your essay.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the writing reason group."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Computers make writing an essay really easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the writing group's claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@PERCENT2 out of @NUM3 people said they like typing on the computer more then writing it on @CAPS7.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides further support within the writing reason group."
+    },
+    {
+      "sentence_id": 22,
+      "text": "in conclusion, Computers are @CAPS6 tecnollogy when you have to chat to someone.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly marks the conclusion and returns to the earlier communication reason."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Also when you learn about something.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_conclusion",
+      "reason": "Adds a fragmentary new point after the conclusion has begun, interrupting the closing sequence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Another reason why computers are @CAPS6 is because you can type essays & papers, @CAPS8, @CAPS2 change you @CAPS10 of computers are bad to computers make us @CAPS11!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_closure",
+      "reason": "Returns to the writing reason and then shifts into an unclear final appeal, leaving the conclusion's ideas poorly integrated."
+    }
+  ]
+}

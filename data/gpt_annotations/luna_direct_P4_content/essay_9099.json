@@ -1,0 +1,69 @@
+{
+  "annotation_order": 39,
+  "essay_id": 9099,
+  "gold_score": 1,
+  "prompt_id": 4,
+  "trait": "content",
+  "essay_set": 4,
+  "overall": 1,
+  "content": 1,
+  "organization": null,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": null,
+  "prompt_adherence": 1,
+  "language": 2,
+  "narrativity": 1,
+  "style": null,
+  "voice": null,
+  "target": "{'content': 1.0, 'organization': nan, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': nan, 'prompt_adherence': 1.0, 'language': 2.0, 'narrativity': 1.0, 'style': nan, 'voice': nan, 'overall': 1}",
+  "essay_text": "When she is ready and good she is saying she will take the test again. When she is ready and good and it is nice and beautiful out then she will have the confidence to take the test again. The author was trying to tell us how she felt about letting her mom down.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative content evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "When she is ready and good she is saying she will take the test again.",
+      "start_char": 0,
+      "end_char": 70,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_main_idea",
+      "reason": "Identifies Saeng's intention to take the test again, showing determination after failing.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "When she is ready and good and it is nice and beautiful out then she will have the confidence to take the test again.",
+      "start_char": 71,
+      "end_char": 188,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "relevant_supporting_idea",
+      "reason": "Adds that springlike, pleasant conditions will help Saeng feel confident enough to try again.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "The author was trying to tell us how she felt about letting her mom down.",
+      "start_char": 189,
+      "end_char": 262,
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misinterpretation",
+      "reason": "Misreads the ending as mainly expressing Saeng's feelings about letting her mother down rather than her resolve to retake the test.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

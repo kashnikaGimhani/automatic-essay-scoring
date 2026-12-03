@@ -1,0 +1,140 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Oneday at school @PERSON2 was waiting in line to get his lunch when out of the blue @NUM1 kids poped right infront of him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the lunch-line situation and the interruption that prompts the following response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@PERSON1 said to the kid they you know you have to go to the back of the line right.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Responds directly to the kids cutting in line, developing the initial conflict."
+    },
+    {
+      "sentence_id": 2,
+      "text": "�@CAPS1 we don�t.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The kid's reply continues the exchange but does not add a distinct structural development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Said the kid.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Attributes the preceding reply without changing the event progression."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then a few minst later a girl named @PERSON4 (that @PERSON2  likes) was going to the way backof the line but @PERSON2 said she could cut in front of him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account forward from the line-cutting conflict to a later moment and a contrasting choice."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So she did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Completes the preceding offer by stating that the girl took the place he offered."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Once @PERSON1 and @ORGANIZATION1 got up to were they got there  food and they were waiting to pay for it, when the kid @NUM2 spots away from @PERSON4 couden�t remember his student @CAPS2 number to figuer out that he was a new student.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Transitions from the line episode to paying for food and introduces the new student's difficulty within that next stage."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So they had to make him.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Presents the response to the new student's inability to provide his student number."
+    },
+    {
+      "sentence_id": 8,
+      "text": "A sudent @CAPS2 number the he paid for his food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues the response by giving the number and moving the payment episode to its outcome."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Fianlly they got through @PERSON4 sat down with had friends but @PERSON3 had @CAPS1 where to sit because his friends were outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from completing the purchase to sitting down and establishes the next problem of having nowhere to sit."
+    },
+    {
+      "sentence_id": 10,
+      "text": "So @PERSON4 seen him and asked if he wanted to sit with her so he did.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Resolves the seating problem established just before by having @PERSON4 invite him to sit with her."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Fially he was done @PERSON4 asked if @PERSON1 wanted to hang out at recess and he said sure, but one of @CAPS3 friends was not done eating so they had to wait for her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Moves from the shared meal to the recess plan and establishes the wait that the following events address."
+    },
+    {
+      "sentence_id": 12,
+      "text": "When she was done the went outside",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Follows the stated wait for the friend with the group's move outside."
+    },
+    {
+      "sentence_id": 13,
+      "text": "this was done the went outside",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "duplicate_event_progression",
+      "reason": "Repeats that they went outside immediately after the prior sentence already reports this, without indicating a distinct outing."
+    },
+    {
+      "sentence_id": 14,
+      "text": "this was what @PERSON1 was waiting for",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Connects the earlier wait for the friend and plan to go out to the anticipated event."
+    },
+    {
+      "sentence_id": 15,
+      "text": "the bell rang to go inside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Adds the event that ends their time outside and leads into the closing reflection."
+    },
+    {
+      "sentence_id": 16,
+      "text": "He was mad but he got to hang out with @PERSON4 the whole time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode by relating his disappointment at the bell to the benefit of spending time with @PERSON4."
+    }
+  ]
+}

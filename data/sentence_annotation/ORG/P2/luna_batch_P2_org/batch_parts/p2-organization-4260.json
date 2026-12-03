@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Let's say you walk into a public library and you look upon a book that is racist or is offensive to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Opens with a concrete scenario that introduces the issue of offensive library materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "You believe that the book shouldn't be on the shelf so you take it off.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening scenario without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that you have the right to take that book off the shelf.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the writer's position after introducing the censorship scenario."
+    },
+    {
+      "sentence_id": 3,
+      "text": "It isn't just books either; it can be music, movies, magazine, or many others.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the subject to other media without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The authors have the right of freedom of speech but it can go the other way around too.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim but does not distinctly organize or connect the argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "There are many reasons why and I will explain this to you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview",
+      "reason": "Signals that reasons will follow, setting up the essay's ordered body."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The first reason why is that the person might not come back to that place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the first distinct reason in the sequence promised by the introduction."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I mean if somebody walks into a library and trys to find a book to read, do you think they will ever come back if they are offended by one?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the first reason with an illustrative question."
+    },
+    {
+      "sentence_id": 8,
+      "text": "A little while back, I was in the library and I noticed a book that was offending.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an experience related to the first reason."
+    },
+    {
+      "sentence_id": 9,
+      "text": "It was talking jokes about black people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides detail about the book in the preceding experience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "I believe that isn't right because all people are equal no matter how they look or what they believe.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Shifts from whether offended readers return to a general equality claim without connecting that claim back to the reason."
+    },
+    {
+      "sentence_id": 11,
+      "text": "The next reason is that it could cause rate of the materials to go down.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Clearly opens a second, distinct reason in the essay's stated sequence."
+    },
+    {
+      "sentence_id": 12,
+      "text": "If somebody gets offensive about a censored material, they are going to report it and cause the rate to drop low.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the second reason by explaining the proposed effect of complaints."
+    },
+    {
+      "sentence_id": 13,
+      "text": "No library wants to hold books, music, movies, or magazines that have been reported by their community and nobody wants it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation within the second reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "How would the author feel about their material getting reported because of somebody getting offensive by it?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consideration within the discussion of reported materials."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If the author wants to offend anybody, then they shouldn't even bother to publish it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Turns from the effect of reports on ratings to whether authors should publish, leaving the second reason's line of development."
+    },
+    {
+      "sentence_id": 16,
+      "text": "The last reason is to get rid of the materials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_transition",
+      "reason": "Introduces the final reason, completing the essay's signaled sequence of three reasons."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Nobody wants to look at something that offends them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the final reason without a distinct structural function."
+    },
+    {
+      "sentence_id": 18,
+      "text": "How would you feel that you took a movie home to watch the family and it had bad stuff in it and you didnt like it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example in the final reason's discussion."
+    },
+    {
+      "sentence_id": 19,
+      "text": "You get offended and complain.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Complaining is bad for business especially if its a government building.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence related to the example and final reason."
+    },
+    {
+      "sentence_id": 21,
+      "text": "If we just get rid of the things that offend people, then we wouldn't have any problems.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Concludes the final reason with a proposed resolution before the essay-wide conclusion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "I do believe that certain materials should be removed from the shelf if sombody if offended by it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_position",
+      "reason": "Returns to the central position as the essay begins its conclusion."
+    },
+    {
+      "sentence_id": 23,
+      "text": "There are really three main reasons.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_preview",
+      "reason": "Frames the ending as a recap of the three reasons developed in the body."
+    },
+    {
+      "sentence_id": 24,
+      "text": "One is the the person might never come back to that place.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_summary",
+      "reason": "Recaps the first reason in the announced concluding summary."
+    },
+    {
+      "sentence_id": 25,
+      "text": "Next, is that it could cause rate success drop down low.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_summary",
+      "reason": "Continues the recap with the second reason in the established order."
+    },
+    {
+      "sentence_id": 26,
+      "text": "The last is to just get rid of the materials so they are no complains.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_summary",
+      "reason": "Completes the three-part recap by restating the final reason."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Now, what do you believe",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reader-directed_closure",
+      "reason": "Ends by directly inviting the newspaper audience to consider the issue."
+    }
+  ]
+}

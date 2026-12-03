@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "You have to be patient when you go on a trip.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the trip-and-patience idea that the following account develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": " I was patient on my trip to???P A last @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the specific trip that the subsequent waiting episodes describe."
+    },
+    {
+      "sentence_id": 2,
+      "text": " I had to be patient to @NUM1 hours before me and my family arrived.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the trip by explaining the wait before the family arrived."
+    },
+    {
+      "sentence_id": 3,
+      "text": " The next day I had to be more patient because we went to an amuesmed park.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the account to the next day and introduces a further patience challenge at the park."
+    },
+    {
+      "sentence_id": 4,
+      "text": " There I had to wait in very long lines,",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Develops the park episode by identifying the long lines as a specific waiting challenge."
+    },
+    {
+      "sentence_id": 5,
+      "text": "�@CAPS1 is really hard to be patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the park's long lines to the difficulty of remaining patient."
+    },
+    {
+      "sentence_id": 6,
+      "text": " Is @CAPS1 hard for you to be patient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The question addresses the reader but does not distinctly advance or disrupt the account's sequence."
+    },
+    {
+      "sentence_id": 7,
+      "text": " That�s the story when I had patience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Signals the end of the trip account and refers back to the patience it illustrated."
+    }
+  ]
+}

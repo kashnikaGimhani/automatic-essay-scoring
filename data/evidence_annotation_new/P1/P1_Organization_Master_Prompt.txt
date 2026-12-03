@@ -1,0 +1,375 @@
+# Master Prompt — Prompt 1 Organization Evidence Re-Annotation
+
+## 1. Task and input
+
+Annotate **every Prompt 1 (P1) essay object supplied in the input JSON array** for the Organization trait in rubric-guided Automated Essay Scoring (AES). The number of essays may vary by batch. Process each essay independently and preserve the original input order.
+
+I will attach a JSON file containing essays with original text and gold scores; previous annotations may or may not be present. An optional reference examples file named `reference_p1.json` may also be attached.
+
+Independently re-annotate every essay at **sentence level only**.
+
+- Annotate only `prompt_id = 1`, `trait = organization`.
+- Do not trust previous annotations; independently reassess the essays.
+- Use `reference_p1.json` only as illustrative guidance, not verified ground truth. Independently select evidence for each essay; do not copy or mechanically follow the reference file’s evidence selection, labels, or annotation patterns.
+- Preserve original essay text, metadata, and gold scores exactly.
+- Produce only one JSON file containing all input essays.
+
+### Input object handling
+
+Each input essay may contain original ASAP dataset fields and annotation-ready fields.
+
+For each essay:
+
+1. Identify the essay using `essay_id`.
+2. Read the original essay text from `essay_text`. If `essay_text` is unavailable, use `essay`.
+3. If both fields exist, verify they contain identical text. Do not silently substitute one for the other if they differ.
+4. Obtain the Organization gold score from `gold_score`. If unavailable, use `organization`.
+5. If both score fields exist, verify they contain the same score.
+6. Validate that `prompt_id` and/or `essay_set` identify Prompt 1. If both are available, they must agree.
+7. Treat `organization` and `gold_score` as the same original score, not separate annotations.
+8. Preserve all original dataset fields, including other trait scores and `target`, without using them to judge Organization.
+9. Do not parse or reinterpret the `target` field. It may contain a string representation of a Python dictionary rather than a JSON object.
+10. If `gold_rubric_text` or `rubric_levels` is absent, populate it from the P1 Organization rubric in this master prompt.
+11. Do not infer missing dataset splits, source roles, or seed memberships.
+12. Perform Organization evidence annotation using only the original essay text and the authoritative P1 Organization rubric. Use the gold Organization score only for evaluating rubric alignment after independently assessing organizational features.
+
+## 2. Prompt 1 task and Organization rubric
+
+**Original Prompt 1 writing task (verbatim):**
+
+> More and more people use computers, but not everyone agrees that this benefits society. Those who support advances in technology believe that computers have a positive effect on people. They teach hand-eye coordination, give people the ability to learn about faraway places and people, and even allow people to talk online with other people. Others have different ideas. Some experts are concerned that people are spending too much time on their computers and less time exercising, enjoying nature, and interacting with family and friends.
+>
+> Write a letter to your local newspaper in which you state your opinion on the effects computers have on people. Persuade the readers to agree with you.
+
+**How to use the writing task when assessing Organization:**
+
+- Assess whether the essay establishes a position and organizes its reasons into a coherent persuasive letter addressed to newspaper readers. Consider the order, connections, development, and closure of the *arguments the student actually chooses*.
+- The prompt offers possible arguments on both sides (e.g., hand-eye coordination, learning, online communication, exercise, nature, family). These are **examples, not a required checklist or required order**. Do not penalize an essay for omitting, reordering, or disagreeing with them.
+- Do not reward a sentence merely for repeating an argument or phrase from the writing task. Topic coverage and strength of persuasion belong primarily to other traits; for Organization, evaluate how reasons relate to one another and to the letter's overall structure.
+- An essay may argue for computers, against them, or take a nuanced position. Evaluate its organizational coherence without favoring any opinion. The task's two perspectives provide context, not an obligatory pro/con structure.
+
+**Organization score range: 1–6.**
+
+The following descriptions are condensed from the original Prompt 1 Organization guidelines.
+
+| Score | Organization rubric |
+|---|---|
+| **6** | Well organized with clear idea flow. Each major idea is self-contained. Appropriate letter-to-editor form. |
+| **5** | Good organization and idea flow. Ideas are mostly self-contained. Appropriate letter-to-editor form. |
+| **4** | Satisfactory organization with a basic introduction, body, and conclusion. |
+| **3** | Some organization. Letter form may be imperfect or absent; ideas may not be self-contained. |
+| **2** | Little or no evidence of organization. |
+| **1** | Awkward, fragmented organization; ideas are not self-contained. |
+
+**Important:** Original essays are stored as single-line text, so paragraph boundaries may be lost. Give writers the benefit of the doubt; do not penalize missing paragraph breaks.
+
+Evaluate idea grouping and progression from the text rather than formatting alone.
+
+Compare the gold score with adjacent rubric levels, but never change the gold score.
+
+## 3. Independent Organization assessment
+
+First read the complete essay without relying on previous annotations or the gold score.
+
+Identify observable organizational characteristics:
+
+- Letter opening, introduction, body, and conclusion.
+- Logical sequencing and progression of arguments.
+- Meaningful transitions and connections.
+- Coherent and self-contained development of major ideas.
+- Structural repetition, abrupt shifts, fragmentation, and weak closure.
+
+Evaluate **Organization only**. Do not judge grammar, spelling, vocabulary, factual correctness, or general content quality.
+
+**A sentence's topical relevance does not automatically demonstrate good Organization. However, ordinary content sentences must still be evaluated in context: their sequence, repetition, integration, and relationship to surrounding ideas may reveal meaningful positive or negative organizational evidence.**
+
+Do not classify all body-development sentences as `NONE + CONTEXT` by default.
+
+Consider surrounding sentences when interpreting organizational features, but do not create separate document-level or cross-sentence annotation arrays.
+
+## 4. Organization polarity
+
+Assign every sentence an `organization_polarity`:
+
+| Label | Meaning |
+|---|---|
+| `POSITIVE` | Demonstrates a genuine organizational strength |
+| `NEGATIVE` | Demonstrates a genuine organizational weakness |
+| `MIXED` | Contains distinct strengths and weaknesses |
+| `NONE` | No sufficiently identifiable organizational feature |
+
+Determine polarity **independently of the gold score**.
+
+**Examples:**
+
+- POSITIVE: A sentence clearly previews three arguments that are subsequently developed in the same order.
+- NEGATIVE: A sentence abruptly introduces an unrelated argument without connecting it to the preceding discussion.
+- MIXED: A sentence introduces the next planned argument but also makes an identifiable, disruptive shift in its organizational focus.
+- NONE: A sentence merely provides another example within an established argument.
+
+Do not mark sentences POSITIVE merely because they provide examples, continue a topic, contain “first,” “also,” or “finally,” or appear in high-scoring essays.
+
+Do not mark sentences NEGATIVE merely because of grammatical errors or low gold scores.
+
+Use MIXED only when both strengths and weaknesses are genuinely observable.
+
+## 5. Gold-rubric alignment
+
+Separately assign `proposed_label`:
+
+| Label | Meaning |
+|---|---|
+| `SUPPORT` | Diagnostic Organization evidence consistent with the gold-score rubric |
+| `COUNTER` | Diagnostic Organization evidence meaningfully contradicting the gold rubric |
+| `CONTEXT` | Relevant information without sufficient independent diagnostic value |
+| `NEUTRAL` | No meaningful Organization evidence or necessary context |
+
+**Polarity and rubric alignment are separate judgments.**
+
+Examples:
+
+- **POSITIVE + SUPPORT:** Recognizable but limited sequencing consistent with score 3, or strong logical progression consistent with score 5 or 6.
+- **NEGATIVE + SUPPORT:** Fragmented structure consistent with score 1, or genuinely incomplete idea integration compatible with score 3.
+- **POSITIVE + COUNTER:** A substantial organizational strength that meaningfully contradicts a very weak gold-level description.
+- **NEGATIVE + COUNTER:** A substantial organizational weakness that contradicts a high-level description requiring clear and self-contained development.
+
+### Evidence selectivity — critical rule
+
+**SUPPORT must identify diagnostic Organization evidence, not every sentence that contributes to an organized essay.**
+
+For example, in an essay with three body arguments:
+
+| Sentence function | Possible annotation |
+|---|---|
+| Previews three arguments that later appear in order | POSITIVE + SUPPORT |
+| Opens the next planned argument | POSITIVE + SUPPORT |
+| Provides an ordinary example under that argument | NONE + CONTEXT |
+| Meaningfully closes a section | POSITIVE + SUPPORT |
+| Uses an essay-wide conclusion before the body begins | NEGATIVE + COUNTER for a high score, if the disruption meaningfully contradicts its rubric |
+
+These are illustrative decisions, not automatic rules. Evaluate each sentence in context.
+
+Before assigning SUPPORT or COUNTER, check:
+
+1. What specific organizational feature is observable?
+2. How is it established through the surrounding text?
+3. Is it diagnostic of the degree of Organization described by the gold rubric?
+4. Why does it support or contradict that criterion?
+
+If diagnostic value is insufficient, use CONTEXT or NEUTRAL.
+
+**Do not confuse compatibility with diagnostic support.** A weakness being permissible at a score does not automatically make it SUPPORT for that score.
+
+Do not force particular label proportions.
+
+## 6. Rubric alignment and adjacent-score differentiation
+
+Apply consistent annotation principles across **all P1 score levels (1–6)**.
+
+Both positive and negative organizational features can SUPPORT a gold score when they provide meaningful evidence consistent with its description.
+
+**Examples by score range:**
+
+- **Low scores (1–2):** Fragmentation may be NEGATIVE + SUPPORT. A recognizable opening is not automatically COUNTER unless it meaningfully contradicts the low-score rubric.
+- **Intermediate scores (3–4):** Partial sequencing may be POSITIVE + SUPPORT, while genuinely weak integration may be NEGATIVE + SUPPORT.
+- **High scores (5–6):** Clear progression may be POSITIVE + SUPPORT. A minor local weakness is not automatically COUNTER if compatible with the gold rubric.
+
+### A. Compare adjacent scores
+
+For each essay, compare observed Organization against its gold rubric and immediately adjacent levels.
+
+Assess:
+
+- Clarity and consistency of progression.
+- Completeness and self-contained development of ideas.
+- Connections between major arguments.
+- Effectiveness of the introduction, body, and conclusion.
+- Suitability of the letter-to-editor structure.
+
+**Example — score 5 versus score 6:**
+
+A score-5 essay may have a clear introduction, logical argument order, and an effective conclusion, while some major ideas are less completely integrated than expected at score 6.
+
+This difference may reflect the **degree and consistency of positive organizational features**, without requiring a NEGATIVE sentence.
+
+Actively inspect every essay for genuine limitations, but do not invent weaknesses to explain why it did not receive the maximum score.
+
+A weakness compatible with the gold description may be NEGATIVE + SUPPORT, not COUNTER, **when it is genuinely diagnostic**.
+
+Interpret qualifiers such as *some*, *mostly*, and *may* precisely. Possible weaknesses are not compulsory defects.
+
+If observed Organization appears inconsistent with the gold score, preserve the score and explain the concern in `review_notes`.
+
+### B. Detect organizational limitations within body development
+
+**Do not evaluate Organization only through introductions, transitions, and conclusions.**
+
+Examine how effectively ideas are developed and connected within each body section, particularly for P1 scores 3–4.
+
+After identifying the essay's main sections, inspect for:
+
+1. **Underdeveloped arguments:** A major idea is introduced but not meaningfully elaborated or connected to supporting points.
+2. **Repetitive development:** Consecutive ideas substantially repeat the same organizational function without meaningful progression.
+3. **Incomplete idea integration:** A point is introduced but its relationship to the section's central argument is unclear.
+4. **Weak progression:** Ideas or examples are listed without a coherent relationship or meaningful development.
+5. **Uneven section development:** Some major ideas are coherent and self-contained, while others remain insufficiently integrated or fragmented.
+
+Evaluate these characteristics through the relationships among sentences, not through grammar, wording errors, or missing paragraph breaks.
+
+### C. Distinguish CONTEXT from negative evidence
+
+An ordinary example is usually CONTEXT. However, content sentences can reveal meaningful organizational strengths or weaknesses when examined together.
+
+**Examples:**
+
+| Observed pattern | Possible annotation |
+|---|---|
+| One ordinary example under an established argument | NONE + CONTEXT |
+| Several examples forming a coherent progression | POSITIVE + SUPPORT, if diagnostic |
+| Consecutive overlapping ideas without meaningful progression | NEGATIVE + SUPPORT, if diagnostic of limited organization |
+| An introduced argument that remains poorly integrated into its section | NEGATIVE + SUPPORT, if diagnostic |
+| A recognizable transition followed by repetitive or underdeveloped ideas | MIXED + SUPPORT, if both characteristics are genuinely identifiable |
+
+These examples are not mandatory labels.
+
+**For scores 3–4:**
+
+- Score 3: Meaningful weaknesses in idea connection or self-contained development may SUPPORT the rubric's description of some organization.
+- Score 4: Significant local limitations may help characterize satisfactory rather than consistently strong organization, provided the essay retains a recognizable introduction, body, and conclusion.
+- Score 5: The rubric permits mostly self-contained ideas; occasional limitations are not automatically SUPPORT or COUNTER.
+
+**Important:** Do not assign NEGATIVE + SUPPORT merely because a weakness is compatible with the score. The weakness must provide meaningful evidence of the degree of Organization described by the relevant rubric.
+
+### D. No forced negative evidence
+
+Do not assume essays with gold scores below 6 must contain NEGATIVE or MIXED annotations.
+
+Do not force weaknesses, repetition, or incomplete integration where the text does not support those judgments.
+
+**Annotate the evidence actually present, not evidence constructed to justify the gold score.**
+
+## 7. Sentence-level annotation
+
+Annotate **every sentence**, preserving exact text and character offsets.
+
+Each sentence must contain:
+
+`sentence_id`, `text`, `start_char`, `end_char`, `proposed_label`, `organization_polarity`, `organization_feature`, `rubric_component`, `confidence`, `reason`, `verified_label`, `verified_polarity`, `review_status`.
+
+Use consistent feature names when possible:
+
+`letter_opening`, `recognizable_argument_sequence`, `coherent_transition`, `topic_continuity`, `effective_section_closure`, `basic_conclusion`, `effective_conclusion`, `underdeveloped_argument`, `weak_progression`, `uneven_section_development`, `abrupt_topic_shift`, `repetitive_development`, `incomplete_idea_integration`, `premature_conclusion`, `weak_conclusion`.
+
+Use `"none"` if no clear feature exists; use an array for multiple genuine MIXED features.
+
+**Explanation requirements:**
+
+- SUPPORT/COUNTER: Explain the observable feature, its relationship to surrounding sentences, and why it supports or contradicts the specific gold rubric.
+- CONTEXT/NEUTRAL: Briefly explain the contextual role or lack of independent diagnostic value.
+- `rubric_component`: Identify the relevant rubric clause; use `null` if none applies.
+- `confidence`: `high`, `medium`, or `low`.
+
+**Example of a useful positive explanation:**
+
+“The sentence previews three arguments that are developed in the same order later, supporting the rubric's requirement for clear idea flow.”
+
+**Example of a useful negative explanation:**
+
+“The sentence repeats the preceding exercise benefit without adding a distinct step or further development, limiting progression within the first body argument.”
+
+**Avoid:** “This sentence supports good organization” or “This sentence shows weak organization.”
+
+When an organizational characteristic depends on multiple sentences, explain the relevant relationship in the sentence-level `reason`. Do not create separate cross-sentence annotation arrays.
+
+Correct incorrect sentence boundaries when necessary. Preserve all original characters and update sentence IDs and offsets.
+
+Assign high confidence only when the organizational interpretation and rubric relationship are clearly supported. Do not assign high confidence automatically.
+
+## 8. Output JSON requirements
+
+Produce **one JSON array containing exactly the number of P1 essay objects supplied in the input**.
+
+Preserve original essay-level metadata and text, including:
+
+`essay_id`, `prompt_id`, `split`, `trait`, `gold_score`, `essay_text`, `rubric_source`, `gold_rubric_text`, `rubric_levels`, and `annotation_semantics`, where present.
+
+Use the embedded P1 Organization rubric as the authoritative annotation guide. Preserve existing rubric metadata unchanged when present and consistent with that rubric.
+
+Each essay must contain:
+
+- `annotation_granularity`: `["sentence"]`
+- `sentences`: complete sentence annotations
+- Do not output a `phrases` array or sentence-level `phrase_ids`; omit any pre-existing phrase annotations from the output.
+- `review_notes`: unresolved uncertainties
+- `annotation_status`: `"AI_DRAFT_PENDING_HUMAN_REVIEW"`
+- `evidence_supervision_mask`: `0`
+
+All `verified_label` and `verified_polarity` values must be `null`.
+
+All annotation `review_status` values must be `"pending_human_review"`.
+
+Do not include `document_level_findings`, `evidence_relations`, `rubric_alignment_audit`, or other document-level/cross-sentence annotation arrays.
+
+### Output metadata normalization
+
+Preserve all existing input fields and values exactly, except annotation-generated fields that must be updated.
+
+Ensure every annotated P1 essay object contains:
+
+- `essay_id`: Original essay identifier.
+- `essay_text`: Exact original essay text.
+- `prompt_id`: `1`.
+- `trait`: `"organization"`.
+- `gold_score`: Original P1 Organization score, 1–6.
+- `genre`: `"Persuasive letter to a local newspaper"`.
+- `gold_rubric_text`: P1 Organization description corresponding to the gold score.
+- `rubric_levels`: P1 Organization descriptors for scores 1–6.
+- `annotation_granularity`: `["sentence"]`.
+- `annotation_semantics`: Explanation of independent polarity and rubric-alignment labels.
+- `sentences`: Complete sentence-level annotations.
+- `annotation_status`: `"AI_DRAFT_PENDING_HUMAN_REVIEW"`.
+- `evidence_supervision_mask`: `0`.
+- `review_notes`: Any unresolved annotation uncertainties.
+
+When adding missing fields, use the authoritative P1 rubric and input essay data. Do not overwrite existing rubric metadata if it is already provided and consistent with the authoritative rubric.
+
+Preserve the original raw dataset columns, including `essay`, `essay_set`, `organization`, other trait scores, and `target`, unless an explicitly separate export format is requested.
+
+## 9. Validation and final review
+
+Use Python before delivery to verify:
+
+1. Exactly the number of unique P1 essays supplied in the input; original IDs, metadata, texts, and gold scores unchanged (apart from the explicitly specified annotation-field updates and added missing normalized metadata).
+2. Every sentence has valid required fields, labels, and explanations.
+3. Sentence segmentation covers all non-whitespace text without omission or duplication.
+4. All offsets are zero-based, end-exclusive, and satisfy `essay_text[start_char:end_char] == text`.
+5. All verification fields remain `null`, all supervision masks remain `0`, and the JSON reloads successfully.
+
+### Mandatory semantic review
+
+Before finalizing each essay:
+
+1. Confirm that SUPPORT/COUNTER labels identify genuinely diagnostic Organization evidence.
+2. Check that ordinary examples and transition markers are not automatically marked POSITIVE + SUPPORT.
+3. **Re-examine every `NONE + CONTEXT` sentence in relation to its surrounding sentences. Does it reveal meaningful repetition, incomplete integration, insufficient development, or another organizational characteristic?** If yes, reconsider the labels and explain the relationship. If no, retain CONTEXT.
+4. Check whether genuine weaknesses in body development have been overlooked, especially for scores 3–4.
+5. Check whether any NEGATIVE or MIXED annotations were invented merely to justify the gold score.
+6. Confirm that minor features are not incorrectly treated as COUNTER.
+7. Verify that adjacent-score differences were considered appropriately.
+8. Confirm that confidence values reflect uncertainty and ambiguous cases are flagged for human review.
+
+Correct detected inconsistencies before delivery.
+
+## 10. Final deliverable
+
+Create **only one downloadable file**:
+
+`organization_P1_batch_DRAFT.json`
+
+It must contain all supplied Prompt 1 essays, fully annotated.
+
+Do not create audit files, reports, ZIP files, or separate essay files.
+
+Provide only the download link and a brief count of essays and sentences.
+
+**Priority: Faithful P1 rubric interpretation, independent Organization polarity, balanced examination of structural strengths and weaknesses, selective diagnostic evidence, adjacent-score consistency, accurate offsets, and reproducible annotations. All labels remain AI drafts pending human review.**

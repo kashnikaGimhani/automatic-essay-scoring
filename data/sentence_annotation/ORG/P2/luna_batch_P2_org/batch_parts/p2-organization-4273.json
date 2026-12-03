@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Yes, I believe that books, movies, music, and magazines should be removed off the shelf if they are offensive and inappropriate.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the position directly, giving the response a recognizable argumentative starting point."
+    },
+    {
+      "sentence_id": 1,
+      "text": "People should have the freedom of speech but not in an offensive manner.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the freedom-of-speech qualification that frames the following discussion of appropriate material."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If people want to have heir things shown such, as movies or heard, such as music, it should be appropriate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the appropriateness claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Just because other people are doing it doesn't make it right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting assertion without distinctly advancing or disrupting the organization."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some people have little sense of knowledge not to do the things that the movies, or songs say to do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins a recognizable reason group about the influence of media, developed by the following sentences."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Most people like the songs because it says to do bad things, they just want to be heard, or want attention.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies detail within the media-influence discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When I listened to music or watched movies, I got the same ideas as other kids my age and younger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a personal example within the existing media-influence reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I did stupid stuff because I thought that it was right.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 8,
+      "text": "People just want to get their voice out there, and to be heard.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Returns to the freedom-to-be-heard idea after the media-influence example, reopening an earlier point without clearly connecting it to that example."
+    },
+    {
+      "sentence_id": 9,
+      "text": "I learned to get my voice heard, I needed to do it in an appropriate manner.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Relates the earlier voice idea to the essay's appropriateness claim, without a distinct additional structural effect."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Some artists or actors don't want to convey these kinds of things to kids, but the only way to get there stuff out to the public is to make it offensive.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces an artists' rationale that is not clearly connected to the preceding personal lesson or developed into a distinct argument."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I stopped reading and watching this stuff because I learned the hard way, and the only way that I will be heard is to say and do the appropriate stuff.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Returns to the personal experience and restates the appropriateness idea, giving the body a recognizable local close."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The way I look at things is @CAPS1 ( @CAPS2 @CAPS3 @CAPS4 Do)",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Begins a final statement after the preceding closing thought but remains unfinished, leaving the essay's ending unresolved."
+    }
+  ]
+}

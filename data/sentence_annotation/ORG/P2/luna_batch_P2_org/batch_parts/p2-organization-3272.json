@@ -1,0 +1,96 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "libraries have tons...of books, cd's, movies, and magazines for people to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Introduces the library materials that the essay will discuss."
+    },
+    {
+      "sentence_id": 1,
+      "text": "they have all kinds for people who have intrest in certain things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail about the materials without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "and some might be offensive to some people...let me tell you what i think!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_setup",
+      "reason": "Moves from the topic to the issue of offensiveness and signals that the writer will give a view."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Most people like stuff that is interesting to them and some like other things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a general observation without clearly organizing the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "There are certaint things for people for certaint ages to look at, there kids sections there is a teen section and there is an adult section.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Groups the age-based sections as a distinct point relevant to access to library materials."
+    },
+    {
+      "sentence_id": 5,
+      "text": "there could be some stuff that people will think is offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a possibility without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "but that doesnt mean they would have to take @CAPS4 off the shelf they @CAPS1 @CAPS2 have to grab @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_argument_connection",
+      "reason": "The proposed alternative to removing material is not clearly connected to the preceding age-section point, leaving the argument's progression unclear."
+    },
+    {
+      "sentence_id": 7,
+      "text": "simple as that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Provides a brief local close to the preceding recommendation."
+    },
+    {
+      "sentence_id": 8,
+      "text": "and thats all there is to @CAPS4.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "premature_closure",
+      "reason": "Signals that the discussion is over, but the essay continues with additional closing claims."
+    },
+    {
+      "sentence_id": 9,
+      "text": ".and thats what i think about library products like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_restatement",
+      "reason": "Restates the writer's view as the essay moves toward its ending.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "and thats what i think about library products like that."
+    },
+    {
+      "sentence_id": 10,
+      "text": "and what people should do to not getting stuff that is offensive to them...'@CAPS1 @CAPS2 @CAPS3 @CAPS4'!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_ending",
+      "reason": "Introduces what people should do but ends without completing that point, leaving the essay's final idea unresolved."
+    }
+  ]
+}

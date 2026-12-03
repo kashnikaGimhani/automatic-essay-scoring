@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The time I was patient was last @DATE1 when we went to the cedar point.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patient experience and when it occurred, which the following ride-line events develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "When we went to cedar point there was a long line when we got to the front of the line the machine broke.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Establishes the long wait and the ride breakdown as the challenge that prompts the next actions."
+    },
+    {
+      "sentence_id": 2,
+      "text": "@CAPS1 we had to go to a nother ride and I couldn�t wait @CAPS1 long because I had to go to the bathroom",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the broken ride to changing rides and explains why the narrator leaves the line."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 I walked out of line and went to the bathroom.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Carries out the departure motivated by the bathroom need in the previous sentence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "When I came back there were more people in line",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Returns to the line after the bathroom trip and establishes the changed situation before the narrator waits."
+    },
+    {
+      "sentence_id": 5,
+      "text": "@CAPS1 I just waited.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Resolves the return-to-line situation by showing the narrator waiting despite the additional people."
+    }
+  ]
+}

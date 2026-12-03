@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Where do I begin there wasn�t ever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the topic of whether the writer has been patient, but its structural relationship to the following fragment is unclear."
+    },
+    {
+      "sentence_id": 1,
+      "text": "A time when I was patient.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Completes the idea that there was never a time the writer was patient, setting up the following explanation."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I was alway rushing people do something and getting mad cause they wouldn�t do it fast enough or go fast enough for me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains the impatience introduced by the opening with recurring behavior and its trigger."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I would just get attitude.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a reaction to the preceding behavior without establishing a distinct new stage or connection."
+    },
+    {
+      "sentence_id": 4,
+      "text": "That why I cant be patient and now you know why.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Summarizes the preceding behaviors as the reason for the writer's impatience and closes that explanation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The end.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the closing already supplied by “now you know why” without adding a new framing or connection."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The teaching on the way people coming i.e ???.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "Adds unclear ending material that does not connect to the explanation of the writer's impatience or its preceding development."
+    }
+  ]
+}

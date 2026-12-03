@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "You must be insane!",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disconnected_opening",
+      "reason": "Opens with an unexplained exclamation that is not connected to the letter’s stated position or following reasons."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers are very important to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the central position after the opening and provides a basis for the reasons that follow."
+    },
+    {
+      "sentence_id": 2,
+      "text": "My first reason is, computers can be used for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_preview",
+      "reason": "Begins an ordered preview of the reasons that structures the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Secondly, can be made.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_reason_preview",
+      "reason": "The second item in the announced sequence is unclear and does not identify the reason later developed in the body."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Lastly, you can talk and video chat.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names a later reason but does not add a distinct organizational function beyond the existing preview."
+    },
+    {
+      "sentence_id": 5,
+      "text": "These are my three reasons why computers are important to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview_closure",
+      "reason": "Closes the introductory preview and signals that the three listed points will organize the essay."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you want to know more send on.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_transition",
+      "reason": "An unclear aside interrupts the move from the introductory preview to the first body reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Firstly, computers can be used for research.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins the first body section and returns to the first reason in the preview."
+    },
+    {
+      "sentence_id": 8,
+      "text": "For example, what if your boss wats to find the of products ?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the research section without a distinct structural role."
+    },
+    {
+      "sentence_id": 9,
+      "text": "All you have to do is go to www.google.com, and look it up!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example within the existing reason."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Is is that easy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief comment to the example without changing the organization."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Also what if you need to do reasearch on @ORGANIZATION1 for school?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the research section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Instead of reading books about him, you can type in his name, and theres your information.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding research example."
+    },
+    {
+      "sentence_id": 13,
+      "text": "In @CAPS1 @NUM1 out of @NUM2 kids/adults use the computer for research.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a detail within the first reason."
+    },
+    {
+      "sentence_id": 14,
+      "text": "This is my first reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Explicitly closes the first reason before the essay moves to the next previewed point."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Secondly, purchases can be made.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Begins the second body section in the order established by the preview."
+    },
+    {
+      "sentence_id": 16,
+      "text": "What if you would like to buy a plane ticket to @LOCATION1 to help?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces an example within the purchases section."
+    },
+    {
+      "sentence_id": 17,
+      "text": "You can go on the computer and buy a ticket at your convenience.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the example within the existing reason."
+    },
+    {
+      "sentence_id": 18,
+      "text": "You can order order all types of that needed to @LOCATION1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related purchase detail within the section."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Or that a relative/friend can have a.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the local example; its incomplete wording alone is not organizational evidence."
+    },
+    {
+      "sentence_id": 20,
+      "text": "How way simplier than going out and doing it yourself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Comments on the convenience of the purchases described."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This is my second reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Closes the second reason before proceeding to the final previewed reason."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Lastly you can talk and video chat.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Introduces the final body section in the established sequence."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You own a other people, and you all in diffreent country need a a video meeting.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a scenario within the communication section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "What if you have relatives that live far away that you miss alot?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example within the same section."
+    },
+    {
+      "sentence_id": 25,
+      "text": "You can have a video family.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the section’s example without a distinct organizational function."
+    },
+    {
+      "sentence_id": 26,
+      "text": "this is my last reason.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_closure",
+      "reason": "Marks the end of the final body reason before the concluding statement."
+    },
+    {
+      "sentence_id": 27,
+      "text": "I hope you consider my reasons why computers are very important to society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the reasons and closes the letter with a concluding appeal."
+    }
+  ]
+}

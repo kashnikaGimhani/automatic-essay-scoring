@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever found a book offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by directly engaging readers with the essay’s censorship issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Many people can say they have.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a brief response to the opening question without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "They might not agree on the point of the book or certain viewpoints in the text.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening idea about offensive material without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "When this happens, people stop reading the book and other books in the same category.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the preceding idea but does not independently shape the essay’s structure."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Certain materials should not be removed from shelves if they are found offending to certain people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_statement",
+      "reason": "States the position that guides the essay’s subsequent arguments."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Everyone has opinions, what would be left without books?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a rhetorical question to the position without a distinct structural function."
+    },
+    {
+      "sentence_id": 6,
+      "text": "At my public library, citizens of my city can request certain books, movies, music, or magazines to be put on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Introduces a library-access point that shifts away from the censorship argument and is not clearly integrated with the essay’s position."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We are very blessed to have this available because if someone cannot afford cerain books, they can always rely on the library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Develops affordability as a separate benefit without connecting it to whether offensive materials should be removed."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Many people have been very thankful for this system.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Continues the tangential library-access point without integrating it into the censorship argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If certain people at the library do not want to order certain books requested by citizens because they find them offensive, what would happen?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_central_argument",
+      "reason": "Returns from library access to the central question of refusing books because they are considered offensive."
+    },
+    {
+      "sentence_id": 10,
+      "text": "More people would stop going to the library because there would be no materials sparking their interest.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a consequence for the preceding question without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Everyone is titled to their own opinions.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Introduces the distinct argument that individual opinions should not determine what the library offers."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Just because one person does not approve of a book does not mean that book should not be offered at the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the preceding reason without independently changing the organization."
+    },
+    {
+      "sentence_id": 13,
+      "text": "There are thousands and thousands of books on display at the public library, that does not mean you have to read all of them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support within the argument about differing opinions without a distinct structural function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "There are also many different genres of novels, movies, music, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_development",
+      "reason": "Introduces the related diversity-of-materials point that the following sentences develop."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Everyone has interests in different types.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the diversity point without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "If people all liked the same things, would not life be boring?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a rhetorical elaboration of the diversity point without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "In conclusion, certain materials should not be removed from the shelves of libraries is they are found offending to certain people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the conclusion and restates the essay’s central position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Everyone is titled to their own opinions.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier opinion-based reason in the conclusion without advancing or summarizing it."
+    },
+    {
+      "sentence_id": 19,
+      "text": "If a specific book is requested and one person finds it offending, the book should stay in the library.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the position in a concluding qualification without a distinct structural effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "There are many different genres of books, music, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the body’s diversity point in the conclusion without developing its role in the argument."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Imagine if the library did not have a certain type of novel you enjoyed, would you continue to go?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_question",
+      "reason": "Ends by returning to the essay’s library-access concern in a reader-directed closing question."
+    }
+  ]
+}

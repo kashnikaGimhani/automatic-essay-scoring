@@ -1,0 +1,36 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Do you think @CAPS1 is going to prevent people from getting offended?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_question",
+      "reason": "Opens by framing the central issue of whether censorship can prevent offense."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Taking items such as a books, music, movies, magazines, ect., will not stop people from getting offended.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "direct_response",
+      "reason": "Answers the opening question with the essay’s position, creating a clear local progression."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The @CAPS2 question's are who decides what is offensive, and how is it offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_development",
+      "reason": "Moves from the claim about offense to questions about how censorship decisions would be made."
+    },
+    {
+      "sentence_id": 3,
+      "text": "What makes something offensive",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the preceding question about what makes material offensive without advancing or resolving the point, leaving the thought unfinished."
+    }
+  ]
+}

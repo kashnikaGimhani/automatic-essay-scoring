@@ -1,0 +1,268 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @ORGANIZATION1, In the @DATE1 the world has changed so much, for the better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_opening",
+      "reason": "Uses a salutation and opens with a broad statement that sets up the letter's topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Technology has become so advanced, there are new cures for for different diseases.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general example of technological change without a distinct organizational function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Computers are one of these great benefits.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_main_topic",
+      "reason": "Narrows the opening from technology generally to computers, the subject of the letter."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They let you communicate quicker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_reason",
+      "reason": "Introduces communication as the first reason for the writer's position."
+    },
+    {
+      "sentence_id": 4,
+      "text": "You can keep up with family members and old friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the communication reason with a supporting detail."
+    },
+    {
+      "sentence_id": 5,
+      "text": "You can also talk to different people who live in another state, country, or continent.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the communication idea group."
+    },
+    {
+      "sentence_id": 6,
+      "text": "These a quote that says \"communication is key.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a quotation related to the communication claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I'll put that into more details in my next paragraph.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_development",
+      "reason": "Signals that the communication idea will be developed next, and the following sentences expand on it."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I remember one time long ago, the only way to communicate was by letters or you would have to walk.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason",
+      "reason": "Begins a comparison of past communication with computers, extending the announced communication discussion."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Now wih computers with just one email or an instant message.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the comparison without a distinct structural function."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Someone can get your messgae in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example about email communication."
+    },
+    {
+      "sentence_id": 11,
+      "text": "By sending a letter it can take a while.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting comparison within the same communication idea group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Even if you and call some one they @MONTH1 not be home or answer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the comparison of communication methods."
+    },
+    {
+      "sentence_id": 13,
+      "text": "But you can get emails and instant message ways.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Returns to the computer example within the ongoing comparison."
+    },
+    {
+      "sentence_id": 14,
+      "text": "It also doesn't cost to send long distnace.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail supporting the communication argument."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Which will be bring yo my next topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_transition",
+      "reason": "Signals a move to another topic after developing the first communication reason."
+    },
+    {
+      "sentence_id": 16,
+      "text": "A profressor at @ORGANIZATION2 once said \"Computers are taking time \"",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_counterpoint",
+      "reason": "Introduces a counterpoint that the following sentence directly addresses."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But, if you think about it what it's actually doing is reconnecting with family members and old friends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "responds_to_counterpoint",
+      "reason": "Connects the counterpoint to a response and establishes reconnecting as a distinct supporting idea."
+    },
+    {
+      "sentence_id": 18,
+      "text": "For example, you @MONTH1 move and not be able to see them again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the reconnecting idea group."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Then, you get a new phone number and forget other people number.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the example of losing contact with people."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If you have a computer you go on this great social networking side called where you look up some old friends name and distant realtives and you find out that it's really them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains how a computer can help reconnect with people."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Than they you to other family members and before you know it you all to other again.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of reconnecting through social networking."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Now, I'll bring to you my @DATE1 topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "signals_transition",
+      "reason": "Clearly signals a shift from reconnecting with known people to meeting new people online."
+    },
+    {
+      "sentence_id": 23,
+      "text": "The world wide web is a big place were peolple from all over the.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_subtopic",
+      "reason": "Opens the new web-focused idea group signaled in the preceding sentence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "On the world wide web you can meet some new people who not live in your state, or country.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the new-people idea with a supporting detail."
+    },
+    {
+      "sentence_id": 25,
+      "text": "But, you find that you are starting to click when you meet this person they @MONTH1 be of a different rare.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the discussion of meeting people online."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Thats ok you can learn new thing about a different cuture.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the new-people idea group."
+    },
+    {
+      "sentence_id": 27,
+      "text": "While you two @MONTH1 have something in common you can share other things you like to do which you can try,",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of learning and sharing interests with people online."
+    },
+    {
+      "sentence_id": 28,
+      "text": "so you're learning something new while having fun at the same time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the preceding thought with a benefit of sharing interests."
+    },
+    {
+      "sentence_id": 29,
+      "text": "Now you'll see it's time you get a computer rather than never have the experience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals the essay's closing appeal after the body arguments."
+    },
+    {
+      "sentence_id": 30,
+      "text": "With a computer you can communcate quicker.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "summarizes_reasons",
+      "reason": "Begins a closing recap by returning to the first reason presented in the body."
+    },
+    {
+      "sentence_id": 31,
+      "text": "You can reconnect with distant relatives and old friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the closing recap of a developed reason."
+    },
+    {
+      "sentence_id": 32,
+      "text": "You can also talk to different people who like you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "completes_closing_recap",
+      "reason": "Adds the final body reason to the recap, completing the sequence of arguments in the closing."
+    }
+  ]
+}

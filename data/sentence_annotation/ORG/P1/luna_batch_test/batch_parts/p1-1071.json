@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear local newspaper, I think that using a computer can benifit people and have a negative on people. Benifits could be, gaining knowledge, and meeting new people, bad effects could be, weight gain, and having a lack of social skills to talk with friends over phone etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_and_preview",
+      "reason": "States the position and previews reasons that establish a recognizable direction for the letter."
+    },
+    {
+      "sentence_id": 1,
+      "text": "First, gaining knowledge is really essential.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group_opening",
+      "reason": "Signals the first previewed reason and begins a distinct body idea group."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The I think that is because when your computer crashes or breaks you would most likely know what to do to fix it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the knowledge reason without a distinct organizational function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I dont think you would want to have to pay money to get anti software that probubly doesn't work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail within the existing knowledge idea group."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Anothe reason why I think that gaining using computer is good because what if you want become a computer enginere, all that time you've spent on the computer could really benifit you later on in life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the knowledge argument with another supporting example."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Secondly I think that computers could help you meet new people from foreign countries and other states.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_transition",
+      "reason": "Moves to a second distinct reason in the sequence previewed in the opening."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Not you have to meet them in person you could just have a friendly consversation online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the meeting-people idea group."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The thrid and last reason why sometimes computers can be bad for you is weight gain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "ordered_reason_transition",
+      "reason": "Introduces the final major reason, following the stated sequence of body ideas."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Most are probably so much time on the computer that there not getting enough physical activities.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an explanation within the weight-gain idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "All they do is sit down eat on unhealthy snack and play games, and videos.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the explanation of the weight-gain idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That's really bad for your health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a local consequence without a distinct structural role."
+    },
+    {
+      "sentence_id": 11,
+      "text": "I conclusion using a computer moderately is a lot better then using a lot.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Signals a concluding position after the body’s sequence of reasons."
+    },
+    {
+      "sentence_id": 12,
+      "text": "It could help gain knowledge, meet new people or make you gain weight and have a lack of social skills.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The closing recap adds lack of social skills as a reason, although that previewed idea was not developed in the body."
+    }
+  ]
+}

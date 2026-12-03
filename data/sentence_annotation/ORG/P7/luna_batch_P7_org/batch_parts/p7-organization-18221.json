@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I am a very patient person.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central idea of the speaker’s patience, which the following game-waiting examples illustrate."
+    },
+    {
+      "sentence_id": 1,
+      "text": "An example are games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "coherent_transition",
+      "reason": "Introduces games as the example that connects the general claim about patience to the following wait durations."
+    },
+    {
+      "sentence_id": 2,
+      "text": "For some games you have to wait weeks, or months.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Begins developing the game example by specifying the waiting involved."
+    },
+    {
+      "sentence_id": 3,
+      "text": "For others you might have to wait years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Extends the game-waiting example from weeks or months to years, adding a related case."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I have done this before.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the sequence by connecting the described waiting to the speaker’s prior experience."
+    }
+  ]
+}

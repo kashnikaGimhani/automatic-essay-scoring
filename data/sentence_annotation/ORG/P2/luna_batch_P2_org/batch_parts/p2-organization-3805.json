@@ -1,0 +1,72 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship in libraries!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "topic_introduction",
+      "reason": "Introduces the essay's subject before the position is stated."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Do you believe that certianmaterials, such as books, music, movies, magazines, etc., should be removed from the shelves if they are found offensive?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_framing",
+      "reason": "Frames the central censorship question that the following sentences answer."
+    },
+    {
+      "sentence_id": 2,
+      "text": "NO!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly signals the writer's opposition before the explanation."
+    },
+    {
+      "sentence_id": 3,
+      "text": ", I do not think they should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States the essay's position directly, reinforcing the answer to the opening question.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "I do not think they should be removed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I believe everyone is intitled to there own opinion, @CAPS1 if something is offensiv eto one person @CAPS2 @MONTH1 not be to another.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces the central reason for opposing removal: offense is subjective."
+    },
+    {
+      "sentence_id": 5,
+      "text": "No one thinks the same or has the same opinion about somethings thats why there is a variety of books, music, movies etc.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the subjectivity reason into a broader point about differing opinions and variety."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If you take out the 'offensive' things, @CAPS2 @MONTH1 cause offense to another.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the already established subjectivity claim without adding a distinct step, repeating the reason rather than advancing the progression."
+    },
+    {
+      "sentence_id": 7,
+      "text": "People just need to stop being sefish and understand everyone is different and we all have different interests",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Ends by restating the difference-in-interests rationale as a concluding recommendation."
+    }
+  ]
+}

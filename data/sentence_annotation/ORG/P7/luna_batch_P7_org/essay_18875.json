@@ -1,0 +1,82 @@
+{
+  "annotation_order": 691,
+  "essay_id": 18875,
+  "gold_score": 5,
+  "prompt_id": 7,
+  "trait": "organization",
+  "essay_set": 7,
+  "overall": 17,
+  "content": 4,
+  "organization": 5,
+  "word_choice": null,
+  "sentence_fluency": null,
+  "conventions": 4,
+  "prompt_adherence": null,
+  "language": null,
+  "narrativity": null,
+  "style": 4,
+  "voice": null,
+  "target": "{'content': 4.0, 'organization': 5.0, 'word_choice': nan, 'sentence_fluency': nan, 'conventions': 4.0, 'prompt_adherence': nan, 'language': nan, 'narrativity': nan, 'style': 4.0, 'voice': nan, 'overall': 17}",
+  "essay_text": "One time I was patient was when me and three other of my friends were hanging out at school one day. We were bored so we all went to the track and we decided to run a mile. Since it�s a relay one person goes to run a mile, then the second person goes once the first person I done, after that the third person goes after the second person is done with his mile, then finally after the third person went I got to go run a mile because I was the fastest at running a mile. Since I had to wait until the very end I had to have patience to wait and then finally go.",
+  "genre": null,
+  "annotation_semantics": "SUPPORT marks diagnostic positive or negative organization evidence aligned with the gold score; CONTEXT marks sentences without distinct evidence for the selected trait and receives polarity NONE.",
+  "annotation_granularity": [
+    "sentence"
+  ],
+  "annotation_status": "AI_DRAFT_PENDING_HUMAN_REVIEW",
+  "evidence_supervision_mask": 0,
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "One time I was patient was when me and three other of my friends were hanging out at school one day.",
+      "start_char": 0,
+      "end_char": 100,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the school gathering that leads into the group’s decision to run a mile.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 1,
+      "text": "We were bored so we all went to the track and we decided to run a mile.",
+      "start_char": 101,
+      "end_char": 172,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the initial gathering to the track and establishes the activity developed in the next sentence.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 2,
+      "text": "Since it�s a relay one person goes to run a mile, then the second person goes once the first person I done, after that the third person goes after the second person is done with his mile, then finally after the third person went I got to go run a mile because I was the fastest at running a mile.",
+      "start_char": 173,
+      "end_char": 469,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Explains the relay order and how the others’ turns put the narrator’s run last, setting up the need to wait.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    },
+    {
+      "sentence_id": 3,
+      "text": "Since I had to wait until the very end I had to have patience to wait and then finally go.",
+      "start_char": 470,
+      "end_char": 560,
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Connects the relay sequence to the narrator’s patience and completes the episode with the narrator finally getting a turn.",
+      "verified_label": null,
+      "verified_polarity": null,
+      "review_status": "pending_human_review"
+    }
+  ]
+}

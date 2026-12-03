@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do believe that we can have Materials because there are some good materianls thats have some good stuff in that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Begins with a position on keeping materials available, establishing an opening direction for the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Book yes if we don't have no book we can't leave.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "underdeveloped_reason",
+      "reason": "Introduces books as a reason but leaves the point incomplete and does not clearly develop its relationship to the opening claim."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If we don't have book how we people know how to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related explanation to the book point without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Music i will said yes and no because some time music is not good but some time people need music to do they work.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Moves from the book discussion to a separate, qualified music position without connecting it to the preceding reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I will say know to magazines because it be to much in that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "listing_without_grouping",
+      "reason": "Introduces another media category as a separate position, continuing the abrupt sequence of unconnected material-specific claims."
+    },
+    {
+      "sentence_id": 5,
+      "text": "It be stuff thin them that @CAPS1 sould not see.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail about the magazine point without independently changing the essay's organization."
+    }
+  ]
+}

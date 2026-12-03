@@ -1,0 +1,68 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "???",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Unclear punctuation alone does not establish a structural effect."
+    },
+    {
+      "sentence_id": 1,
+      "text": "One time when I was being very patient was when I was with my grandparents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the patience episode with the grandparents that the following events develop."
+    },
+    {
+      "sentence_id": 2,
+      "text": "We were suppose to be going to @CAPS1 adventures and my grandma said she wanted me and my cousins to be ready by a certain time so we wouldn�t get there that late.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the planned outing and the expected departure time that make the later delay meaningful."
+    },
+    {
+      "sentence_id": 3,
+      "text": "So the next day we get to her house right there at @NUM1 like she said and we had found out that she had over slept and we all looked at one another because we new that it was going to take a long time.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Shows the plan meeting its scheduled time, then the oversleeping that creates the anticipated wait."
+    },
+    {
+      "sentence_id": 4,
+      "text": "So I said that�s ok we can wait and we all went into her house and waited until every one was ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the delay to the narrator’s patient response and the group’s decision to wait."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So as we were walking out I noticed that my grandparent were caring suitcases and I said why do you guys carring suitcases my grandma and that we were going to spend the night in a hotel I so we would be even closer to @CAPS1 adventures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves the episode from waiting to leaving and reveals the overnight plan that changes the trip’s circumstances."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So she drove all of us back to our houses to get our??? ??? and @NUM2 extra pair of clothes after that we were as our way to the hotel and ready to go to @CAPS1 adventure that next morning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Develops the overnight plan through the needed stop at home and the group's subsequent trip to the hotel."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Even though we were suppose to go",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "weak_conclusion",
+      "reason": "The final unfinished contrast does not complete or connect to the established trip sequence, leaving the ending unresolved."
+    }
+  ]
+}

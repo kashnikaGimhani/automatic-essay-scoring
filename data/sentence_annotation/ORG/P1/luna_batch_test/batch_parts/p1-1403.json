@@ -1,0 +1,236 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Have you ever gone on the computer?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An opening question, but it does not establish the essay's organizational direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Have you ever sat there on the computer for a long time?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the opening questions without adding a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I am writing you because I am concerned with the health of the town.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "States the letter's purpose and introduces the central concern developed in the body."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS5 people have computers and go on them daily.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a general claim within the opening argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It @MONTH1 be fun, but it could also but your health.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a claim about computer use without a distinct organizational role."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Computers can be addicting and cause us to play for hours.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the computer-health claim with a supporting detail."
+    },
+    {
+      "sentence_id": 6,
+      "text": "@CAPS5 people @CAPS4 not exercise at all anymore.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Begins the specific exercise-related reason that the following sentences develop."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Most are too busy on thier computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the exercise concern within the existing reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "You should have at least @NUM1 minutes of exercise each @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail supporting the exercise argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "\"@CAPS1 kids sholud have anywhere from @NUM2 min of exercise on average per day. A lot of kids are now playing video games on the computers for that time instead of exercising,\" says @CAPS2.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides supporting quoted material within the exercise argument."
+    },
+    {
+      "sentence_id": 10,
+      "text": "sereno.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An isolated name fragment, with no clear organizational function beyond the preceding attribution."
+    },
+    {
+      "sentence_id": 11,
+      "text": "@CAPS5 kids don't go outside enough either.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason",
+      "reason": "Introduces the next health-related reason, shifting from exercise to lack of outdoor activity."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Did you know you should have a minimum of @NUM3 min in sunlight each day?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a supporting detail to the outdoor-activity reason."
+    },
+    {
+      "sentence_id": 13,
+      "text": "You get most of your vitamins.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related explanation within the sunlight discussion."
+    },
+    {
+      "sentence_id": 14,
+      "text": "the sun.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A fragment related to the preceding sunlight point, not a distinct structural contribution."
+    },
+    {
+      "sentence_id": 15,
+      "text": "When was the last time you took a bike, went camping, or went to the beach?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers examples of outdoor activities within the existing reason group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "All are very fun things to @CAPS4 that you could be missing out on learning of the computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the relevance of the listed activities to the outdoor-activity argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "I know I absolutly love going to the beach.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a personal example within the outdoor-activity discussion."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Hearing the waves, & laughing @CAPS3 ocean waters, and feeling it cool as the is just heaven.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the personal example without a separate organizational function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "If I was on the computers all the I would be able to enjoy.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "The thought is unclear and does not complete how computer use relates to the outdoor example, disrupting that group's progression."
+    },
+    {
+      "sentence_id": 20,
+      "text": "My most thing @CAPS4 you like having fun or going out to your family?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_new_reason",
+      "reason": "Signals a move from outdoor activities to the separate concern about family and social connection."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I @CAPS5 computer dont to are the same as being with the person.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a claim within the social-connection discussion."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Can you imagine never actually seeing or hearing the person you're talking to?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the social-connection claim with a supporting question."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Thats now it is with @CAPS6.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related detail within the social-connection discussion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "@PERCENT1 of communication on the billions of people who have @CAPS7't you rather talk to the person on the phone or talk face to face?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the social-connection argument; the claim and question do not create a distinct structural shift."
+    },
+    {
+      "sentence_id": 25,
+      "text": "I feel people should spend time exercising, going outdoors, and spending time with friends and family.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "synthesis",
+      "reason": "Collects the three developed reasons into a unified statement of the writer's recommendation."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Remember @NUM1 minutes of exercise, @NUM3 minutes in the sun each day to stay really healthy.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "recap",
+      "reason": "Returns to the exercise and sunlight points as a purposeful recap near the ending."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Please consider this and write an article to improve the town's social & overall health.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "letter_closing",
+      "reason": "Makes a final appeal to the newspaper reader, bringing the letter's argument toward closure."
+    },
+    {
+      "sentence_id": 28,
+      "text": "Its up to you!",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Provides a brief final sign-off that completes the appeal."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I think that using computer is fine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "States the writer’s position at the outset."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Reason why I think you have family from far away.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_reason_grouping",
+      "reason": "Announces a reason but does not clearly establish how the following ideas form a developed reason group."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Instead of talking hearing voice on the phone.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Leaves the announced family-communication idea in a disconnected fragment."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They can talk to each other but most of all see each other.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the family-communication idea without a distinct organizing function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Show cool thing you have that are new.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds another disconnected fragment within the family-communication group."
+    },
+    {
+      "sentence_id": 5,
+      "text": "When you have a love one you can see them when there a way for a trip.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the family-communication idea with an example."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Computer are helpful when your car is broken down or when you have no car.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Moves from family communication to car-related help without connecting or grouping the new idea."
+    },
+    {
+      "sentence_id": 7,
+      "text": "You can buy stuff at store by the comfort of your home.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unorganized_reason_list",
+      "reason": "Introduces shopping as another benefit after the car example, with no clear organization connecting the separate benefits."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Almost everything you can get stuff out of store because they have online store to mail to you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the online-shopping idea with an explanation."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also now you can buy food on internet and lots more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the shopping idea."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Saving money computer tell you where to get good prices to save money.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_grouping",
+      "reason": "Shifts from online shopping to saving money without clearly organizing the new benefit as a separate idea."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Lots of dating sites to meet diffent people to go out and give your commets.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unorganized_reason_list",
+      "reason": "Introduces dating as another benefit without a clear connection to the preceding price-saving idea."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Texting on facebook can let you save money by texting for free.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a specific example of communication and saving money."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Playing free online games with your friends.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "Adds a disconnected fragment to the shifting list of computer benefits."
+    },
+    {
+      "sentence_id": 14,
+      "text": "You can make website and you can watch movie and show online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists further computer activities without a distinct organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "There just a lot of thing you can do on a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Briefly summarizes the preceding list of computer activities."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I know lots of people don't go outside exercise but I agree with some expert.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_topic_shift",
+      "reason": "Turns from the benefits list to a concern about exercise without a clear transition or grouping."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Lot of people need to lose weight or need to go outside more to the real world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern about exercise introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "This techology people are big they don't go out more.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the same concern about people not going outside."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They eat lots of food.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the concern about people’s habits."
+    },
+    {
+      "sentence_id": 20,
+      "text": "But computer are very helpful in lots of way and its so fun.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_return",
+      "reason": "Returns to the benefits after the concern without integrating the two positions into a clear concluding progression."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Those are my reason why I think that computer are great and sould be used more.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Signals a conclusion and restates the writer’s position."
+    }
+  ]
+}

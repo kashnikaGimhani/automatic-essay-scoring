@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Alot of people are offeneded by things that are uncenored.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by establishing the issue of offensive uncensored materials."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some peopole think they should be censored and others think it  should not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_context",
+      "reason": "Introduces the opposing views that frame the following opinion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Its all a matter of opinion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A general claim that does not distinctly advance or disrupt the sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I dont think anything should be censored because it takes away from the freedom of speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_and_reason",
+      "reason": "States the writer’s position and introduces a reason that the next sentence develops."
+    },
+    {
+      "sentence_id": 4,
+      "text": "With censorship one can not fully express there self or opinion.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the preceding freedom-of-speech reason with a related explanation."
+    },
+    {
+      "sentence_id": 5,
+      "text": "that is way nothing should be censored",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Returns to the stated position to close the essay."
+    }
+  ]
+}

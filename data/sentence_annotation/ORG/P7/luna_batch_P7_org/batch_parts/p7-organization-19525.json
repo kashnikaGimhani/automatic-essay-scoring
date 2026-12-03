@@ -1,0 +1,60 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I remember a time when I was patient, it was kind of hard to just there waiting on the doctor to call my name.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the doctor's-office wait and anticipated call that the following actions and outcome develop."
+    },
+    {
+      "sentence_id": 1,
+      "text": "But I suffered through it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly restates enduring the established wait without adding a distinct stage or connection."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Instead of me getting mad about how the lady havent called my name yet, after waiting like @NUM1 minutes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Sets up the contrast between becoming angry during the wait and the patient coping action in the next sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I just turned my @NUM2 player on and listened to my music while reading a magazine.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Develops the wait through coping activities before the anticipated call arrives."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Before I knew it @CAPS2 called my name, �@CAPS1� @CAPS2 said with a smile on her face.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "fulfilled_preview",
+      "reason": "Fulfills the earlier expectation that the doctor would call the narrator's name."
+    },
+    {
+      "sentence_id": 5,
+      "text": "So I got up and went to the room @CAPS2 directed me in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Continues directly from being called, showing the next step in the doctor's-office episode."
+    },
+    {
+      "sentence_id": 6,
+      "text": "When I left the doctors office and I was going on I thought to myself �maybe being patient isn�t that bad after all!�",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes the episode with a reflection on patience tied to the completed wait and visit."
+    }
+  ]
+}

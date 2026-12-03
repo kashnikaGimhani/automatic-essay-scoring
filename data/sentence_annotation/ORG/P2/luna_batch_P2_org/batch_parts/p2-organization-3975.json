@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do believe that libraries should censor certain materials.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay’s position up front, establishing its organizing direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Some things like music and magazines have bad language and racey pictures in them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies an example supporting the position without a distinct structural function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Some parents might not want there kids to be exposed to this.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some parents might not know what their child is looking at in the library and wants them to be safer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds detail to the same parental-safety concern."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The easiest way to prevent children from listening to innappropiate music or looking at offensive books is to take them off the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "proposed_solution",
+      "reason": "Connects the introductory safety concern to the essay’s proposed solution."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some children go to the library without adult supervision and have freedom to check out whatever book they want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_introduction",
+      "reason": "Introduces a distinct reason for the position: children may access materials without supervision."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The child could easily pick out an innopropiate book and read it because there is no parent there to guide them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the risk arising from the unsupervised access described in the prior sentence."
+    },
+    {
+      "sentence_id": 7,
+      "text": "There is nobody to tell them what is wrong and right so some kids might not know.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further develops the same supervision argument."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Thats why some books and music should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Draws the stated recommendation from the unsupervised-access argument, completing that idea group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If you do not remove innappropiate books and music from the shelves you would have to have an attendent.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_consequence_introduction",
+      "reason": "Introduces a separate practical argument about the staffing needed if materials remain available."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The attendent would have to walk and around and check out what each individual kid is doing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the staffing consequence introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It would be a lot of busy work and the libriarians are aready busy enough.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same staffing argument with its practical burden."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Nobody really wants to do that so the simplier solution is to just remove the books and music from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_reason_closure",
+      "reason": "Concludes the staffing argument by returning to the proposed solution."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Another opition if you do want to keep the music and books on the shelves is to have an age limit on the books and music to check them out.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_introduction",
+      "reason": "Clearly signals and introduces a new alternative for consideration."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If this were done it would still lead to problems like kids reading the books at the library but never checking hem out.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the objection to the age-limit alternative."
+    },
+    {
+      "sentence_id": 15,
+      "text": "This is an easy way to get around the system.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Summarizes the problem with the age-limit alternative before giving an example."
+    },
+    {
+      "sentence_id": 16,
+      "text": "A child could easily ask an older friend to check the book out for them, so they could read it later.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a specific example of circumventing the proposed age limit."
+    },
+    {
+      "sentence_id": 17,
+      "text": "This is another example of how easy it would be to get around that system.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the circumvention point after the preceding example without adding a new step to the argument."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Therefore, the easiest way to aviod problems with books and music is to remove them from the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "essay_conclusion",
+      "reason": "Signals the conclusion and restates the central recommendation after the body’s reasons and alternative."
+    },
+    {
+      "sentence_id": 19,
+      "text": "If this were done it is harder for the children to get the innopropriate books and music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the recommendation within the concluding section."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If somebody needed to check out an innappropiate book for any reason, they could go someplace else.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the recommendation without changing the essay’s structure."
+    },
+    {
+      "sentence_id": 21,
+      "text": "This is the best and most efficient way to protect and keep everyone safe",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends by reaffirming the recommendation’s safety purpose, completing the conclusion."
+    }
+  ]
+}

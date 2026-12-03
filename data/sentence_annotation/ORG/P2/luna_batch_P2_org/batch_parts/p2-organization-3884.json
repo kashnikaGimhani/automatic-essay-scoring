@@ -1,0 +1,108 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I do belive in censorship, but i do belive that it is not that big of a deal.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear, qualified position that frames the argument."
+    },
+    {
+      "sentence_id": 1,
+      "text": "It should the parants job to block materials that they think is bad for their kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_introduction",
+      "reason": "Introduces parental responsibility as a distinct reason supporting the opening position."
+    },
+    {
+      "sentence_id": 2,
+      "text": "If it is to bad then it is the parants right to make sure that their kid does not see it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reason",
+      "reason": "Repeats the parental-control point from sentence 1 without advancing or clarifying it."
+    },
+    {
+      "sentence_id": 3,
+      "text": "My point of view in stoping materials like books, music, movies, and magazines is that some things are not ment to be shown, read, and heard by someone of a yonger age unless they get the ok from their parents.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_arguments",
+      "reason": "Reopens the parental-permission and age-appropriateness argument already stated, scattering rather than developing that reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The views of censorship in my mind is that if someone see something they don't like they want to get rid of it and if is something to wrong then yes it should be censor, but if it could be avoided and is small like a word in a book then I say that people should be a little more understanding of it and try to think past it or try to find another path to take about it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Moves between objections to censorship and conditional support without clearly integrating those positions into the earlier parental-responsibility argument."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If you don't like something then maybe you should not read it or listen to it, and if is so bad don't let your kids get involved in it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reason",
+      "reason": "Returns to parental control and personal avoidance, repeating earlier claims without a clear link to the distinctions in sentence 4."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I have never found a book and readed it and found it affensive or disterbing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides personal experience without a distinct organizational function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I have found books that I don't like or are not good but never have I seen something so bad that I never want any one to read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_development",
+      "reason": "Extends the personal example from sentence 6 and connects it to the essay's distinction between disliking a book and deeming it harmful."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If people are going to censor something I think it should be for a good reason not because they don't like the person or they think their idea is wrong, but for something that is bad about anetirer race or to graphic for a yonge age.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces a distinct criterion for censorship and develops the essay's earlier distinction between dislike and genuine harm."
+    },
+    {
+      "sentence_id": 9,
+      "text": "My point in censoring something in my mind is the right way to look at it",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_restatement",
+      "reason": "Restates the essay's position vaguely without summarizing or advancing the preceding criterion."
+    },
+    {
+      "sentence_id": 10,
+      "text": "we see it all the time in the real world people do something because they dont like some one they try some extreame things to get rid of some bad marerial,",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Introduces a broad example of people acting from dislike, but its relationship to the specific censorship criteria remains unclear."
+    },
+    {
+      "sentence_id": 11,
+      "text": "but in any case is a lot in this world that people should know about",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Shifts from the example about removing material to a broad claim about what people should know without resolving the connection."
+    },
+    {
+      "sentence_id": 12,
+      "text": "and when i do have kids I will decide wether to block something if I wont to and that is how it should be",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "ineffective_closure",
+      "reason": "Returns to parental choice at the end without clearly synthesizing the intervening claims, leaving the argument's progression unresolved."
+    }
+  ]
+}

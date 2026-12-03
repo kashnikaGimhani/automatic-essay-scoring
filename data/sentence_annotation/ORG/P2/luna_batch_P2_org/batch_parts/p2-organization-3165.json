@@ -1,0 +1,124 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear @CAPS1,      @CAPS2 name is @PERSON1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_address_and_introduction",
+      "reason": "Addresses the recipient and begins a letter-style introduction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I am a student here at @LOCATION1, and it has come to @CAPS2 attention that the @ORGANIZATION1 is thinking about taking books they find offensive out of the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_setup",
+      "reason": "Identifies the writer's connection to the audience and introduces the issue prompting the letter."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I think this is wrong.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Clearly states the position that the introduction's issue is wrong."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If everybody at @LOCATION1 took the books we found offensive off the shelves and threw them away, we would be left with no books to read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the opening argument with a consequence but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I also think that no one person should have the right to decide what books are too offensive for me to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason",
+      "reason": "Introduces a distinct autonomy argument after the opening argument against removing books."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I am sixteen years old and responsible enough to make @CAPS2 own decisions about what is too offensive for me to be reading.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting detail within the autonomy argument."
+    },
+    {
+      "sentence_id": 6,
+      "text": "If I feel I should read books that others @MONTH1 find offensive then, why does that concern you?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the autonomy argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Just because I want to read the book does not mean you have to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the autonomy argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Also, I think that having books that might be a little offensive makes that book more interesting.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Signals and introduces another reason, shifting from personal choice to the effect of offensive content on books."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If you take every offensive word out of a book, chances are it is going to be hard to sit through it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the point about how offensive content can affect a book."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If you take all offensive books from the library, kids will be even more discouraged about reading, and I know that is not what @LOCATION1 is looking to do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related consequence to the argument about keeping books available."
+    },
+    {
+      "sentence_id": 11,
+      "text": "If you think that books are that offensive, try walking down the hallways.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "new_reason_group",
+      "reason": "Introduces a comparison with everyday school behavior as a further argument against removing books."
+    },
+    {
+      "sentence_id": 12,
+      "text": "this is a @ORGANIZATION1.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Abruptly interrupts the hallway comparison with a standalone statement that does not clearly connect to the argument."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Kids cuss all the time, and talk about dirtier stuff than in any book I've ever read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the comparison introduced in the preceding argument."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If your looking to make children more innocent, then taking all ofour books out of the library is not the way to go about it",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "argument_closure",
+      "reason": "Concludes the letter's argument by returning to book removal and stating the alternative's ineffectiveness."
+    }
+  ]
+}

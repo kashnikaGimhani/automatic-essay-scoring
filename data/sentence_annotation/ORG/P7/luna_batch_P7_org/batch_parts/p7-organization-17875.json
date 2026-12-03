@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Their was a time when I was patient when I went to the barber shop and my family and I was going on a trip and I had to get my haircut the day before we left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes the haircut-before-the-trip situation that explains the waiting episode developed next."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I went to the barber shop was packed so the guy that cut my hair told me I was next in the chair.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Moves from the trip-related need for a haircut to arriving at the crowded shop and being told to wait next."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So then more and more people started coming in and he let those people jump in front of me so I just sat there and waitted.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Develops the queue situation by showing how others being served led to the narrator waiting."
+    },
+    {
+      "sentence_id": 3,
+      "text": "After those people were done he never call me up so he got on his phone and went outside.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Advances the waiting episode from others finishing to the narrator still not being called and the barber going outside."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Then he told me wait until he came out the restroom then five more people came in so that�s when my mom called my phone and asked me was I done because I been up their from @NUM1 to @NUM2 and she said go to some one else chair because was was about to go somewhere.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_progression",
+      "reason": "Connects the barber's further delay and new arrivals to the mother's call and decision to seek another chair."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I still needed to pick my stuff will be leaving at @NUM3 a.m the next morning.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Revisits the trip introduced at the start and clarifies the departure deadline behind the urgency to finish the haircut."
+    }
+  ]
+}

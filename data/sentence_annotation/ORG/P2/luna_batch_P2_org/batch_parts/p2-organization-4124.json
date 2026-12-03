@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I dont think so becuase what if that is all the person likes to read.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the opposition to removal and gives the essay's initial reason, establishing its direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "They could put all the bookes in to diffrent sections so that littel kids wont be learning words they shouldnt know wright now.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_solution",
+      "reason": "Introduces a practical alternative to removal and develops the essay's response to the issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "the librarian could also make it where you have to be a sertaint age to cheak out a book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_solution",
+      "reason": "Adds a distinct age-restriction measure to the preceding alternative, extending the response."
+    },
+    {
+      "sentence_id": 3,
+      "text": "There are a bunch of ways to orginze them in to sectoins like make a kids section, a teenager section, and even an adult section.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_idea_group",
+      "reason": "Returns to sectioning after that proposal was already given in sentence 1, repeating the same solution rather than advancing the sequence."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But i dont think the should take the out of the libary for good, becuse there are a lot of good books with some bad words in them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_restatement",
+      "reason": "Returns from the proposed alternatives to the central opposition and begins a concluding reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "just becuase ther are some bad words in abook does not mean the book is bad",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_closure",
+      "reason": "Restates sentence 4's point about good books containing bad words without adding a new structural step, so the ending repeats rather than developing the conclusion."
+    }
+  ]
+}

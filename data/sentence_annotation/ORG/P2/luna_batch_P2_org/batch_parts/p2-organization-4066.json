@@ -1,0 +1,232 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Libraries have books, magizines, movies, ect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists library materials without establishing a distinct organizational function.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Libraries have books, magizines, ect."
+    },
+    {
+      "sentence_id": 1,
+      "text": "The library is a wonderful place to read in a quite place.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general description that does not advance the essay's structure."
+    },
+    {
+      "sentence_id": 2,
+      "text": "It can also be an offensive place to some people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the conflict about offensive library materials that the essay will address."
+    },
+    {
+      "sentence_id": 3,
+      "text": "They think they can complane and bikker about it, But should all those activities be removed from the library shelves?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "central_question",
+      "reason": "Frames the essay's central question about whether offensive materials should be removed."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But whose oppenion is it anyways.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_question",
+      "reason": "Raises a second question without clarifying whose opinion matters or connecting it to the argument that follows."
+    },
+    {
+      "sentence_id": 5,
+      "text": "If I found an offensive book, movie, or magizine on a shelf at a library I would just leave it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "Begins the body by stating the writer's response to finding offensive material."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Apparently its not a bad thing because if it was they wouldnt have it on a shelf.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a supporting explanation without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "So if I got offensive by it I wouldnt look at it or pick it up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the response already stated in the preceding sentence."
+    },
+    {
+      "sentence_id": 8,
+      "text": "I mean its that simple.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the simple-avoidance claim without advancing it, a pattern repeated again in the closing."
+    },
+    {
+      "sentence_id": 9,
+      "text": "A library is full of well, about everything you would enjoy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a general claim about library contents without a distinct organizing role."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Many diffrent people like diffrent books and movies to read and watch, that means the library has a right to put what ever they @MONTH1 want.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Introduces the distinct reason that varied preferences support a library's choice of materials."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Even if it is offensive to some people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the preceding reason but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 12,
+      "text": "With my experences in a library nothing has came across to be offensive to me.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_group_opening",
+      "reason": "Opens a personal-experience section after the general argument about differing preferences."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Im a kind of person that dosen't care.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds personal detail within the experience section without a distinct structural effect."
+    },
+    {
+      "sentence_id": 14,
+      "text": "However I have seeen so books ware the author is making fun of the @CAPS1 people.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_development",
+      "reason": "Qualifies the preceding claim that the writer has not encountered offense by introducing an example."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Also @CAPS2 seen a book ware the author is writting about the black people and how they used to be treated and some of the book has the @PERSON1 in it witch is a major racism to black people.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "incomplete_integration",
+      "reason": "Adds another example of offensive content but leaves its relationship to the writer's position and the preceding claim unresolved."
+    },
+    {
+      "sentence_id": 16,
+      "text": "It could be a unfair situation to some people that have kids with them and a inapropreate book is on the shelf and they see it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterargument_introduction",
+      "reason": "Introduces a distinct concern about children that broadens the argument beyond the writer's own experience."
+    },
+    {
+      "sentence_id": 17,
+      "text": "That could be offensive to the children and the parents .",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the concern introduced in the preceding sentence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Or it could even be in a magizine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Extends the same concern to another type of material."
+    },
+    {
+      "sentence_id": 19,
+      "text": "But why should the books magizines and ect.. be tooken off the shelfs when its not effensive to all people?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "return_to_position",
+      "reason": "Pivots from the concern about children back to the essay's central opposition to removing materials."
+    },
+    {
+      "sentence_id": 20,
+      "text": "If the libraians took all the offensive books off the shelves then there wouldn't be any left.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "consequence_argument",
+      "reason": "Develops the position with a consequence of removing all materials some people find offensive."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Everyone has diffrent things that can offend them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_reinforcement",
+      "reason": "Connects the consequence to the earlier reason that people have differing preferences and sensitivities."
+    },
+    {
+      "sentence_id": 22,
+      "text": "If you dont like how the book is you can take it to your friend and they can read it or you can just turn it back into the library.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "alternative_solutions",
+      "reason": "Moves from the argument against removal to practical alternatives for an individual reader."
+    },
+    {
+      "sentence_id": 23,
+      "text": "You can also talk to the library manager and tell them the issue with the offensive it has given you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another proposed response within the solutions section."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Books, movies, magizines and ect are all in a library.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the opening list of materials after the body has developed its argument, without a clear summarizing function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "They could be offensive or not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly restates the issue without a distinct structural function."
+    },
+    {
+      "sentence_id": 26,
+      "text": "If you think they are then dont look at it or read it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recommendation",
+      "reason": "Returns to the essay's main proposed response as the argument closes."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Its that simple get it or dont",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_closure",
+      "reason": "Repeats the earlier simplicity claim and ends abruptly rather than clearly completing the argument."
+    }
+  ]
+}

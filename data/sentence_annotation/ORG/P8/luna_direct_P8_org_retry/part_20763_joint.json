@@ -1,0 +1,428 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "@ORGANIZATION1 blew my mind the first time I seen her.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the central relationship and frames the account around the narrator's first encounter with her."
+    },
+    {
+      "sentence_id": 1,
+      "text": "She was my other half.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief statement of affection without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Everything we did together was perfect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General elaboration on the relationship rather than a structural transition or development."
+    },
+    {
+      "sentence_id": 3,
+      "text": "She made me laugh with everything she said.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Establishes laughter as part of the relationship but does not organize the narrative."
+    },
+    {
+      "sentence_id": 4,
+      "text": "She was my better half would sum it all up.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_orientation",
+      "reason": "Repeats the preceding claim that she was the narrator's other half before the story has developed."
+    },
+    {
+      "sentence_id": 5,
+      "text": "I still remember when I first seen her in @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Turns from the opening relationship summary to the specific first encounter that the narrative recounts."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The nickname of the town was @CAPS1 @CAPS4 hell because of where it was located, in the middle of nowhere.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides setting information, without a distinct organizational effect beyond ordinary background."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We met when I was on vacation at @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Establishes the vacation context for the meeting that anchors the narrative."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My parents had just retired a few months before and were looking for a cozy retirement home away from the big city's and more closer @CAPS4 the good eastern @LOCATION2 mountains that seem @CAPS4 always have snowy tops and beautiful landscapes.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background about the parents' search and location, but does not itself create a clear organizing link."
+    },
+    {
+      "sentence_id": 9,
+      "text": "We ended up staying there for a week or so in this little trailer that we took with us.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Establishes where the narrator is staying before the account develops the vacation experience."
+    },
+    {
+      "sentence_id": 10,
+      "text": "That thing was hell on earth, every time we stopped I would have @CAPS4 set everything up even if we weren't going @CAPS4 use it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes a recurring inconvenience as ordinary background to the vacation."
+    },
+    {
+      "sentence_id": 11,
+      "text": "It was a two hour process and after the hundredth time you can see how I would get bored.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the narrator's boredom but does not independently organize a major development."
+    },
+    {
+      "sentence_id": 12,
+      "text": "looking for a great house @CAPS4 stay in that town was not hard @CAPS4 come by.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the background account of the family's housing search."
+    },
+    {
+      "sentence_id": 13,
+      "text": "They were all amazing homemade houses.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary descriptive detail about the houses."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Never was a contractor paid @CAPS4 build these houses because the men of the town made them by hand.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds explanatory detail to the house description without advancing the central encounter."
+    },
+    {
+      "sentence_id": 15,
+      "text": "They were incredible two story oak made houses that look like they could take a tornado coming out with only scratches.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "misplaced_detail",
+      "reason": "Extends the house description at length before the narrative returns to the narrator's developing experience."
+    },
+    {
+      "sentence_id": 16,
+      "text": "We ended up finding this one house that was so amazing that I wanted @CAPS4 live there right off the bat, surprisingly my parents wanted it @CAPS4.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the family's discovery and interest in a house as background to the vacation."
+    },
+    {
+      "sentence_id": 17,
+      "text": "But the sad thing is is that we had @CAPS4 sell our house first or we wouldn't be able @CAPS4 afford it, so we put that house on the \"@CAPS4 @CAPS5 @CAPS6\" and headed back @CAPS4 the trailer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Explains why the family cannot move into the house yet and connects that outcome to returning to the trailer."
+    },
+    {
+      "sentence_id": 18,
+      "text": "We had another @NUM1 days or so there and I was officially bored out of my mind.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Returns to the narrator's stay and establishes the boredom that motivates the search for something to do."
+    },
+    {
+      "sentence_id": 19,
+      "text": "I needed something @CAPS4 do besides stock the fire and make sure the hot dogs did not burn.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an ordinary example of the narrator's routine during the stay."
+    },
+    {
+      "sentence_id": 20,
+      "text": "I jumped on my dads bike and rode into town ( the trailer park was located about half a mile out of town).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next action and its location without a distinct structural contribution."
+    },
+    {
+      "sentence_id": 21,
+      "text": "I arrived in town @CAPS4 be very disappointing.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the narrator's disappointment, which the following sentence explains."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It was just as boring riding a bike around town and stopping inside the shop @CAPS4 make small talk just as sitting by the fire in @NUM2 degree weather.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the disappointment by comparing the town outing with the narrator's existing routine."
+    },
+    {
+      "sentence_id": 23,
+      "text": "In my mind it was just another boring vacation but little did I know it was about @CAPS4 get a lot more fun.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Contrasts the present boredom with an impending change, preparing the reader for the encounter that follows."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I woke up the next day and took my shower and got ready for the day.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Routine action marking the next day without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 25,
+      "text": "It seemed like another boring day in hell from what I could tell.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reiterates the narrator's expectation of boredom as immediate scene context."
+    },
+    {
+      "sentence_id": 26,
+      "text": "@CAPS4 me fun was doing stuff I normally would not do.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a general preference but does not yet connect it to a specific narrative development."
+    },
+    {
+      "sentence_id": 27,
+      "text": "But back then @CAPS1 and places like that just did not cut it because all I did that @DATE1 was go @CAPS4 places like this and do nothing so it was expected of me @CAPS4 be bored.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_development",
+      "reason": "Repeats the established explanation that the narrator expected the vacation to be boring, delaying the encounter."
+    },
+    {
+      "sentence_id": 28,
+      "text": "I rode my bike around a corner and I saw a bunch of guys and girls that looked like they just came from fishing or tubing or something fun, so I rode over @CAPS4 see what was going on.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_progression",
+      "reason": "Introduces the people whose presence draws the narrator toward the activity that changes the day."
+    },
+    {
+      "sentence_id": 29,
+      "text": "I started talking @CAPS4 a guy named @CAPS8.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Ordinary intermediate action leading into the explanation of what the group had been doing."
+    },
+    {
+      "sentence_id": 30,
+      "text": "He told me they just got back from a youth group get together on the snake were they went tubing and cliff jumping.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Reveals the group's exciting outing, developing the contrast with the narrator's previous boredom."
+    },
+    {
+      "sentence_id": 31,
+      "text": "I was in aw.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An immediate reaction to the story, without a separate organizing function."
+    },
+    {
+      "sentence_id": 32,
+      "text": "That seemed crazy @CAPS4 me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly elaborates on the narrator's reaction."
+    },
+    {
+      "sentence_id": 33,
+      "text": "Cliff jumping?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "An emphatic repetition of an activity already introduced, not a distinct structural link."
+    },
+    {
+      "sentence_id": 34,
+      "text": "Tubing?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A further reaction to the activities, without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 35,
+      "text": "It seemed way @CAPS4 crazy for a youth group.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the narrator's reaction to the group's outing."
+    },
+    {
+      "sentence_id": 36,
+      "text": "But I guess that's just how they do things in @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A brief generalization about the town that does not materially connect the narrative stages."
+    },
+    {
+      "sentence_id": 37,
+      "text": "They just don't go have a picnic they go do crazy stuff that I personally have not done any of the things they were talking about because for one i not crazy and for two I have never had the chance.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expands on the contrast between the group's activities and the narrator's experience."
+    },
+    {
+      "sentence_id": 38,
+      "text": "We kept talking and before they all left they invited me @CAPS4 go on there nature hike up on top of this mountain.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Converts the narrator's encounter with the group into an invitation, advancing the change from boredom to participation."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I was more than happy @CAPS4 oblige seeing as I love hiking.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the narrator's response to the invitation as ordinary connective detail."
+    },
+    {
+      "sentence_id": 40,
+      "text": "I woke up in the @TIME1 feeling all hipped up and ready @CAPS4 rock.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Marks the next stage of the hike outing and conveys the narrator's anticipation."
+    },
+    {
+      "sentence_id": 41,
+      "text": "I had my permission slip signed and I was ready for a good ole hike.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides routine preparation for the already-established hike."
+    },
+    {
+      "sentence_id": 42,
+      "text": "I jumped on my dads bike and rode into town at five in the @TIME1 and arrived at the youth administrators house just in time for a protein shake for breakfast ( he offered it @CAPS4 me I did not ask).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports travel and breakfast details within the progression toward the hike."
+    },
+    {
+      "sentence_id": 43,
+      "text": "We drove @CAPS4 the mountain and at the base there were around @NUM3 @CAPS4 @NUM4 people all in hiking gear.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Sets the immediate scene for the group hike."
+    },
+    {
+      "sentence_id": 44,
+      "text": "It surprised me because I was not expecting so many people.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds the narrator's reaction to the number of people at the scene."
+    },
+    {
+      "sentence_id": 45,
+      "text": "That's when I met @LOCATION1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Marks the meeting with the person who becomes the central focus of the opening frame."
+    },
+    {
+      "sentence_id": 46,
+      "text": "She was gorgeous so I was attracted @CAPS4 her immediately.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the narrator's immediate reaction to meeting her."
+    },
+    {
+      "sentence_id": 47,
+      "text": "We began the climb and I began @CAPS4 talk @CAPS4 her.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Connects the meeting to conversation during the hike as ordinary event sequence."
+    },
+    {
+      "sentence_id": 48,
+      "text": "We were like two pees in a pod.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Characterizes their connection without independently organizing the account."
+    },
+    {
+      "sentence_id": 49,
+      "text": "I couldn't get enough of her and her of me.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further elaborates on their mutual interest."
+    },
+    {
+      "sentence_id": 50,
+      "text": "Her laugh made me extremely happy.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies laughter as part of the relationship but does not resolve or connect a narrative thread."
+    },
+    {
+      "sentence_id": 51,
+      "text": "She was my other half.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the opening description of her as the narrator's other half, tying the account back to its initial framing."
+    },
+    {
+      "sentence_id": 52,
+      "text": "All I can remember is her amazing laugh.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "redundant_closure",
+      "reason": "Repeats the immediately preceding emphasis on her laugh without adding a further resolution or reflection."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "No, I believe all materials should be on the shelfs at libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "States the essay’s position at the outset, establishing its central direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Because some people like stuff other people @MONTH1 find offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives a reason for the position but does not independently organize the argument."
+    },
+    {
+      "sentence_id": 2,
+      "text": "But you as parents should control what your kids are reading.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_parental_responsibility",
+      "reason": "Introduces parental control as a distinct supporting idea after stating the general position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "If you find it offensive tell them to pick out a new book, new @CAPS1, a new movie, or a new magazine.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the parental-control idea with examples, without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If you don't its not their fault it's your fault.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Completes the parental-responsibility point by assigning responsibility to parents."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some people like stuff that others don't.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the already stated difference in preferences without advancing it, interrupting the progression from parental responsibility."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Such as, stuff from anther culture or maybe something from a different religion.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides examples for the differing-preferences claim."
+    },
+    {
+      "sentence_id": 7,
+      "text": "But we can choose to read what ever you want to.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from parental control to individual choice without clarifying how the two positions fit together."
+    },
+    {
+      "sentence_id": 8,
+      "text": "If you don't like it find something else but, some people find it interesting.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier point that readers differ in their interests, stalling development of the argument."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Not everyone has the same veiws on stuff.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the differing-preferences idea yet again without adding a new organizational step."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If there are books just for adults put it in anther room to were miniors can't get in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_qualified_solution",
+      "reason": "Introduces a distinct practical solution that develops the essay’s position beyond its general claim."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Make it to were you have to show an @CAPS2 that says you are @NUM1 or older to get in.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_solution_sequence",
+      "reason": "Specifies how the preceding adult-only-room proposal would work."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Than you can look at inapporiate books without haveing to risk kids seeing them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the benefit of the proposed arrangement."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Than in order to check them out if you're under the age of @NUM1 a parent or gaurdian has to be with you if you want to get it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "extends_solution",
+      "reason": "Advances the policy proposal from room access to rules for checking out the materials."
+    },
+    {
+      "sentence_id": 14,
+      "text": "If it's a @CAPS1 or musican that has cussing in it you need to be @NUM1 or older or have a parent check @NUM4 out for you.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example of the proposed age and parental-access rules."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Because some parents don't let their kids listen to bad music.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a reason for the preceding restriction but does not independently alter the structure."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Like I said in pervious paragraphs I believe that they should't take stuff off the shelfs that a few or some people @MONTH1 find inapproite.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_restatement",
+      "reason": "Signals the conclusion and returns to the central position after the body’s proposed restrictions."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Because a few of us might find it interesting to know that this world isn't all the same.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a supporting explanation for the concluding position."
+    },
+    {
+      "sentence_id": 18,
+      "text": "People are different like different things",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_statement",
+      "reason": "Ends by summarizing the essay’s recurring point that readers have differing interests."
+    }
+  ]
+}

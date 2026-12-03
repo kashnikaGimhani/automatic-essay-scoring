@@ -1,0 +1,44 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Yes because children should not be reading anything thats is like that.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "opening_position",
+      "reason": "Begins with a direct stance and gives the essay's central reason concerning children's reading."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Children snhould be reading a book that haves good information in there and information the children should be learning while they are in class.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a related supporting claim but does not distinctly advance or disrupt the organization."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Well if the books, music and other stuff to read and look have bad stuff in it should be removed from the shelf because children should not be looking at it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the opening's general objection without developing a distinct reason, stalling progression before the examples."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Some music has bad language in it and children should not be listening to music like that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a specific example within the media discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Also movies that have inapproriate scenes in it should be watched by children becaus eits not good for the children to see all that and parents should do something about if their children is watching movies with inapprroiate scenes in it and magazines that have inapproiate pictures because children are too young to see that.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "Combines a movie claim, parental action, and magazine example in one unresolved sequence, leaving these related points poorly grouped."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I'm really sick and my head really hurts at this moment while having to write this paper, so please take @CAPS1 easy on me.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_opening",
+      "reason": "The personal aside occupies the opening instead of establishing the newspaper-directed argument, delaying its organizational start."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Any source of literature is someone's own creation of imaginiation, taken in whatever direction they so choose for @CAPS1 be to be taken.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_general_reason",
+      "reason": "Introduces the argument's initial idea about creative freedom, giving the body a recognizable starting reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The creation of that art form as writing would be nothing less then lonesome trash floating the winding streets if @CAPS1 were censored.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the preceding claim without a distinct additional structural function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "@CAPS1 is almost like when watching television; your kids are up and want to stay up late to watch the new horror movie but no way, that movie is way to scary for them, plus @CAPS1 shows some nudity.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_analogy_shift",
+      "reason": "Shifts from the opening idea about literary creation to a lengthy television example without clearly connecting it to that reason."
+    },
+    {
+      "sentence_id": 4,
+      "text": "If the movie is not appropriate for your children then do not let them watch @CAPS1.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the television example but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In a library though, your mother might not always be there to pre-read your books for you.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connects_example_to_topic",
+      "reason": "The contrast explicitly brings the television example back to the library issue."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So maybe you just have to assume responsibility and read the book if you choose to, or not read the book depending on how your mother would feel about @CAPS1 of course.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_reason_group",
+      "reason": "Completes the library-and-parent-responsibility idea introduced by the preceding contrast."
+    },
+    {
+      "sentence_id": 7,
+      "text": "The thought of there being censorship in libraries is quite ridiculous.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "states_position",
+      "reason": "Clearly states the essay's position after the introductory discussion."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Of course I would not like to see @PERSON1: @CAPS1 in my childrens section but that is all up to just having books in their right sections.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_qualification_and_solution",
+      "reason": "Qualifies the stated opposition and introduces proper sectioning as a way to address the concern."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Have the explicit books on one side of the library and the non on the other side.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "develops_solution",
+      "reason": "Directly elaborates the sectioning solution introduced in the preceding sentence.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "Have the explicit books on one side of the library and the non on the other."
+    },
+    {
+      "sentence_id": 10,
+      "text": "The main point is that most people that make use of the library are old enough to choose a book of their liking and if they are not they have their mother accompanying them",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unintegrated_reason_and_incomplete_closure",
+      "reason": "Introduces a further age-and-parent argument after the sectioning solution without integrating it into that reason, and ends without a closing sentence or punctuation."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "BOOKSDear @PERSON1,@CAPS1 @CAPS2 staring to tell you about the books in the libraries that some adults find offensive so for the kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "newspaper_directed_opening",
+      "reason": "Addresses a newspaper recipient and introduces the issue of offensive library books, despite an unclear opening."
+    },
+    {
+      "sentence_id": 1,
+      "text": "These books should be taken away so kids won't read them, second part is adults should protest so the libraries could get does maganzines away or etc, and my last thing is @CAPS4 do libraries get these books and let kids take them so they could read them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "announced_sequence",
+      "reason": "Previews three parts that correspond to the essay's subsequent sections, giving the argument a recognizable sequence."
+    },
+    {
+      "sentence_id": 2,
+      "text": "The first example @CAPS2 giving is I founded some books and other things that I search being offensive for kids.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "first_reason_group",
+      "reason": "Marks the start of the first announced example and introduces a distinct reason group."
+    },
+    {
+      "sentence_id": 3,
+      "text": "And the libraries letting kids read them without an I.D because they are for adults reading sections.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the first example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "These books need to be away so kids won't read offensive things or trying to them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the first reason with an ordinary supporting claim."
+    },
+    {
+      "sentence_id": 5,
+      "text": "They should pbs books so under age children could read and so parents don't have to be worry about there kids what they are reading in there free time.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a proposed solution within the first idea group without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 6,
+      "text": "The second example is parents should protest so books or other etc things could be rid of.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "second_reason_group",
+      "reason": "Clearly signals the second part of the announced sequence and shifts to a distinct reason."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Parents need to protest so any thing they find offensive should get off of the shelve.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the immediately preceding protest-and-removal point without advancing this reason group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Or another thing is they will have to make a list of what books are offensive and let only adults read them by having an I.D and could sound a little better so books or etc don't get rid of the books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "poor_grouping",
+      "reason": "The proposed list and ID restriction shift into an unclear alternative, ending with a conflicting suggestion about not getting rid of books."
+    },
+    {
+      "sentence_id": 9,
+      "text": "The last example is @CAPS4 do libraries let kids take them home and read them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "third_reason_group",
+      "reason": "Signals the final announced example and introduces the last section of the essay."
+    },
+    {
+      "sentence_id": 10,
+      "text": "They should what kids need to read like educational books for school or for other things.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies a related claim within the final section without a distinct structural function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Adults need to see what there kids read this days.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an ordinary supporting claim to the final section."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Kids need to understand what books are good for them from there age and otherwise their brain will start confusing them at their age.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the final section's concern about age-appropriate reading without a distinct organizational effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "The conclusion is that libraries need to make something up so children don't read these kind of books that the only thing will do is mess up with there brain and then there parents will need to pay so their children could take therapy and others kids so their brain could be better.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Explicitly signals a conclusion and restates a general recommendation, closing the essay's main sequence of reasons."
+    },
+    {
+      "sentence_id": 14,
+      "text": "So please libraries do something so parents don't need to worry about what there kids read these days.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "direct_closure",
+      "reason": "Directly addresses libraries with a final appeal that reinforces the concluding recommendation."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Like for me I won't like my kid read offensive things because they will start doin the same things so libraries do something about these on offensive things.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "post_conclusion_addition",
+      "reason": "After the explicit conclusion and final appeal, it adds a personal rationale and another plea, weakening the sense of closure."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I've recently read a letter from Katherine Paterson about censorship in libraries.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the censorship topic through the letter that prompted the response."
+    },
+    {
+      "sentence_id": 1,
+      "text": "This is my opinion expressed in words about how I feel about the whole topic.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "functional_introduction",
+      "reason": "Signals that the essay will present the writer's position on the introduced topic."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I've been reading ever since I hit first grade.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "personal_experience_setup",
+      "reason": "Begins a personal-reading account that supplies context for the later discussion of memorable books."
+    },
+    {
+      "sentence_id": 3,
+      "text": "To be honest, I couldn't tell you the names of @PERCENT1 of them because... well I just can't remember them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the personal account without a distinct structural effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "I'd like to think that it's because I have a horrible memory, but the truth is, they were just unappealing and unmemorable books.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains why the books are not remembered, continuing the anecdote without a distinct organizational function."
+    },
+    {
+      "sentence_id": 5,
+      "text": "In all aspects, these books could be considered a waste of my life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an evaluative detail to the reading account."
+    },
+    {
+      "sentence_id": 6,
+      "text": "Back then, I guess I only read them because I had nothing better to do, which is horrible because you should read books because you want to.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Further explains the earlier reading experience without advancing the essay's organization."
+    },
+    {
+      "sentence_id": 7,
+      "text": "I stopped reading books at around seventh grade because every book I picked up seemed to be extremely boring and it would take the first one hundred pages to actually have something decent happen.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Completes the personal account, but functions as supporting detail rather than a distinct structural move."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Luckily, there is light at the end of this tunnel.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "transition_to_counterpoint",
+      "reason": "Signals a turn from the negative reading experience toward the later discussion of books worth remembering."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Every now and then you come across a book that changes your life.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the point developed in the following sentences but does not independently organize the essay."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Not literally, but it feels that way at the time (which is what you should feel).",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Clarifies the preceding claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 11,
+      "text": "These are the books I remember.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "idea_grouping",
+      "reason": "Connects the life-changing books to the earlier account of books the writer cannot remember."
+    },
+    {
+      "sentence_id": 12,
+      "text": "These 'life-changing' books all have things in them that would interest anyone who picks them up.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the claim about memorable books with supporting content."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Unfortunately, these things would be viewed as innappropriate to a select audience.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_connection",
+      "reason": "Introduces the conflict between a book's appeal and the possibility that some readers find its content offensive."
+    },
+    {
+      "sentence_id": 14,
+      "text": "For example, one book @MONTH1 talk about murder and be viewed as highly offensive by a person whose mother had been murdered, whereas the same book could be viewed as a piece of art by someone who has escaped the terribleness of death.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Illustrates the preceding contrast without a separate structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Apparently it has gotten to the point where people would have the books censored or have them removed the libraries completely.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connection_to_censorship_issue",
+      "reason": "Connects the example of differing reactions to the essay's central issue of removal and censorship."
+    },
+    {
+      "sentence_id": 16,
+      "text": "I can stand idle no longer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "stance_transition",
+      "reason": "Marks the move from describing the issue to presenting the writer's argument."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Books all go through a long, drawn-out process before they are shelf-ready.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason_opening",
+      "reason": "Opens a distinct argument about the work involved in producing books."
+    },
+    {
+      "sentence_id": 18,
+      "text": "They need to be written, read, and selected to be published.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the process introduced in the previous sentence."
+    },
+    {
+      "sentence_id": 19,
+      "text": "For some books, this can take years.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a detail to the book-production argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "To completely alienate these books is extremely unfair to the time that was put into them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States the inference drawn from the preceding account of the production process."
+    },
+    {
+      "sentence_id": 21,
+      "text": "If you don't like the books, don't read them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "practical_response",
+      "reason": "Presents a concise alternative to removing books, advancing the argument toward its recommendation."
+    },
+    {
+      "sentence_id": 22,
+      "text": "It's as simple as that.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Emphasizes the preceding recommendation without a distinct structural function."
+    },
+    {
+      "sentence_id": 23,
+      "text": "If that's not enough reason for you, think of it this way: a book about a child getting raped and fighting to overcome it could serve as inspiration for rape victims.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "additional_reason",
+      "reason": "Explicitly introduces another reason, shifting from the production argument to potential benefits for readers."
+    },
+    {
+      "sentence_id": 24,
+      "text": "Or, a book about someone's parents dying could help a child in the same situation overcome the grief.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a parallel example developing the reader-benefit reason."
+    },
+    {
+      "sentence_id": 25,
+      "text": "All books serve a purpose and should remain staunch on the shelves of local book stores, regardless of the methods used in them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion",
+      "reason": "Summarizes the position and brings the body arguments to a general conclusion."
+    },
+    {
+      "sentence_id": 26,
+      "text": "Even if they don't appeal to you, it could be a completely different experience for someone else halfway across the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a final supporting qualification to the conclusion."
+    },
+    {
+      "sentence_id": 27,
+      "text": "Let these books serve their purpose.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing",
+      "reason": "Ends with a concise call to action that completes the argument."
+    }
+  ]
+}

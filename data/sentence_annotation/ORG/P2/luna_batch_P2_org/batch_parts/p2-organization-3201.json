@@ -1,0 +1,180 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship in Libraries",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "The heading identifies the topic but has no distinct structural function beyond naming it."
+    },
+    {
+      "sentence_id": 1,
+      "text": "@CAPS1 are alot of things on the library shelves that you @MONTH1 be concerned about.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by introducing concern about materials on library shelves."
+    },
+    {
+      "sentence_id": 2,
+      "text": "You @MONTH1 be wondering why they don't take the bad stuff off the library shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "introduces_central_question",
+      "reason": "Frames the question that leads into the essay's discussion of library materials."
+    },
+    {
+      "sentence_id": 3,
+      "text": "On the library shelves it contains books, music, movies, and magazines.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Lists types of materials without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Some things are like what pictures it contains, launguage it contains, and what kind of advertising.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "previews_idea_groups",
+      "reason": "Previews the categories that organize the body discussion."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Some things I have expierenced is with the launguage it contains.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Opens the first body group by identifying language as a category of concern."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I have seen some books, magazines, music, and movies have are cusswords.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the language group without a distinct structural effect."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Also some @MONTH1 have racism things in it that you don't like.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another example within the existing language-related group."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Another thing is that @CAPS1 is some bad persuading such as bad things that you hear or see and you wonder what it would be like to do that stuff.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_reason",
+      "reason": "Introduces a separate persuasion concern within the language group without clarifying how it fits that category."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Also another thing are advertisements.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Clearly signals a new body group focused on advertisements."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Some things a magazine can contain are about advertising tobacco, such as its good for you to try.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the advertising group with an example."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Other ads are alcohol ads like a picture of someone with a beer or whiskey in @CAPS1 hand, and we think its cool to try it, but its not.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related advertising example within the established group."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The last thing that is really bad in advertisement is drug advertisement, such as a picture of a drug leaf, or inscents.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "sequence_completion",
+      "reason": "Marks the final example in the advertising group, completing its sequence of ad types."
+    },
+    {
+      "sentence_id": 13,
+      "text": "It is bad to do drugs because it can ruin you whole career in high school and maybe in college.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers supporting detail for the drug-ad example without a separate organizational function."
+    },
+    {
+      "sentence_id": 14,
+      "text": "The last thing are pictures and scenes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_opening",
+      "reason": "Signals the final distinct body category and begins its discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "In movies, @CAPS1 could be scenes that you don't approve of.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the pictures-and-scenes group."
+    },
+    {
+      "sentence_id": 16,
+      "text": "In some magazines @CAPS1 can be pictures in which you don't approve in either.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related example to the same group."
+    },
+    {
+      "sentence_id": 17,
+      "text": "So things that I have seen are pictures and scenes in movies and magazines that have innapropiate scenes, and innapropiate pictures.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_summary",
+      "reason": "Collects the preceding movie and magazine examples into a summary of the group."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Some things are like what pictures it contains, launguage it contains, and what kind of advertising @CAPS1 is.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repetitive_reopening",
+      "reason": "Reopens the earlier preview of categories after the body has covered them, interrupting progression toward closure."
+    },
+    {
+      "sentence_id": 19,
+      "text": "On the library shelves it contains books, music, movies, and magazines.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats an introductory inventory after the body without advancing the argument."
+    },
+    {
+      "sentence_id": 20,
+      "text": "You @MONTH1 be wondering why they don't take the bad stuff off the library shelves.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "circular_progression",
+      "reason": "Returns to the opening question rather than completing the essay's progression."
+    },
+    {
+      "sentence_id": 21,
+      "text": "@CAPS1 are alot of things on the library shelves that you @MONTH1 be concerned about.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_opening",
+      "reason": "Repeats the opening statement as the ending, leaving the body discussion without a developed conclusion."
+    }
+  ]
+}

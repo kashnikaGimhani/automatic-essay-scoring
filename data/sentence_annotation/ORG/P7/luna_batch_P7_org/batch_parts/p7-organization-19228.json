@@ -1,0 +1,48 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Being pactient.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Names the topic but does not establish a distinct organizational relationship."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Well when I have a baby cousin coming from @LOCATION1 and she was adopted from call for in a so I have never sean her befor I have only seen her in the hillper and photoes.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Introduces the cousin's anticipated visit and the fact that she has not been seen in person, setting up the later waiting."
+    },
+    {
+      "sentence_id": 2,
+      "text": "So I have heard her voice on my phone before she sound sound so  cute and I�m missing  my ant and uncle too, I haven�t  seen them in @NUM1 years.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "event_integration",
+      "reason": "Adds hearing the cousin's voice and missing the relatives to the established anticipation of seeing them."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Out @CAPS1 still being past waiting for them to come tomorrow or today.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "chronological_progression",
+      "reason": "Returns to the wait and places the expected visit in the near future, advancing the situation established earlier."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It�s a surpize I being pashing.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Closes by connecting the surprise and patience to the anticipated visit and waiting.",
+      "validation_flags": [
+        "replaced_sentence_text_from_original"
+      ],
+      "original_model_text": "It’s a surpize I being pashing."
+    }
+  ]
+}

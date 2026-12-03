@@ -1,0 +1,356 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": " I have been waiting a whole year for @TIME1 day to come, @DATE1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_orientation",
+      "reason": "Frames the birthday as a long-awaited event that the narrative develops."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Today is my birthday!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Identifies the occasion without adding a distinct organizing function."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I just cant wait to open presents and eat cake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Expresses anticipation as ordinary opening context."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I am turning @NUM1 and all my friends are coming over and everything.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supplies background about the birthday plans."
+    },
+    {
+      "sentence_id": 4,
+      "text": "It should be a great day!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "General expectation that does not independently shape the sequence."
+    },
+    {
+      "sentence_id": 5,
+      "text": "First I have to wait for my mom to @CAPS2 home from work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces a routine circumstance in the birthday setup."
+    },
+    {
+      "sentence_id": 6,
+      "text": "So today I am going to go swimming then going to go on a hike then finally my friends can come over and the party we start.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Previews the day's planned stages, establishing expectations that the later events change."
+    },
+    {
+      "sentence_id": 7,
+      "text": "We will have games, presents and cake.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds ordinary detail to the party plan."
+    },
+    {
+      "sentence_id": 8,
+      "text": "My mom said my sister were automatically invited but I dont like that rule.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a brief reaction to the invitation without a later organizing payoff."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Maybe next birthday @CAPS1 can uninvited them.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "A passing aside that does not materially organize the narrative."
+    },
+    {
+      "sentence_id": 10,
+      "text": "My mom is at work.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates background already established in the opening."
+    },
+    {
+      "sentence_id": 11,
+      "text": "She left at @TIME1 and me and my sister just ate breakfast",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives routine timing and background before the day's events."
+    },
+    {
+      "sentence_id": 12,
+      "text": "now we are going to go swimming.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves into the next planned activity without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "We have a pool right beside the patio in the front yard.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides scene-setting detail."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Sometimes when my sister is mad she just throws me in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces background for the pool incident."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Other times she just does it because she is bigger then me and she can.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Continues the background explanation without a distinct organizing contribution."
+    },
+    {
+      "sentence_id": 16,
+      "text": "My older sister @PERSON1 friend @PERSON2 was spending the week with us because she had moved away over the @DATE2 and decided she would come visit.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "background_integration",
+      "reason": "Explains why the sister's friend is present for the ensuing pool episode."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Thats when they decided to start throwing me in the pool.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "episode_development",
+      "reason": "Links the visitors' presence to the central pool incident."
+    },
+    {
+      "sentence_id": 18,
+      "text": "One would always grab my legs the other would grab my arms and they would swing me until they just t threw me in the pool.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the incident's action without a separate organizing effect."
+    },
+    {
+      "sentence_id": 19,
+      "text": "well I got mad after it kept happening and threw a fit and cried.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an ordinary reaction within the episode."
+    },
+    {
+      "sentence_id": 20,
+      "text": "@PERSON1 told me if i was going to acting like a baby then i deserved to be treated like one, so she put me in a diaper and in the highchair and forced me to eat baby food.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "causal_connection",
+      "reason": "Connects the narrator's reaction to the sister's response, developing the episode's next event."
+    },
+    {
+      "sentence_id": 21,
+      "text": "Of course I was crying now because I do not like baby food and to be in a highchair or be put in a diaper.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Elaborates on the immediate reaction without advancing the organization."
+    },
+    {
+      "sentence_id": 22,
+      "text": "By @TIME1 time i didnt want to go on a hike and was just wanting my mom to be home.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Transitions from the pool incident to the narrator's mood, but does not distinctly connect a new structural stage."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Finally my mom was home and even better she brought pizza.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the next event in the day's sequence."
+    },
+    {
+      "sentence_id": 24,
+      "text": "I was so excited that she did because all my friends were coming over and pizza was perfect.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the narrator's reaction to the pizza and planned gathering."
+    },
+    {
+      "sentence_id": 25,
+      "text": "My mom change out of her work clothes then she decided it was time for me to take a nap.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports an intermediate action in the birthday sequence."
+    },
+    {
+      "sentence_id": 26,
+      "text": "well I am @NUM1 i dont need a nap so thats when knew something was up.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_anticipation",
+      "reason": "Signals that the unexpected nap is part of a concealed surprise, creating anticipation for the reveal."
+    },
+    {
+      "sentence_id": 27,
+      "text": "now that I decided it was @CAPS3 I went and took a nap and actually really did fall asleep.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the action that precedes the surprise reveal."
+    },
+    {
+      "sentence_id": 28,
+      "text": "my mom at @TIME1 time cleaned, decorated and went and got all my friends.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Gives the preparations for the upcoming reveal."
+    },
+    {
+      "sentence_id": 29,
+      "text": "when i woke up and walked out of the living room mom and all my friends screamed \"surprise\" and I was definitely surprised.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_payoff",
+      "reason": "Reveals the surprise foreshadowed by the narrator's suspicion and the preparations."
+    },
+    {
+      "sentence_id": 30,
+      "text": "After a long fun party it was time that we cleaned up and put all the garbage away and the cake in the over so no flies would @CAPS2 to it.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Moves the account from the party to its cleanup."
+    },
+    {
+      "sentence_id": 31,
+      "text": "The next day my mom went back to work and I swam and played all day!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Marks a clear time shift and reports the next day's activities."
+    },
+    {
+      "sentence_id": 32,
+      "text": "It was a great day got to wear my new swim suit and got to also play with my new floaty toys I got.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reflects on the day and adds details about the new toys."
+    },
+    {
+      "sentence_id": 33,
+      "text": "I got a lot of @DATE2 stuff.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a general detail about the gifts."
+    },
+    {
+      "sentence_id": 34,
+      "text": "then, me and my little sister @PERSON3 were trying to find a way to @CAPS2 hot water into the pool but we were having trouble because the house didnt fit to the faucet at the bathroom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Introduces the next-day activity that leads to the fire incident."
+    },
+    {
+      "sentence_id": 35,
+      "text": "so thats when we went to my moms room and used the bathtub and put the hose all the way out the back door.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "logical_event_sequence",
+      "reason": "Shows how the difficulty leads to their alternative method, setting up the later mishap."
+    },
+    {
+      "sentence_id": 36,
+      "text": "We definitely accomplished that mission!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Closes the pool-heating attempt before the next event."
+    },
+    {
+      "sentence_id": 37,
+      "text": "By @TIME1 time we heard a lot of craziness and I went to go see what was going on and it was smoky all over.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_turning_point",
+      "reason": "Introduces the smoke as a sudden complication that redirects the account toward the fire."
+    },
+    {
+      "sentence_id": 38,
+      "text": "I went into the kitchen and my sister yelled\" @CAPS2 your sisters and @CAPS2 out of the house meet you at the road\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Reports the immediate response to the smoke."
+    },
+    {
+      "sentence_id": 39,
+      "text": "I ran and got them and then i saw fire trucks speeding up the drive way and here comes my mom racing over and she was freaking out making sure everyone was @CAPS3.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Describes the response to the emergency without a distinct organizing function."
+    },
+    {
+      "sentence_id": 40,
+      "text": "In the end I found out that she had burn my birthday cake trying to preheat the over for pizza.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "narrative_resolution",
+      "reason": "Explains the cause of the smoke and resolves the central emergency."
+    },
+    {
+      "sentence_id": 41,
+      "text": "I was kinda upset that it was burnt but now I am @CAPS3 with it because I look back and laugh because my sister to @TIME1 day still has the burnt spoon and the lock.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integrated_reflection",
+      "reason": "Reframes the mishap through later laughter and connects the conclusion to keepsakes from the event."
+    },
+    {
+      "sentence_id": 42,
+      "text": "the lock is from our gate it was a simple dummy lock and the fire fighters didnt know so they just cut the chains.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Explains the lock detail mentioned in the preceding reflection."
+    },
+    {
+      "sentence_id": 43,
+      "text": "I guess the lesson learned here is that before you preheat the over you should always make sure nothing is in there.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "effective_conclusion",
+      "reason": "Ends with a lesson directly drawn from the cake-burning incident."
+    }
+  ]
+}

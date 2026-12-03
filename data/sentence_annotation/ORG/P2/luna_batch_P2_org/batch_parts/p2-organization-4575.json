@@ -1,0 +1,220 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Censorship is a two sided question.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Opens by framing the essay's central issue."
+    },
+    {
+      "sentence_id": 1,
+      "text": "There are people who believe that everything should be left the way that it is written.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_context",
+      "reason": "Introduces one side of the debate before presenting the opposing view."
+    },
+    {
+      "sentence_id": 2,
+      "text": "While other people believe that subjects that are offinisve should be removed.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "contrasting_position",
+      "reason": "Completes the contrast between the two positions introduced in the opening."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Is a subject too graphic for students?",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Raises a question but does not distinctly organize the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "People have the freedom of speech.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "States a reason without a distinct organizing function here."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Knowledge is power.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a brief claim without distinctly advancing the essay's structure."
+    },
+    {
+      "sentence_id": 6,
+      "text": "These are some reasons that can be thought about be for deciding if censoship is right or not.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "preview",
+      "reason": "Collects the preceding considerations and signals that the essay will weigh reasons about censorship."
+    },
+    {
+      "sentence_id": 7,
+      "text": "What is too offinsive for a student to read?",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_subtopic_opening",
+      "reason": "Opens the body by focusing the discussion on what material counts as offensive."
+    },
+    {
+      "sentence_id": 8,
+      "text": "In history many things are considered offensive.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides setup for the history example without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "If all the books that talk about history are gone then how will students be able to learn about the past.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_development",
+      "reason": "Develops the history subtopic into a specific consequence of removing books."
+    },
+    {
+      "sentence_id": 10,
+      "text": "If students can't learn about the past than the past is bound it repeat itself.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a consequence to the preceding point without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Other books like horror books are for entertainment purposes, so what is wrong with someone reading a book on a murder if its just for entertainment?",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_idea_shift",
+      "reason": "Shifts from the history-and-learning argument to entertainment without connecting that separate point back to the subtopic."
+    },
+    {
+      "sentence_id": 12,
+      "text": "There are books that must be kept so that students can learn to their full abilities.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "local_closure",
+      "reason": "Returns to the learning rationale and closes the initial body group with a broader claim."
+    },
+    {
+      "sentence_id": 13,
+      "text": "If books are censored than that takes away a persons right to freedom of speech.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "distinct_reason_opening",
+      "reason": "Introduces freedom of speech as a separate reason for opposing censorship."
+    },
+    {
+      "sentence_id": 14,
+      "text": "That restricts somes creativity and since of wonder.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the freedom-of-speech reason without a distinct structural effect."
+    },
+    {
+      "sentence_id": 15,
+      "text": "If certain books are taken off the shelves of a library than books that are famous now @MONTH1 have never have been read.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the censorship argument without distinctly changing its organization."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Books even if they are offensive can show someones thoughts and ideas that could have changed the world.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds support to the current argument without a distinct structural function."
+    },
+    {
+      "sentence_id": 17,
+      "text": "People everywhere learn from books.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "reopened_learning_argument",
+      "reason": "Reopens the learning rationale after the freedom-of-speech group, returning to an earlier argument without a clear progression."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Books about the past help people understand what to do different for the future.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "repeated_reason",
+      "reason": "Returns to the history-and-learning point already developed earlier, extending the essay's circular movement."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Many things are learned from books everyday and if certain books are taken down there will be things that will never be learned, bacuse someone thought that the book was not appropriate for a student to read.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Restates the established claim that removing books prevents learning, prolonging the repeated argument rather than advancing it."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Students read books about the past so that they learn.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the history-as-learning point already made in the earlier body group and again in the immediately preceding discussion."
+    },
+    {
+      "sentence_id": 21,
+      "text": "The past is the best teacher and when the past is gone there is no way for those students to learn about the past.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Repeats the earlier claim about students losing access to the past, further stalling the progression."
+    },
+    {
+      "sentence_id": 22,
+      "text": "Having books that are said to be offinsive can help in @MONTH1 ways.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Offers a broad supporting claim without a distinct structural effect."
+    },
+    {
+      "sentence_id": 23,
+      "text": "All books should remain on the shelves.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_position",
+      "reason": "States the final position clearly, signaling the conclusion."
+    },
+    {
+      "sentence_id": 24,
+      "text": "No matter what the book talks about a student can learn from that book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Supports the concluding position without a distinct organizing function."
+    },
+    {
+      "sentence_id": 25,
+      "text": "If the book is something that a student doesn't want to learn about than they don't  have to read the book.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the concluding position without a distinct structural effect."
+    },
+    {
+      "sentence_id": 26,
+      "text": "A lot can be learned from books and without books there can not and will not be knowledge that is spread for future generations to come.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_summary",
+      "reason": "Ends by summarizing the learning rationale and giving the essay a final sense of closure."
+    }
+  ]
+}

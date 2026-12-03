@@ -1,0 +1,164 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "Dear Newspaper, @CAPS1 being able to find the information of anything with only one hand.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_opening",
+      "reason": "The opening does not establish a clear position or complete introductory direction."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Computers benefit people because the can talk online with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "body_reason",
+      "reason": "Introduces a recognizable reason that begins the body’s discussion."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Also people have the advantage of learning about faraway places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Adds a distinct reason to the body’s sequence."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Lastly you are able to find lots of information quickly and easily.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_sequence",
+      "reason": "Signals another reason and extends the initial sequence of benefits."
+    },
+    {
+      "sentence_id": 4,
+      "text": "Computers do benefit society.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "thesis_restatement",
+      "reason": "Restates the essay’s position, though it does not clearly close the letter."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Furthermore, with computures people can talk online with others easily.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disruptive_repetition",
+      "reason": "Returns to the online-communication reason after the sequence has moved to other benefits."
+    },
+    {
+      "sentence_id": 6,
+      "text": "All @ORGANIZATION1 students use the computer daily to video chat with friends or instant message parents!",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides an example within the online-communication discussion."
+    },
+    {
+      "sentence_id": 7,
+      "text": "@ORGANIZATION2 discovered that computers keep families closer because they are able to see each other virtualy when someone is away.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the same online-communication idea with a supporting detail."
+    },
+    {
+      "sentence_id": 8,
+      "text": "@PERCENT1 of @CAPS2 use their computers to talk with others online.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail to the existing online-communication group."
+    },
+    {
+      "sentence_id": 9,
+      "text": "One could see why computers are bad, but @CAPS5 they benefit a lot of people everyday.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "counterpoint_transition",
+      "reason": "Connects the counterpoint back to the writer’s overall position."
+    },
+    {
+      "sentence_id": 10,
+      "text": "@CAPS1 walking into a room where people of all are learning about computers are helpful to @CAPS6 individual because the can learn about places.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_idea_integration",
+      "reason": "Shifts to learning about places without clearly connecting this new point to the preceding counterpoint or online discussion."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Computer says \"Computers are information in a compact \" @CAPS3 out of @CAPS4 people use the computer learn about far away places.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "disrupted_idea_group",
+      "reason": "The quotation and following claim leave their relationship to the learning-about-places point unclear."
+    },
+    {
+      "sentence_id": 12,
+      "text": "The @LOCATION1 lives had found that using the computer to learn about far away places than using multiple , Some can use why books are to use, @CAPS5 omputers are.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_progression",
+      "reason": "The ideas about learning, books, and computers are strung together without a clear relationship, disrupting the discussion."
+    },
+    {
+      "sentence_id": 13,
+      "text": "Lastly, computers are great because they teach @CAPS6 to have better, @PERCENT2 of people found their after using the computer for one haour.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unclear_reason_group",
+      "reason": "Introduces another benefit and evidence, but their relationship is unclear and the hand-eye point is not coherently developed here."
+    },
+    {
+      "sentence_id": 14,
+      "text": "@PERSON2, @PERSON1, says \"The computer can help to develope stronger reflexes.\"",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail about the hand-eye or reflex benefit within the current discussion."
+    },
+    {
+      "sentence_id": 15,
+      "text": "@CAPS6 could see why computer slow reflexes, but @CAPS5 they mae them better.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the reflexes point with a contrast, without a distinct essay-level organizational function."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Computers benefit society greatly.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_restament",
+      "reason": "Begins a closing restatement of the essay’s overall position."
+    },
+    {
+      "sentence_id": 17,
+      "text": "Computers help people talk online with others.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Recaps an earlier reason as part of the closing sequence."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Also people can learn about faraway places.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Continues the closing recap with another previously stated reason."
+    },
+    {
+      "sentence_id": 19,
+      "text": "Lastly the computer strengthens hand eye coordination",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_recap",
+      "reason": "Completes the recap of the essay’s main benefits, providing a recognizable ending."
+    }
+  ]
+}

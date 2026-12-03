@@ -1,0 +1,196 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "The material we read in books are sometimes offensive.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "issue_introduction",
+      "reason": "Introduces the issue of offensive books as the starting point for the essay."
+    },
+    {
+      "sentence_id": 1,
+      "text": "Books that are offensive should be supervised as to who gets to view them.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_statement",
+      "reason": "States a qualified position that follows directly from the opening issue."
+    },
+    {
+      "sentence_id": 2,
+      "text": "I believe that every parent has the right to oversee what there child reads.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "reason_group",
+      "reason": "Introduces parental oversight as a distinct basis for the stated position."
+    },
+    {
+      "sentence_id": 3,
+      "text": "I also believe that Censorship is a good thing sometimes",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Restates the qualified position without adding a distinct organizational function."
+    },
+    {
+      "sentence_id": 4,
+      "text": "The material we find in books is not as much of a proplem to our youth as any other thing.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Shifts from parental oversight and censorship to comparing books with other influences without connecting that comparison to the preceding reason."
+    },
+    {
+      "sentence_id": 5,
+      "text": "The reasoning for me saying this is that youth to day are not really woried about picking up a book and reading is as much as them picking up a magazine, cellular phone, iPod or using a computer.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "development_of_comparison",
+      "reason": "Explains the preceding comparison and sets up the essay's focus on other media."
+    },
+    {
+      "sentence_id": 6,
+      "text": "I believe magazines are worse than any book.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "subtopic_opening",
+      "reason": "Begins a distinct magazine-focused reason within the broader comparison of media."
+    },
+    {
+      "sentence_id": 7,
+      "text": "Books are reed mostly for knowledge wereas magazines are mostly reed for people to catch up on the latest trends.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "comparative_development",
+      "reason": "Develops the magazine subtopic by contrasting magazines with books."
+    },
+    {
+      "sentence_id": 8,
+      "text": "Magazines can lead to people listing to the next hotest band, singer or rapper, whatever.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an example within the magazine discussion without a distinct structural effect."
+    },
+    {
+      "sentence_id": 9,
+      "text": "Music that you hear on the radio is filled with suggestive lyrics.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "overlapping_argument",
+      "reason": "Moves from magazines to music without establishing how this new media point develops the preceding example."
+    },
+    {
+      "sentence_id": 10,
+      "text": "Then people get pulled in.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Briefly explains the music claim without a distinct organizational function."
+    },
+    {
+      "sentence_id": 11,
+      "text": "Music doesn't have rating were movies do.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "comparison_transition",
+      "reason": "Connects music with movies through their differing ratings, extending the media comparison."
+    },
+    {
+      "sentence_id": 12,
+      "text": "Movies are a little easier to control because of there ratings but children are alway going to get there hands on it no matter what.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Develops the movie point without a distinct structural effect."
+    },
+    {
+      "sentence_id": 13,
+      "text": "This is were the internet comes into play.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "abrupt_idea_shift",
+      "reason": "Introduces internet use as another topic without resolving or connecting it to the preceding point about movie ratings and access."
+    },
+    {
+      "sentence_id": 14,
+      "text": "Most people have acsess to a computer.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail within the internet discussion without a distinct organizational function."
+    },
+    {
+      "sentence_id": 15,
+      "text": "Children could be on the internet for hours looking up things that aren't ment for them to see.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds an internet-related claim without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 16,
+      "text": "Internet is also use to educate.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a qualification to the internet discussion without changing the essay's structure."
+    },
+    {
+      "sentence_id": 17,
+      "text": "The internet also opens up the doors to video games.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "connected_subtopic",
+      "reason": "Links the video-game discussion directly to the preceding internet topic."
+    },
+    {
+      "sentence_id": 18,
+      "text": "Children can play with there friends all around the world now without leaving there bedroom.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Provides a detail in the video-game discussion without a distinct structural function."
+    },
+    {
+      "sentence_id": 19,
+      "text": "They also play with complete stranger.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds another detail about gameplay without a distinct organizing effect."
+    },
+    {
+      "sentence_id": 20,
+      "text": "Some of the other player could be a bad influence to them because they were influenced by music, magazines, music, ect.., that send a bad message.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "integration_of_earlier_ideas",
+      "reason": "Connects the video-game discussion back to the earlier media topics by describing their influence on other players."
+    },
+    {
+      "sentence_id": 21,
+      "text": "No one is ever going to be able to control what our youth see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "conclusion_opening",
+      "reason": "Signals a concluding judgment that gathers the essay's recurring concern with controlling what youth see."
+    },
+    {
+      "sentence_id": 22,
+      "text": "The only way is to close our libraries and shut down the internet.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "concluding_implication",
+      "reason": "Develops the conclusion by stating an extreme implication of the claim that youth cannot be fully controlled."
+    },
+    {
+      "sentence_id": 23,
+      "text": "Even if we do this there could always still be away.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "closing_qualification",
+      "reason": "Ends by qualifying the proposed solution and reinforcing the conclusion that control cannot be complete."
+    }
+  ]
+}

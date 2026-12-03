@@ -1,0 +1,52 @@
+{
+  "sentences": [
+    {
+      "sentence_id": 0,
+      "text": "I personally dont think there should be any censorship in books coming into a @CAPS1.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_introduction",
+      "reason": "Opens with a clear position on censorship and establishes the essay's central topic."
+    },
+    {
+      "sentence_id": 1,
+      "text": "I think its wrong to do so, because any book should be read know matter what is said in it.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "position_development",
+      "reason": "Immediately develops the opening position with a general supporting reason."
+    },
+    {
+      "sentence_id": 2,
+      "text": "Anyone who has a problem with something should just not read it and leave it alone.",
+      "label": "CONTEXT",
+      "polarity": "NONE",
+      "feature": "none",
+      "reason": "Adds a related claim without a distinct organizing function."
+    },
+    {
+      "sentence_id": 3,
+      "text": "Now ive not really seen anything that i'd fine offensive, but ive read somethings with words i was sort of was suprised to see.",
+      "label": "SUPPORT",
+      "polarity": "POSITIVE",
+      "feature": "experience_transition",
+      "reason": "Shifts from general claims to the writer's experience, creating a recognizable next part of the argument."
+    },
+    {
+      "sentence_id": 4,
+      "text": "But nothing that i found offensive personally.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "fragmented_development",
+      "reason": "This fragment repeats and qualifies the preceding personal observation without forming a developed idea, weakening the flow of the experience section."
+    },
+    {
+      "sentence_id": 5,
+      "text": "Books are there for their own purpose, and thats another reason why authors put them out there for the public to think what they want of it.",
+      "label": "SUPPORT",
+      "polarity": "NEGATIVE",
+      "feature": "unresolved_argument_shift",
+      "reason": "Introduces a separate author-purpose rationale as a final point without connecting it to the preceding experience or developing it into a conclusion."
+    }
+  ]
+}
